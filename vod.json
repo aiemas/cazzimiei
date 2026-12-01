@@ -1,5 +1,132 @@
 [
   {
+    "tmdb_id": 1329016,
+    "imdb_id": "tt33095251",
+    "recent_until": 1796330701366,
+    "pegi": "",
+    "runtime": 107,
+    "title": "Tony - Diario di un giovane cuoco",
+    "original_title": "Tony",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/nJwhcJyoUipwf5TKf2mE460Tf98.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+    "rating": 7.25,
+    "overview": "Quando il diciannovenne Anthony Bourdain arriva a Provincetown, finisce per ritrovarsi nel mondo caotico della cucina di un ristorante, dando il via a un'estate che segnerà il corso della sua vita.",
+    "genres": [
+      "Dramma",
+      "Commedia"
+    ]
+  },
+  {
+    "tmdb_id": 1255833,
+    "imdb_id": "tt28535715",
+    "recent_until": 1796330701567,
+    "pegi": "6+",
+    "runtime": 106,
+    "title": "Whalefall - Nella balena",
+    "original_title": "Whalefall",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/auhdhcoWhQzMovY2pa71BTgDAa7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dUzzwJpX4Fiet2QJy5P1TxpW1Qa.jpg",
+    "rating": 6.7,
+    "overview": "Dopo la morte di suo padre, Jay Gardiner si immerge al largo della costa centrale della California alla ricerca dei suoi resti, ma viene inghiottito da un'enorme balena. Mentre è intrappolato nel suo ventre con solo un’ora di ossigeno a disposizione, Jay si rende conto che le lezioni apprese a fatica dal padre potrebbero essere la chiave per la sua fuga.",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 5951,
+    "imdb_id": "tt0866437",
+    "recent_until": 1796330701763,
+    "pegi": "",
+    "runtime": 106,
+    "title": "Il club di Jane Austen",
+    "original_title": "The Jane Austen Book Club",
+    "year": "2007",
+    "poster": "https://image.tmdb.org/t/p/w500/5WSK7zO3nGhLPzrSJkoyccjII7x.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/6Uw2IGTqNAz8l5wXxKc9LJB99Dm.jpg",
+    "rating": 6.5,
+    "overview": "Cinque donne e un uomo decidono d'incontrarsi per dar vita a un club dedicato alla lettura di Jane Austen. Si tratta di una professoressa di francese, precisina e in crisi col marito, una donna bella e sola, una giovane donna dedita a esperienze sportive estreme, una signora colta e attiva, una donna appena divorziata e un appassionato di romanzi di fantascienza. Vite sentimentali e destini s'intrecciano tra amicizie, amori e delusioni, per scoprire, parallelamente, come le relazioni ricalchino quelle descritte nelle opere di Jane Asuten.",
+    "genres": [
+      "Commedia",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 14295,
+    "imdb_id": "tt0203230",
+    "recent_until": 1796330702039,
+    "pegi": "",
+    "runtime": 109,
+    "title": "Conta su di me",
+    "original_title": "You Can Count on Me",
+    "year": "2000",
+    "poster": "https://image.tmdb.org/t/p/w500/fVKJA4DGerlEeNe6v78fM1A1nCA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hardcwpNmv4soWzTZWWD6OhzsSX.jpg",
+    "rating": 6.881,
+    "overview": "Sammy Prescott, giovane madre divorziatasi poco dopo il matrimonio, vive con il figlio Rudy di otto anni a Scottville, cittadina dello stato di New York. Quando il fratello Terry, impulsivo e inaffidabile ma anche buono e sensibile, ritorna da una lunga assenza, Sammy è ben felice di rivederlo e di accoglierlo in casa. Terry, con un modo di fare diretto e comunicativo, conquista presto la simpatia e l'affetto di Rudy, bisognoso di una figura paterna. Alcuni suoi comportamenti irresponsabili preoccupano però Sammy, che nel frattempo oscilla sentimentalmente tra il capo ufficio Brian e l'amico Bob, inducendola ad allontanare da casa il fratello. Si separeranno a malincuore ma con la consapevolezza di fare la cosa più giusta per entrambi. Commedia dolce amara sui rapporti affettivi di vario genere e sui loro risvolti psicologici, non dice molto di nuovo ma lo dice bene.",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 61294,
+    "imdb_id": "tt1046171",
+    "recent_until": 1796330702228,
+    "pegi": "",
+    "runtime": 101,
+    "title": "You and I",
+    "original_title": "You and I",
+    "year": "2011",
+    "poster": "https://image.tmdb.org/t/p/w500/ko6myqd7b1B5lKaF3axVm6l7Vd9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wpnR72kVUb7Pyw8kOn8xb9OlAlT.jpg",
+    "rating": 4.5,
+    "overview": "",
+    "genres": [
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 80585,
+    "imdb_id": "tt1336608",
+    "recent_until": 1796330702478,
+    "pegi": "",
+    "runtime": 123,
+    "title": "Rock of Ages",
+    "original_title": "Rock of Ages",
+    "year": "2012",
+    "poster": "https://image.tmdb.org/t/p/w500/5Fv93yfJBbixkROvAn1GI1vi69c.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9b1KGgzmZsUl7g3p1bjjpMRxANe.jpg",
+    "rating": 6.194,
+    "overview": "Adattamento cinematografico del musical di Broadway Rock of Ages. Al centro della storia c’è una ragazza di una cittadina del Kansas che arriva a Los Angeles per realizzare i propri sogni. Nella celebre Bourbon Room, destinata alla demolizione, incontra un ragazzo che sogna di diventare una rock star.",
+    "genres": [
+      "Commedia",
+      "Dramma",
+      "Romance",
+      "Musica"
+    ]
+  },
+  {
+    "tmdb_id": 776561,
+    "imdb_id": "tt11398346",
+    "recent_until": 1796330702788,
+    "pegi": "",
+    "runtime": 91,
+    "title": "Strawberry Mansion - La casa di fragola",
+    "original_title": "Strawberry Mansion",
+    "year": "2021",
+    "poster": "https://image.tmdb.org/t/p/w500/xJtBlQIJaioDugwl5ZQbgrMRSi5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/c872xfad1PmqdGOJOiOwUIw0Bln.jpg",
+    "rating": 6.722,
+    "overview": "In un futuro non troppo lontano, uno stato di sorveglianza onniveggente conduce “verifiche dei sogni” per riscuotere tasse sulla vita inconscia della popolazione. Il mite agente governativo James Preble si reca in una remota fattoria per verificare i sogni di Arabella 'Bella' Isadora, un'eccentrica artista anziana. Entrando nel vasto archivio VHS di Bella, che contiene una vita di sogni, Preble si imbatte in un segreto che gli offre una possibilità di amare e una speranza di fuga.",
+    "genres": [
+      "Fantasy",
+      "Fantascienza",
+      "Avventura"
+    ]
+  },
+  {
     "tmdb_id": 876619,
     "imdb_id": "tt14372210",
     "recent_until": 1796217438148,
