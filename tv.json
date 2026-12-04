@@ -1,5 +1,145 @@
 [
   {
+    "tmdb_id": 334379,
+    "imdb_id": "tt39749939",
+    "recent_until": 1796529822347,
+    "type": "tv",
+    "title": "Empress of Flames",
+    "original_title": "เพลิงพระนาง",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
+    "rating": 7.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "La stirpe dei Thipayawongse le ha portato via il padre e il regno. Ora la principessa Ananthip cerca vendetta e non si fermerà davanti a nulla pur di riprendersi il trono.",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 288672,
+    "imdb_id": "tt36475261",
+    "recent_until": 1796529822546,
+    "type": "tv",
+    "title": "Orgoglio e pregiudizio",
+    "original_title": "Pride and Prejudice",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4HTcKNDdXUhZHlwquvSZAFxbGgG.jpg",
+    "rating": 6.1,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Quando alcuni ricchi scapoli arrivano nel loro quartiere, le cinque sorelle Bennet devono destreggiarsi tra amore, famiglia e le aspettative della società per assicurarsi un futuro. Jane si innamora dell’affascinante signor Bingley, mentre Elizabeth entra in conflitto con l’orgoglioso amico di Bingley, il signor Darcy. Incontri inaspettati e scandali familiari costringono Elizabeth a riconsiderare i propri sentimenti e a scoprire la vera natura dell’amore.",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 1777,
+    "imdb_id": "tt0105958",
+    "recent_until": 1796529822719,
+    "type": "tv",
+    "title": "Crescere, che fatica!",
+    "original_title": "Boy Meets World",
+    "year": "1993",
+    "poster": "https://image.tmdb.org/t/p/w500/3SWdYetamCRwUWJ71NDhcGVDAH1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7mgf8w8xPyLnIln0kFo6qH2OEGh.jpg",
+    "rating": 8.274,
+    "pegi": "T",
+    "runtime": 24,
+    "overview": "La storia ruota intorno a Cory Matthews e alle sue vicende quotidiane, l'addio all'infanzia, l'adolescenza, fino all'età adulta.",
+    "genres": [
+      "Dramma",
+      "Commedia",
+      "Famiglia"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 22
+      },
+      {
+        "season": 2,
+        "episodes": 23
+      },
+      {
+        "season": 3,
+        "episodes": 22
+      },
+      {
+        "season": 4,
+        "episodes": 22
+      },
+      {
+        "season": 5,
+        "episodes": 24
+      },
+      {
+        "season": 6,
+        "episodes": 22
+      },
+      {
+        "season": 7,
+        "episodes": 23
+      }
+    ]
+  },
+  {
+    "tmdb_id": 34891,
+    "imdb_id": "tt1833403",
+    "recent_until": 1796529822959,
+    "type": "tv",
+    "title": "Jake e i pirati dell'Isola che non c'è",
+    "original_title": "Jake and the Never Land Pirates",
+    "year": "2011",
+    "poster": "https://image.tmdb.org/t/p/w500/A4ZWmGhrjaNb1UkgksZXESOxcG2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vV1EQ1zLuZ5yPL7LaBqPayVsggC.jpg",
+    "rating": 6.206,
+    "pegi": "T",
+    "runtime": 22,
+    "overview": "Jake è il leader di una giovane banda di pirati. Accanto a lui tutti i suoi amici: un pappagallo, Izzy, Cubby e Skully. Questa stravagante ciurma è alla ricerca di tesori perduti, girovagando tra le varie isole, tra cui l'Isola che non c'è, a bordo della Bucky, il loro veliero. Tra una missione e l'altra devono però fare i conti con il celeberrimo Capitan Uncino e la sua ciurma, sempre pronti a mettere i bastoni tra le loro ruote.",
+    "genres": [
+      "Animazione",
+      "Action & Adventure",
+      "Kids"
+    ],
+    "seasons": [
+      {
+        "season": 0,
+        "episodes": 1
+      },
+      {
+        "season": 1,
+        "episodes": 48
+      },
+      {
+        "season": 2,
+        "episodes": 68
+      },
+      {
+        "season": 3,
+        "episodes": 63
+      },
+      {
+        "season": 4,
+        "episodes": 35
+      }
+    ]
+  },
+  {
     "tmdb_id": 339424,
     "imdb_id": "tt38354557",
     "recent_until": 1796435735194,

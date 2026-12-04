@@ -1,5 +1,99 @@
 [
   {
+    "tmdb_id": 1858589,
+    "imdb_id": "tt39461765",
+    "recent_until": 1796529820163,
+    "pegi": "",
+    "runtime": 107,
+    "title": "Foto di classe",
+    "original_title": "Foto di classe",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/hjDTeZ4DyrFWVVRrVaiPVWrqKZa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/sWJaBnbBOytOKnYjDUp4zCIzp4S.jpg",
+    "rating": 0.0,
+    "overview": "",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 1591961,
+    "imdb_id": "tt39107065",
+    "recent_until": 1796529820328,
+    "pegi": "",
+    "runtime": 99,
+    "title": "My Crazy Feminist Girlfriend",
+    "original_title": "僕の狂ったフェミ彼女",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tI44ILubQ5JQzJJ8EWHnCQ0j6pQ.jpg",
+    "rating": 8.0,
+    "overview": "In questa commedia romantica, un uomo si scontra su amore e diritti con l'ex di cui è ancora innamorato e che ora è una femminista convinta. Tratto dal romanzo coreano di successo.",
+    "genres": [
+      "Romance",
+      "Commedia"
+    ]
+  },
+  {
+    "tmdb_id": 11335,
+    "imdb_id": "tt0081353",
+    "recent_until": 1796529820513,
+    "pegi": "",
+    "runtime": 114,
+    "title": "Popeye - Braccio di ferro",
+    "original_title": "Popeye",
+    "year": "1980",
+    "poster": "https://image.tmdb.org/t/p/w500/w5GWaQ9t2bJElJxZCjoDjH6WeR3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/Arb8ZOPXczej8DlMNSgELDFA2dP.jpg",
+    "rating": 5.597,
+    "overview": "Popeye - Braccio di ferro è un film live action statunitense co-prodotto dalla Disney e dalla Paramount, diretto da Robert Altman, con Robin Williams al suo primo ruolo come protagonista. La storia è ispirata alle avventure del personaggio omonimo.",
+    "genres": [
+      "Azione",
+      "Avventura",
+      "Commedia",
+      "Famiglia"
+    ]
+  },
+  {
+    "tmdb_id": 5185,
+    "imdb_id": "tt0066249",
+    "recent_until": 1796529820761,
+    "pegi": "",
+    "runtime": 125,
+    "title": "Vita privata di Sherlock Holmes",
+    "original_title": "The Private Life of Sherlock Holmes",
+    "year": "1970",
+    "poster": "https://image.tmdb.org/t/p/w500/a6GJrmflTNaG5Yh27HaTf35TgEJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9FxGJdhpvDjb0qvhEjNFT3a1r4L.jpg",
+    "rating": 6.81,
+    "overview": "A casa di Holmes si presenta una sera una donna disperata per la scomparsa di suo marito, un ingegnere belga. Insieme al fido Watson, il celebre investigatore parte per la Scozia e va a finire in una locanda sulle rive del lago di Loch Ness. È a quel punto che Watson crede di vedere un mostro, che in realtà è un sottomarino. Così come la donna affranta che li ha \"ingaggiati\" si rivela poi una spia tedesca.",
+    "genres": [
+      "Mistero",
+      "Crime",
+      "Commedia"
+    ]
+  },
+  {
+    "tmdb_id": 1180814,
+    "imdb_id": "tt29499132",
+    "recent_until": 1796529821309,
+    "pegi": "",
+    "runtime": 84,
+    "title": "La magia del faro",
+    "original_title": "Navigating Christmas",
+    "year": "2023",
+    "poster": "https://image.tmdb.org/t/p/w500/4sf9HTqqfvpeyy0lNH4PdwB72LN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cOyVMNbUeQ25LGjoaygX00MiIGF.jpg",
+    "rating": 6.0,
+    "overview": "Melanie, divorziata, e suo figlio Jason decidono di trascorrere le vacanze di Natale su un'isola remota, dovendo gestire un vero faro funzionante insieme al simpatico proprietario.",
+    "genres": [
+      "televisione film",
+      "Commedia",
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
     "tmdb_id": 1602570,
     "imdb_id": "tt35076414",
     "recent_until": 1796435731862,
