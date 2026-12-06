@@ -1,5 +1,162 @@
 [
   {
+    "tmdb_id": 258862,
+    "imdb_id": "tt41939482",
+    "recent_until": 1796729972393,
+    "type": "tv",
+    "title": "La sacra reliquia",
+    "original_title": "신의 구슬",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+    "rating": 7.3,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Nel 1258, dopo tre decenni di guerra coi mongoli, l'imperatore di Goryeo ordina il recupero del Gioiello Sacro di Avalokitesvara. Un'unità degli Yabyeolcho parte alla sua conquista, attraversando terre devastate e la catena montuosa del Baekdu-daegan mentre sfugge alle forze mongole. Raggiunta la terraferma, trovano il Goryeo devastato e vengono inseguiti dall'unità più letale dei mongoli.",
+    "genres": [
+      "Dramma",
+      "Action & Adventure"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 14
+      }
+    ]
+  },
+  {
+    "tmdb_id": 340784,
+    "imdb_id": "tt50940908",
+    "recent_until": 1796729972566,
+    "type": "tv",
+    "title": "The Jigsaw Puzzle Murder",
+    "original_title": "The Jigsaw Puzzle Murder",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/daHxl9tdlu4pRWCqDdXiQPi6Uzi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pA12JxsM7KppNLeQq5CU7G2aU7L.jpg",
+    "rating": 6.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "",
+    "genres": [
+      "Documentario"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 2
+      }
+    ]
+  },
+  {
+    "tmdb_id": 332649,
+    "imdb_id": "tt49276663",
+    "recent_until": 1796729972737,
+    "type": "tv",
+    "title": "Shadows of the Ten Ninja",
+    "original_title": "真田十勇士 SHADOWS OF THE TEN NINJA",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/qGyypl0Kkk7GkZPVUSrEOLEOo1B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uNk5pCHUNgxGoe4bJuMYjAAuKFf.jpg",
+    "rating": 5.5,
+    "pegi": "",
+    "runtime": 60,
+    "overview": "Ieyasu Tokugawa dichiara guerra ai Toyotomi e i dieci eroi di Sanada si uniscono in una battaglia decisiva contro l'attuale sovrano del Giappone.",
+    "genres": [
+      "Action & Adventure",
+      "War & Politics"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 8
+      }
+    ]
+  },
+  {
+    "tmdb_id": 328128,
+    "imdb_id": "tt43662570",
+    "recent_until": 1796729972898,
+    "type": "tv",
+    "title": "Seveso: il disastro della diossina",
+    "original_title": "Seveso: il disastro della diossina",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/liRisI2mW9eIz9V9TYb5yjpRHt9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/q8z7lv2eQeza2rEt7O0YH8lAAbw.jpg",
+    "rating": 0.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Una città contaminata dalla diossina. Chi ha provocato l'incidente tenta di insabbiare tutto. La storia del più grave disastro industriale italiano.",
+    "genres": [
+      "Dramma",
+      "Documentario"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 3
+      }
+    ]
+  },
+  {
+    "tmdb_id": 318312,
+    "imdb_id": "tt37332908",
+    "recent_until": 1796729973071,
+    "type": "tv",
+    "title": "Tommy & Tuppence",
+    "original_title": "Tommy & Tuppence",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/yotuQ5vEjtLdT3YeYVpmsg8UD6k.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/aBbxjY4j3PmZaz3XCOx0pzeptE3.jpg",
+    "rating": 5.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "",
+    "genres": [
+      "Mistero"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 1992,
+    "imdb_id": "tt0069637",
+    "recent_until": 1796729973245,
+    "type": "tv",
+    "title": "Star Trek - La serie animata",
+    "original_title": "Star Trek",
+    "year": "1973",
+    "poster": "https://image.tmdb.org/t/p/w500/kvWG0bsLVQt23gZO6DI1mPosLxZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vmcng2XQ2PoTAOB2b4Axh7Wmmjj.jpg",
+    "rating": 6.822,
+    "pegi": "",
+    "runtime": 24,
+    "overview": "La serie narra dell'ultimo anno della missione quinquennale comandata dal capitano James T. Kirk, quindi gli avvenimenti descritti si situano cronologicamente tra la serie classica e il primo film di Star Trek.",
+    "genres": [
+      "Animazione",
+      "Dramma",
+      "Sci-Fi & Fantasy"
+    ],
+    "seasons": [
+      {
+        "season": 0,
+        "episodes": 2
+      },
+      {
+        "season": 1,
+        "episodes": 16
+      },
+      {
+        "season": 2,
+        "episodes": 6
+      }
+    ]
+  },
+  {
     "tmdb_id": 76692,
     "imdb_id": "tt7243884",
     "recent_until": 1796643765503,

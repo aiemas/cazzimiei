@@ -1,5 +1,41 @@
 [
   {
+    "tmdb_id": 12219,
+    "imdb_id": "tt0118528",
+    "recent_until": 1796729970953,
+    "pegi": "",
+    "runtime": 117,
+    "title": "La parola ai giurati",
+    "original_title": "12 Angry Men",
+    "year": "1997",
+    "poster": "https://image.tmdb.org/t/p/w500/zI1x9Kx2YgqfcM0cxrigw0uTrza.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/rTf1rucbSn8IaW4AU11lvBk3JmX.jpg",
+    "rating": 7.7,
+    "overview": "12 giurati devono deliberare su di un caso di omicidio che fin dall'inizio appare scontato, le prove sembrano schiaccianti, vi sono testimoni oculari che hanno identificato l'imputato come l'assassino del padre. Alla prima votazione tutti i giurati tranne uno votano per la colpevolezza, l'unico giurato favorevole all'innocenza esplica le sue ragioni, analizzando tutte le prove e confutandone l'attendibilità. Inoltre mettono in discussione la difesa dell'imputato, fatta da un difensore d'ufficio al quale nulla importa del suo assistito.",
+    "genres": [
+      "Dramma",
+      "televisione film"
+    ]
+  },
+  {
+    "tmdb_id": 4518,
+    "imdb_id": "tt0127536",
+    "recent_until": 1796729971118,
+    "pegi": "T",
+    "runtime": 124,
+    "title": "Elizabeth",
+    "original_title": "Elizabeth",
+    "year": "1998",
+    "poster": "https://image.tmdb.org/t/p/w500/k282GbFgjtEDpgLHXEJixLEYFzn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/LTjGvAf92YLudl5zqJP9tHLuSo.jpg",
+    "rating": 7.2,
+    "overview": "I primi, difficili anni di regno di Elisabetta Tudor (1533-1603), figlia (ripudiata) di Enrico VIII e Anna Bolena, che nel 1558 succede sul trono alla sorellastra Maria, rifiuta di sposarsi e, scampata agli attentati, diventa la Regina Vergine, dopo aver eliminato nemici esterni e interni. Dopo una ventina di film muti e sonori (con Sarah Bernhardt, Florence Eldridge, Bette Davis, Jean Simmons, Glenda Jackson, ecc.) ecco un'Elisabetta interpretata da una giovane e brava attrice australiana, scritta dall'inglese Michael Hirst e diretta da un regista pakistano, classe 1945, ex attore.",
+    "genres": [
+      "Dramma",
+      "Storia"
+    ]
+  },
+  {
     "tmdb_id": 1428766,
     "imdb_id": "tt35670732",
     "recent_until": 1796643757944,
