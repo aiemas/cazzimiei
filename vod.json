@@ -1,5 +1,131 @@
 [
   {
+    "tmdb_id": 12112,
+    "imdb_id": "tt0291579",
+    "recent_until": 1796911725209,
+    "pegi": "",
+    "runtime": 92,
+    "title": "M'ama non m'ama",
+    "original_title": "À la folie... pas du tout",
+    "year": "2002",
+    "poster": "https://image.tmdb.org/t/p/w500/kRGxFrmzxSeSEHv2R5jyr6EZ4aV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/xwPS4U5DoAohQJ8orDsEEg22zot.jpg",
+    "rating": 6.725,
+    "overview": "Angelique (Audrey Tautou), una giovane studentessa, è innamorata di un dottore, Loic (Samuel Le Bihan) già sposato. Si assiste a tutti i tentativi fatti dalla ragazza affinché l'amante lasci la donna, in attesa di un bambino, che finiscono sempre per naufragare, compreso il viaggio a Firenze progettato dai due amanti. Alla fine il film \"torna indietro\", e si assiste alla stessa storia, vista però dal punto di vista del dottore, che evidentemente vede le attenzioni di Angelique sotto una luce diversa.",
+    "genres": [
+      "Dramma",
+      "Romance",
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 1601652,
+    "imdb_id": "tt39196105",
+    "recent_until": 1796911725383,
+    "pegi": "",
+    "runtime": 29,
+    "title": "The Baddest Speechwriter of All: storia dell'avvocato di Martin Luther King",
+    "original_title": "The Baddest Speechwriter of All",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qogDW73YJ46rk4YvX35oeTWiDNN.jpg",
+    "rating": 0.0,
+    "overview": "Clarence B. Jones, avvocato e scrittore dei discorsi di Martin Luther King Jr., racconta i sacrifici dell'attivismo e le sorprendenti verità del fare la storia.",
+    "genres": [
+      "Documentario"
+    ]
+  },
+  {
+    "tmdb_id": 53805,
+    "imdb_id": "tt1104688",
+    "recent_until": 1796911725552,
+    "pegi": "T",
+    "runtime": 102,
+    "title": "Cemento armato",
+    "original_title": "Cemento armato",
+    "year": "2007",
+    "poster": "https://image.tmdb.org/t/p/w500/pdxu2zIcyOqkZMVesOPcbHnpGti.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/43b8FvDVvjKfRjyxjMlgLByTWjs.jpg",
+    "rating": 5.9,
+    "overview": "Diego vive la periferia romana da capo branco e ha una ragazza di nome Asia. Un giorno, senza immaginarsi lontanamente quello a cui sta per andare incontro, rompe lo specchietto della macchina sbagliata. Quella appartenente al terribile 'primario', un terribile boss della malavita...",
+    "genres": [
+      "Thriller",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 858035,
+    "imdb_id": "tt14371256",
+    "recent_until": 1796911725721,
+    "pegi": "6+",
+    "runtime": 116,
+    "title": "Klara e il sole",
+    "original_title": "Klara and the Sun",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+    "rating": 6.3,
+    "overview": "La storia di Klara, un'Amica Artificiale il cui unico desiderio è trovare la casa perfetta. Quando Klara incontra Josie, le due scoprono fin da subito una forte affinità e, sebbene la ragazza viva un rapporto conflittuale con la madre segnato da un grave lutto, lo stupore innocente e l'incrollabile lealtà di Klara inizieranno a sanare le ferite della famiglia, riportando la luce nel complicato mondo di Josie.",
+    "genres": [
+      "Fantascienza",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 1600653,
+    "imdb_id": "tt39219651",
+    "recent_until": 1796911725900,
+    "pegi": "",
+    "runtime": 96,
+    "title": "The 12 Dates of Christmas",
+    "original_title": "The 12 Dates of Christmas",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+    "rating": 0.0,
+    "overview": "Christina Walker, una proprietaria di negozi di successo che ha dedicato le sue energie alla carriera a scapito della sua vita sentimentale, esce con 12 appuntamenti nelle 12 settimane che precedono Natale nella speranza di trovare l'uomo giusto.",
+    "genres": [
+      "Commedia",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 468,
+    "imdb_id": "tt0102494",
+    "recent_until": 1796911726083,
+    "pegi": "",
+    "runtime": 105,
+    "title": "Belli e dannati",
+    "original_title": "My Own Private Idaho",
+    "year": "1991",
+    "poster": "https://image.tmdb.org/t/p/w500/is0pGR3nlo23jKbXanhYb5mzH7V.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/stSaFz5CtMXwIj3r4MDjqxqWRot.jpg",
+    "rating": 7.033,
+    "overview": "Mike e Scott sono due ragazzi di strada. Mike, di estrazione sociale inferiore, soffre di narcolessia. Scott, di famiglia borghese perbene, prima accompagna Mike in un'infruttuosa ricerca della madre; poi rientra nei ranghi abbandonando l'amico.",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 1370814,
+    "imdb_id": "tt32792934",
+    "recent_until": 1796911726346,
+    "pegi": "",
+    "runtime": 98,
+    "title": "The Plague",
+    "original_title": "The Plague",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w500/b0RWuqzgvyfiIYU4QfgJHhmxZF4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kHyN3PejjlYWYz1Eah3jS64oV0g.jpg",
+    "rating": 6.412,
+    "overview": "Un ragazzo socialmente imbarazzante affronta la spietata gerarchia di un campo estivo di pallanuoto. Durante l’estate, tra rituali di umiliazione, competizione tossica e pressione maschile costante, la sua ansia cresce fino a trasformarsi in un vero e proprio tumulto psicologico, facendo emergere pulsioni oscure e una violenza latente che covava sotto la superficie.",
+    "genres": [
+      "Dramma",
+      "Thriller",
+      "Horror"
+    ]
+  },
+  {
     "tmdb_id": 9785,
     "imdb_id": "tt0435670",
     "recent_until": 1796821156709,

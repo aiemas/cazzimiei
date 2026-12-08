@@ -1,5 +1,77 @@
 [
   {
+    "tmdb_id": 344257,
+    "imdb_id": null,
+    "recent_until": 1796911727714,
+    "type": "tv",
+    "title": "Svergognata",
+    "original_title": "Svergognata",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/6MtMeKMpjDSWzGCVcNRrQVLotaY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8AuCqHfAs6dUR5Rv9ySw3tLb80J.jpg",
+    "rating": 0.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Rita De Crescenzo è più di un'influencer: amata, odiata, sempre al centro delle polemiche. Tra una quotidianità sopra le righe, un passato segnato da droga e carcere e il sogno di diventare attrice, Svergognata racconta senza pregiudizi la donna dietro la maschera. Un viaggio intimo, ironico e sorprendente nell'Italia dei social, dove il confine tra vita privata e spettacolo è scomparso.",
+    "genres": [],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 3
+      }
+    ]
+  },
+  {
+    "tmdb_id": 65517,
+    "imdb_id": "tt5347906",
+    "recent_until": 1796911727878,
+    "type": "tv",
+    "title": "Cooked",
+    "original_title": "Cooked",
+    "year": "2016",
+    "poster": "https://image.tmdb.org/t/p/w500/qvldYM2RUEvK3w2M0YXlrJWblkf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mTZm5aEgTcrlIVpLGMbn5s93EVa.jpg",
+    "rating": 7.3,
+    "pegi": "",
+    "runtime": 240,
+    "overview": "",
+    "genres": [
+      "Documentario"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 4
+      }
+    ]
+  },
+  {
+    "tmdb_id": 324434,
+    "imdb_id": "tt41515375",
+    "recent_until": 1796911728045,
+    "type": "tv",
+    "title": "Soy Luna: Ritorno sulla pista",
+    "original_title": "Soy Luna: Volver a rodar",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/3gzwiyE7jHHvjWS8WBEqztCqxD9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bATlRn3qaRgx49C6DkPCe8poU02.jpg",
+    "rating": 7.4,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Luna torna a pattinare dopo un incidente. In questo seguito vediamo l’eroina tornare al Jam & Roller, dove il suo ritorno si scontra con nuovi ostacoli. Le sue vecchie passioni e un avversario misterioso complicano anche il suo riavvicinarsi alla pista.",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 12
+      }
+    ]
+  },
+  {
     "tmdb_id": 258862,
     "imdb_id": "tt41939482",
     "recent_until": 1796729972393,
