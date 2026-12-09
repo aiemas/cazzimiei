@@ -1,5 +1,118 @@
 [
   {
+    "tmdb_id": 1728113,
+    "imdb_id": "tt43657324",
+    "recent_until": 1797005801139,
+    "pegi": "",
+    "runtime": 80,
+    "title": "KATSEYE: Wild Hearts",
+    "original_title": "KATSEYE: Wild Hearts",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/sPU2cDhdlHFtAOQr5NUbzfkOYAf.jpg",
+    "rating": 6.9,
+    "overview": "",
+    "genres": [
+      "Documentario",
+      "Musica"
+    ]
+  },
+  {
+    "tmdb_id": 950028,
+    "imdb_id": "tt14173636",
+    "recent_until": 1797005801309,
+    "pegi": "",
+    "runtime": 107,
+    "title": "The Invite - Il piacere è tutto nostro",
+    "original_title": "The Invite",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ifOExsweHnEn5j1e76wo3p86Cqd.jpg",
+    "rating": 7.194,
+    "overview": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata.",
+    "genres": [
+      "Commedia",
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 19164,
+    "imdb_id": "tt0116817",
+    "recent_until": 1797005801485,
+    "pegi": "",
+    "runtime": 74,
+    "title": "Alla ricerca della valle incantata 4 - La terra delle nebbie",
+    "original_title": "The Land Before Time IV: Journey Through the Mists",
+    "year": "1996",
+    "poster": "https://image.tmdb.org/t/p/w500/3reWJM2b5wwmJWYx6FGceTqWVn7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ctzWJ7TALj46muJXWELhdmtIxTE.jpg",
+    "rating": 6.2,
+    "overview": "A causa di una mutazione climatica, tutti gli abitanti della valle incantata sono costretti a migrare...",
+    "genres": [
+      "Avventura",
+      "Animazione",
+      "Commedia",
+      "Famiglia"
+    ]
+  },
+  {
+    "tmdb_id": 17796,
+    "imdb_id": "tt0109838",
+    "recent_until": 1797005801660,
+    "pegi": "",
+    "runtime": 86,
+    "title": "Freaked - Sgorbi",
+    "original_title": "Freaked",
+    "year": "1993",
+    "poster": "https://image.tmdb.org/t/p/w500/2UXKoAWPhn8kwTCeLQJQBHZXcvO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zbOx1BEGobE1WN9v1gh2DHWydHe.jpg",
+    "rating": 6.24,
+    "overview": "Ricky Coogin (Winter), una star televisiva che si è venduto a una multinazionale, il suo aiutante Ernie e Julie, una giovane ecologista, finiscono per caso in uno strano parco divertimenti. Le attrazioni del parco sono dei personaggi mostruosi, frutto degli esperimenti perversi di un certo Elijah C. Skuggs (Quaid) e anche Ricky, Ernie e Julie diventeranno vittime della sua follia.",
+    "genres": [
+      "Commedia",
+      "Fantascienza",
+      "Horror"
+    ]
+  },
+  {
+    "tmdb_id": 10699,
+    "imdb_id": "tt0104412",
+    "recent_until": 1797005801837,
+    "pegi": "",
+    "runtime": 114,
+    "title": "Eroe per caso",
+    "original_title": "Hero",
+    "year": "1992",
+    "poster": "https://image.tmdb.org/t/p/w500/qshuiI4XN9NunGCLuFxvujRKHer.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2sZ3SYWN4ApotMkDyG79Y5YkAhP.jpg",
+    "rating": 6.299,
+    "overview": "Bernie, un piccolo truffatore, si trasforma in eroe salvando i passeggeri di un aereo precipitato, poi scompare nella notte. Quando una emittente offre un premio in denaro al misterioso salvatore, un barbone si spaccia per l'eroe e diventa un divo.",
+    "genres": [
+      "Commedia",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 19165,
+    "imdb_id": "tt0123950",
+    "recent_until": 1797005802068,
+    "pegi": "",
+    "runtime": 74,
+    "title": "Alla ricerca della valle incantata 5 - L'isola misteriosa",
+    "original_title": "The Land Before Time V: The Mysterious Island",
+    "year": "1997",
+    "poster": "https://image.tmdb.org/t/p/w500/9jrLpNETtuW1HqLyyxS8AlJI61f.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1U2wQbsCqAydFB4jMC7fqs8Frs3.jpg",
+    "rating": 6.3,
+    "overview": "Un'invasione di locuste ha distrutto tutta l\\'erba presente nella valle incantata. Poco distante, però, esiste un\\'isola che sembra poter risolvere il problema...",
+    "genres": [
+      "Animazione",
+      "Famiglia",
+      "Avventura"
+    ]
+  },
+  {
     "tmdb_id": 12112,
     "imdb_id": "tt0291579",
     "recent_until": 1796911725209,
