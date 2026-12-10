@@ -1,5 +1,104 @@
 [
   {
+    "tmdb_id": 331480,
+    "imdb_id": "tt44082819",
+    "recent_until": 1797098121415,
+    "type": "tv",
+    "title": "Who the Hell Is Hamish?",
+    "original_title": "Who the Hell Is Hamish?",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+    "rating": 0.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "",
+    "genres": [
+      "Dramma",
+      "Crime"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 270596,
+    "imdb_id": "tt31614143",
+    "recent_until": 1797098121640,
+    "type": "tv",
+    "title": "L'omicidio di JonBenét Ramsey",
+    "original_title": "The Murder of JonBenét Ramsey",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+    "rating": 10.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Dopo l'omicidio della figlia, Patsy e John Ramsey affrontano il lutto e l'attenzione del pubblico mentre un'indagine piena di falle procede tra lotte interne e clamore mediatico.",
+    "genres": [
+      "Dramma",
+      "Crime"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 338215,
+    "imdb_id": "tt38681839",
+    "recent_until": 1797098121857,
+    "type": "tv",
+    "title": "La rivolta",
+    "original_title": "Bunt",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+    "rating": 6.3,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Nella Polonia da poco democratica del 1989, un detenuto incallito e un politico in ascesa devono impedire una strage nel carcere di Mroki, dove il vecchio sistema vige ancora.",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 336108,
+    "imdb_id": "tt52075430",
+    "recent_until": 1797098122071,
+    "type": "tv",
+    "title": "Rauls – Truffatori senza limiti",
+    "original_title": "Rauls",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/jmVHnZZanA76GxSci0vssnktu9Y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+    "rating": 2.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Stanco di essere al verde e sommerso dai debiti di famiglia, Gabriel è tentato di unirsi ai suoi amici truffatori che commettono frodi online e vivono nel lusso…",
+    "genres": [
+      "Dramma",
+      "Crime"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 8
+      }
+    ]
+  },
+  {
     "tmdb_id": 344257,
     "imdb_id": null,
     "recent_until": 1796911727714,
