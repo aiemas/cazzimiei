@@ -1,5 +1,56 @@
 [
   {
+    "tmdb_id": 344389,
+    "imdb_id": "tt43564322",
+    "recent_until": 1797189305089,
+    "type": "tv",
+    "title": "Una piccola formalità",
+    "original_title": "Una piccola formalità",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/xleGdlJ3sam9p8ZXHyWsJzJHVyr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/t1nl0rsWCgSGosx3QPOuWMMMnd5.jpg",
+    "rating": 8.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Rachele, giornalista di una rivista di costume, sogna di occuparsi di grandi inchieste. Quando eredita i beni dello zio Massimo, mai conosciuto e considerato la pecora nera della famiglia, decide di indagare sul suo passato. Con l'aiuto di Manfredi, scopre segreti capaci di cambiare la sua vita.  Tratto dal libro “Una piccola formalità”\tdi Alessia Gazzola edito Longanesi",
+    "genres": [],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 283141,
+    "imdb_id": "tt7983898",
+    "recent_until": 1797189305327,
+    "type": "tv",
+    "title": "Lil Kev",
+    "original_title": "Lil Kev",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w500/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fMCewQBoRlPQOZcSmGJOf3cWDMO.jpg",
+    "rating": 6.9,
+    "pegi": "",
+    "runtime": null,
+    "overview": "",
+    "genres": [
+      "Animazione",
+      "Commedia"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 10
+      },
+      {
+        "season": 2,
+        "episodes": 10
+      }
+    ]
+  },
+  {
     "tmdb_id": 331480,
     "imdb_id": "tt44082819",
     "recent_until": 1797098121415,
