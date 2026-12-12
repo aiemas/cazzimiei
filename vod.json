@@ -1,5 +1,132 @@
 [
   {
+    "tmdb_id": 156145,
+    "imdb_id": "tt0169815",
+    "recent_until": 1797270961000,
+    "pegi": "T",
+    "runtime": 105,
+    "title": "Due cuori, una cappella",
+    "original_title": "Due cuori, una cappella",
+    "year": "1975",
+    "poster": "https://image.tmdb.org/t/p/w500/vcQWHh0nCOYymlugeubadrWrVS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9N1dgUK8wMNFIVzRHN2tD7XTbo9.jpg",
+    "rating": 5.2,
+    "overview": "Nascosti i gioielli della madre usuraia morta in una tomba, Aristide viene circuito da una bella a scopo rapina.",
+    "genres": [
+      "Commedia"
+    ]
+  },
+  {
+    "tmdb_id": 1185344,
+    "imdb_id": "tt29256561",
+    "recent_until": 1797270961204,
+    "pegi": "",
+    "runtime": 99,
+    "title": "The Beast - Caccia al presidente",
+    "original_title": "The Beast",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
+    "rating": 5.0,
+    "overview": "Quando una milizia di nemici non identificati coordina un colpo di stato contro gli Stati Uniti, il presidente scopre la portata delle capacità offensive altamente riservate di The Beast per salvare la sua vita e l'America.",
+    "genres": [
+      "Azione",
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 19183,
+    "imdb_id": "tt0451038",
+    "recent_until": 1797270961426,
+    "pegi": "",
+    "runtime": 98,
+    "title": "The Derby Stallion",
+    "original_title": "The Derby Stallion",
+    "year": "2005",
+    "poster": "https://image.tmdb.org/t/p/w500/r9HYV3P2bWp9twNKmLDumyPgRn5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5CPRHkV4L9OFGhkWGQ9Qz6gaEIn.jpg",
+    "rating": 5.9,
+    "overview": "",
+    "genres": [
+      "Dramma",
+      "Famiglia"
+    ]
+  },
+  {
+    "tmdb_id": 5233,
+    "imdb_id": "tt0105819",
+    "recent_until": 1797270961653,
+    "pegi": "",
+    "runtime": 111,
+    "title": "Orchidea selvaggia 2",
+    "original_title": "Wild Orchid II: Two Shades of Blue",
+    "year": "1991",
+    "poster": "https://image.tmdb.org/t/p/w500/6EFO2q0h1uPbFiI9RwL0WuKigWG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vXQJ7tDgwVPN0rLMHBPr661Czpc.jpg",
+    "rating": 5.24,
+    "overview": "La giovane Blue è rimasta orfana quando suo padre, alcolista e trombettista, s'è fatto ammazzare in un incidente d'auto. La verginità l'aveva già persa con Jules, il proprietario di un jazz club, quindi non è un grosso problema per lei se l'unica persona pronta ad aiutarla è Elle, la padrona di un bordello. Ed è così che arriva poi sui set di film porno.",
+    "genres": [
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 5203,
+    "imdb_id": "tt0100934",
+    "recent_until": 1797270961858,
+    "pegi": "",
+    "runtime": 116,
+    "title": "Orchidea selvaggia",
+    "original_title": "Wild Orchid",
+    "year": "1989",
+    "poster": "https://image.tmdb.org/t/p/w500/9GbIepdOn3d1Pg3sJ5IbGfyGdz1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qsCZL7WMdRoQC9QRRwb1bT2CGYH.jpg",
+    "rating": 5.24,
+    "overview": "Il film racconta la storia di Emily Reed, conoscitrice di numerose lingue e laureata in diritto internazionale che è appena stata assunta da una società finanziaria. Emily accompagna Claudia Lirones, l'efficiente ed autoritaria manager della ditta, nel viaggio a Rio de Janeiro per concludere un importante affare da milioni di dollari. In una Rio dalle ambientazioni esotiche, Emily conosce James Wheeler, un potente e ricco uomo locale che invaghitosi di lei ne stuzzica l'immaginazione erotica con chiacchiere e fantasie...",
+    "genres": [
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 16938,
+    "imdb_id": "tt0071222",
+    "recent_until": 1797270962071,
+    "pegi": "",
+    "runtime": 98,
+    "title": "Black Christmas - Un Natale rosso sangue",
+    "original_title": "Black Christmas",
+    "year": "1974",
+    "poster": "https://image.tmdb.org/t/p/w500/pbHcRXZ6bP5LdXoAb5luCaS8rfo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7nxNnR9yftqVUoFvBdfr2akgu2A.jpg",
+    "rating": 6.963,
+    "overview": "È ormai Natale e le ragazze della confraternita si preparano alle vacanze mentre strane telefonate anonime cominciano a portare preoccupazione nel college. Quando una delle giovani scompare, la polizia non sembra prendersela più di tanto: è Natale, e tutti hanno la testa alla festività imminente. Nel frattempo, però, il cadavere di una ragazza viene ritrovato nel bosco, le telefonate si fanno sempre più frequenti e oscene mentre il numero delle donne scomparse cresce. Un assassino psicopatico sta portando a termine il suo macabro piano...",
+    "genres": [
+      "Horror",
+      "Mistero",
+      "Crime"
+    ]
+  },
+  {
+    "tmdb_id": 7985,
+    "imdb_id": "tt0472160",
+    "recent_until": 1797270962390,
+    "pegi": "",
+    "runtime": 104,
+    "title": "Penelope",
+    "original_title": "Penelope",
+    "year": "2006",
+    "poster": "https://image.tmdb.org/t/p/w500/vfWRgvGimCNK8l5aatMPmSkDy3k.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kbD1di34NzIJAhorYxUob1PR7cR.jpg",
+    "rating": 6.7,
+    "overview": "Per colpa di una maledizione che grava sulla sua famiglia, la giovane Penelope è nata con il viso di un maiale. Per liberarsi del tremendo maleficio, la ragazza dovrà trovare il vero amore.",
+    "genres": [
+      "Fantasy",
+      "Commedia",
+      "Romance"
+    ]
+  },
+  {
     "tmdb_id": 1623160,
     "imdb_id": "tt38973703",
     "recent_until": 1797189302627,

@@ -1,5 +1,61 @@
 [
   {
+    "tmdb_id": 255834,
+    "imdb_id": "tt40476444",
+    "recent_until": 1797270964209,
+    "type": "tv",
+    "title": "Garfield",
+    "original_title": "Garfield",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+    "rating": 10.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Scopriamo che il nostro gatto protagonista ama tre cose: mangiare (soprattutto le lasagne), Jon (a volte) e non fare assolutamente nulla. Tuttavia, la vita rilassata di Garfield non va sempre secondo i piani.",
+    "genres": [
+      "Animazione",
+      "Commedia",
+      "Famiglia"
+    ],
+    "seasons": [
+      {
+        "season": 0,
+        "episodes": 3
+      },
+      {
+        "season": 1,
+        "episodes": 17
+      }
+    ]
+  },
+  {
+    "tmdb_id": 9687,
+    "imdb_id": "tt0118414",
+    "recent_until": 1797270964466,
+    "type": "tv",
+    "title": "L'Odissea",
+    "original_title": "The Odyssey",
+    "year": "1997",
+    "poster": "https://image.tmdb.org/t/p/w500/zVO6Y8IRPsoF0uZjY42KGOz0ZGy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wVRd4VjrkJ4WObvfjqUZhlmN3gT.jpg",
+    "rating": 7.295,
+    "pegi": "",
+    "runtime": 88,
+    "overview": "Ulisse lascia sua moglie Penelope e suo figlio Telemaco per prendere parte all'assedio di Troia. La città resiste stoicamente all'assedio e non può essere presa con la forza, tanto che l'esercito assediante va gradualmente perdendosi d'animo. Ulisse escogita un ingegnoso sistema e riesce a penetrare in città con il suo esercito nascosto all'interno di un cavallo di legno. Troia viene così conquistata, ma per punizione, Ulisse affronterà una serie di ostacoli escogitati dal dio Nettuno. Ulisse affronterà pericoli mai visti: da Polifemo fino alla Maga Circe, Calipso e poi il ritorno in patria e all'uccisione dei Proci. Il film termina con il bacio tra Ulisse e Penelope.",
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 2
+      }
+    ]
+  },
+  {
     "tmdb_id": 344389,
     "imdb_id": "tt43564322",
     "recent_until": 1797189305089,
