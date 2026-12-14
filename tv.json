@@ -1,5 +1,102 @@
 [
   {
+    "tmdb_id": 256726,
+    "imdb_id": "tt35685457",
+    "recent_until": 1797447257720,
+    "type": "tv",
+    "title": "Tantara",
+    "original_title": "천천히 강렬하게",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/foT1eLEACnanxo9qM7DK0GlCSnP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+    "rating": 6.333,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Amici di umili origini colgono l'occasione di farsi strada nello sfavillante mondo dello spettacolo coreano degli anni '70, lottando per trasformare la propria ambizione in gloria.",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 22
+      }
+    ]
+  },
+  {
+    "tmdb_id": 301391,
+    "imdb_id": "tt38483587",
+    "recent_until": 1797447257867,
+    "type": "tv",
+    "title": "Bienvenidos a El Bulli",
+    "original_title": "Gènesi",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+    "rating": 6.571,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Le origini e l'ascesa di Ferran Adrià sono il soggetto di questa serie biografica che racconta come lo chef abbia trasformato El Bulli in uno dei migliori ristoranti del mondo.",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 324581,
+    "imdb_id": "tt43618934",
+    "recent_until": 1797447258022,
+    "type": "tv",
+    "title": "ラストノート",
+    "original_title": "ラストノート",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/9OxLmNOeS9eaB2d9MQxaMNRflos.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2ya7hHhTC11LijJQtwckWu8XVeW.jpg",
+    "rating": 0.0,
+    "pegi": "",
+    "runtime": 45,
+    "overview": "",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 11
+      }
+    ]
+  },
+  {
+    "tmdb_id": 343245,
+    "imdb_id": "tt50289581",
+    "recent_until": 1797447258172,
+    "type": "tv",
+    "title": "Andrew Tate: Toxic Empire",
+    "original_title": "Andrew Tate: Toxic Empire",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/2WiOzg59SvGveBuZFTnfXdALcdv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/j6DK0WDzRkUBMCUeWS4SEXAjKZy.jpg",
+    "rating": 4.8,
+    "pegi": "",
+    "runtime": 43,
+    "overview": "",
+    "genres": [
+      "Documentario",
+      "Crime"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 4
+      }
+    ]
+  },
+  {
     "tmdb_id": 343253,
     "imdb_id": "tt52101992",
     "recent_until": 1797355119867,
