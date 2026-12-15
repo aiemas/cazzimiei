@@ -1,5 +1,80 @@
 [
   {
+    "tmdb_id": 345445,
+    "imdb_id": null,
+    "recent_until": 1797547936437,
+    "type": "tv",
+    "title": "Lupus: chi mente?",
+    "original_title": "Lupus: chi mente?",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/7twm25tXTRqArAox02rEX16fnJN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qF37VEck8hpQPPOTSmo6vGgLZn.jpg",
+    "rating": 0.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "",
+    "genres": [
+      "Mistero",
+      "Reality"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 4
+      }
+    ]
+  },
+  {
+    "tmdb_id": 331822,
+    "imdb_id": "tt44230388",
+    "recent_until": 1797547936643,
+    "type": "tv",
+    "title": "Sunshine Girls",
+    "original_title": "Sunshine Girls",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
+    "rating": 0.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 10
+      }
+    ]
+  },
+  {
+    "tmdb_id": 240558,
+    "imdb_id": "tt30221531",
+    "recent_until": 1797547937054,
+    "type": "tv",
+    "title": "King & Conqueror",
+    "original_title": "King & Conqueror",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w500/8SW0c0tUFWjpWBz2UYr0U57a8kB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bEhOXB2Pmda0tgRya5tLEaDr1qY.jpg",
+    "rating": 7.201,
+    "pegi": "",
+    "runtime": null,
+    "overview": "",
+    "genres": [
+      "Dramma",
+      "Action & Adventure",
+      "War & Politics"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 8
+      }
+    ]
+  },
+  {
     "tmdb_id": 256726,
     "imdb_id": "tt35685457",
     "recent_until": 1797447257720,
