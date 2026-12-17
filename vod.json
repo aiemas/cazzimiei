@@ -1,5 +1,77 @@
 [
   {
+    "tmdb_id": 1831555,
+    "imdb_id": "tt51547873",
+    "recent_until": 1797672671764,
+    "pegi": "",
+    "runtime": 0,
+    "title": "A Deadly Affair: il caso Pamela Smart",
+    "original_title": "A Deadly Affair: The Pamela Smart Story",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+    "rating": 6.0,
+    "overview": "In questo documentario, l'omicidio del marito di Pamela Smart porta la relazione della moglie con uno studente adolescente al centro di in un caso che sconvolge una nazione.",
+    "genres": [
+      "Documentario"
+    ]
+  },
+  {
+    "tmdb_id": 10086,
+    "imdb_id": "tt0103905",
+    "recent_until": 1797672671983,
+    "pegi": "",
+    "runtime": 95,
+    "title": "Il Cameraman e l'assassino",
+    "original_title": "C'est arrivé près de chez vous",
+    "year": "1992",
+    "poster": "https://image.tmdb.org/t/p/w500/qgWU91CewafFhMDJfbjtTqvuq2W.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7QLGk7qKm66dtjTtpVeAIRocoan.jpg",
+    "rating": 7.2,
+    "overview": "Il film narra di una troupe televisiva impegnata nella realizzazione di un documentario su un personaggio dal mestiere singolare: l'assassino. L'assassino viene seguito dalla troupe in tutti i momenti della sua \"giornata lavorativa\", ed egli stesso spiega, non senza un certo compiacimento, i segreti ed i trucchi del suo mestiere: i criteri per scegliere le vittime, le tecniche migliori per disfarsi dei cadaveri, le armi più appropriate. Poco alla volta i membri della troupe da spettatori neutrali diventeranno complici attivi e collaborativi...",
+    "genres": [
+      "Commedia",
+      "Crime"
+    ]
+  },
+  {
+    "tmdb_id": 26932,
+    "imdb_id": "tt0076210",
+    "recent_until": 1797672672189,
+    "pegi": "VM14",
+    "runtime": 99,
+    "title": "L'isola del Dr. Moreau",
+    "original_title": "The Island of Dr. Moreau",
+    "year": "1977",
+    "poster": "https://image.tmdb.org/t/p/w500/qkziaQ04BdjXSa47K0fIvgjjFSi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/t4d80bW4Vn86EVIQW0eV2NjhFBh.jpg",
+    "rating": 5.693,
+    "overview": "Il marinaio Andrew Braddock sopravvive al naufragio della nave a vela The Lady Vain. Dopo diversi giorni in mare su una scialuppa di salvataggio, raggiunge le coste di un'isola governata dal misterioso scienziato dottor Moreau.",
+    "genres": [
+      "Fantascienza",
+      "Horror",
+      "Avventura"
+    ]
+  },
+  {
+    "tmdb_id": 489064,
+    "imdb_id": "tt8134742",
+    "recent_until": 1797672672598,
+    "pegi": "",
+    "runtime": 115,
+    "title": "3 from Hell",
+    "original_title": "3 from Hell",
+    "year": "2019",
+    "poster": "https://image.tmdb.org/t/p/w500/iaURDnsqwTpFdg7RuizUp0nI2I4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/xqdoDeulDTydU8AF2bLLnZXiZVT.jpg",
+    "rating": 5.753,
+    "overview": "Dopo il loro ultimo bagno di sangue, Otis, Baby e Capitan Spaulding sono riusciti a malapena a fuggire. Tuttavia, i tre per tutti i crimini commessi meritano di andare in prigione. Non passerà però molto tempo prima che attraversino nuovamente gli Stati Uniti lasciandosi dietro crudeltà, devastazioni e morte.",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ]
+  },
+  {
     "tmdb_id": 1559982,
     "imdb_id": "tt38884617",
     "recent_until": 1797602891930,
