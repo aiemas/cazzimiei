@@ -1,5 +1,68 @@
 [
   {
+    "tmdb_id": 64835,
+    "imdb_id": "tt3729898",
+    "recent_until": 1797758463741,
+    "type": "tv",
+    "title": "Hap and Leonard",
+    "original_title": "Hap and Leonard",
+    "year": "2016",
+    "poster": "https://image.tmdb.org/t/p/w500/6v3o7UF5SbkbkMFPR0lJo9GyR53.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7ExLLScTYaJ8wwiTm6WKZUF4Q3U.jpg",
+    "rating": 6.929,
+    "pegi": "",
+    "runtime": 43,
+    "overview": "Una storia noir di palude cupamente comica di due migliori amici ambientata alla fine degli anni '80. Basata sui romanzi di Joe R. Lansdale, la serie segue le vicende di Hap Collins, un ragazzo bianco del Texas orientale con un debole per le donne del sud, e Leonard Pine, un veterano gay e nero del Vietnam con un carattere irascibile.",
+    "genres": [
+      "Crime",
+      "Dramma",
+      "Action & Adventure"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      },
+      {
+        "season": 2,
+        "episodes": 6
+      },
+      {
+        "season": 3,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 204284,
+    "imdb_id": "tt10802170",
+    "recent_until": 1797758463921,
+    "type": "tv",
+    "title": "The Rehearsal",
+    "original_title": "The Rehearsal",
+    "year": "2022",
+    "poster": "https://image.tmdb.org/t/p/w500/mIevNYxovnH4sR22qkUmAgS5vdv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tMG8CERbBIGmDAGm5IetMy5m8hF.jpg",
+    "rating": 7.97,
+    "pegi": "",
+    "runtime": null,
+    "overview": "",
+    "genres": [
+      "Commedia",
+      "Documentario"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      },
+      {
+        "season": 2,
+        "episodes": 6
+      }
+    ]
+  },
+  {
     "tmdb_id": 345445,
     "imdb_id": null,
     "recent_until": 1797547936437,
