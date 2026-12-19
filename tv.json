@@ -1,5 +1,31 @@
 [
   {
+    "tmdb_id": 296244,
+    "imdb_id": "tt37196475",
+    "recent_until": 1797843605122,
+    "type": "tv",
+    "title": "Frisco King",
+    "original_title": "Frisco King",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+    "rating": 9.25,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Lee Washington arriva a Frisco, in Texas, e scopre un parco giochi per imbroglioni nascosto sotto la facciata patinata dei sobborghi americani. Frisco forse non lo sa ancora, ma il suo nuovo re è arrivato.",
+    "genres": [
+      "Crime",
+      "Dramma",
+      "Commedia"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 8
+      }
+    ]
+  },
+  {
     "tmdb_id": 64835,
     "imdb_id": "tt3729898",
     "recent_until": 1797758463741,

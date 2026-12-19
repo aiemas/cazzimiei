@@ -1,5 +1,94 @@
 [
   {
+    "tmdb_id": 1619544,
+    "imdb_id": "tt39379537",
+    "recent_until": 1797843603407,
+    "pegi": "",
+    "runtime": 86,
+    "title": "Un compleanno disastroso",
+    "original_title": "Felicidades",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/m7AgRea50I6AAtDuX0trrx6fxWs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+    "rating": 7.3,
+    "overview": "Un marito cerca di scongiurare una crisi matrimoniale organizzando una festa di compleanno speciale per la moglie. Quella che dovrebbe essere una serata perfetta si trasforma in puro caos con l'arrivo di una sensitiva. Gli ospiti si ritrovano invischiati nelle proprie bugie all'interno di una casa che sembra avere vita propria.",
+    "genres": [
+      "Commedia"
+    ]
+  },
+  {
+    "tmdb_id": 1561834,
+    "imdb_id": "tt50016818",
+    "recent_until": 1797843603560,
+    "pegi": "",
+    "runtime": 122,
+    "title": "Profumo di bergamotto",
+    "original_title": "Son Yemek",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/kq5ihVEqv7NT1eJVfupYqLNWDxG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
+    "rating": 7.568,
+    "overview": "Il film si concentra su cosa significhi amare davvero qualcuno, \"nella buona e nella cattiva sorte\". Nella storia, la talentuosa pianista Canan intraprende una relazione appassionata con Bekir, un misterioso agente, dopo avergli salvato la vita. Tuttavia, Bekir scompare improvvisamente. Quando, anni dopo, fa ritorno, scopre che Canan ha sposato un altro uomo. Questo incontro riaccende un amore che si era interrotto tempo prima. Canan si trova costretta a compiere una scelta impossibile tra la passione del passato e la lealtà verso la sua vita attuale.",
+    "genres": [
+      "Romance",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 940009,
+    "imdb_id": "tt18270542",
+    "recent_until": 1797843603718,
+    "pegi": "",
+    "runtime": 120,
+    "title": "Ray Gunn",
+    "original_title": "Ray Gunn",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/lgnUZXIbGUfqC3CYglLNWpOM3nh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+    "rating": 7.7,
+    "overview": "A Metropia, una gigantesca città in un futuro alternativo vista dal 1939, l'investigatore privato Raymond Gunn viene coinvolto in un caso che coinvolge alieni, omicidio e una star multimediale di nome Venus Nova.",
+    "genres": [
+      "Animazione",
+      "Fantascienza",
+      "Crime",
+      "Mistero"
+    ]
+  },
+  {
+    "tmdb_id": 1822888,
+    "imdb_id": "tt51000136",
+    "recent_until": 1797843603865,
+    "pegi": "",
+    "runtime": 57,
+    "title": "The Chosen: The Three Kings",
+    "original_title": "The Chosen: The Three Kings",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1QCc2KhQqv3VVUNC6HYCTN0LwG3.jpg",
+    "rating": 6.0,
+    "overview": "",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 127651,
+    "imdb_id": "tt1555093",
+    "recent_until": 1797843604055,
+    "pegi": "",
+    "runtime": 89,
+    "title": "The Seasoning House",
+    "original_title": "The Seasoning House",
+    "year": "2012",
+    "poster": "https://image.tmdb.org/t/p/w500/6AJQlfKsaNuWM1uCpXwLzYk6vx4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/Ao2KeJ8GzLL4ibartNJlv5Inzw8.jpg",
+    "rating": 6.307,
+    "overview": "In un bordello dei Balcani, le ragazze rapite dai soldati nelle zone di guerre sono costrette a prostituirsi indifferentemente con soldati e civili. La giovane sordomuta Angel è costretta a prendersi cura dei clienti che sotto effetto di droghe si intrattengono con lei ma, all'insaputa dei suoi aguzzini, pianifica la sua fuga muovendosi tra le pareti e le intercapedini della casa. Quando i responsabili del massacro della sua famiglia si presentano al bordello per soddisfare i loro contorti appetiti, per Angel arriva il momento di passare ai fatti e mettere in atto la sua brutale e ingegnosa vendetta.",
+    "genres": [
+      "Horror"
+    ]
+  },
+  {
     "tmdb_id": 332872,
     "imdb_id": "tt4326444",
     "recent_until": 1797758460734,
