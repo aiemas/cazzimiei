@@ -1,5 +1,267 @@
 [
   {
+    "tmdb_id": 12101,
+    "imdb_id": "tt0070723",
+    "recent_until": 1797930689891,
+    "pegi": "",
+    "runtime": 97,
+    "title": "2022: I sopravvissuti",
+    "original_title": "Soylent Green",
+    "year": "1973",
+    "poster": "https://image.tmdb.org/t/p/w500/lqqL3sdtSJ2ORpOemdXCwmaDHxa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/100DtVKrW33WrLzHm7u7s8LKVtb.jpg",
+    "rating": 6.914,
+    "overview": "Anno 2022: la Terra è devastata dall'inquinamento e dalla sovrappopolazione. La natura incontaminata non esiste praticamente più e il clima è stravolto in senso torrido. Thorn è un poliziotto e come ogni buon poliziotto di New York pensa molto al suo lavoro, un giorno a Thorn viene assegnato un caso di omicidio importante: la vittima è William Simmons, un facoltoso membro del consiglio di amministrazione della Soylent.Ben presto si accorge che qualcuno dell'ufficio del governatore sta facendo pressioni sul suo capo sezione per insabbiare il caso e quando lui rifiuta di chiudere le indagini un sicario, durante un tumulto, tenta di ucciderlo ma senza successo...",
+    "genres": [
+      "Fantascienza",
+      "Crime",
+      "Mistero"
+    ]
+  },
+  {
+    "tmdb_id": 5511,
+    "imdb_id": "tt0062229",
+    "recent_until": 1797930690101,
+    "pegi": "",
+    "runtime": 105,
+    "title": "Frank Costello, faccia d'angelo",
+    "original_title": "Le Samouraï",
+    "year": "1967",
+    "poster": "https://image.tmdb.org/t/p/w500/5zlJJPWo15JbqqKllTu6UsXaT0a.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/znLq5iyuMVvHwDdgZf6HyVUNjWB.jpg",
+    "rating": 7.777,
+    "overview": "Frank Costello (Jef nella versione originale), solitario killer, uccide su commissione il padrone di un night. Si trova così ad essere braccato da ogni parte. La polizia, in particolare l'ispettore, non crede al suo alibi meticolosamente preparato, e cerca in ogni modo di intrappolarlo. I mandanti dell'omicidio, temendo che le indagini possano arrivare sino a loro, lo vogliono eliminare. Sarà lui l'arbitro del proprio destino.",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 47504,
+    "imdb_id": "tt0110365",
+    "recent_until": 1797930690305,
+    "pegi": "VM14",
+    "runtime": 95,
+    "title": "Little Odessa",
+    "original_title": "Little Odessa",
+    "year": "1994",
+    "poster": "https://image.tmdb.org/t/p/w500/zZmaXYNYbahEQyrZ3BSK4BK23Y6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eixQk0rpDH3vYamqWw4Bvu3Y635.jpg",
+    "rating": 6.5,
+    "overview": "Joshua Shapira, killer di professione, torna a Little Odessa, quartiere di immigrati russi a Brighton Beach, Long Island, dove è nato, per un \"lavoretto pulito\". Suo padre gli vieta di mettere piede in casa, dove sua madre è morente e suo fratello minore, Reuben, stravede per lui. Joshua vuole compiere il lavoro quella notte, ma suo padre lo \"vende\" al boss del quartiere. Pagheranno le sole persone che ama. Opera prima del regista James Gray, il film si avvale di un'ottimo Tim Roth nel ruolo del protagonista e di grossi nomi (Schell, Redgrave) in quelli minori. Ma ripropone atmosfere, personaggi e schemi già noti, con scarsa originalità.",
+    "genres": [
+      "Crime",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 13823,
+    "imdb_id": "tt0105159",
+    "recent_until": 1797930690502,
+    "pegi": "",
+    "runtime": 127,
+    "title": "La forza del singolo",
+    "original_title": "The Power of One",
+    "year": "1992",
+    "poster": "https://image.tmdb.org/t/p/w500/aAAdlpzzO19OPg5kKtUuoJBlNVe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zyJW3g5HjPKvAE8uvPxwfhjrQX9.jpg",
+    "rating": 7.455,
+    "overview": "Sud Africa, anni '30. P.K. è un figlio di inglesi che, rimasto orfano, è allevato dalla tata zulu finché a non viene mandato in un collegio afrikaner. Lì, perseguitato dai compagni di ceppo boero, impara cos'è il razzismo. Affidato a un professore che, in quanto tedesco, è incarcerato all'inizio della guerra mondiale, continua a frequentarlo in prigionia, impara la boxe e conosce il razzismo contro i neri.",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 1705,
+    "imdb_id": "tt0069768",
+    "recent_until": 1797930690708,
+    "pegi": "",
+    "runtime": 92,
+    "title": "Anno 2670 - Ultimo atto",
+    "original_title": "Battle for the Planet of the Apes",
+    "year": "1973",
+    "poster": "https://image.tmdb.org/t/p/w500/uB884q3KfvBgvEfyitJbqjm8r3m.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/3ap6vhJN7q87mziDP6EltPGQ0hW.jpg",
+    "rating": 5.676,
+    "overview": "Cesare, malgrado tenti di fare convivere pacificamente uomini e scimmie, dovrà sventare le manovre del Generale Aldo, che vuole scatenare una guerra civile tra scimmie, e guardarsi le spalle dall'odio degli uomini sopravvissuti all'olocausto atomico.",
+    "genres": [
+      "Azione",
+      "Fantascienza"
+    ]
+  },
+  {
+    "tmdb_id": 21661,
+    "imdb_id": "tt0140796",
+    "recent_until": 1797930691007,
+    "pegi": "",
+    "runtime": 90,
+    "title": "Air Bud 2 - Eroe a quattro zampe",
+    "original_title": "Air Bud: Golden Receiver",
+    "year": "1998",
+    "poster": "https://image.tmdb.org/t/p/w500/y3ohh9NyWx2oj2op1dfrkwJMeFE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/m2TPv8knmkinjLhU1Bl62C4zUQR.jpg",
+    "rating": 5.122,
+    "overview": "Josh è un bambino solitario e profondamente triste. Vive con la madre vedova, a cui procura qualche preoccupazione, e con il suo cane che è abilissimo nell'attività sportiva. Ci si muove in alt",
+    "genres": [
+      "Commedia",
+      "Famiglia"
+    ]
+  },
+  {
+    "tmdb_id": 12212,
+    "imdb_id": "tt0192731",
+    "recent_until": 1797930691227,
+    "pegi": "",
+    "runtime": 97,
+    "title": "Urban Legends: Final Cut",
+    "original_title": "Urban Legends: Final Cut",
+    "year": "2000",
+    "poster": "https://image.tmdb.org/t/p/w500/9kjGrnhMz37RYEd5BFcrU1qkPkl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/sOn1tOLzvhRaEtOdRP4dxmweNBN.jpg",
+    "rating": 4.939,
+    "overview": "Il teatro è quello dell'Alpine University, scuola di comunicazione e cinema. È frequentata da chi vuol davvero fare cinema, da velleitari e da chi prende lo studio troppo sul serio. Ogni anno viene varato un concorso che premierà gli autori del miglior progetto. Nelle scelte gli allievi privilegiano le storie violente, addirittura horror. Per avvicinarsi il più possibile alla verità qualcuno pensa che se la fiction diventa realtà ne guadagna la credibilità del film. Meglio dunque se i morti sono veri. Storiella pretestuosa, che si fa bocciare su tutti i fronti.",
+    "genres": [
+      "Horror",
+      "Mistero"
+    ]
+  },
+  {
+    "tmdb_id": 32293,
+    "imdb_id": "tt0338852",
+    "recent_until": 1797930691432,
+    "pegi": "",
+    "runtime": 89,
+    "title": "Una canzone per le Cheetah Girls",
+    "original_title": "The Cheetah Girls",
+    "year": "2003",
+    "poster": "https://image.tmdb.org/t/p/w500/85fvb0rXuSYCarzTAKzpOTEaTtM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qJVUx5xUes9cTDpMiNWx4Fab2ac.jpg",
+    "rating": 6.071,
+    "overview": "Mentre Raven e le Cheetah Girls sono impegnate nelle prove della competizione scolastica per nuovi talenti vengono scoperte dal famoso produttore discografico Jackal Johnson. Ben presto si renderanno conto che il grande successo è molto diverso da quanto si aspettavano.",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Dramma",
+      "Musica",
+      "televisione film"
+    ]
+  },
+  {
+    "tmdb_id": 12142,
+    "imdb_id": "tt0369226",
+    "recent_until": 1797930691644,
+    "pegi": "VM14",
+    "runtime": 96,
+    "title": "Alone in the Dark",
+    "original_title": "Alone in the Dark",
+    "year": "2005",
+    "poster": "https://image.tmdb.org/t/p/w500/2dFQAkvntyGEGeUG0nwYv8UR3jq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lcLyZzhB1ctfdH0hGBsTFrbflqP.jpg",
+    "rating": 3.373,
+    "overview": "Edward Carnby è un investigatore privato specializzato in inspiegabili fenomeni soprannaturali. I suoi casi lo portano negli angoli bui del mondo, alla ricerca di verità in occulti resti di antiche civiltà. Ora, il più grande mistero del suo passato sta per diventare il caso più pericoloso che abbia mai affrontato.",
+    "genres": [
+      "Azione",
+      "Fantasy",
+      "Horror"
+    ]
+  },
+  {
+    "tmdb_id": 28422,
+    "imdb_id": "tt1128075",
+    "recent_until": 1797930691843,
+    "pegi": "",
+    "runtime": 237,
+    "title": "Love Exposure",
+    "original_title": "愛のむきだし",
+    "year": "2008",
+    "poster": "https://image.tmdb.org/t/p/w500/poko1FGlapKTCFQIRz2zVY3YrSS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ywVxppdRe8KN53P937p94mcXEoJ.jpg",
+    "rating": 7.9,
+    "overview": "Yu è tormentato dal padre che si è fatto prete dopo la morte della moglie e lo obbliga a confessare i propri peccati. Yu inizia a fotografare le mutandine delle ragazze per poter aver qualcosa da confessare al padre. Nel corso di una queste sue scorribande incontra Yoko, di cui si innamora. La ragazza è la figliastra di una vecchia amante del padre di Yu. Un legame che si completerà quando il padre e la donna decideranno di tornare insieme.",
+    "genres": [
+      "Commedia",
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 41180,
+    "imdb_id": "tt1625340",
+    "recent_until": 1797930692046,
+    "pegi": "",
+    "runtime": 95,
+    "title": "La lista dei clienti",
+    "original_title": "The Client List",
+    "year": "2010",
+    "poster": "https://image.tmdb.org/t/p/w500/ucbfvXdzZFSpuybuNv3jThrr2Ow.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qX9pse0WbFoviJMZSvd7YfH4FmU.jpg",
+    "rating": 5.892,
+    "overview": "Samantha Horton è una donna che, per risolvere i gravi problemi economici che minacciano la sua famiglia, è costretta prostituirsi, non riuscendo a trovare altre soluzioni ed in quanto disposta a tutto per i propri figli, anche perché il marito, non è in grado fisicamente di lavorare. Inizialmente sembra essere in grado di far fronte alla difficile situazione, ma le cose cominciano a complicarsi nel momento in cui Samantha viene arrestata e rischia di perdere la custodia dei figli a meno che non riveli la lista dei suoi prestigiosi e importanti clienti.",
+    "genres": [
+      "Dramma",
+      "televisione film"
+    ]
+  },
+  {
+    "tmdb_id": 59421,
+    "imdb_id": "tt1646959",
+    "recent_until": 1797930692258,
+    "pegi": "",
+    "runtime": 117,
+    "title": "Bedevilled",
+    "original_title": "김복남 살인사건의 전말",
+    "year": "2010",
+    "poster": "https://image.tmdb.org/t/p/w500/7eURI4emHUKE8MkW5CHUKDXhVw6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5cnEvJ7W0lfR8auMXoSLxZOnEX1.jpg",
+    "rating": 7.2,
+    "overview": "Hae-won è una giovane e bella donna single che lavora in una banca a Seul cui un giorno accade di assistere a un tentato omicidio. Nello stesso momento la sua vita professionale si complica ed è costretto a prendere un periodo di vacanza. Si reca così a Moodo, un'isoletta depressa dove ha un'amica, Bok-nam, che non vede da tempo. Giunta là si accorge con sbalordimento del trattamento che viene riservato alla sua amica. Essendo praticamente l'unica ragazza giovane dell'isola, è l'oggetto sessuale degli uomini e una specie di mano d'opera gratuita per le donne. Bok-nam supplica l'amica di aiutarla a scappare, ma Hae-won ha paura di restare coinvolta in complicazioni e tenta di tenersi fuori.",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Dramma",
+      "Horror"
+    ]
+  },
+  {
+    "tmdb_id": 337674,
+    "imdb_id": "tt3716530",
+    "recent_until": 1797930692464,
+    "pegi": "",
+    "runtime": 130,
+    "title": "Elle",
+    "original_title": "Elle",
+    "year": "2016",
+    "poster": "https://image.tmdb.org/t/p/w500/5RsM1W6NGN7vF2a7bRMJoYFDfKE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5VApPDSRlONQV2gXugyz1yj7qZm.jpg",
+    "rating": 6.627,
+    "overview": "Michèle è una donna tutta d'un pezzo a capo di una compagnia di videogiochi, che ha sempre usato il pugno di ferro sia in ambito lavorativo che privato. La sua vita cambia inesorabilmente quando viene aggredita e violentata nella sua casa da uno sconosciuto con il passamontagna. Inizia così un'ossessiva indagine personale per scoprire l'identità del suo aggressore. Una ricerca che può degenerare da un momento all'altro.",
+    "genres": [
+      "Dramma",
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 387592,
+    "imdb_id": "tt4701724",
+    "recent_until": 1797930692669,
+    "pegi": "",
+    "runtime": 89,
+    "title": "I primitivi",
+    "original_title": "Early Man",
+    "year": "2018",
+    "poster": "https://image.tmdb.org/t/p/w500/iiBoEWpCuHWyASfjhRlm9CPJCgQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/o3XZUwX37gqhpoQcBpqturGTF3Z.jpg",
+    "rating": 6.1,
+    "overview": "All’alba dei tempi, tra creature preistoriche e natura incontaminata, la vita è perfetta per il primitivo Dag e per la sua adorabile e bizzarra tribù. La tranquillità dell’Età della Pietra viene però travolta dall’arrivo della potente Età del Bronzo, che  costringe tutti ad abbandonare la propria casa. Lo scontro tra civiltà prende la forma di un’epica sfida in un gioco di cui fino a quel momento Dag non aveva mai sentito parlare, a differenza dei suoi nemici, già maestri in campo grazie a Dribblo. Contro qualsiasi probabilità di vittoria e schierandosi contro il parere del prudente e saggio Barbo, Dag insegnerà a Grullo, Gordo e agli altri imbranati cavernicoli come giocare… a calcio! Il risultato è un completo disastro. Quando però Dag recluta Ginna, energica e appassionata tifosa, le cose iniziano a migliorare. Usando come campo di allenamento i vulcani ribollenti, i geyser fumanti e le rocce dei canyon, i primitivi imparano a superare i propri limiti e a credere in sé stessi.",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Animazione",
+      "Avventura"
+    ]
+  },
+  {
     "tmdb_id": 1619544,
     "imdb_id": "tt39379537",
     "recent_until": 1797843603407,
