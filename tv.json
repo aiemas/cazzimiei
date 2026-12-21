@@ -1,5 +1,27 @@
 [
   {
+    "tmdb_id": 346045,
+    "imdb_id": null,
+    "recent_until": 1798021163900,
+    "type": "tv",
+    "title": "Knockout - botte da comici",
+    "original_title": "Knockout - botte da comici",
+    "year": "2026",
+    "poster": null,
+    "backdrop": null,
+    "rating": 0.0,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Daniele Tinti e Stefano Rapone si sfidano sul ring. In ogni incontro scelgono 4 comici a testa pronti a tutto per aiutare il proprio capitano. Conducono Diletta Leotta e Costantino della Gherardesca.",
+    "genres": [],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 1
+      }
+    ]
+  },
+  {
     "tmdb_id": 290825,
     "imdb_id": "tt36842987",
     "recent_until": 1797930694391,
