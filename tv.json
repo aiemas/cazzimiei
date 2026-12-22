@@ -1,5 +1,65 @@
 [
   {
+    "tmdb_id": 58474,
+    "imdb_id": "tt2395695",
+    "recent_until": 1798106334389,
+    "type": "tv",
+    "title": "Cosmos - Odissea nello spazio",
+    "original_title": "Cosmos",
+    "year": "2014",
+    "poster": "https://image.tmdb.org/t/p/w500/5o07ps0QZ0bNoRYxTn9cPdRWlUu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2Nwbv0hrN8sThLvgooShcPqmFrO.jpg",
+    "rating": 8.511,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Condotta dall'astrofisico statunitense Neil deGrasse Tyson, la serie in tredici episodi svelerà agli spettatori di tutto il mondo le meraviglie dell’universo attraverso l’incredibile potenza della prospettiva scientifica. Oltre all'utilizzo della più moderna computer grafica, alle immagini in alta definizione e alle interviste ai più importanti studiosi, all'interno di Cosmos ci saranno anche sequenza animate che verranno doppiate da special guest star come lo stesso MacFarlane e altre celebrità hollywoodiane. La serie è stata girata in diverse parti del mondo tra cui l’Italia.\n\nCosmos è a tutti gli effetti il sequel di COSMOS. A PERSONAL VOYAGE, uno dei principali programmi televisivi di divulgazione scientifica, ideato e condotto da Carl Sagan, uno dei più famosi astrofisici del ventesimo secolo. La serie venne vista da più di 750 milioni di persone in oltre 175 paesi, vincendo ben tre Emmy Awards.",
+    "genres": [
+      "Documentario"
+    ],
+    "seasons": [
+      {
+        "season": 0,
+        "episodes": 4
+      },
+      {
+        "season": 1,
+        "episodes": 13
+      },
+      {
+        "season": 2,
+        "episodes": 13
+      }
+    ]
+  },
+  {
+    "tmdb_id": 233592,
+    "imdb_id": "tt21994560",
+    "recent_until": 1798106334653,
+    "type": "tv",
+    "title": "Un nuovo inizio",
+    "original_title": "Entre tierras",
+    "year": "2023",
+    "poster": "https://image.tmdb.org/t/p/w500/A4mpuihYw3kLypDWcLeK1emyjhP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hw3B0x3oNybeaJKZoJdlgELQFsW.jpg",
+    "rating": 7.2,
+    "pegi": "",
+    "runtime": 60,
+    "overview": "Maria accetta un matrimonio di convenienza con Manuel, un ricco proprietario terriero della Mancha, per garantire un futuro alla propria famiglia. In un contesto segnato da diffidenze e segreti irrisolti, un equilibrio già precario viene messo in crisi da un evento inatteso.",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 10
+      },
+      {
+        "season": 2,
+        "episodes": 10
+      }
+    ]
+  },
+  {
     "tmdb_id": 346045,
     "imdb_id": null,
     "recent_until": 1798021163900,

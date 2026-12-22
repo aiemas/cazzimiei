@@ -1,5 +1,95 @@
 [
   {
+    "tmdb_id": 81401,
+    "imdb_id": "tt1316540",
+    "recent_until": 1798106331878,
+    "pegi": "",
+    "runtime": 150,
+    "title": "Il cavallo di Torino",
+    "original_title": "A torinói ló",
+    "year": "2011",
+    "poster": "https://image.tmdb.org/t/p/w500/vWs7Q8Yi38xO6A8ffGOZVj5t6uf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eMgNa5dbU34qyF0KA9DMA4TrEzn.jpg",
+    "rating": 7.561,
+    "overview": "Il film prende spunto da un episodio della vita di Friedrich Nietzsche. All'uscita dalla sua abitazione di Torino, il 3 gennaio 1889, il filosofo tedesco vede un vetturino frustare il suo cavallo ostinato che rifiuta di muoversi. Nietzsche rimane impressionato dalla violenza dell'uomo e dalla sua volontà di dominare il mondo. Si precipita a fermare il vetturino e singhiozzando abbraccia il cavallo. Il proseguimento del film si collega con questo aneddoto chiedendosi quale possa essere stato il destino dell'animale.",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 37916,
+    "imdb_id": "tt0073817",
+    "recent_until": 1798106332065,
+    "pegi": "",
+    "runtime": 116,
+    "title": "Travolti da un insolito destino nell'azzurro mare d'agosto",
+    "original_title": "Travolti da un insolito destino nell'azzurro mare d'agosto",
+    "year": "1974",
+    "poster": "https://image.tmdb.org/t/p/w500/y52CvcwLWEx6EkgPy8JGeBFCEEn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dFXGxxVSwb9tYNfKMeFnxORmBlt.jpg",
+    "rating": 7.4,
+    "overview": "Una donna ricca, Raffaella, e alcuni amici noleggiano una barca a vela per un giro nel Mar Mediterraneo durante l'estate.  Una ricca signora milanese, Raffaella Pavoni Lanzetti, e alcuni amici noleggiano una barca a vela per un giro nel Mar Mediterraneo durante l'estate. Durante la crociera nel Mediterraneo non si fa scrupolo di snobbare crudelmente la ciurma, ma quando naufraga su un’isola deserta con l’unica compagnia del marinaio Gennarino Carunchio, siciliano rude e comunista, la gerarchia di poteri si capovolge. Dopo un primo momento di paura, la signora ci prende anche gusto...",
+    "genres": [
+      "Commedia",
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 12197,
+    "imdb_id": "tt0827517",
+    "recent_until": 1798106332336,
+    "pegi": "",
+    "runtime": 107,
+    "title": "Reprise",
+    "original_title": "Reprise",
+    "year": "2006",
+    "poster": "https://image.tmdb.org/t/p/w500/k8QA9slvDGkcN0bGzxebx6LURyq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/l9OZmtjVoFhicaY0PtdmTRKiaSR.jpg",
+    "rating": 7.128,
+    "overview": "Due amici scrittori sono in attesa di notizie sui loro romanzi d'esordio. Quando il libro di Phillip è pubblicato prima di quello di Erik, la fama lo coglie impreparato.",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 16342,
+    "imdb_id": "tt1172571",
+    "recent_until": 1798106332525,
+    "pegi": "",
+    "runtime": 85,
+    "title": "The Children",
+    "original_title": "The Children",
+    "year": "2008",
+    "poster": "https://image.tmdb.org/t/p/w500/vTyc2ahe0qq7BVBlPD3L4zAl7WU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/sMt5tkyfJ5POStHjTgiWd8K8MX3.jpg",
+    "rating": 6.056,
+    "overview": "Una tranquilla vacanza natalizia in famiglia si trasforma in un incubo quando i bambini iniziano a comportarsi in modo inspiegabilmente violento e si rivoltano contro gli adulti.",
+    "genres": [
+      "Horror",
+      "Mistero",
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 1115982,
+    "imdb_id": "tt27560723",
+    "recent_until": 1798106333133,
+    "pegi": "",
+    "runtime": 95,
+    "title": "Everything's Going to Be Great",
+    "original_title": "Everything's Going to Be Great",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w500/v64pw0k8FvWb7fvfpWCNj8il8Ei.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fMZcEJ0HLJVCAkST3FJ9ZdouSbf.jpg",
+    "rating": 6.0,
+    "overview": "",
+    "genres": [
+      "Commedia",
+      "Dramma"
+    ]
+  },
+  {
     "tmdb_id": 29264,
     "imdb_id": "tt0056732",
     "recent_until": 1798021160483,
