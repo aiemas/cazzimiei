@@ -1,5 +1,60 @@
 [
   {
+    "tmdb_id": 1457866,
+    "imdb_id": "tt36408401",
+    "recent_until": 1798279236044,
+    "pegi": "",
+    "runtime": 141,
+    "title": "Le nuove disavventure di Cliff Booth",
+    "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+    "rating": 7.4,
+    "overview": "Otto anni dopo gli eventi di C'era una volta a... Hollywood, Cliff Booth torna in una Los Angeles in trasformazione. Ora lavora come risolutore di problemi nell'ombra del sistema degli studi di Hollywood e si ritrova invischiato in una pericolosa rete di segreti, crimini e tradimenti che metterà alla prova tutto ciò che sa sulla lealtà e sulla sopravvivenza.",
+    "genres": [
+      "Thriller",
+      "Commedia",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 25137,
+    "imdb_id": "tt1183251",
+    "recent_until": 1798279236221,
+    "pegi": "T",
+    "runtime": 105,
+    "title": "Un alibi perfetto",
+    "original_title": "Beyond a Reasonable Doubt",
+    "year": "2009",
+    "poster": "https://image.tmdb.org/t/p/w500/e22WNr4iqxJ568KJ6VHex7pimFc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/a2NwfaoYCga2NhCIJkCN1fyZGM1.jpg",
+    "rating": 5.713,
+    "overview": "Il giovane C.J. è un giornalista alla ricerca di uno scoop per salvare il posto di lavoro. È convinto di poter dimostrare la corruzione del procuratore Mark Hunter, capo dell'amata Ella e prossimo a divenire governatore della Lousiana. Hunter, che non perde un processo da anni, la spunta sempre all'ultimo minuto presentando delle prove che C.J. è convinto costruisca ad hoc, con l'aiuto di un collaborare e uomo di forza. Deciso ad incastrarlo, il ragazzo si fa arrestare per l'omicidio di una prostituta di colore, chiede a un amico di filmare ogni cosa e attende che il procuratore porti in aula le prove contraffatte per smascherarlo. Ma il suo non è un piano perfetto.",
+    "genres": [
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 1003596,
+    "imdb_id": "tt21357150",
+    "recent_until": 1798279236515,
+    "pegi": "T",
+    "runtime": 151,
+    "title": "Avengers: Doomsday",
+    "original_title": "Avengers: Doomsday",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "rating": 6.616,
+    "overview": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+    "genres": [
+      "Fantascienza",
+      "Azione",
+      "Avventura"
+    ]
+  },
+  {
     "tmdb_id": 863928,
     "imdb_id": "tt15137984",
     "recent_until": 1798191934339,

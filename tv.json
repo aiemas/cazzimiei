@@ -1,5 +1,68 @@
 [
   {
+    "tmdb_id": 72705,
+    "imdb_id": "tt6135682",
+    "recent_until": 1798279237202,
+    "type": "tv",
+    "title": "Spider-Man",
+    "original_title": "Marvel's Spider-Man",
+    "year": "2017",
+    "poster": "https://image.tmdb.org/t/p/w500/dKdcyyHUR5WTMnrbPdYN5y9xPVp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qDum1yhNftUMaIB3pPiZ7PLsIto.jpg",
+    "rating": 7.467,
+    "pegi": "T",
+    "runtime": null,
+    "overview": "Un adolescente insicuro ma coraggioso e intelligente di nome Peter Parker, un nuovo studente della Midtown High, viene morso da un ragno radioattivo e riceve dei poteri. Diventa un eroe chiamato Spider-Man dopo la morte di suo zio e deve adattarsi a questo nuovo modo di vivere.",
+    "genres": [
+      "Animazione",
+      "Sci-Fi & Fantasy",
+      "Commedia",
+      "Famiglia"
+    ],
+    "seasons": [
+      {
+        "season": 0,
+        "episodes": 20
+      },
+      {
+        "season": 1,
+        "episodes": 25
+      },
+      {
+        "season": 2,
+        "episodes": 26
+      },
+      {
+        "season": 3,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 213550,
+    "imdb_id": "tt14494944",
+    "recent_until": 1798279237365,
+    "type": "tv",
+    "title": "Goles en contra",
+    "original_title": "Goles en contra",
+    "year": "2022",
+    "poster": "https://image.tmdb.org/t/p/w500/hl0C8p29Kr6pca17BHbDnFAsAcG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4IAp50UydzvFUSRp86Pid08MFJ.jpg",
+    "rating": 7.9,
+    "pegi": "",
+    "runtime": 55,
+    "overview": "",
+    "genres": [
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
     "tmdb_id": 58474,
     "imdb_id": "tt2395695",
     "recent_until": 1798106334389,
