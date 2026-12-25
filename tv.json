@@ -1,5 +1,31 @@
 [
   {
+    "tmdb_id": 286712,
+    "imdb_id": "tt36235895",
+    "recent_until": 1798366021399,
+    "type": "tv",
+    "title": "Private Eyes: West Coast",
+    "original_title": "Private Eyes West Coast",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/6eulJ8STxOjTkIpBMAcJBOPuKOw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/j5t8hJRdsxwnovaXRAWWy8WmPvH.jpg",
+    "rating": 5.1,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Gli ex investigatori privati di Toronto Matt Shade e Angie Everett lasciano la città per ricominciare a Victoria, nella Columbia Britannica. Senza la loro vecchia rete di contatti e con un nuovo giro di conoscenze, aprono un'agenzia sulla West Coast e affrontano nuovi casi.",
+    "genres": [
+      "Crime",
+      "Dramma",
+      "Commedia"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 10
+      }
+    ]
+  },
+  {
     "tmdb_id": 72705,
     "imdb_id": "tt6135682",
     "recent_until": 1798279237202,
