@@ -1,5 +1,35 @@
 [
   {
+    "tmdb_id": 53113,
+    "imdb_id": "tt2795864",
+    "recent_until": 1798713684603,
+    "type": "tv",
+    "title": "Le nuove avventure di Peter Pan",
+    "original_title": "Les nouvelles aventures de Peter Pan",
+    "year": "2013",
+    "poster": "https://image.tmdb.org/t/p/w500/1BtdXw8ssHRqlwuZsRInZ9RMWVE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/olOGyGEOpv3d1011RLoD8cmFaEp.jpg",
+    "rating": 5.538,
+    "pegi": "T",
+    "runtime": 22,
+    "overview": "Peter Pan ed i suoi amici fronteggeranno il nemico di sempre: Captain Uncino, Spugna, e i pirati, e qualsiasi altro spirito malvagio in una battaglia senza tempo per salvare Neverland.",
+    "genres": [
+      "Animazione",
+      "Kids",
+      "Famiglia"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 26
+      },
+      {
+        "season": 2,
+        "episodes": 26
+      }
+    ]
+  },
+  {
     "tmdb_id": 346525,
     "imdb_id": "tt53847064",
     "recent_until": 1798628694167,
