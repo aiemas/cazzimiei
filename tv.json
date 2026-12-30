@@ -1,5 +1,29 @@
 [
   {
+    "tmdb_id": 346891,
+    "imdb_id": null,
+    "recent_until": 1798799364071,
+    "type": "tv",
+    "title": "Making Magic - Dietro le scene di Harry Potter",
+    "original_title": "Making Magic",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/hYCgQGYnJvR4jPYjCNi29dueH6k.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5OGoOp2jyGU5Hjorysqk4NFENam.jpg",
+    "rating": 8.5,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Uno sguardo esclusivo dietro le quinte della realizzazione della serie originale HBO *Harry Potter e la pietra filosofale*, che mette in luce la portata, la maestria artigianale e la complessità necessarie per dare vita a ogni episodio.",
+    "genres": [
+      "Documentario"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 3
+      }
+    ]
+  },
+  {
     "tmdb_id": 53113,
     "imdb_id": "tt2795864",
     "recent_until": 1798713684603,

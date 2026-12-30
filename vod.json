@@ -1,5 +1,137 @@
 [
   {
+    "tmdb_id": 1389765,
+    "imdb_id": "tt38807532",
+    "recent_until": 1798799361395,
+    "pegi": "",
+    "runtime": 76,
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "original_title": "Batman: Knightfall Part 2: Knightquest",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "rating": 7.829,
+    "overview": "",
+    "genres": [
+      "Animazione",
+      "Azione",
+      "Avventura"
+    ]
+  },
+  {
+    "tmdb_id": 41505,
+    "imdb_id": "tt1179069",
+    "recent_until": 1798799361574,
+    "pegi": "",
+    "runtime": 112,
+    "title": "Shelter - Identità paranormali",
+    "original_title": "6 Souls",
+    "year": "2010",
+    "poster": "https://image.tmdb.org/t/p/w500/bg5etfopYtaDxroWC4gwe79afuF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fBp0V9RW5MJqq3t9odMZXpPjIoJ.jpg",
+    "rating": 6.007,
+    "overview": "Cara (Julianne Moore) è una psichiatra forense che scopre che un suo paziente, Jonathan Rhys Meyers, è affetto da problemi di personalità multipla. Il fatto inquietante è che tutte le personalità dell'uomo sembrano essere state vittime di brutali assassinii. Fenomeno soprannaturale? Allucinazioni? Cara dovrà scoprirlo velocemente, prima che il suo tempo finisca.",
+    "genres": [
+      "Horror",
+      "Mistero",
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 6003,
+    "imdb_id": "tt0063518",
+    "recent_until": 1798799361771,
+    "pegi": "T",
+    "runtime": 138,
+    "title": "Romeo e Giulietta",
+    "original_title": "Romeo and Juliet",
+    "year": "1968",
+    "poster": "https://image.tmdb.org/t/p/w500/Ak6nNyLkia5DEFTw4QAeYexWa9r.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zf8DvfTPHUWhJSb24937ZJKW5pH.jpg",
+    "rating": 7.4,
+    "overview": "Trasposizione cinematografica della celebre ed omonima opera teatrale di William Shakespeare.Ha vinto due premi Oscar (miglior fotografia e migliori costumi) e tre Premi Golden Globe (miglior film straniero in lingua inglese, miglior giovane promessa femminile Olivia Hussey e miglior giovane promessa maschile Leonard Whiting).",
+    "genres": [
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 9709,
+    "imdb_id": "tt0382189",
+    "recent_until": 1798799362044,
+    "pegi": "",
+    "runtime": 87,
+    "title": "My Summer of Love",
+    "original_title": "My Summer of Love",
+    "year": "2004",
+    "poster": "https://image.tmdb.org/t/p/w500/pI6oCgw8eAdS3pIINrrNLCEeG2Z.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/yyD97jO6qJDKuI016aD3a0nTpml.jpg",
+    "rating": 6.156,
+    "overview": "Mona vive con suo fratello Phil che, prima del suo incontro con la fede e la rinuncia all'alcol, gestiva un pub in una cittadina dello Yorkshire. La migliore amica di Mona è Tamsit, una ragazza ricca e viziata che conduce una vita decadente e trasgressiva. Tra le due ha inizio un'intensa amicizia destinata a trasformarsi in innamoramento.",
+    "genres": [
+      "Dramma",
+      "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 457943,
+    "imdb_id": "tt6905696",
+    "recent_until": 1798799362225,
+    "pegi": "",
+    "runtime": 104,
+    "title": "Slaughterhouse spacca",
+    "original_title": "Slaughterhouse Rulez",
+    "year": "2018",
+    "poster": "https://image.tmdb.org/t/p/w500/t7N0oxto0b1ZctFcq7BU4VxsIYB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fdN2x1gxSEcUWvCkCC55g4ejFBP.jpg",
+    "rating": 5.6,
+    "overview": "In un prestigioso college, ragazzi e ragazze imparano cosa sia la grandezza, cosa significhi gestire il potere e come incontrare la loro anima gemella. Don Wallace, giovane di modeste origini, è appena arrivato nella struttura ed è costretto a fare i conti con un nuovo sconcertante mondo fatto di regole rigide, rituali arcani e sadici formatori. Le usanze del collegio saranno però rimesse in discussione dall'apertura improvvisa di una buca nel terreno che, liberando un orrore senza precedenti. farà sì che studenti e insegnanti si impegnino in una sanguinosa battaglia per la sopravvivenza.",
+    "genres": [
+      "Commedia",
+      "Horror",
+      "Azione",
+      "Fantasy"
+    ]
+  },
+  {
+    "tmdb_id": 974397,
+    "imdb_id": "tt28485522",
+    "recent_until": 1798799362785,
+    "pegi": "",
+    "runtime": 86,
+    "title": "La famiglia Halloween",
+    "original_title": "My Freaky Family",
+    "year": "2024",
+    "poster": "https://image.tmdb.org/t/p/w500/2iFiv2HDqqWL7xPg9I8QJcezlXL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qDAvAUsnRrvkFO5EtNq1XFfyYTL.jpg",
+    "rating": 6.929,
+    "overview": "Durante un recital scolastico, Betty canta una canzone proibita che mette tutti in pericolo. Quando la famiglia partecipa ai Quicklime Games, Betty li segue di nascosto e conosce Misha, una misteriosa coetanea che le promette di insegnarle la magia. Ma Misha è in realtà una spia al servizio del Re, e il suo obiettivo è catturare l’intera famiglia Flood.",
+    "genres": [
+      "Animazione",
+      "Famiglia",
+      "Fantasy"
+    ]
+  },
+  {
+    "tmdb_id": 1388808,
+    "imdb_id": "tt28637027",
+    "recent_until": 1798799363060,
+    "pegi": "",
+    "runtime": 90,
+    "title": "Terrore negli abissi",
+    "original_title": "Into the Deep",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w500/qPvw21Y5pxojLQYDrK4ft5IYLlY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/804DmpPKcL9sTz2DQRY1HYBGKJk.jpg",
+    "rating": 5.8,
+    "overview": "Cassidy Branham, segnata dal trauma del padre ucciso da uno squalo quand'era bambina, torna in mare alla ricerca di un tesoro sommerso. L'immersione si trasforma in una trappola quando il gruppo incrocia pirati moderni e narcotrafficanti, con un grande squalo bianco a complicare la fuga.",
+    "genres": [
+      "Horror",
+      "Azione",
+      "Thriller"
+    ]
+  },
+  {
     "tmdb_id": 513692,
     "imdb_id": "tt8165192",
     "recent_until": 1798713683040,
