@@ -1,5 +1,98 @@
 [
   {
+    "tmdb_id": 1228834,
+    "imdb_id": "tt9601292",
+    "recent_until": 1798885729068,
+    "pegi": "",
+    "runtime": 142,
+    "title": "The Fix",
+    "original_title": "The Fix",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
+    "rating": 5.842,
+    "overview": "",
+    "genres": [
+      "Azione",
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 48761,
+    "imdb_id": "tt0296712",
+    "recent_until": 1798885729253,
+    "pegi": "",
+    "runtime": 90,
+    "title": "Attenti a quei tre",
+    "original_title": "Klatretøsen",
+    "year": "2002",
+    "poster": "https://image.tmdb.org/t/p/w500/5CbTsKHFIEjLNqyain6UmtI4wEQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/6hhzasM2fl3xpUVm8K8y6M7b2Kk.jpg",
+    "rating": 5.661,
+    "overview": "Quando il papà di Ida, 12 anni, si ammala gravemente, i suoi amici Sebastian e Jonas dichiarano che faranno qualsiasi cosa per recuperare i soldi necessari per una difficile operazione. Ida chiede quindi loro di rapinare la banca più sicura del mondo. I ragazzi, equipaggiati con un'ottima attrezzatura da scalatori e un paio di go-kart, intraprendono così la pericolosa missione.",
+    "genres": [
+      "Azione",
+      "Famiglia",
+      "Avventura",
+      "Crime"
+    ]
+  },
+  {
+    "tmdb_id": 1219472,
+    "imdb_id": "tt16288788",
+    "recent_until": 1798885729436,
+    "pegi": "",
+    "runtime": 84,
+    "title": "Agrodolce",
+    "original_title": "Agrodolce",
+    "year": "2021",
+    "poster": "https://image.tmdb.org/t/p/w500/1L1t0xEolGRCQ9bggQIhnWdZ3kh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1SYBGqw8yDK0QNB95fDOfXSSp5A.jpg",
+    "rating": 10.0,
+    "overview": "Quattro ragazzi, quattro vite diverse, quattro sogni difficilmente realizzabili. Ambientata in una cittadina della pianura padana, questa è una storia di ventenni, vista dallo sguardo di un ventenne.",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 360365,
+    "imdb_id": "tt5122374",
+    "recent_until": 1798885729610,
+    "pegi": "",
+    "runtime": 95,
+    "title": "Tini: La nuova vita di Violetta",
+    "original_title": "Tini: El gran cambio de Violetta",
+    "year": "2016",
+    "poster": "https://image.tmdb.org/t/p/w500/zjH4uWn4nNI397BaSw73ZeCrWdY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5yuP7yPuE09J98S50cZPcg23b2r.jpg",
+    "rating": 7.305,
+    "overview": "Violetta, dopo una delusione amorosa, decide di lasciare la sua carriera per riflettere. Dopo aver ricevuto una lettera da suo padre, dove una certa Isabella la invita nella sua dimora per giovani artisti, decide di accettare l'offerta e si reca in Sicilia. Lì fa nuove amicizie come Caio, che, innamoratosi di lei, cerca di aiutarla a dimenticare Leon. Quest'ultimo, ancora innamorato di Violetta, la raggiunge in Italia con l'aiuto di Ludmilla, lasciando Los Angeles, dove stava registrando il suo nuovo album da solista.",
+    "genres": [
+      "Commedia",
+      "Dramma",
+      "Musica"
+    ]
+  },
+  {
+    "tmdb_id": 995012,
+    "imdb_id": "tt19637278",
+    "recent_until": 1798885730224,
+    "pegi": "",
+    "runtime": 92,
+    "title": "L'insegnante",
+    "original_title": "The Tutor",
+    "year": "2023",
+    "poster": "https://image.tmdb.org/t/p/w500/oRcTMTYlhNlBbF1SJ3sFnce3tzo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7Hq96IlI9pElIRS0GHjAusa03n7.jpg",
+    "rating": 6.034,
+    "overview": "A Ethan, un insegnante molto richiesto dall’élite della East Coast, viene offerto un cospicuo compenso per impartire lezioni private al figlio di un miliardario, Jackson, in un’isolata tenuta sulla costa di New York. Ethan capisce immediatamente che l’interesse del suo studente nei confronti della sua vita privata rasenta l’ossessione.",
+    "genres": [
+      "Mistero",
+      "Thriller",
+      "Azione"
+    ]
+  },
+  {
     "tmdb_id": 1389765,
     "imdb_id": "tt38807532",
     "recent_until": 1798799361395,

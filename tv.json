@@ -1,5 +1,60 @@
 [
   {
+    "tmdb_id": 347554,
+    "imdb_id": null,
+    "recent_until": 1798885731376,
+    "type": "tv",
+    "title": "Dopo la notte – La tragedia di Crans-Montana",
+    "original_title": "Dopo la notte – La tragedia di Crans-Montana",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/qQ984pkkPTMe0T7ZXFBuP66S0Jr.jpg",
+    "backdrop": null,
+    "rating": 0.0,
+    "pegi": "",
+    "runtime": 30,
+    "overview": "Docuserie che ripercorre la strage di Capodanno (41 morti, oltre 110 feriti), tra testimoni diretti, inchiesta sulle responsabilità e il percorso di cura dei sopravvissuti.",
+    "genres": [
+      "Documentario",
+      "Crime"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 3
+      }
+    ]
+  },
+  {
+    "tmdb_id": 19566,
+    "imdb_id": "tt0142032",
+    "recent_until": 1798885731569,
+    "type": "tv",
+    "title": "Dune - Il destino dell'universo",
+    "original_title": "Frank Herbert's Dune",
+    "year": "2000",
+    "poster": "https://image.tmdb.org/t/p/w500/iIf5XeuuBKPtG6H7MfWLirbJGrQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/rAJmWCqmEeRwlV5CxzbeQ3lSN5N.jpg",
+    "rating": 6.771,
+    "pegi": "",
+    "runtime": 95,
+    "overview": "Due famiglie, quella del Duca Leto Atreides e quella del Barone Harkonnen, si ritrovano divise da una questione di interessi. Il Duca deve difendere il suo regno dal nemico e nello stesso tempo amministrare Dune, un vasto e inospitale deserto, nel quale una goccia d'acqua vale una fortuna. Ma Dune è anche il pianeta di un inestimabile tesoro. Qui infatti, cresce la spezia dagli straordinari poteri.",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 0,
+        "episodes": 9
+      },
+      {
+        "season": 1,
+        "episodes": 3
+      }
+    ]
+  },
+  {
     "tmdb_id": 346891,
     "imdb_id": null,
     "recent_until": 1798799364071,
