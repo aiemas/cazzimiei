@@ -20,6 +20,51 @@ OUTPUT_TV = "tv.json"
 
 TMDB_API_URL = "https://api.themoviedb.org/3/movie"
 TMDB_TV_API_URL = "https://api.themoviedb.org/3/tv"
+# ============================================================
+# RECUPERA DETTAGLI EPISODI DA TMDB
+# ============================================================
+
+def scarica_episodi_stagione(api_key, tmdb_id, numero_stagione):
+
+    url = f"{TMDB_TV_API_URL}/{tmdb_id}/season/{numero_stagione}"
+
+    response = requests.get(
+        url,
+        params={
+            "api_key": api_key,
+            "language": "it-IT"
+        },
+        timeout=30,
+        headers={
+            "User-Agent": "Mozilla/5.0"
+        }
+    )
+
+    if response.status_code == 404:
+        return []
+
+    response.raise_for_status()
+
+    dati = response.json()
+
+    episodi = []
+
+    for episodio in dati.get("episodes", []):
+
+        still_path = episodio.get("still_path")
+
+        episodi.append({
+            "episode_number": episodio.get("episode_number"),
+            "title": episodio.get("name"),
+            "overview": episodio.get("overview"),
+            "thumbnail": (
+                f"https://image.tmdb.org/t/p/w500{still_path}"
+                if still_path else None
+            ),
+            "runtime": episodio.get("runtime")
+        })
+
+    return episodi
 
 
 # ============================================================
@@ -675,6 +720,7 @@ def crea_tv(data):
     print()
     print("PEGI serie TV aggiornati.")
     print()
+    
         # --------------------------------------------------------
     # Aggiorna RUNTIME di tutte le serie già presenti
     # --------------------------------------------------------
@@ -905,6 +951,142 @@ def crea_tv(data):
     ]
 
     serie = nuove_aggiunte + vecchie_serie
+
+    
+    # --------------------------------------------------------
+    # AGGIORNA STAGIONI, EPISODI E MINIATURE
+    # --------------------------------------------------------
+
+    print()
+    print("Controllo stagioni e miniature degli episodi...")
+    print()
+
+    for indice, elemento in enumerate(serie, start=1):
+
+        tmdb_id = elemento.get("tmdb_id")
+
+        if not tmdb_id:
+            continue
+
+        print(
+            f"[STAGIONI TV {indice}/{len(serie)}] "
+            f"{elemento.get('title', tmdb_id)}"
+        )
+
+        try:
+            response = requests.get(
+                f"{TMDB_TV_API_URL}/{tmdb_id}",
+                params={
+                    "api_key": api_key,
+                    "language": "it-IT"
+                },
+                timeout=30,
+                headers={
+                    "User-Agent": "Mozilla/5.0"
+                }
+            )
+
+            response.raise_for_status()
+            dati_serie = response.json()
+
+            stagioni_aggiornate = []
+
+            for stagione in dati_serie.get("seasons", []):
+
+                numero = stagione.get("season_number")
+                episodi_attesi = stagione.get("episode_count") or 0
+
+                if numero is None:
+                    continue
+
+                stagioni_aggiornate.append({
+                    "season": numero,
+                    "episodes": episodi_attesi
+                })
+
+            elemento["seasons"] = stagioni_aggiornate
+
+            dettagli_esistenti = elemento.get(
+                "episodes_details",
+                {}
+            )
+
+            if not isinstance(dettagli_esistenti, dict):
+                dettagli_esistenti = {}
+
+            elemento["episodes_details"] = dettagli_esistenti
+
+            for stagione in stagioni_aggiornate:
+
+                numero = stagione["season"]
+                episodi_attesi = stagione["episodes"]
+
+                # Salta gli speciali e le stagioni senza episodi
+                if numero == 0 or episodi_attesi <= 0:
+                    continue
+
+                chiave_stagione = str(numero)
+
+                episodi_esistenti = dettagli_esistenti.get(
+                    chiave_stagione,
+                    []
+                )
+
+                # Se la stagione è già completa, non riscaricarla
+                if (
+                    isinstance(episodi_esistenti, list)
+                    and len(episodi_esistenti) == episodi_attesi
+                ):
+                    continue
+
+                print(
+                    f"    Scarico stagione {numero} "
+                    f"({episodi_attesi} episodi)..."
+                )
+
+                try:
+                    episodi = scarica_episodi_stagione(
+                        api_key,
+                        tmdb_id,
+                        numero
+                    )
+
+                    dettagli_esistenti[chiave_stagione] = episodi
+
+                    print(
+                        f"    Recuperati {len(episodi)} "
+                        f"episodi su {episodi_attesi}"
+                    )
+
+                    # Salva subito i progressi
+                    percorso_tv.write_text(
+                        json.dumps(
+                            serie,
+                            ensure_ascii=False,
+                            indent=2
+                        ),
+                        encoding="utf-8"
+                    )
+
+                except Exception as errore:
+                    print(
+                        f"    ERRORE stagione {numero}: {errore}"
+                    )
+
+                time.sleep(0.2)
+
+        except Exception as errore:
+            print(
+                f"    ERRORE aggiornamento serie {tmdb_id}: "
+                f"{errore}"
+            )
+
+        time.sleep(0.2)
+
+    print()
+    print("Controllo episodi e miniature completato.")
+    print()
+
 
     # --------------------------------------------------------
     # Salva tv.json aggiornato
