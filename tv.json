@@ -1,5 +1,68 @@
 [
   {
+    "tmdb_id": 249037,
+    "imdb_id": "tt30495117",
+    "recent_until": 1799057157519,
+    "type": "tv",
+    "title": "The Twin",
+    "original_title": "The Twin",
+    "year": "2027",
+    "poster": "https://image.tmdb.org/t/p/w500/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
+    "rating": 7.462,
+    "pegi": "",
+    "runtime": null,
+    "overview": "Dopo un tragico incidente, un uomo disperato chiede aiuto al fratello gemello da cui si era allontanato e alla cognata, scatenando una devastante serie di eventi.",
+    "genres": [
+      "Crime",
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 6
+      }
+    ]
+  },
+  {
+    "tmdb_id": 59375,
+    "imdb_id": "tt2794380",
+    "recent_until": 1799057157702,
+    "type": "tv",
+    "title": "Liv e Maddie: California Style",
+    "original_title": "Liv and Maddie",
+    "year": "2013",
+    "poster": "https://image.tmdb.org/t/p/w500/6H8lAnq2HGZduv9Gjt2O9dy3Xte.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
+    "rating": 8.0,
+    "pegi": "T",
+    "runtime": 24,
+    "overview": "La serie parla delle avventure quotidiane di due gemelle, e della loro famiglia, uguali d'aspetto ma molto diverse di carattere: la prima Liv, attrice di Hollywood che dopo quattro anni vissuti lì con la zia recitando nel telefilm Sing It Loud, torna dalla famiglia in Wisconsin, nella cittadina di Stevens Point, Maddie, invece è il suo opposto, la classica ragazza della porta a fianco, sportiva, intraprendente, anche un po' maschiaccio e una fenomenale giocatrice di basket, capitano della squadra femminile della scuola. Quando Liv fa il suo ritorno, a complicarle la vita adolescenziale ci sono anche i fratelli e genitori che lavorano entrambi nella loro scuola.",
+    "genres": [
+      "Commedia",
+      "Famiglia",
+      "Dramma"
+    ],
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 21
+      },
+      {
+        "season": 2,
+        "episodes": 24
+      },
+      {
+        "season": 3,
+        "episodes": 20
+      },
+      {
+        "season": 4,
+        "episodes": 15
+      }
+    ]
+  },
+  {
     "tmdb_id": 347554,
     "imdb_id": null,
     "recent_until": 1798885731376,

@@ -1,5 +1,99 @@
 [
   {
+    "tmdb_id": 78328,
+    "imdb_id": "tt0387472",
+    "recent_until": 1799057155958,
+    "pegi": "",
+    "runtime": 75,
+    "title": "Opopomoz",
+    "original_title": "Opopomoz",
+    "year": "2003",
+    "poster": "https://image.tmdb.org/t/p/w500/1eYwf1H0XtQn1GpnBnOqCQQuf70.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uJZvhqOMPD4GSgyqCYR07rMXe7c.jpg",
+    "rating": 7.0,
+    "overview": "Napoli, Natale. In una pacifica e simpatica famiglia si sta per celebrare in allegria un Natale doppio: la notte del 24 nascerà un bimbo, proprio nel giorno di Gesú Bambino. Tutti sono pronti a festeggiare l'evento, tranne Rocco, geloso del futuro fratello. Tre diavoletti pasticcioni faranno di tutto per tentare di impedire la nascita del neonato ed, al tempo stesso, di Gesú Bambino. La formula magica opopomoz condurrà Rocco nel presepio alla scoperta di un mondo incantato.",
+    "genres": [
+      "Animazione",
+      "Famiglia"
+    ]
+  },
+  {
+    "tmdb_id": 80373,
+    "imdb_id": "tt0058674",
+    "recent_until": 1799057156098,
+    "pegi": "",
+    "runtime": 93,
+    "title": "Totò contro il pirata nero",
+    "original_title": "Totò contro il pirata nero",
+    "year": "1964",
+    "poster": "https://image.tmdb.org/t/p/w500/v2Dyey4ZHf4lWWsrTeCdhG4AE1j.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gUgge2zuDmt9kW8HXvlsLv773Ho.jpg",
+    "rating": 6.4,
+    "overview": "Nei Caraibi c'è spazio anche per il ladruncolo Totò che, per sfuggire alle guardie, si nasconde in un barile che viene issato su un vascello di pirati. Qui Totò sta per essere impiccato, ma si salva perchè con una calamita a forma di spada aiuta i corsari contro una nave spagnola. Poi il Pirata Nero dà l'assalto al palazzo del governatore e cattura la figlia, ma Totò la salva.",
+    "genres": [
+      "Commedia"
+    ]
+  },
+  {
+    "tmdb_id": 11863,
+    "imdb_id": "tt0113451",
+    "recent_until": 1799057156235,
+    "pegi": "18+",
+    "runtime": 96,
+    "title": "Jade",
+    "original_title": "Jade",
+    "year": "1995",
+    "poster": "https://image.tmdb.org/t/p/w500/8KWiZKDYpAgh8n27lanvTuDquyX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/k19u7EVyMqhfQrH9KMlyCNbnvBZ.jpg",
+    "rating": 5.498,
+    "overview": "David Corelli, un ambizioso sostituto procuratore distrettuale di San Francisco, è a un ricevimento a casa del suo collega Matt, importante avvocato, e della moglie Trina, psicologa. Improvvisamente viene chiamato sulla scena di un omicidio, nella casa di un noto miliardario. Svolgendo le indagini, David si rende conto che Trina è tra i primi sospettati.",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Mistero"
+    ]
+  },
+  {
+    "tmdb_id": 20558,
+    "imdb_id": "tt0480461",
+    "recent_until": 1799057156414,
+    "pegi": "",
+    "runtime": 75,
+    "title": "Scooby-Doo! e la mummia maledetta",
+    "original_title": "Scooby-Doo! in Where's My Mummy?",
+    "year": "2005",
+    "poster": "https://image.tmdb.org/t/p/w500/m5ExdD4nFdPXmfoFpqfmOJ9cfzQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/85z4NC6FzMQJBGlFqq8qQ2QByD4.jpg",
+    "rating": 7.402,
+    "overview": "La banda fugge dalle loro mummie mentre si svelano antichi misteri. Attenti all'antica maledizione del faraone..",
+    "genres": [
+      "Mistero",
+      "Animazione",
+      "Famiglia",
+      "Avventura",
+      "Commedia",
+      "Fantasy"
+    ]
+  },
+  {
+    "tmdb_id": 39312,
+    "imdb_id": "tt1559549",
+    "recent_until": 1799057156550,
+    "pegi": "",
+    "runtime": 93,
+    "title": "Restrepo - Inferno in Afghanistan",
+    "original_title": "Restrepo",
+    "year": "2010",
+    "poster": "https://image.tmdb.org/t/p/w500/wpVnwOrIonLF7S0lsnYPw2DelAZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9G38qGg7T0qIjfl5OxyQnypB9Y4.jpg",
+    "rating": 7.23,
+    "overview": "Il giornalista Junger e il fotoreporter Hetherington hanno trascorso un anno in Afghanistan insieme al Secondo plotone, 503rd Infantry Regiment, 173rd Airborne Brigade Combat Team, dell'Esercito degli Stati Uniti, documentandone fedelmente la vita quotidiana in uno sperduto avamposto nella valle di Korengal.",
+    "genres": [
+      "Guerra",
+      "Documentario"
+    ]
+  },
+  {
     "tmdb_id": 28041,
     "imdb_id": "tt0057443",
     "recent_until": 1798973527539,
