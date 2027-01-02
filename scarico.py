@@ -17,6 +17,7 @@ OUTPUT_LISTONE_TV = "listone_tv.json"
 
 OUTPUT_VOD = "vod.json"
 OUTPUT_TV = "tv.json"
+CARTELLA_EPISODI = Path("episodi")
 
 TMDB_API_URL = "https://api.themoviedb.org/3/movie"
 TMDB_TV_API_URL = "https://api.themoviedb.org/3/tv"
@@ -65,6 +66,53 @@ def scarica_episodi_stagione(api_key, tmdb_id, numero_stagione):
         })
 
     return episodi
+
+# ============================================================
+# GESTIONE FILE SEPARATI DEGLI EPISODI
+# ============================================================
+
+def percorso_file_episodi(tmdb_id):
+    return CARTELLA_EPISODI / f"{tmdb_id}.json"
+
+
+def carica_dettagli_episodi(tmdb_id):
+
+    percorso = percorso_file_episodi(tmdb_id)
+
+    if not percorso.exists():
+        return {}
+
+    try:
+        dati = json.loads(
+            percorso.read_text(encoding="utf-8")
+        )
+
+        return dati if isinstance(dati, dict) else {}
+
+    except Exception as errore:
+        print(
+            f"Errore lettura episodi serie {tmdb_id}: {errore}"
+        )
+        return {}
+
+
+def salva_dettagli_episodi(tmdb_id, dettagli):
+
+    CARTELLA_EPISODI.mkdir(
+        parents=True,
+        exist_ok=True
+    )
+
+    percorso = percorso_file_episodi(tmdb_id)
+
+    percorso.write_text(
+        json.dumps(
+            dettagli,
+            ensure_ascii=False,
+            indent=2
+        ),
+        encoding="utf-8"
+    )
 
 
 # ============================================================
@@ -953,12 +1001,84 @@ def crea_tv(data):
     serie = nuove_aggiunte + vecchie_serie
 
     
+    
     # --------------------------------------------------------
-    # AGGIORNA STAGIONI, EPISODI E MINIATURE
+    # MIGRA EPISODI E AGGIORNA I FILE SEPARATI
     # --------------------------------------------------------
 
     print()
-    print("Controllo stagioni e miniature degli episodi...")
+    print("Migrazione e aggiornamento episodi...")
+    print()
+
+    CARTELLA_EPISODI.mkdir(
+        parents=True,
+        exist_ok=True
+    )
+
+    # --------------------------------------------------------
+    # FASE 1: SPOSTA I DETTAGLI GIÀ PRESENTI
+    # DA TV.JSON AI FILE SEPARATI
+    # --------------------------------------------------------
+
+    print("Migrazione dei dettagli già scaricati...")
+
+    for elemento in serie:
+
+        tmdb_id = elemento.get("tmdb_id")
+
+        if not tmdb_id:
+            continue
+
+        dettagli_vecchi = elemento.pop(
+            "episodes_details",
+            {}
+        )
+
+        if not isinstance(dettagli_vecchi, dict):
+            dettagli_vecchi = {}
+
+        dettagli_file = carica_dettagli_episodi(tmdb_id)
+
+        # Conserva i dati migliori se esistono in entrambe
+        # le posizioni
+        for stagione, episodi in dettagli_vecchi.items():
+
+            episodi_file = dettagli_file.get(stagione, [])
+
+            if not isinstance(episodi_file, list):
+                episodi_file = []
+
+            if not isinstance(episodi, list):
+                continue
+
+            if len(episodi) > len(episodi_file):
+                dettagli_file[stagione] = episodi
+
+        if dettagli_file:
+            salva_dettagli_episodi(
+                tmdb_id,
+                dettagli_file
+            )
+
+    # Salva subito tv.json senza i dettagli degli episodi
+    percorso_tv.write_text(
+        json.dumps(
+            serie,
+            ensure_ascii=False,
+            indent=2
+        ),
+        encoding="utf-8"
+    )
+
+    print("Migrazione completata.")
+    print()
+
+    # --------------------------------------------------------
+    # FASE 2: CONTROLLA LE STAGIONI E SCARICA SOLO
+    # QUELLE NUOVE O INCOMPLETE
+    # --------------------------------------------------------
+
+    print("Controllo stagioni e miniature...")
     print()
 
     for indice, elemento in enumerate(serie, start=1):
@@ -973,7 +1093,12 @@ def crea_tv(data):
             f"{elemento.get('title', tmdb_id)}"
         )
 
+        dettagli_esistenti = carica_dettagli_episodi(
+            tmdb_id
+        )
+
         try:
+
             response = requests.get(
                 f"{TMDB_TV_API_URL}/{tmdb_id}",
                 params={
@@ -996,7 +1121,7 @@ def crea_tv(data):
                 numero = stagione.get("season_number")
                 episodi_attesi = stagione.get("episode_count") or 0
 
-                if numero is None:
+                if numero is None or numero == 0:
                     continue
 
                 stagioni_aggiornate.append({
@@ -1006,22 +1131,12 @@ def crea_tv(data):
 
             elemento["seasons"] = stagioni_aggiornate
 
-            dettagli_esistenti = elemento.get(
-                "episodes_details",
-                {}
-            )
-
-            if not isinstance(dettagli_esistenti, dict):
-                dettagli_esistenti = {}
-
-            elemento["episodes_details"] = dettagli_esistenti
-
             for stagione in stagioni_aggiornate:
 
                 numero = stagione["season"]
                 episodi_attesi = stagione["episodes"]
 
-                # Salta gli speciali e le stagioni senza episodi
+                # Salta speciali e stagioni vuote
                 if numero == 0 or episodi_attesi <= 0:
                     continue
 
@@ -1032,7 +1147,7 @@ def crea_tv(data):
                     []
                 )
 
-                # Se la stagione è già completa, non riscaricarla
+                # Salta le stagioni già complete
                 if (
                     isinstance(episodi_esistenti, list)
                     and len(episodi_esistenti) == episodi_attesi
@@ -1045,37 +1160,43 @@ def crea_tv(data):
                 )
 
                 try:
+
                     episodi = scarica_episodi_stagione(
                         api_key,
                         tmdb_id,
                         numero
                     )
 
-                    dettagli_esistenti[chiave_stagione] = episodi
+                    if len(episodi) >= len(episodi_esistenti):
+                        dettagli_esistenti[chiave_stagione] = episodi
+
+                    # Salva subito la stagione nel suo file
+                    salva_dettagli_episodi(
+                        tmdb_id,
+                        dettagli_esistenti
+                    )
 
                     print(
                         f"    Recuperati {len(episodi)} "
                         f"episodi su {episodi_attesi}"
                     )
 
-                    # Salva subito i progressi
-                    percorso_tv.write_text(
-                        json.dumps(
-                            serie,
-                            ensure_ascii=False,
-                            indent=2
-                        ),
-                        encoding="utf-8"
-                    )
-
                 except Exception as errore:
+
                     print(
                         f"    ERRORE stagione {numero}: {errore}"
                     )
 
                 time.sleep(0.2)
 
+            # Salva anche eventuali dettagli già presenti
+            salva_dettagli_episodi(
+                tmdb_id,
+                dettagli_esistenti
+            )
+
         except Exception as errore:
+
             print(
                 f"    ERRORE aggiornamento serie {tmdb_id}: "
                 f"{errore}"
@@ -1085,6 +1206,8 @@ def crea_tv(data):
 
     print()
     print("Controllo episodi e miniature completato.")
+    print()
+
     print()
 
 
