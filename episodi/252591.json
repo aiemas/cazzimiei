@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Polgar invita Sokolik a parlare nel suo programma, in cui rivela la misteriosa foto di un oggetto sommerso non identificato che ritiene essere extraterrestre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p1mJ9tpD5U0UW5OrsXXYFLVtG75.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Julia fatica a gestire il sonnambulismo di Sara, mentre Polgar incontra Josef: un agricoltore che sostiene di aver visto entità aliene vicino a casa sua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q5WIxoJQbySTl3Jc7O1uRFbt4D9.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Wera si reca a Truskasy per sottrarre lo scoop a Polgar con l'aiuto di Sokolik. Julia e Polgar scoprono una nuova scioccante testimonianza oculare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oscUVliCjdOIn8O5lnYqgS6svaw.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Lo Stato organizza una conferenza per svelare le scoperte di Polgar. Ma quando Julia e Sara visitano il lago, riemerge una verità nascosta sulla scomparsa di Antek.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ccOU4fI3UhZW271wXAKJ7EC8vO6.jpg",
+      "runtime": 55
+    }
+  ]
+}

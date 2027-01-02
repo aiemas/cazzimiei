@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La vita è breve, concediti un'avventura",
+      "overview": "Il lancio di un controverso sito di incontri extraconiugali nei primi anni 2000 scatena l'indignazione della stampa e la curiosità delle persone sposate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1oOaODfk3Cb8oTV6pK9hUyzOw2J.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "C'è stato un attacco hacker!",
+      "overview": "Gli hacker attaccano i sistemi di Ashley Madison pretendendo la chiusura del sito e minacciando di rivelare i segreti più intimi dei suoi 37 milioni di utenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hf3flKWUrO2sLYNmIQYfRQNBzN6.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Vivere nella verità",
+      "overview": "Mentre matrimoni vanno a rotoli in tutto il mondo e la reputazione degli utenti del sito è rovinata, nel dark web trapelano altri dati... che riguardano l'amministratore delegato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/icGMYOfricnXaVGMGdX5AmkACVB.jpg",
+      "runtime": 49
+    }
+  ]
+}

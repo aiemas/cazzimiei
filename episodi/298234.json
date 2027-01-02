@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte uno",
+      "overview": "Ribelle, affascinante e carismatico, Charlie irrompe sulla scena negli anni '80. La fama arriva rapidamente, ma il suo stile di vita spericolato genera ben presto problemi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yGnhLUfUmc7ruG8ansp3AH1G1Kc.jpg",
+      "runtime": 94
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte deux",
+      "overview": "Mentre \"Due uomini e mezzo\" decolla, Charlie entra in una spirale di autodistruzione. Le ex mogli Denise Richards e Brooke Mueller gettano luce sulla saga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fYI49EABlkrW7NYz979D6xSlrOf.jpg",
+      "runtime": 89
+    }
+  ]
+}

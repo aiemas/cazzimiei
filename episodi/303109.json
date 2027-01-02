@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hzVrZnedFMprBmW3mTiFuZCT92H.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tiI2IEaoQ1sMj75u1Rxz5mJ78Jb.jpg",
+      "runtime": 34
+    }
+  ]
+}

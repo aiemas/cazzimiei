@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "La ricerca di un capitolo mancante del nuovo libro porta ad un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nIbkPidmXBHBdep6emtdzgNDfhb.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Due omicidi. Uno nel libro, uno nella vita reale. Come sono collegati?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/li38Lr1OTUoORnWUm9yD0CeVTTd.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La vita privata di Susan è in subbuglio mentre cerca di avvicinarsi all'assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eDe7hK8KIohWr7xYFTNO8VJvPy5.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Quando Alan Conway viene sepolto, Susan Ryeland riceve aiuto da una fonte inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6iBS6zKFbPoOogVJa41w8C15Rns.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Una tragedia al lago di Pye Hall rivela alcuni oscuri segreti del passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hzHYTG8qp8HOPh3cJD6mmHnACPk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "La scoperta del capitolo mancante porta a moltissime rivelazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aNp7jaOdTqZGebtjcobJzWnZz6J.jpg",
+      "runtime": 44
+    }
+  ]
+}

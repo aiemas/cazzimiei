@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Gatto col topo",
+      "overview": "Uno scioccante video online fa convergere su Internet un gruppo di amanti degli animali in cerca di giustizia. Intanto, il criminale ha pianificato altri orrori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/au72y3FXC28RQa9vu7vKbWJjsXa.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 2,
+      "title": "Uccidere per un clic",
+      "overview": "Un nuovo video scatena il panico incitando i \"nerds di Internet\" a intensificare le loro scrupolose indagini, mentre la polizia si unisce alla caccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sfTZ2xbNB2lFccQ0FGbs7SmIw1G.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "La rete si stringe",
+      "overview": "Dopo aver svelato l'identità e gli oscuri moventi del killer, il gruppo trova altri indizi fondamentali mentre la caccia all'uomo globale della polizia giunge al culmine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zWEyyQNA3cN0kSCiFEzItjl2oay.jpg",
+      "runtime": 63
+    }
+  ]
+}

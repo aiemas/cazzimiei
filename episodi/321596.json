@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "JAMES VS LA VITA",
+      "overview": "Dopo i primi rifiuti, James si impegna ancora di più per il suo sogno. Lontano da casa, impara a sopravvivere, ad allenarsi più duramente e a farsi strada verso il professionismo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tMoqwFqvaKz1E5eI8ja6jdB0ZzH.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "JAMES VS IL MONDO",
+      "overview": "La Colombia infiamma i Mondiali del 2014 e James è la scintilla. Mentre l'entusiasmo esplode da un giorno all'altro in tutto il mondo, un cambio di squadra genera nuove pressioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pIcVKk8j8C7WbTGptW2RgZBw2uL.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "JAMES VS JAMES",
+      "overview": "James cerca di rilanciare la sua carriera e dimostrarsi ancora all'altezza. Il rientro nella nazionale colombiana gli ridà slancio e riaccende il sogno di vincere la Coppa America.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A0NhMEhqd7VseSOL46j6XsGpnlk.jpg",
+      "runtime": 43
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'incontro",
+      "overview": "Durante un fatale viaggio in treno che cambierà le loro vite, Alice, regista in crisi creativa, incontra Sophie, una giovane e determinata sceneggiatrice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k4Nr89rNqNBXTMtCQ84rnbzg2gG.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "La visita",
+      "overview": "Le cose si complicano quando Sophie chiede ad Alice di dirigere il film basato sulla sua sceneggiatura- dopo la scomparsa del regista che avrebbe dovuto farlo - con David ingaggiato come protagonista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7wPn67vBlwMmPQV9TZrJNYlNbTm.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Il legame",
+      "overview": "Alice inizia a lavorare al film di Sophie, lottando per essere ascoltata da una troupe di soli uomini e scontrandosi con Sophie sulle loro visioni artistiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kSh5HZF0YTVCpTNuzZzZjLZIDfj.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "L'ossessione",
+      "overview": "Dopo aver provinato diverse attrici per il ruolo di protagonista femminile, Alice crede di aver trovato la ragazza perfetta. Finché Sophie non fa una mossa sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Kd5FGFrPT2CVBZjagLW4tdiKNh.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "La paranoia",
+      "overview": "L’alchimia tra David e Sophie crea problemi a casa. Nuove rivelazioni inducono Alice a scavare più a fondo nella vita di Sophie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A69T1grHGKwSzgiYMTDdkbYDrXf.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Il cattivo lettore",
+      "overview": "Alla vigilia dell'inizio delle riprese, Alice non riesce a scrollarsi di dosso il sospetto che la sceneggiatura di Sophie sia basata su eventi reali che la ragazza cerca di nascondere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/68tU645KovYmW1jmh2QoBNpnecr.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "La scena",
+      "overview": "Alice cerca di restare professionale quando dirige una intensa scena d'amore tra David e Sophie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cssVS038fml56YHiCFXn9u0aImZ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "La fine",
+      "overview": "Gli eventi che hanno concluso le riprese di Camera 209 vengono rivelati mentre Alice e David si preparano alla prima del film a un festival del cinema.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/owBm2g8LfXjALtQ6nOEhUHziPlZ.jpg",
+      "runtime": 50
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte Uno",
+      "overview": "La vita di due fratelli viene sconvolta quando estraggono la Pietra Angolare della Galassia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fM1SaDlXrxylMg196w9YiXiGw4Z.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte Due",
+      "overview": "In fuga, Sig incontra lo Jedi Bob e impara da lui i segreti della Pietra Angolare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pZatyGRkZLeWI6yvoOS0zs2muxZ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte Tre",
+      "overview": "Nel tentativo di sistemare le cose nella galassia, Sig trova alcuni nuovi, inaspettati alleati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9K9YDkGTXD14vbOKPwOU8Qytq5N.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Parte Quattro",
+      "overview": "Con il destino della galassia a rischio, Sig e i suoi amici affrontano Darth Devastator.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/CkUqixEzSMGjhrVgTxzLZeJvG8.jpg",
+      "runtime": 27
+    }
+  ]
+}

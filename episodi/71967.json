@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "L'arrivo del nuovo capo della polizia Gaspard Decker nel piccolo paese di Montfaucon coincide con la scomparsa di una sedicenne nel bosco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNptPArY09uxFsAWGnfqBcckJgk.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Il capitano Decker interroga Maya, alimentando le tensioni alla stazione di polizia. Una lugubre scoperta e altre due sparizioni sconvolgono la cittadina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vBiotm6WV7uVQ0kjgD8Bz1G265o.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Seguendo una soffiata, la polizia arriva in un internet café frequentato dalle tre ragazze. Dopo aver scoperto un indizio sul suo passato, Eve cerca Manoa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b8mKm00IknQjFGcLh7vCZ8xScjH.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Scossa da un'altra scoperta sconcertante, Virginie cerca di tenere a bada le proprie emozioni sul lavoro. La squadra identifica un uomo che ha avuto contatti con Maya.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kwBpJBMGh7ofyEVvvkqirBFvJMB.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Mentre emergono nuovi dettagli sul suo passato, Eve è sempre più coinvolta nel caso. Decker nutre sospetti su una testimone. La scuola è vittima di un atto vandalico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/daGQyE1jHUGoAQWUlWpBM9au7KA.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "La scoperta dell'identità del killer scatena una frenetica caccia all'uomo. In seguito, le famiglie fanno i conti con le ripercussioni della vicenda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wY5A0UOhpnOPJfudn58BN3dT1ld.jpg",
+      "runtime": 52
+    }
+  ]
+}

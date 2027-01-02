@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Leggende, scontri e spade insanguinate",
+      "overview": "Una rissa in una taverna segna il destino di Éile. Le emozioni prendono il sopravvento su Fjall dopo un incidente e un tradimento reale provoca uno spargimento di sangue.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kG0fRqGwdMwUR0lUrZfkkeVlI5R.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 2,
+      "title": "Sogni, sfide e azioni avventate",
+      "overview": "In cerca di denaro per la missione, Éile, Fjall e Scían organizzano un piano rischioso che scatena il caos. Merwyn scopre per caso un segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4h6HMMkj1gwMIbCrLEtOV3N7Ovj.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Guerrieri, rivelazioni e sacrifici",
+      "overview": "Dopo l'incontro con Meldof e con l'amata Gwen, i guerrieri mettono in moto un piano rischioso tra verità svelate, nuove passioni e grossi sacrifici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Z9Zz0ODpnZ3J0kzbeYWO0NB3c3.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Maghi, malvagità e mostri",
+      "overview": "Merwyn stringe un’alleanza scomoda per realizzare il piano che ha per gli elfi. La battaglia inizia a Xin'trea, dove Éile trova la propria voce e Fjall perde il controllo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wR6cBEsL1bWZM9wxhu1axeal53V.jpg",
+      "runtime": 43
+    }
+  ]
+}

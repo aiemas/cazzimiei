@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Una giovane poliziotta scopre di essere la pronipote di Sherlock Holmes mentre aiuta un collega nella ricerca di una bambina scomparsa, nonostante l'interferenza di Charlie, un agente della sezione reclami.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ieoC14QSsjq3fdva6aq6Qo1VaA.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Una giovane influencer scompare misteriosamente. Charlie, l'unica a preoccuparsi, indaga con l'amica Samy nel mondo dei social media, tra denaro facile, invidie e relazioni segrete. Ma forse nulla è come sembra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1H2uFJrjMkVjtXkZn8woUVjmQ4Z.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Nicolas chiama il suo vecchio amico Charlie dopo un incidente d'auto in cui è rimasto ferito suo cognato Anthony. Tra sospetti di sabotaggio e il fascino delle auto d'epoca, Charlie indaga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dipkjL1eiv6OG8lmLYPJdatayCL.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Due fratelli arrivano a Londra per incontrare la sorellastra. In una visita alla casa di Sherlock Holmes, incontrano Tracy, una ragazza turbata che chiede aiuto: sostiene che il fantasma di sua sorella l'abbia avvertita di un pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oDsOCPq1zzmqXhVvpH8WFDBzpPa.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Una giovane scultrice del ghiaccio viene trovata morta nel congelatore della fabbrica. Charlie indaga, scoprendo che dietro il suo talento si nascondono amicizie pericolose e un mistero che l'ha spinta a tornare volontariamente nel freddo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gucWLdkFkr2Gv3iomSzhlkf0YN.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Charlie indaga sul tentato omicidio di suo nonno George mentre è in coma, nonostante la polizia l'abbia esclusa. Lavorando in segreto con Samy, trova prove che la identificano come sospettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u29mZIGyqfet68crzWomYYZHuPI.jpg",
+      "runtime": 50
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Follow the chat",
+      "overview": "Charlie e Samy si imbattono in un cadavere per strada, apparentemente vittima di un infarto. A prima vista, la scena sembra indicare una morte naturale, ma uno strano dettaglio attira l'attenzione di Charlie: il corpo è ricoperto di graffi di gatto. Questo indizio, insolito per una morte naturale, spinge i due investigatori a indagare ulteriormente. Dopo aver interrogato i vicini, scoprono che la vittima non aveva un gatto in casa. Questo elemento misterioso li porta a mettere in discussione la versione ufficiale dei fatti. Mentre Charlie e Samy continuano le loro indagini, si imbattono in un groviglio di segreti e bugie, e il caso prende una piega preoccupante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4yphsck8DVmRETgr83g14dw3bv.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "In the cage",
+      "overview": "Un uomo viene trovato morto mentre si allena, apparentemente per un attacco di cuore. Tuttavia, proseguendo le indagini, Charlie e Samy scoprono che la vittima conduceva una doppia vita. Jérôme, un contabile tranquillo e modesto, e Daniel, un esplosivo lottatore di MMA, sembrano essere due facce della stessa medaglia. Man mano che i misteri che circondano queste due identità si chiariscono, i nostri investigatori cercano di capire quale delle due personalità abbia scatenato la furia di un assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hveXG8k2WWuTnx4DyaMrF9jbyHz.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "A story of sisters",
+      "overview": "Iris, talentuosa ballerina e coreografa hip-hop, assiste impotente al rapimento della sorella minore, Violette. La sua salute cagionevole, segnata da una grave cardiopatia, rende ogni minuto cruciale. Mentre Chris indaga su una possibile rivalità tra le due sorelle, Charlie e Samy si infiltrano nel mondo di Iris mentre lei si prepara a girare il suo nuovo video al Musée des Arts di Nantes. Analizzando attentamente l'ambiente di Iris, si rendono presto conto che dietro a questa vicenda si cela molto di più di una semplice disputa familiare. Le due piste potrebbero condurre allo stesso colpevole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eMOp7M6qyMOWUr7PFj7Qz96fBZV.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Beauty queen",
+      "overview": "Lou, una splendida giovane modella con una promettente carriera davanti a sé, viene trovata morta nella sua stanza d'albergo appena un giorno prima di un prestigioso concorso di bellezza. A prima vista, sembra una tragedia causata dall'intensa competizione, con una rivale gelosa potenzialmente responsabile della sua morte. Tuttavia, Charlie, profondamente colpita dal tragico destino di Lou, rimasta orfana, inizia a indagare più a fondo sulla vita della giovane modella. Ciò che scopre è molto più complesso: Lou, dietro la sua apparenza perfetta, nascondeva una rete di segreti, manipolazioni e legami potenzialmente pericolosi. Charlie è determinata a svelare la verità, ma con ogni rivelazione, il caso si fa più intricato e il confine tra vittima e carnefice si fa sempre più labile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6CqpP4Yrzhyi89uju2CyttEuZ3O.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Toxic",
+      "overview": "Samy torna alla Facoltà di Medicina, un luogo che conosce bene, ma questa volta per indagare su un duplice omicidio. Uno dei suoi ex insegnanti e una studentessa promettente sono stati trovati morti in una stanza del campus universitario. Le circostanze della loro morte sembrano misteriose e legate alla loro complessa relazione. Si è trattato di un delitto passionale, di una vendetta personale, o semplicemente la studentessa e l'insegnante si sono trovati nel posto sbagliato al momento sbagliato? Mentre Charlie e Samy si addentrano nelle indagini, scoprono che l'università nasconde molti più segreti di quanto sembri. Tra rivalità accademiche, tensioni personali e testimonianze ambigue, il nostro duo dovrà mimetizzarsi per svelare la verità e identificare il vero colpevole. Ma, procedendo, si rendono conto che la soluzione a questo mistero potrebbe essere più vicina di quanto pensino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nDOftUzhCLy13VzTDhfIMeWxq83.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 6,
+      "title": "D-Day",
+      "overview": "Ecco fatto, Billon e Vinz hanno deciso di sposarsi! Accompagnata da Charlie, Billon si reca alla Eternal D-Day per finalizzare l'organizzazione del suo matrimonio, quando il direttore, Thomas, viene trovato pugnalato nel suo ufficio, chiuso dall'interno. Un omicidio in una stanza chiusa!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6O9TBQqPlx0qwJ3NNaqFkm9e63a.jpg",
+      "runtime": 51
+    }
+  ]
+}

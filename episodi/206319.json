@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La fuga",
+      "overview": "Faye Yager è una donna con una missione precisa: proteggere i bambini vittime di abusi sessuali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/OaFW0pMjTlOjKRphHqxwEpDWEZ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "The Underground",
+      "overview": "Con il processo contro Faye, la storia della fondazione dell'Underground inizia a dipanarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nfEflIIYw1nLMo5cCzDXc8fcmeG.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Panico satanico",
+      "overview": "Il processo di Faye continua, ripercorriamo la mania del \"Panico Satanico\" che ha travolto l'America.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8VoPOnb6yIs2niADKFjW5NGXpJf.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "La resa dei conti",
+      "overview": "Faye e la sua rete clandestina devono difendersi da un numero sempre maggiore di nemici e oppositori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8S2PRhkHojgfCD0oLd4zwibd8oR.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "La ricompensa",
+      "overview": "Faye deve fare i conti con le minacce che le vengono rivolte a seguito di una causa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wvYuxRLuCCtIxrMrerAdPH0E8ic.jpg",
+      "runtime": 46
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "San Valentino",
+      "overview": "Sally e Ray McNeil si incontrano e innamorano grazie all'interesse in comune per il bodybuilding. Ma il loro matrimonio all'apparenza felice nasconde una vita di violenze e abusi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zxFfGEOi75EYVM2KGXPh3CDUW3B.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "La morte di Mister California",
+      "overview": "Dopo la morte di Ray emergono dettagli spaventosi sul matrimonio instabile dei McNeil e la tesi della legittima difesa di Sally è di nuovo messa al vaglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zQeyG2Fkcy89br9KbuEryp2TWsY.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Il processo contro Sally McNeil",
+      "overview": "Il processo di Sally iniziato il giorno di San Valentino del 1996 attira il clamore mediatico. In seguito alla testimonianza della donna, la giuria emette il verdetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/34l31YowD4ATMTAADxtzsVyXGsX.jpg",
+      "runtime": 43
+    }
+  ]
+}

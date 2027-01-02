@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Haus",
+      "overview": "Una donna sopravvissuta da bambina ai campi di concentramento cerca una vendetta omicida contro i nazisti, ma le persone che la tengono sott'occhio hanno altri progetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qC7lweJkh5Uw2ce9GXNWGRAybz5.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "L'hotel",
+      "overview": "Isabel e Lucena devono entrare nelle grazie di Otto e della moglie Ilse mentre la squadra mette in atto il piano prima dell'arrivo di Heim.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6DpKsaVrmjZhXgczOvEfG3a0Gd8.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Gran Club",
+      "overview": "Proprio quando Lucena sembrava aver guadagnato la fiducia di Bachmann, la situazione prende una piega complicata e pericolosa. Marsé parla del suo passato a Isabel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pXIBAgJv1wsNZoCvz5RqBfobugx.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Almería",
+      "overview": "La squadra arriva ad Almería nel tentativo di rintracciare Otto e Ilse in modo da poter catturare Heim. Castro svela un suo segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3D6wunOO0alck3pFMQ2y9WQWHy.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "L'ospedale",
+      "overview": "Mentre l'esercito si avvicina, gli agenti mettono in pericolo la loro vita nel tentativo di far uscire Heim dall'ospedale e uno di loro fa una confessione scioccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6uXOz9jVA1Ma1NsR7I5Cdo9jJbc.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Il mulino",
+      "overview": "Isabel tiene sotto custodia Heim e lui la provoca con la storia di una tortura che aveva inflitto. Lei ripensa ai momenti passati con i suoi nuovi amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zhBOA92XkH0SLtcY1V2ex8BBy9K.jpg",
+      "runtime": 42
+    }
+  ]
+}

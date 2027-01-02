@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Prima puntata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xU47bYU4dmfDJJTOYOvy1mR4n9Z.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Seconda puntata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/49Ojl7NsATcBQVSRjibachXX5r7.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Terza puntata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFotHEmWY7ntFaCCGu2BwkNh90j.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Quarta puntata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bwZ6ipgZWchLrtjUafjkmXGEex3.jpg",
+      "runtime": 45
+    }
+  ]
+}

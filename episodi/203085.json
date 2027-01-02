@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Vita e Morte",
+      "overview": "Una bambina supera un rito di passaggio con risultati sorprendenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eml92TQ7fupbbqDBCPXfOAZepT2.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 2,
+      "title": "Giustizia",
+      "overview": "Due Jedi partono per un pianeta lontano per negoziare la liberazione di un ostaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9myhOLBqoNAYGbf7hLg167yjBdt.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 3,
+      "title": "Scelte",
+      "overview": "I cavalieri Jedi indagano sulla morte misteriosa di una di loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ykFWg8IUdOjzOLzKd0EQTgC1DZm.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 4,
+      "title": "Il Signore Sith",
+      "overview": "Un Maestro Jedi fa una scoperta sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2I2ct24R5FDTLjjFmazkdosaBiC.jpg",
+      "runtime": 18
+    },
+    {
+      "episode_number": 5,
+      "title": "La pratica rende perfetti",
+      "overview": "Una padawan Jedi deve eseguire un esercizio apparentemente impossibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s6A4oL9ep86fDftDgRh29xoNSVR.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 6,
+      "title": "Coda",
+      "overview": "Un ex Jedi capisce che non possono essere ciò che non sono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f8YLMAC7qsMJCGkitFPAfCVAoZF.jpg",
+      "runtime": 17
+    }
+  ]
+}

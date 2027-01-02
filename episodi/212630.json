@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Ventinove celebrità si riuniscono nel pittoresco resort Huis Ten Bosch, ma la situazione si complica decisamente quando 20 Cacciatori partono all'inseguimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j1femAgQNRFtpTPBOoZtxEnhk4q.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Sospetti e sfiducia assalgono i concorrenti quando è annunciata una nuova regola che promette un ingente bonus in denaro a chi tradisce i propri compagni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aluokSAO9InWdCb3p1kJWN58jiX.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "I 15 concorrenti superstiti hanno accumulato un bel gruzzolo, ma non c'è tempo per festeggiare: 100 Cacciatori stanno per fare il loro ingresso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kte29RDcSFAwwgsh2n4XcX3kiMc.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Mentre il conto alla rovescia sta per scadere, sempre più Cacciatori sono sguinzagliati contro gli esausti concorrenti superstiti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k90L9a4sLtNHBCjtTyW36V5T4Qz.jpg",
+      "runtime": 49
+    }
+  ]
+}

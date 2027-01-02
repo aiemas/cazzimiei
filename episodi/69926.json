@@ -1,0 +1,701 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Diventare grandi",
+      "overview": "Oona vuole insegnare al fratellino come si comportano le pulcinelle di mare adulte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/laJr6uGIiTB7ftA5mlYDy0N4Fa3.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 2,
+      "title": "L'uovo misterioso",
+      "overview": "I piccoli trovano uno strano uovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zLtseYQBkv8kHVxYyNArTciBVKP.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 3,
+      "title": "Guarda che luna!",
+      "overview": "Oona vuole mostrare a tutti la luna piena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gw4kKGNIWYk7Plkdm0D9I8MjH0F.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 4,
+      "title": "La conchiglia brillante",
+      "overview": "Oona e Baba attirano l'attenzione con una conchiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b8k6yo2bCJ5j2lsVxMoSOXGW2yp.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 5,
+      "title": "L'amichevole Flynne",
+      "overview": "Oona e Baba trovano un nuovo, insolito amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2qJwafO6QL54f9o4KzGe63xCHwY.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 6,
+      "title": "Un nido di piume",
+      "overview": "Oona e Baba cercano un nuovo posto dove dormire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xWxq9q7bFA4R2xeLXWprRIF47XS.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 7,
+      "title": "Salvataggio sulla spiaggia",
+      "overview": "Baba aiuta un piccolo gabbiano intrappolato da un cavo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lNmDy7r4zfBsS6D5jYipIraYnU6.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 8,
+      "title": "Alla ricerca dei mirtilli perduti!",
+      "overview": "Le bacche di Rudy si sparpagliano dappertutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/91YY1CVUzgnqN0TWyMjKIxQgJEY.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 9,
+      "title": "Luci notturne",
+      "overview": "Oona va in mare da sola di notte per la prima volta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mvI8FrlfWSlZouKZeohEOTI3jge.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 10,
+      "title": "La vita nello stagno",
+      "overview": "Baba e Oona vanno allo stagno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u0l24zgQUEoTOIUeXROaouroV9u.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 11,
+      "title": "Occhio ai gabbiani!",
+      "overview": "Oona osserva i gabbiani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/toIo7VocUTMm0tuMsXVHxXFafFL.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 12,
+      "title": "La nuova conchiglia di Bernardo",
+      "overview": "Oona e Susi cercano una nuova conchiglia per Bernardo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cOAOqF4O6QbMdtJKFzGAZIDY5h5.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 13,
+      "title": "Salta, nuota e vola!",
+      "overview": "Vera e Rudy insegnano a Oona ad apprezzare le sue qualità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i2oWQ0pDkZ19bpahPFpU8WCaG5U.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 14,
+      "title": "Rimbalzando",
+      "overview": "Oona e Susi cercano di giocare sott'acqua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4gxeyqpLXkf9NCpdG8Kkmp7DfD2.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 15,
+      "title": "Un vicino chiassoso!",
+      "overview": "All'ora della nanna, un uccellino molto loquace disturba tutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/asKAgAwDzbp1chQPzmEJcPEZbmZ.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 16,
+      "title": "Il temporale",
+      "overview": "Oona e Baba rimangono incastrati nel nido di un gabbiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d4MupQE7wvooxy0u0vLcR45xD0W.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 17,
+      "title": "La canzone dell'isola",
+      "overview": "La mamma insegna a cantare a Oona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sT781mNMFauUx6W2iTZ7Ztw6xi.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 18,
+      "title": "L'avventura di Baba",
+      "overview": "Baba ha voglia di mangiucchiare qualcosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5wczsMS9xViURrdsMIacLeynxNK.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 19,
+      "title": "La corsa nella tana",
+      "overview": "Baba, Vera e Oona si sfidano a una gara sotto terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9TbHGltUZI29CC1HEeQiCcPAFwg.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 20,
+      "title": "Lo scivolo di Susi",
+      "overview": "Oona e Baba aiutano Susi dopo un temporale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lCEzjVQvgHdTiRpFf2RLOHz9f0P.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 21,
+      "title": "Penne arruffate",
+      "overview": "Otto accompagna Oona e Baba in missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yJrI1s97LYJy3srDSawfYesBGRA.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 22,
+      "title": "Alla ricerca di Bernardo",
+      "overview": "Susi, Baba, Oona e gli animaletti del mare corrono in aiuto di Bernardo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9YBojBroOk4GcNbNazwDIMy0pZa.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 23,
+      "title": "Una giornata di nebbia",
+      "overview": "Tutto sembra andare storto in una giornata nebbiosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kHObX1SVRWPcYww6fCuRnfkoE6c.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 24,
+      "title": "Alzarsi in volo dal mare",
+      "overview": "Oona vuole librarsi in volo dal mare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mb6bqAKKyi8A7dsBgOvijV9EMnJ.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 25,
+      "title": "Segui la pulcinella di mare!",
+      "overview": "Oona discute con la combriccola per ripulire un tunnel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4GyOlq9pxflTULkwHRXgAbn8O39.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 26,
+      "title": "Tana per la pulcinella di mare",
+      "overview": "Oona è alla ricerca di un nascondiglio perfetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5sGxBETxj9i8eFAMr0AJYEziM5V.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 27,
+      "title": "La balena triste",
+      "overview": "Oona e Susi trovano una balena smarrita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gRb6R6aJz4PjMD1PmtUqtT1495R.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 28,
+      "title": "A tutta velocità",
+      "overview": "Baba vorrebbe muovere le ali con la stessa velocità di un colibrì.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zZ2e4rr4XuDZMK23CcfC5QStZKN.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 29,
+      "title": "L'amico di Baba",
+      "overview": "Baba diventa amico di un bruco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ndkPHovAOx70SJnxMSwgyVqfnXe.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 30,
+      "title": "Vola in alto",
+      "overview": "Oona cerca di insegnare a volare a Baba.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/irgq7G6rQUaM3dndAsO7SwhCzid.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 31,
+      "title": "I cavallucci marini di Susi",
+      "overview": "Susi sorveglia una famiglia di cavallucci marini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m93IP5Gns5rhVnARqWYPrdOByAD.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 32,
+      "title": "Stare al calduccio",
+      "overview": "Rudi vorrebbe la pelliccia di Flynne per riscaldarsi in una giornata gelida.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5058p9XXXZJBWV3Tsz7Xct5crxS.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 33,
+      "title": "Il picnic di Baba",
+      "overview": "Baba e Rudi organizzano un picnic.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqTSnSIkjod0Zlv70rlFSBg4K3F.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 34,
+      "title": "Campeggio in grotta",
+      "overview": "Le pulcinelle di mare vanno in gita in una caverna sottomarina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aLGAbRUU1EqdC4jIRvVTBuayHgq.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 35,
+      "title": "I gusci vuoti",
+      "overview": "Oona e Susi spiano i granchi rossi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7cgatKAo1zj8Mrb8enSJAgIZReE.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 36,
+      "title": "Tre sono troppi",
+      "overview": "I gufi vanno a giocare con Oona e Baba.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gW8A212HVP72RQU8T31zdCdjYss.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 37,
+      "title": "Rudi va a vivere da solo",
+      "overview": "Rudy cerca di vivere in modo diverso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4gWIUMLw8FCVGo3oZ9dRlPPGQr.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 38,
+      "title": "La tana allagata",
+      "overview": "Oona e Baba rimangono con Vera durante un forte temporale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bE8tBxVg6N61PAIjcEvL52yzl4w.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 39,
+      "title": "Pigiama party diurno",
+      "overview": "I gufi invitano Oona e Baba a una festa in pigiama.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9v3897tvpZNYcB3qFaz3q9WKii3.jpg",
+      "runtime": 7
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Ritorno allo stagno",
+      "overview": "La famiglia guida una simpatica rana allo stagno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ctv3woKJs25Y1vFWIw8zvUj5iG.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 2,
+      "title": "Che frana!",
+      "overview": "Oona e i suoi amici liberano Bernardo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uiQYxaq9wi3b7gd7rGZDFJNki8.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 3,
+      "title": "Tana dolce tana!",
+      "overview": "Baba e il piccolo Punge vanno in esplorazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/17aF4ZN6HXhDsJlKfcWQOFogT9y.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 4,
+      "title": "Susi e la piovra",
+      "overview": "Oona e Susi incontrano una piovra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nUNoRuEFjw8ZY8M4qKtOM42L8xs.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 5,
+      "title": "Il salto dei salmoni",
+      "overview": "Otto cerca di far addormentare i piccoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8u18IMIfcjDnmKIYJ4HncLDsUyJ.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 6,
+      "title": "Il grande gabbiano",
+      "overview": "Oona e Baba proteggono un piccolo gabbiano dal Mugnaiaccio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w3mv3z3SjILKpcscCmySIH6FyHK.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 7,
+      "title": "Babasitter",
+      "overview": "È primavera e Baba vuole svegliare Punge dal letargo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AakPxM01VPQjmn7pJNXUojtm8x6.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 8,
+      "title": "Lo stile delle pulcinelle di mare",
+      "overview": "Oona impara lo \"stile delle pulcinelle\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6wb7tRU2R4li01petbpKwLwtpkn.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 9,
+      "title": "Bernardo e l'ape",
+      "overview": "Oona e Baba salvano un'ape esausta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1rzOJMUoHlh8Q0Ci8R5USEyZIae.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 10,
+      "title": "Alla ricerca dei gufetti",
+      "overview": "Otto e le pulcinelle cercano i due gufetti nascosti Pip e Pop.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3pImFEMSzrfweAuLuW7GCsv1Sf7.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 11,
+      "title": "La pulce di Rudi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zlnJcVCd0OJ014LKWHM78GavAuh.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 12,
+      "title": "La cena di Bernardo",
+      "overview": "Oona aiuta Bernardo a preparare una deliziosa cenetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sfOSF0h8weij4hSj38pWAGIkVwe.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 13,
+      "title": "Lo scarabeo stercorario",
+      "overview": "Oona e Baba aiutano uno scarabeo stercorario a costruire un nido.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4jJ1kC2hCWkgU4Ws5YYfle0vEbY.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 14,
+      "title": "Oona va a pescare",
+      "overview": "In un giorno di vento, il papà porta Oona a pescare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3l29TKZbubhC5F8nkm4rvJ8KVfK.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 15,
+      "title": "In cerca di coccinelle",
+      "overview": "Baba va a caccia di coccinelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7aQFz4VexeLdC5p1KESiQ72WJtD.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 16,
+      "title": "La conchiglia migliore",
+      "overview": "Baba prende la conchiglia preferita di Bernardo e Oona l'aiuta a restituirla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4xVdh2xreLAvC6iaPHe2mmNXEHK.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 17,
+      "title": "Le stelle cadenti",
+      "overview": "I piccoli si godono le stelle cadenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A5m8ZpefwvkZ3lpFIflflUDzrwx.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 18,
+      "title": "Lo spettacolo delle libellule",
+      "overview": "Baba va a caccia di libellule.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/33IfeYSeVGLJ6FEJ3TYCJI6njLd.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 19,
+      "title": "La nuova amica di Susi",
+      "overview": "Susi presenta la sua nuova amica Clementina al gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q4DgraWFUwq20NgMGuBfG0vIzY6.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 20,
+      "title": "La prima neve",
+      "overview": "I piccoli assistono alla prima nevicata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjyiOXmL1CG19aYXpJ2gwBGYmfz.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 21,
+      "title": "La grotta di Oona",
+      "overview": "Susi e Rudi aiutano Oona a costruire una tana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9ceXus5NUUQHHMsBPhIn1mS2nYI.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 22,
+      "title": "Uguale alla mamma",
+      "overview": "Oona scopre di assomigliare tanto alla mamma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l6nmmjEMMUCmaBTKv1E7YTzk02E.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 23,
+      "title": "Immersione nelle acque profonde",
+      "overview": "Susi le insegna qualcosa di speciale in una lezione d'immersione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Y5Qqcw3BR6K0YEVU32vRxfxQGI.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 24,
+      "title": "Una giornata all'aperto",
+      "overview": "Il papà regala alla famiglia una giornata di svago.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kHxEWcSRaIatJjqkvrc5QbeDcDW.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 25,
+      "title": "La scuola dei gufi",
+      "overview": "Baba e Oona si uniscono a Pip e Pop per le lezioni di Otto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iD9s1Cn7eGGvq7a88ffytgzEOKF.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 26,
+      "title": "Una giornata calda",
+      "overview": "In una calda giornata, Oona teme che Flynne sia nei guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uhCa4h1QfaJ4BiTx21X2V0YVNzr.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 27,
+      "title": "Un'amicizia estiva",
+      "overview": "Oona trova una nuova amica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rBYTFs5oxnjGQ58EshkHjl9THqv.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 28,
+      "title": "L'agnellino si è perso",
+      "overview": "Oona e Baba aiutano un agnellino che si è perso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/14YkmJodvNrWzCDN6bRm8zG9PQT.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 29,
+      "title": "Rudi in missione",
+      "overview": "Oona si trova in difficoltà e Rudi interviene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9doNKW5WaBRFZaVhxpHRE9wXA3A.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 30,
+      "title": "Una conchiglia speciale",
+      "overview": "Oona cerca conchiglie brillanti per risollevare il morale di Baba.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sxd5rRrCzAJ90LyPkrnsP90wYbW.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 31,
+      "title": "La tartaruga autista",
+      "overview": "Bernardo cerca di salvare una tartaruga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hrRcT9vIsVNNh8HQzJRqDj2HrmD.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 32,
+      "title": "I nuovi vicini",
+      "overview": "Il Mugnaiaccio ruba i nidi dei gabbiani, ma Oona ha un piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9sHcbF4q7gwB9w3rnNYNEenJ4mo.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 33,
+      "title": "L’arcobaleno",
+      "overview": "I piccoli cercano di prendere l'arcobaleno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vyJ5NYpeTZjhe6rXoprMJQgH6zp.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 34,
+      "title": "La caccia al tesoro",
+      "overview": "La mamma porta Baba a una caccia al tesoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2NVHDPcpqqw2OVBnPDLxF6wB8Mm.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 35,
+      "title": "Il mistero di Rudi",
+      "overview": "Le bacche dei toporagni sono in pericolo, ma Rudi entra in azione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3QtWIHcJEITnJEMMy88QVtYl3K7.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 36,
+      "title": "Il giorno più lungo",
+      "overview": "I piccoli si radunano per assistere a un'alba speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2lOpnFDHfscRT1hmnoBzomYbU70.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 37,
+      "title": "Una nuova casa",
+      "overview": "Bernardo cerca un nuovo guscio per Bernadette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fQk3Hjxs2PT56FnrY0rLy4Oai0z.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 38,
+      "title": "La lumaca super",
+      "overview": "Oona e Vera aiutano Baba a trovare la sua amica lumaca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Rxo6xEc2Gjllyt3rK8LLmkZka.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 39,
+      "title": "Giorno e notte",
+      "overview": "I gufi riusciranno a restare svegli per l'eclissi di sole?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yRicZlW50hoYl9fUmtKpffgLbpN.jpg",
+      "runtime": 7
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dnRXAycBnozSjFXzSjFhreafksH.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/82uoCumIafT7TR2xuQZFOpIgsKX.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/weKHHLFobj4tNcrRfzrqom1gN72.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/20C8EOAQYv6D8xF0gTrjpCkjLip.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8xL5EFRImGzceaiRoYOvCRB2U02.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dNrBVAjZMeC9uNNnXiSx4yuB0lq.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6imf19GsiJJQHdlzKIakfAsPNzq.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gTrBs6SNB8KssIWNLhxA5WvxvLI.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uE5svhwUEjVv2yAO9smzkqsHg1K.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wyAXIlVh7a3guP6Qx1unNdW4t04.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zPS2J8uasdfX6uiYwjL4Pl0QHVS.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Cd5AJgEcX7FfsUdjzzJ6jV7vee.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yyov939U3P01E9yUM7rY5LsCLDh.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/se9SnsaSbu91tuS27RA9OQf5TBf.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7j1Fqw939qiXoRd2WP9W67o6QSP.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2CmZe6SmGp37KckTzebeksVfBO3.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdzJTjeebDUYIjQuHFn3nzRxWB6.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uTWcNlHEvtESR1rJ8QOQ8mFMmUQ.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9iK80PwX1Z3ZQVmiQ5VpOB7ANIJ.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sVmEiXluaRF4s6SwwXslHDb9pRu.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h1Bk124872iydIV0BNb5n1F3Ty6.jpg",
+      "runtime": 7
+    }
+  ]
+}

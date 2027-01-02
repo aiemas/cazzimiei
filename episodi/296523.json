@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Rapita",
+      "overview": "Lily accetta un passaggio da Rick, ignara dei suoi piani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zMrwN2qHR3mdhu7RG0fMmMUcYRe.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Prigionera",
+      "overview": "Un anno dopo, Lily è incinta e reclusa nella casa delle bambole di Rick.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fAnSHexMTSO9cp7c5lpfvCZhEB9.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "La fuga",
+      "overview": "Cinque anni dopo il suo rapimento, Lily scappa, ma Rick nega tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTXdeMrEPg1bI8y9nziY1r2NA3P.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "Faccia a faccia",
+      "overview": "Rick, in prigione, accetta di parlare a una condizione: solo con Lily.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5k2ueLLfJ65klEMNPv7sGZIkuRa.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "La crisi",
+      "overview": "Lily non assiste al processo di Rick. Abby scopre una scioccante verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xzBA3UKlC2kKGdQe4me9sx2zQWt.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 6,
+      "title": "Caccia all'uomo",
+      "overview": "Con Rick in fuga, Lily teme per la sua vita. Finale di stagione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mA1CGDqXw6dct4STwNfThoTyus.jpg",
+      "runtime": 53
+    }
+  ]
+}

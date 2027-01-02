@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Quando la figlia è sospettata di omicidio, Hélène si rivolge a un avvocato (nonché sua vecchia fiamma) per gettare nuova luce sul caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2E64zBdAZN4ntbYVbRHyyjt84SB.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Dopo aver ricevuto da Anya un resoconto inquietante della fatidica notte, Vincent cerca con Hélène un uomo che appare nella foto della ragazza... con conseguenze letali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tkRnkCSJIgWvve9ygfN9oPFOCSK.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La polizia interroga un indiziato, ma senza risultati. Dopo il rilascio di Anya, Hélène inizia a dubitare dell'integrità della figlia e del proprio ruolo di madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s1cxtYKitSJn4Xp5IFASLII1Iok.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La credibilità di Anya diminuisce e dopo aver parlato con una persona vicina a Kamal, Hélène dovrà affrontare una verità sconcertante che le stravolgerà la vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/leLV5PSCULEyqMLQqHEUpRk25Ce.jpg",
+      "runtime": 48
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte I",
+      "overview": "Obi-Wan Kenobi si sente minacciato da agenti dell'Impero e riemergere dopo anni di clandestinità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/twfvrChI2YEQITGbqjhEXVy39QA.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte II",
+      "overview": "Su un pianeta infestato da criminali, Obi-Wan diventa un bersaglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7NvWnQmdBKRfMtKGcdik6NLH7MX.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte III",
+      "overview": "Obi-Wan cerca alleati mentre attira l'attenzione dell'Impero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aM0H1Gn2ry8Wc2eUxk9KHbZbeBr.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Parte IV",
+      "overview": "Obi-Wan progetta un'audace missione in territorio nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tB2H0A8Gbpk8EjZAdw90jJLc6y3.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 5,
+      "title": "Parte V",
+      "overview": "Le forze imperiali cercano di stanare Obi-Wan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hobgyyVnrtfYLeO45yD238dLVio.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Parte VI",
+      "overview": "Obi-Wan viene coinvolto in un confronto con Vader, mentre il destino di Luke è in bilico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pQo4XVFI4LH6subG6v0ALvXxUF1.jpg",
+      "runtime": 52
+    }
+  ]
+}

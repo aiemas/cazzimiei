@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo uno spaventoso viaggio in mare, un gruppo di pellegrini e coloni raggiunge il Nuovo Mondo e si trova ad affrontare una natura sconfinata e un inverno terribile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z6EL9iQEbOdoGpWwIUBeAfNI1uQ.jpg",
+      "runtime": 120
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La fragile pace tra Plymouth e i nativi è costantemente minacciata dalle lotte interne e dalla complessa politica locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/99FGwO4UZbd6m1275eqO1cccqmA.jpg",
+      "runtime": 120
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nel 2052 la capsula SkyCOMM ricompare in orbita e crea scompiglio nella vita di Marta, mentre nel 2022 due ambiziosi piloti si innamorano della stessa donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e8ZjYUwhy8uBA9ruWAvCVcolXHC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Nadia cerca informazioni sulla missione e sul suo astronauta. Niko e Bogdan si contendono un posto nel programma spaziale... e nel cuore di Marta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v0YbexP8gNQvkK83EMNkCI0yCf0.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La tensione tra Niko e Bogdan cresce, così come il loro sentimento per Marta. Nadia cerca di risvegliare Niko dall'ibernazione, senza successo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Aq1FcgWCfr1G4pAZTRcmwHEcCgQ.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Nel 2052 Marta e Bogdan sono sempre più lontani, mentre nel 2022 Niko si prepara per la missione e riconsidera la sua relazione. Nadia riceve un visitatore inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4CY49KoQNnQzn63sB1Me1PmWXEU.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Risvegliatosi dopo l'ibernazione, Niko vuole fuggire dalla struttura e dalla Russia per trovare Marta, mentre Nadia cerca di coprire le proprie tracce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ZSJs345GOxXOmclKYg7i0u7EVI.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Tornati insieme, Marta, Niko e Bogdan devono prendere una decisione difficile sul proprio futuro, mentre hanno i federali alle calcagna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/obqASRgJeS9KJXOcQNKsPnSDvZK.jpg",
+      "runtime": 49
+    }
+  ]
+}

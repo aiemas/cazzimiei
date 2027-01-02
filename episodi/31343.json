@@ -1,0 +1,511 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tDJeXedY0uk0bSrMDgQsaJdqlAI.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cFrHxtDGndyTI6qOe9QfOIyC4A2.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dvaFTmiA0T4cKyWShA8OQU7XwMZ.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tPxTB6Djg4vJlIUrjVHCc2V2z5C.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8GSxEl2Rk2a8moIm4y1SbBqgpVf.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jmYsQ0k8LUS6ftLCxpUPRye48D0.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/puThX15CtpePL1mNvhT6GePgdMk.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5POwmBoLXGADlbh4FSZaX00peJ2.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Q1RGp8R7ElPoh1EOImqh6GXsTa.jpg",
+      "runtime": 60
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zQ9Ywz7jAL0jCHQOQyz09cBNcDS.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4sd2XPwozmSGMygt3ZexfOjoRzY.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xrv6UZA1ljX3EHPEPJUTnkusDkv.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hBTDYpo7Mb0C4JMdDL2mjNtRzjI.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/edzTuyViv5P18bRP3UnHS1WVdQZ.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wow2NgI3rikobkJC6pmBWfA9hyL.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yKawQ52kc3qtRx36ZVqwCYpNxPe.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e0hTOEkABp3cc4d4jOEffVVUw55.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sQmoquTCVvxlLhIC35fZwHq8QDE.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kENaUA2xPrlUTJ0FA4AYjbQ3XC1.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aEVgRNnGZq6eIwEbR9JYFLddUrB.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r4raKW1sDiI6mUWj69lHlNvdbOC.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mDsvFeQoJt5nv6ApsucO2RrSUZ6.jpg",
+      "runtime": 60
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9gWJwLiRWRbHpZlKHiDIRjfX1jL.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVSeB5bn5q8G4eVF4MW6SIlzeyl.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v6LL9uuL6YdFVLw6eFKu1YwSMlq.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nOTiK7SuAmba1ukmi5R0fnCds8Z.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4plV3hJVzd6iyRRrLiP8CR764vu.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8KZvK3GCSqWCw5e5gtpZPBbvG6h.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hycfFXZazW8Z3gsnds5nZaQAezR.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yM3hBTNGTHNcz52puYmephO3mUW.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ypqp7MkglruKFG6JeJbraYoC84.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vHp47Szb0sVdz0JbDe5pwgjMWOf.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wkSnw7453hk3u7Buctkki9EkTE6.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 12,
+      "title": "Una casa divisa",
+      "overview": "Una casa divisa. Mike continua a istigare litigi tra Ronnie e Sammi. Snooki discute con Vinny mentre Deena si arrabbia con Pauly e Vinny per averci provato con la sua amica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fu5ASmrt2BpIuWcGpUPB8tdyjv1.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j3PNk8WNGZxrtngwT4nsNXm6YCF.jpg",
+      "runtime": 60
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37Ees9vLmKvAuJfdppG5Bikpt5i.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qpsSd36n4EuNohMSNkIi7eLrDCW.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rdGInI7ZV7ptO6151BJVeDCFn8k.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ahh8jI4YWKtuE1Zxm3udCJxGvpe.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g7OHoUFYtZhhzHJU7924JngaxRz.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3smPcYlAZb8TcMsNiSH2lPWYach.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/35oIrpwILF1c9U0rznxitzKJOQ9.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d81PwS35qOLeuD0Q4MHUsfF9VVu.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zlW4fZmnKTghO7hOyxeix8PH9TP.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qwdAU1sX4J1BgWfbcap13i3EoTT.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vN7JeG8kHjUUuPPqEa049hqLYnO.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dtbwYdiujVjjK8jVmAuABemOcjN.jpg",
+      "runtime": null
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pSeQj3v0jvvhb5yneeZOwgyRHaQ.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sbXU1kJAuLHpf4qd1u4HN3Xv867.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Cadere come mosche",
+      "overview": "I ragazzi devono abituarsi a stare senza Vinny, mentre Mike combatte i suoi demoni interiori. Pauly riceve il miglior regalo di compleanno della sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zFiP4ikVZ4VoQiQmUnvCicCDbhd.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Af38jyYDPZqobXm6hbhpGxxqbG4.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hhYTymfsN95CGuiFcOUlYAFNC0H.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "La disperazione di Jwoww",
+      "overview": "Mike raccoglie informazioni contro uno dei suoi compagni. Per una volta non si tratta di Snooki. Jwoww sta impazzendo perché Roger non risponde alle sue telefonate!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5WVMu9umY2doI9UTGFL4tU8xAps.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jsqN63uUS2Js8LHFcnJLE6Kas9j.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 8,
+      "title": "Oggetti appuntiti",
+      "overview": "I ragazzi evitano l'attacco di uno squalo mentre sono a pesca. Jenni affronta lo stalker di Pauly. Snooki sposta l'attenzione su Vinny quando il suo ragazzo la rifiuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ce4jXwrKZc7w3c62FCjHUSq5TOA.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 9,
+      "title": "La verità rende liberi",
+      "overview": "Mike decide che non può aspettare per dire la verità al ragazzo di Snooki. Pauly, Vinny e Deena vivono con difficolta' l'essere single nella casa di Jersey Shore. #jerseyshore su Twitter!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tdcApomeSldC1Kiud79Co9Hrxxs.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 10,
+      "title": "Polpetta single",
+      "overview": "Mike dice a Jionni che ha frequentato Snooki e scoppia una lite! Alcuni ragazzi vanno in campeggio. Vinny e Pauly fanno lo scherzo più grande della storia di Jersey Shore!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pnq1RDQIj908tuT1QFta3B3ZZGn.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 11,
+      "title": "Siamo una famiglia",
+      "overview": "I ragazzi si preparano a partire. Mike mette in giro un pettegolezzo sulla sorella di Deena. Pauly e Vinny fanno scherzi a tutti!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fYsViGeJrPKFhYhueVYRretIWtE.jpg",
+      "runtime": 60
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pPXQB4i9jwh8JHeVTm6UkaaSR6I.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jfYLA2DpEvUsEexNoyyoTvWMpvT.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AbZH4mxTcslajFUQNGozsl5wlX1.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4pywwrhW7LmILFSylKIieGn66Ko.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ltRRmUuaLA5KfBkYY8oeeoc74HL.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xXkBgjumyEyxxdJ5iFrBCZotrzT.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eXVzdDOLwPfMEWSc6WNcLjqAEG8.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ibpjXzL9ULSn1KhwvVX01AXGqvQ.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gF4Py1jpzC4qKLO7VHvEw00Cd6J.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vqw1duZZ5lSTWx7TavP6LRLwqJx.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uyfjbMeTM1l1gQwZs3IObSH8VzG.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tmb64RYpi8k8r9JONep8Zg32YlS.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vb8p5CDO4WegT4K9nHqbe5TWd56.jpg",
+      "runtime": 60
+    }
+  ]
+}

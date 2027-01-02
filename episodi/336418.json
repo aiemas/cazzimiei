@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Un caso irrisolto sulla macabra morte del proprietario di un cimitero per animali conduce gli investigatori verso piste inquietanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bHU0DiZCLECD6YAlCeCOxkQIJhT.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "I detective fanno progressi con il caso di Dorothy. Un testimone inatteso si presenta con una sconcertante confessione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tkSnVMwWPMM2WCPUkyMjo6ByyY2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il caso di Dorothy è risolto, ma la verità porta alla luce una scia di omicidi e un passato terrificante che ancora tormenta la comunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/52yDUwui3JAhxZw6122HOK74hOV.jpg",
+      "runtime": 53
+    }
+  ]
+}

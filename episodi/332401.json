@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Mi sei mancato anche tu",
+      "overview": "Bea si ricongiunge con la sorella, con cui non aveva più rapporti, che vuole donarle un rene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dfaz2EoL6CNLS31lVFxxJqfiTlz.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "La caccia",
+      "overview": "Phoebe è scomparsa. Bea farà di tutto per ritrovarla, mettendo in pericolo sé stessa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e3mS3R7J1o21ZKCJQzIUQXaqqB3.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "La cupola",
+      "overview": "Bea scopre che Phoebe non è l’unica a essere scomparsa a Berlino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qRT9gZmTTlPkWvZ3qBwC3xpQpCz.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 4,
+      "title": "Il trapianto",
+      "overview": "Bea diventa una minaccia per i vampiri. È proprio sua sorella a fare in modo che nessuno le creda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oDWs8P5J0bh8D5ZG51HssWPy4u5.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "La scoperta",
+      "overview": "Bea e Phoebe scappano dai vampiri e fanno una scoperta incredibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ao26O6SsPJW4SVWvQ6APXXH5byR.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "La rivelazione",
+      "overview": "Bea fornisce le prove che i vampiri vivono a Berlino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqZOxMsoLMAT1hIWiWjWoD8VmDy.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "La scelta",
+      "overview": "Phoebe vuole salvare Bea, che è inorridita dalla sua proposta e rifiuta. Questo le allontana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hcdblbyzAFh6Koe1m7ghuiLmwx9.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 8,
+      "title": "Le elezioni",
+      "overview": "Bea viene rapita dai vampiri. Phoebe riuscirà a salvarla?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYNlOFDJT4HvhBBQxvtiRxCwybZ.jpg",
+      "runtime": 56
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Taglia, incolla, vita",
+      "overview": "Le tecnologie di editing del genoma promettono di debellare le malattie. I biohacker spingono per accedervi, mentre gli scienziati si pongono complesse domande etiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ywb90eAHvXGiP8o6bMqHjRuHT8X.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 2,
+      "title": "I primi a provare",
+      "overview": "Nuove terapie genetiche potrebbero cambiare la vita di Jackson, Nick e Tristan. È una sfida pericolosa, dove nulla è garantito e il prezzo da pagare potrebbe essere alto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2dK8BFnSgjl5Z87JY9iVeY6lCUm.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 3,
+      "title": "Modificare un'intera specie",
+      "overview": "Con la tecnologia dei gene drive, gli esseri umani possono modificare e sradicare intere specie. Ma le implicazioni spaventano i bioeticisti e gli attivisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yxUlfesQR1ixzlzFuH9sCVd4YQE.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 4,
+      "title": "La prossima generazione",
+      "overview": "Mentre Jackson si prepara per l'intervento, Maria e Victor attendono il loro \"bambino di tre genitori\" in una clinica ucraina che impiega il trasferimento pronucleare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nsFTFrS2UVOPjZpNF2kZ40QE64Q.jpg",
+      "runtime": 68
+    }
+  ]
+}

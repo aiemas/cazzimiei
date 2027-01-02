@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L’operatore",
+      "overview": "Forti piogge nella tranquilla cittadina di Port Mckenna portano alla luce un indizio, rimasto sepolto a lungo, sulla scomparsa di una bambina",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wTzdfRRHM4LxtIclEuHxB5mWHwX.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "La chiamata",
+      "overview": "Convinto di poter smascherare il rapitore di Maggie, Ian escogita un piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gDxEQzKOsUkyY5gC93L9gdLqeAY.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "La bugia",
+      "overview": "Un’analisi più approfondita della telefonata stravolge completamente la vita di Ian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ye0eIHyQSwyPN9cbGFklaQN7xCn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "La verità",
+      "overview": "La pressione aumenta e le relazioni vengono messe alla prova, mentre Ian conduce la polizia a casa di Henry e Jenna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6UrnqOzmIXu3V2WFPwXSRctjCey.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Il profeta",
+      "overview": "La chiave per risolvere il mistero della scomparsa di Maggie si cela nel passato di Henry e Jenna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iQAy64gLchuqZTCXVk3U6MbpbGC.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "La scelta",
+      "overview": "Uno scontro esplosivo tra Ian e Henry mette Sarah di fronte a un bivio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8sExCofTR3HHxhpGCeWNnsswoHI.jpg",
+      "runtime": 52
+    }
+  ]
+}

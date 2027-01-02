@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Questa non è New York",
+      "overview": "Somalia, 1993. Un tentativo di porre fine a carestia e guerra civile diventa violento quando una missione USA per eliminare un leader dei ribelli provoca la morte di molti civili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dsBN3aM2otpDOhZb3Fb6CO9J2xl.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Un muro di piombo",
+      "overview": "Un'incursione per catturare due tenenti di Aidid si trasforma in una caotica operazione di salvataggio quando i ranger dell'esercito subiscono il pesante contrattacco dei somali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vqjeLMkWfJl3tSWGQNHsbYn5Av2.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Nessuna via d'uscita",
+      "overview": "Mentre la notizia del fallimento dell'operazione Black Hawk scuote l'America, il video di un pilota prigioniero sconvolge il mondo. Sopravvivrà?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gpLDtZbzKJNwpFiR3I369P4zj.jpg",
+      "runtime": 56
+    }
+  ]
+}

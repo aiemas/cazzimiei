@@ -1,0 +1,717 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il tesoro del sole d'oro - Non abbandonate la nave",
+      "overview": "Nell'introduzione della serie, Paperino si arruola in Marina e affida Qui, Quo e Qua allo zio Paperon de' Paperoni. Nel frattempo, un misterioso individuo di nome El Capitán fa evadere la Banda Bassotti di prigione, affinché lo aiutino a sottrarre a Paperone una singolare mappa del tesoro in suo possesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mDzp4PVPSvoCODWitI6OO34UbPT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il tesoro del sole d'oro - Viaggio nel Ronguay",
+      "overview": "Dopo aver sventato i piani della Banda Bassotti, Paperone e i suoi nipoti decifrano lo strano segno sulla mappa, che li conduce a un galeone affondato a Ronguay. Tuttavia, Cuordipietra Famedoro ed El Capitán sono pronti a ostacolarli a ogni passo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fuw6GOoKu621GgY19SM0kr3KQkI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il tesoro del sole d'oro - I tre paperi del Condor",
+      "overview": "Venuto a conoscenza della Valle dei Soli d'Oro, Paperone organizza una spedizione per ritrovarne il tesoro a partire dalla mappa che vi conduce. Il primo passo è ottenere una metà della mappa dal Gran Sacerdote Joaquin Slowly.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pGmj5lOwDDngNkpDtQCsKIosyLG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Il tesoro del sole d'oro - Paperi a sangue freddo",
+      "overview": "Qui, Quo, Qua, Gaia e la signora Beakley finiscono per unirsi a Paperone nella sua spedizione in Antartide alla ricerca della seconda metà della mappa del",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1fEPrvOwuqhlMH2a8sRrDXyWfGK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il tesoro del sole d'oro - La febbre dell'oro",
+      "overview": "Paperone viene colto dalla febbre dell'oro mentre si dirige con il resto del gruppo verso la Valle dei Soli d'Oro, sempre incalzato da El Capitán.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/82fVBSx4j8l4g4WUMdS3IezGGZK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Caccia alla numero uno",
+      "overview": "Amelia si fa aiutare dai Bassotti per rubare la Numero Uno, camuffandoli da nipotini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zxih4xShUCXuntLS8KIm7P77mbY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Paperino e la mummia vivente",
+      "overview": "Un'antica civiltà egizia rapisce Paperino affinché possa ospitare lo spirito di un faraone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eSk4LKpL8N1iKBm1RjjT62QcuvX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Viaggio nel paperspazio",
+      "overview": "Gli oggetti di scena realizzati da Archimede per una serie televisiva di fantascienza finiscono per lanciare accidentalmente il cast nello spazio; Jet McQuack diventa l'eroe della situazione quando si scopre che è l'unico vero pilota a bordo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jrB4yqvDpQgOu5gta9rMBXEcaTt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Armstrong, il robot",
+      "overview": "Archimede regala a Paperone e ai suoi nipoti un robot di nome Armstrong perché svolga le faccende al posto loro, ma la macchina decide presto di agire per conto proprio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdrogGyofNAoE9VKRR3Jtr32pJQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "I robot costruttori",
+      "overview": "Dopo l'incidente con Armstrong, Archimede costruisce per Paperone dei robot giganti manovrati da esseri umani; tuttavia, questi vengono rubati da Famedoro e finiscono poi nelle mani di Mamma Bass e della Banda Bassotti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9lXvCAmsfl4ie4JqGhonpzE0ICQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "La guerra delle ombre",
+      "overview": "Il piano di Amelia per rubare la Numero Uno servendosi della propria ombra va storto, quando l'ombra stessa sviluppa una volontà propria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uKGBtY4arG88GWIr3eLhdFErU4Z.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Il genio della lampada",
+      "overview": "Paperone e Famedoro si contendono la lampada e il potere del genio di Aladino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gFTTiCtbr5NZ6pRZztbM9U2Z44E.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Il mistero del fantasma",
+      "overview": "Paperone trasforma in un hotel il castello un tempo appartenuto a uno scienziato pazzo, senza però credere alle voci che lo vogliono infestato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wt1cSArBAPSid2YB7E1ZARugGhU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "La corona perduta di Genghis Khan",
+      "overview": "Paperone parte alla ricerca di una corona sull'Himalaya, custodita da una creatura delle nevi. Liberamente ispirato all'omonima storia di Carl Barks.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/33u4tSq5BUnP1hIFDIifb8l2SCA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Fuga da Aquatraz",
+      "overview": "Paperone viene incastrato per il furto di un dipinto nella galleria d'arte di Famedoro e rinchiuso ad Aquatraz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qIlMr79HMzRILYNlsDFKGc87Ilx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "E' sparito il denaro",
+      "overview": "I Bassotti rubano il teletrasporto portatile di Archimede e lo usano per sottrarre il patrimonio di Paperone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qgFdccdLmdeEB7q0EL6V5X7SgrX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Sir Archimede Pitagorico",
+      "overview": "Archimede, stanco di essere considerato solo un \"inventore di aggeggi\", crea una macchina del tempo e la usa per tornare indietro nel Medioevo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hbo9tGpQC6mOFX2pbgG5y6yhemX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Dinosauropaperi",
+      "overview": "Paperone e Jet McQuack esplorano una terra popolata ancora dai dinosauri, ma Qui, Quo, Qua e Gaia li seguono nonostante il divieto dello zio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4zII2PAET1ZIfXnNnzC49YGFFrP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Un eroe a noleggio",
+      "overview": "Dopo essere stato licenziato da Paperone, Jet McQuack viene ingannato dalla Banda Bassotti, che lo spinge a compiere una serie di rapine in banca facendogli credere che si tratti delle riprese di un film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aghHfHvIrJ7J1No8YtkJ5aXqQru.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "La gemma dei superpoteri",
+      "overview": "In difficoltà al campo estivo, Tonty trova per caso un cristallo alieno rubato che gli conferisce numerosi superpoteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tA3lfIv1kUoVAo25rMMOXeogEFx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "I vichinghi all'opera",
+      "overview": "La signora Beakley viene rapita dai Vichinghi e spetta a Paperone e agli altri salvarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sFqX4oRM7m3DyrTayC2CC7k49W5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Su e giù per Paperopoli",
+      "overview": "Un debito familiare fa sì che Paperone perda l'intero suo patrimonio, costringendo tutta la sua famiglia a finire in un ricovero per poveri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ntHQIDd4mdrr6GCBra4ccTXbhKN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Molto rumore per nulla",
+      "overview": "Paperone e i suoi nipoti Qui, Quo e Qua rintracciano un'opera teatrale perduta di un celebre drammaturgo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gODv2jNVG26gxpUpQvLnLcmuTEu.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Top Jet",
+      "overview": "La famiglia di Jet McQuack viene in visita, mentre i Bassotti tengono d'occhio il nuovo aereo di Paperone, con l'intenzione di usarlo per svaligiare il suo Deposito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l7S2Bag8eQ5csCdUENSC6OScRuH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "La perla del potere",
+      "overview": "Paperone scopre che la perla appena acquistata gli conferirà una saggezza infinita non appena l'avrà riportata nella sua terra d'origine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jIzeKBVwnUSlmGG0BqiVBu84SVo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "La maledizione del Castello di Zio Paperone",
+      "overview": "Paperone, i nipoti e Gaia si recano in Scozia, nella dimora ancestrale, finendo però coinvolti in un mistero che riguarda il Castello de' Paperoni",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bOdnUFXwpspKBOXsdxb5m8UIteI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 27,
+      "title": "La guerra privata di Jet",
+      "overview": "Recatosi in Virginia per una rievocazione della Guerra Civile, Jet McQuack incontra degli anziani veterani confederati che un tempo avevano servito sotto il suo antenato, il quale aveva perso una battaglia. Nel frattempo, Tonty e i nipotini scoprono che un uomo d'affari sta sfruttando le rievocazioni per trarne un guadagno economico. Jet McQuack decide di riscattare l'onore della propria famiglia, radunando i vecchi veterani per una sorta di \"rivincita\" contro i rievocatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aijymiOAtlLfbENFjJ6CtXzvESk.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 28,
+      "title": "Le dolci piume della giovinezza",
+      "overview": "Paperone e i nipotini Qui, Quo e Qua si dirigono in Florida alla ricerca della leggendaria Fontana della Giovinezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j2vuewIDsJSy0nh2sb8uBe04EdQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 29,
+      "title": "Paperremoto",
+      "overview": "Paperone e i tre nipoti scoprono che i giochi di una civiltà sotterranea stanno causando terremoti proprio sotto il Deposito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dC1ZCNUfA1kmtDhnviVYF6Av5Gb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 30,
+      "title": "Ritorno a Itaquack",
+      "overview": "Circe, una maga del passato, trasporta Paperone e i tre nipoti nell'epoca dell'Antica Grecia, dove incontrano Omero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qGWOqfPDqMwhEypyLayu4ZKonZX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 31,
+      "title": "Il triangolo delle Bermuda",
+      "overview": "Paperone cerca di scoprire perché le sue navi stanno scomparendo nel Triangolo delle Bermuda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8pfB6wtPUmW43505BwjdMNoWxYs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 32,
+      "title": "Micropaperi da un'altra dimensione",
+      "overview": "Paperone usa in modo improprio un dispositivo alieno capace di modificare le dimensioni e, per errore, finisce per rimpicciolire se stesso, i nipoti e Gaia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uZ4awYc1Ct8O195WOBwhfTi2O16.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 33,
+      "title": "Ritorno al Klondike",
+      "overview": "Paperone porta i tre nipoti nel Klondike, dove ha incontrato un suo vecchio amore, Doretta Doremì.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5VWRNJFxWvhGQGHbob380wGQJ6E.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 34,
+      "title": "Sfida all'ultimo derby",
+      "overview": "Gaia aiuta ad addestrare una cavalla da corsa per il Kenducky Derby, così che il suo anziano proprietario possa vincere il premio e salvare la propria tenuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d9NGARkWyfDb6Trx4UkUqbJkw2t.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 35,
+      "title": "Il cucciolo di Paperone",
+      "overview": "Paperone perde la nuova combinazione della sua cassaforte, che finisce in mano a un lemming",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8GSFWRy6Q55gQKZvgaQhrfTGbcd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 36,
+      "title": "Duello all'Ultimo Dollaro - I bassotti all'attacco",
+      "overview": "Paperone e Famedoro si sfidano per stabilire chi sia il papero più ricco del mondo: il vincitore diventerà l'agente commerciale per un nuovo frutto proveniente dal regno di Macaroon che funziona come una torcia elettrica. Prima però Paperone deve proteggere il proprio patrimonio dalla Banda Bassotti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qiAvvF0NcRkFY5d8JOHsB6D83oF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 37,
+      "title": "Duello all'Ultimo Dollaro - La balena pirata",
+      "overview": "Mentre Paperone tenta di consegnare il suo patrimonio nel regno di Macaroon, viene ostacolato da un sottomarino fuorilegge che lavora per Famedoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/63jYGhbnVhgPyyxL2gSuKXQoBLj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 38,
+      "title": "Duello all'Ultimo Dollaro - Paperi marini",
+      "overview": "Dopo aver fatto finire il suo patrimonio in fondo al mare, Paperone si immerge insieme a Jet McQuack, Archimede Pitagorico e Tonty per recuperarlo",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iyetivorWi1txpDNCjKLe6Pp1MR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 39,
+      "title": "Duello all'Ultimo Dollaro - Chi è il papero più ricco",
+      "overview": "Famedoro e i Bassotti cercano di impedire a Paperone di vincere la gara mentre è in viaggio verso il regno di Macaroon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fxSliIB7RZ2UJRllQJUChz3kPu5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 40,
+      "title": "Avventure sui mari",
+      "overview": "Qui, Quo e Qua, Gaia e Tonty tentano di ottenere un distintivo da Giovane Esploratore nella disciplina della vela, mentre un mostro marino prende di mira la flotta mercantile di Paperone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6zWaFbDBqGLQtYyek1U4LtHMvTc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 41,
+      "title": "Il vello d'oro",
+      "overview": "Dopo aver saputo dell'incontro di Jet McQuack con alcune arpie, Paperone si dirige verso il Mar Nero alla ricerca del leggendario Vello d'oro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mDmN5EVcXKO1Z2u4aVvjcRlCoQi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 42,
+      "title": "Zio Paperone e il petrolio scomparso",
+      "overview": "Paperone e i tre nipoti si recano ai pozzi petroliferi di famiglia per scoprire perché si sono prosciugati",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qFsJxqFPWaGUqHS0HE5ZaomW887.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 43,
+      "title": "Fuga nel tempo",
+      "overview": "Archimede inventa un orologio che permette a chiunque di muoversi a una velocità prodigiosa. Ma i Bassotti vogliono usarlo per rubare tutto il denaro di Paperone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vSFR6ICQVqEWaDR0bCRQ4WJP9V9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 44,
+      "title": "Zio Paperone e i dischi rotante",
+      "overview": "Qualcosa sta attaccando le pecore di Paperone e tosando la loro lana; così, Paperone parte per l'Australia per scoprire cosa stia succedendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rXCgtvNwxmsJfPrCb4u8m7pMTEU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 45,
+      "title": "I predatori dell'arpa perduta",
+      "overview": "Paperone entra in possesso di un'arpa magica in grado di capire se qualcuno stia mentendo. Tuttavia, anche Amelia la vuole per sé, così come il guardiano dello strumento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/msGNBhmlIzOkHV7tFOdVtqRwHtc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 46,
+      "title": "Jet nello spazio",
+      "overview": "Dopo essere stato licenziato da Peperone, Jet McQuack entra nel programma spaziale e finisce accidentalmente su Marte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oVbaQrfM8f0RP5Qv2hwRqfmkB8w.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 47,
+      "title": "Cenerentolo",
+      "overview": "Mentre è in preda alla febbre, Paperone fa un lungo sogno che parodia la fiaba di Cenerentola, con lui stesso nel ruolo di Cenerentolo",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5GTdVsEYdTDOGE6q22sCEQpIodF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 48,
+      "title": "00-Jet",
+      "overview": "Jet McQuack si ritrova a fingersi Bruno Von Beak, un agente dell'Organizzazione Estera per il Furto Mondiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kRGwcuNNNnAXuPi5S0iDf4rLZOJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 49,
+      "title": "La fortuna dei De Paperoni",
+      "overview": "Dopo aver trovato un leprecauno, Paperone viene condotto in Irlanda, dove crede di poter rinvenire un'enorme fortuna in oro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Zb2U0B5suP0gYPR5sbNWaDQ5dG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 50,
+      "title": "Verdure stellari",
+      "overview": "Dopo essere stato licenziato da Paperone, Archie viene rapito insieme a Qui, Quo e Qua da alieni vegetali e ridotto in schiavitù.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tGVNAsH4iXEnmzQVMnkRSnZiYI1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 51,
+      "title": "Lo specchio magico",
+      "overview": "Amelia utilizza un paio di specchi magici per cercare di impadronirsi della Numero Uno di Paperone. Prima parte di un doppio episodio: \"Una partita a baseball\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5jQRxL1trELCfNCbpRSFtOTtln7.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 52,
+      "title": "I Bassotti in fuorigioco",
+      "overview": "Archie allena le Giovani Marmotte in una partita di baseball. Seconda parte dell'episodio doppio: Lo specchio magico di Amelia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNNSDQ2pyBCD8m6SzZqRudFjAMU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 53,
+      "title": "Un papero nel futuro",
+      "overview": "Amelia spedisce Paperone nel futuro, dove lei ha rubato la sua Numero Uno e ha preso il controllo della sua azienda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jUNSZeIRXbzgcbFKCzrZ6THpMsY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 54,
+      "title": "Piume della giungla",
+      "overview": "Mentre accompagna Paperone alla ricerca di argento, la signora Beakley si imbatte in un personaggio simile a Tarzan, che un tempo era un bambino che lei aveva contribuito a crescere come tata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5y6gPZhYvGPQ73i7SzFbRVvXud9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 55,
+      "title": "Atterraggio alla Jet",
+      "overview": "Paperone e Jet McQuack ricordano il loro primo incontro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tqHwGLvZozqte857M6matIF3gfg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 56,
+      "title": "La (S)fortuna di Gastone",
+      "overview": "Amelia inganna Gastone Paperone, inducendolo a rubare per lei la Numero Uno; di conseguenza, Gastone viene colpito da una maledizione che gli porta sfortuna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h8KO4d0WVye3YAx93tdr9S3Denf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 57,
+      "title": "La maschera di ferro",
+      "overview": "Paperone e i tre nipoti partono per trovare il conte Roy, un vecchio amico. In realtà, però, il regno è governato con il pugno di ferro dal malvagio gemello di Roy, Ray.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dzUFcqHIh5DSuzudJQVA7hKllqL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 58,
+      "title": "L'indistruttibile Hindentanic",
+      "overview": "Paperone scommette con Famedoro di riuscire a guadagnare denaro grazie a un dirigibile chiamato Hindentanic.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oTX9MiSMEYZjX1IvZ9u6prC5wnA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 59,
+      "title": "Zio Paperone e la maschera di Kutu Lulu",
+      "overview": "Nel tentativo di ottenere rispetto dagli altri membri dell'élite di Paperopoli, Paperone va alla ricerca di una maschera che aveva regalato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mqDNHsLGZ3AF36NuXBq1GpSKxJr.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 60,
+      "title": "Niente paura",
+      "overview": "Paperone, Qui, Quo e Qua, Tonty e Archie si sentono intimiditi da una nuvola che genera le loro paure peggiori, evocata da Amelia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4C703JMrYDhH3ZLkQxmc6VZP66o.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 61,
+      "title": "Dottor Jekill e Mister De' Paperoni",
+      "overview": "Paperone diventa vittima di una pozione che lo porta a spendere denaro in modo ossessivo. Toccherà ai suoi tre nipoti trovare un antidoto, prima che il suo vizio di spendere diventi permanente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sc7TnJBMwt4SehhWCGuj3h06gGa.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 62,
+      "title": "C'era una volta la Numero Uno",
+      "overview": "Paperone racconta la storia di come la sua «Numero Uno» abbia dato inizio alla sua fortuna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1VFIZsZFBQybTDM8BhD5iDdR5pR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 63,
+      "title": "A me gli occhi, spia!",
+      "overview": "Un'ipnotizzatrice fa il lavaggio del cervello a Paperino, inducendolo a consegnarle un telecomando per un sottomarino che le aziende di Paperone hanno costruito per la marina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x605AWH3O0KxbGEUGnHvmA5jQhA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 64,
+      "title": "Macchia Nera e l'aereo invisibile",
+      "overview": "Paperino inventa una storia in cui si dipinge come un eroe agli occhi dei nipoti. Questi ultimi si imbarcano clandestinamente su una nave della Marina, cercando di trasformarlo davvero in un eroe. Nel frattempo, Macchia Nera ha infiltrato una spia nella Marina, mentre tiene prigionieri Paperone e Jet McQuack sull'Isola dei Gatti, dove i due si erano recati per indagare sulla flotta peschereccia di Paperone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Y5UPBehzkSOBIITxZ2xsNax1pR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 65,
+      "title": "Paper Horror Picture Show",
+      "overview": "Paperone finanzia la ristrutturazione di un centro congressi, che viene però preso d'assalto da un gruppo di veri mostri ispirati ai classici film dell'orrore",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x9QB0hYApnIOuwjQx5xKoYyf4RO.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 66,
+      "title": "Le nozze di Zio Paperone",
+      "overview": "Paperone viene corteggiato da una ricca ereditiera di nome Miliardara Van Der Quack, ma Qui, Quo, Qua e Gaia scoprono presto che la donna punta soltanto al suo denaro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kCgIu1ZTNKwaN6jf7u3gmTEBtSw.jpg",
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il tempo è denaro - Il tempo delle pietre",
+      "overview": "Paperone acquista una delle isole di Famedoro, dove si trova una miniera di diamanti. Scoperta la cosa, Famedoro fa saltare in aria la miniera. Paperone, i tre nipoti e Jet McQuack tornano così indietro nel tempo per cercare di impedire l'esplosione, ma finiscono per ritrovarsi un milione di anni nel passato, dove incontrano Bubba, il papero cavernicolo, e la sua cucciola di triceratopo Tootsie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bgD5Dju6MZpVVRSKOgWPJfAoyfp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il tempo è denaro - Il papero che volle farsi re",
+      "overview": "Nel tentativo di tornare al presente, Paperone, i tre nipoti, Jet McQuack, Bubba e Tootsie precipitano in un antico regno terrorizzato da un tiranno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qmiF5IKJZc5TYIvwZkD1xUUcSUI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il tempo è denaro - Bubba Trubba",
+      "overview": "Al loro ritorno al presente, Paperone incolpa Bubba di tutti i suoi problemi finanziari, mentre la Banda Bassotti cercano di catturarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/449UIObDZdoakvqu8L9hi6jvQty.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Il tempo è denaro - Un papero in gabbia",
+      "overview": "Dopo essere stati cacciati dal Deposito dalla Banda Bassotti, Paperone e Bubba finiscono in una serie di guai che li portano in prigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s358ip1T8Nyto9gMeUaoBYiZ9QL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il tempo è denaro - La caverna di Ali Bubba",
+      "overview": "Mentre Paperone, i tre nipoti e Jet McQuack cercano un modo per pagare l'isola a Famedoro, Bubba e Tootsie, ormai rispediti nel passato, si sentono soli e tentano di tornare nel presente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2FMn1jyD41cJ7iMw2dg5cH27yp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Super Duck Tales - La liquidità è tutto",
+      "overview": "Dopo che la Banda Bassotti ha deviato il percorso dell'autostrada, Paperone deve spostare il suo Deposito e decide di assumere un contabile: il posto viene assegnato a Fenton Paperconchiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cikXILqstZuhRzW6myWBqEJnx4k.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Super Duck Tales - Capitali congelati",
+      "overview": "Dopo aver perso per sbaglio la Numero Uno a causa dei Bassotti, Fenton fa vari tentativi per recuperarla e finisce per diventare il supereroe Robopap.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a1bdfyDAUjWDAD2Pr7xJMuJLbJZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Super Duck Tales - Full Metal Pap",
+      "overview": "Robopap fa scalpore tra gli abitanti di Paperopoli, finché Mamma Bassotti e il suo figlio più intelligente, Megabyte, non creano un telecomando con cui costringerlo a lavorare per loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z72nodMG61bystrQoRCzfq4lFzc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Super Duck Tales - I Bassotti miliardari",
+      "overview": "Dopo che la Banda Bassotti ha costretto Robopap a rubare la fortuna di Paperone e a mandarlo in prigione, Qui, Quo e Qua si mettono in azione per ribaltare la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mYcKJIgdC8YoAUzXnIHIJmkvcGI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Super Duck Tales - Soldi che bruciano",
+      "overview": "Robot alieni invadono la città e rubano il Deposito di Paperone per fonderlo e ricavare nuovo metallo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ycnrvYHKJQ09kcDkurjyDOBCUnS.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La terra del Tra-la-la",
+      "overview": "Quando Paperone sviluppa una misteriosa malattia, Fenton lo porta in un luogo dove non esiste il denaro; il suo piano fallisce però quando convince la gente del posto a usare i tappi di bottiglia come valuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t39jjVk2s7kyuYzVlVP8DKnmYIt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Giorno di paga",
+      "overview": "Per ricevere la paghetta in anticipo e comprare un nuovo scooter, Qui, Quo e Qua ingannano Paperone facendogli credere che sia già sabato anziché venerdì, scatenando il caos in tutto il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9FcGpQjuQSXSsq96H3YyT50zmFK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Bubbeo e Giulietta",
+      "overview": "In questa parodia di Romeo e Giulietta, Bubba si innamora della figlia dei nuovi vicini di Paperone, una famiglia con cui lui ha una vecchia faida.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p23B8RbuuAry37VkZPbbMLPwora.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Le brave mammine",
+      "overview": "Le cugine dei Bassotti rapiscono Gaia come riscatto per un set di gioielli della corona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/89HOvIvuKph31Vm1nBTN9ByCFc3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Mia madre, la sensitiva",
+      "overview": "La madre di Fenton prende una forte scossa mentre cerca di migliorare la ricezione TV; i suoi nuovi poteri psichici vengono presto sfruttati da Paperone, con grande dispiacere di Fenton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jAmN4HMZyZx0eCHdMdE7WMBFuMB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Attrazione metallica",
+      "overview": "Una cameriera robot costruita da Archimede si innamora di Robopap.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/etyA84DoAOMnNP457emjWcXjFbD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Una pioggia di dollari",
+      "overview": "L'inflazione sale alle stelle quando le monete sparse per Paperopoli iniziano a duplicarsi a catena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b20YpHN8yhHLmBOUmbe13D3BuOf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Bubba diventa cervellone",
+      "overview": "I voti di Bubba sono pessimi, così Qui, Quo e Qua usano una nuova invenzione di Archimede per aumentare il suo QI, ma tutti finiscono per stufarsi del nuovo Bubba.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uVgDMiAjj6ZIX7LpCHAQKTLwlo6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "La grande balla",
+      "overview": "Fenton gira una serie di spot di prova, ma crea per sbaglio una forte richiesta per un prodotto inesistente; in preda alla disperazione, ricorre a una nuova gomma da masticare di Archimede, di cui non ha ancora testato gli effetti collaterali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q15Cj4hpnISAT9a9lv5l83V2Kxx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Scambio d'identità",
+      "overview": "Qui, Quo e Qua stanno cercando di scoprire chi sia l'identità segreta di Robopap. Finora, le loro previsioni puntano tutte a Jet McQuack.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dloXzN7coqPlF93J7EmsuYPLrJI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Paperone operaio",
+      "overview": "Paperone ha un attacco di amnesia, durante il quale finisce per manifestare contro se stesso ed esce con la madre di Fenton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4uwLLFZSPcXbaxOqgEft3UR6ykK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Bassott-mania",
+      "overview": "La Banda Bassotti diventa il nuovo fenomeno musicale di Paperopoli, con grande dispiacere di Paperone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rlZpPlKoDDvCkQsT5fcFoY2NBMq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Yuppy Pap",
+      "overview": "Qui, Quo e Qua prendono decisioni d'affari per conto di Paperone mentre lui è in ospedale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1JykYwW1jTCLKIXFwl6LTwjvya6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "La sposa portava un abito a righe",
+      "overview": "Mamma Bassotti finge di essere sposata con Paperone per ereditare la sua fortuna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y5o3pmxLeMLW6xQDjvrGb9OovWB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Il secur deposito",
+      "overview": "Paperone ottiene da Archimede un vetro speciale che rende il Deposito invulnerabile agli attacchi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9xtM0cjiQl22e5XlACpeJkZ40Q7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Il gorilla dalla coda lunga",
+      "overview": "Sentendosi trascurata, Gaia cade in una misteriosa pozza nella giungla e diventa una gigantessa. Nonostante ora sia al centro dell'attenzione, la cosa non le piace affatto; mentre Paperone cerca un modo per farla tornare normale, un proprietario di circo senza scrupoli tenta di rapirla per farne la sua nuova attrazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wBsUBsp1R1C2m03yfrvv23hCjyL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Il papero mascherato",
+      "overview": "Paperone decide di diventare un giustiziere mascherato dopo un servizio televisivo poco lusinghiero sul suo conto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vAubUOBv0hFHgmj2CzQGNrfXToB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "La festa di San Valentino",
+      "overview": "Paperone entra in possesso di frecce d'amore magiche che un tempo appartenevano a una dea.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qX9rK6dCNjsHQXvXWrIegPyiYqJ.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Lassù sui Monti Paperi",
+      "overview": "Paperone incontra di nuovo Doretta Doremì per comprare da lei un terreno pieno di alberi dorati, ma anche Famedoro vuole quel terreno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yJSkZkSVTvzCNokW28cpbL19gGg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'invasione delle Pulci Metallivore",
+      "overview": "Famedoro intende usare insetti mangiametalli per distruggere la fortuna di Paperone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vGjDJTRt4Z7Q4anBvgnXu8BUU3l.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il papero che sapeva troppo",
+      "overview": "Mentre dovrebbe essere in vacanza, Fenton scopre un complotto internazionale per rubare l'oro di Paperone all'estero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2TM9tV7hjW3FE7Ah1UXggjcqTFW.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Mamma, mi si è ristretta la tuta!",
+      "overview": "La madre di Fenton rimpicciolisce per sbaglio l'abito di Robopap e la tuta formato bambino finisce nelle mani di Qui, Quo e Qua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sw1Vk0bLTrEkqliQ8FG2eyyAlDQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "L'ultima avventura di Paperone",
+      "overview": "Quando Paperone perde i suoi soldi a causa di un bug del computer, lui e Fenton viaggiano nel cyberspazio per riaverli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2BzVLYqMADdWq8gqISdHUfMqXT6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Il tocco magico (prima parte)",
+      "overview": "Il maldestro ladruncolo Dijon finisce per unirsi alla Confraternita dell'Oca, un gruppo guidato da suo fratello Poupon e dedito alla protezione dell'Oca d'Oro, capace di trasformare qualsiasi cosa in oro. Dijon la \"prende in prestito\" ma la perde accidentalmente, facendola finire nelle mani di Paperone: quest'ultimo ne scopre presto il segreto, prima di farsela sottrarre dalla Banda Bassotti, inviata sul posto da Famedoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ty279RKKZ6gJizYJBUdvxieIon1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Il tocco magico (seconda parte)",
+      "overview": "Paperone, Jet McQuack, Dijon e Poupon cercano di recuperare l'Oca d'Oro da Famedoro e dalla Banda Bassotti prima che scateni una serie di trasformazioni in grado di provocare la fine del mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pp4MLAA4ZMnHxDQy1bL26rxtGYl.jpg",
+      "runtime": 22
+    }
+  ]
+}

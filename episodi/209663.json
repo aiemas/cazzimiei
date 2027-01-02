@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il titolo mi piace",
+      "overview": "Nel 2020 uno sfrontato gruppo su Reddit coglie l'occasione di arricchirsi alla faccia di Wall Street investendo su una catena di negozi in fallimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xHU0jxQwS3ZBvvjzRdAUst3wLud.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Sulla luna",
+      "overview": "Il gruppo di Reddit assolda altre persone per realizzare il piano e fa salire vertiginosamente le azioni di GameStop, ma il disastro economico si nasconde dietro l'angolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dJLC00KwXahNWQhoMDp1hr3Hcu7.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 3,
+      "title": "La resa dei conti",
+      "overview": "Dopo lo squeeze, un membro del gruppo di Reddit e l'app di investimenti Robinhood sono indagati per i loro legami con il mercato finanziario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ctOyMJbTVFsnp84GsicJICxOOA4.jpg",
+      "runtime": 40
+    }
+  ]
+}

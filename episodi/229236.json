@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo i tragici attentati a Londra del 7 luglio, un'altra cellula terroristica progetta un attacco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oRCry6xzboLSRd8kePckcAtSokb.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Episode 2",
+      "overview": "Un'operazione di sorveglianza della polizia finisce in tragedia dopo che viene ucciso un innocente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rnRrzedZPZsOmdWNXBUKX106e0z.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La polizia affronta le conseguenze dell'uccisione, e una segretaria prende una decisione importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r0SQCUBaNBGEZnEc30zcrnSbLEs.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Con le forze di polizia in crisi, gli alti funzionari si trovano a dover affrontare dure verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eHRsq94ntr3pTsi4BKKpVQMwjph.jpg",
+      "runtime": 59
+    }
+  ]
+}

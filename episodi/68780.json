@@ -1,0 +1,344 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nasce una stella",
+      "overview": "Nasce una stella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/21ySKmk4R7OBANYL8N92zobzsMT.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Il diavolo",
+      "overview": "Viene rivelato un segreto e nascono tensioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/29hRuanGRX8QI5TpulKon2iYPGX.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Il parente stretto",
+      "overview": "Aumentano le tensioni mentre il passato è un fardello difficile da sopportare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i0tjr66F3cUKjPo0StMGWhDg7rk.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Il codice del silenzio",
+      "overview": "Se credi in te stesso, sei a metà del cammino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qrtSQWX2z5r1KLs52qBho9vSIGl.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Nuove voci",
+      "overview": "A volte è meglio che i segreti restino sepolti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ulHtG5nWftsm4QiNSSMuUuJJ1rV.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Infame",
+      "overview": "Le ragazze competono per la posizione da leader.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vNHdymBFvKmxocJpXtov59AfNpk.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Nero ovunque",
+      "overview": "Il ruolo di Star nel gruppo viene messo in dubbio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jGAUGIEVIyZl60OsZkiyXTGhvdf.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Il cocco di mamma",
+      "overview": "L’amore non si arrende.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/olrYQxlLXp5ZwF4mmaQoTLClK7A.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Alibi",
+      "overview": "L’omicidio di Otis scatena il caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mi11ISXTwIU9jVheAZlETkBYBP6.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Problemi",
+      "overview": "Segreti sconvolgenti e un colpo di scena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/51G20NTJtEfowfyQREka0T449QR.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Salvare la faccia",
+      "overview": "Nascono grandi dilemmi che possono cambiare il futuro delle ragazze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j9PxR6xH6f1GTZnMoB4yH9eJIV5.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Inizia lo show",
+      "overview": "Le ragazze si preparano per la più grande serata della loro vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6dqo1PTFbRzm0GV92CC2yt800pV.jpg",
+      "runtime": 45
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il vincitore prende tutto",
+      "overview": "Il gruppo continua a lottare per scalare la vetta del successo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hRZxMBITrmmweOG41ObBskYWa65.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Insicurezza",
+      "overview": "Una nuova casa discografica mette in dubbio il futuro delle ragazze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jkxdiPdUhTTG3A9hsUQtVXShVmI.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Buona notte!",
+      "overview": "Il passato non può essere ignorato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fitr48iyMTML4mSeb7SKknmkvsU.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Non è finita",
+      "overview": "Nessuno vuole affrontare la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1goVo0RXsv74QoB7emJvTb7tCSE.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Che vinca il miglior manager!",
+      "overview": "C'è un nome del tutto nuovo per le ragazze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nmAMKPbIYLO2GgWQyFUYIvQ6seZ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Finzione",
+      "overview": "L’immagine della Midtown Sounds è a rischio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kaCkj8d2C9Cs6CyBwYoW3YjfXI6.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Sinfonia del ghetto",
+      "overview": "In corsa per il primo posto",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wRpkxfXeBao7L5lEmFUAHUMNtzL.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Una casa divisa",
+      "overview": "È il tempo di mettercela tutta o andarsene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/efLlKuZrzaePtqJ0Gw3fRXJb6ut.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Climax",
+      "overview": "Viene nominato il vincitore dell’esibizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eeatOcyvY9rFVHvfFyZc9eAHzMd.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Risorgere dalle ceneri",
+      "overview": "La situazione si stabilizza e alcuni segreti vengono rivelati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7hY6D67FcevUrHdaxfBCG4DiGv3.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Parlane in chiesa",
+      "overview": "Aumentano le tensioni per il tour.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1RGdtB6q5YeKcVTh3ag1rfiJqxM.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Sognatori",
+      "overview": "Vengono alla luce crudeli realtà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cltORHt30iNPQuFN9DAuVawbFX2.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "Andare avanti",
+      "overview": "Andare avanti è difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3QFpTJgD49XafUM1iunZdPyOp2.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "Dopo il set, l'afterparty",
+      "overview": "Maurice porta con sé una vecchia amica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nABiEhx3tYe6xZN81X6j3vrg6ZW.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "Che i bei tempi inizino",
+      "overview": "La Midtown Sound accende New Orleans.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AjlkkJfG0gmv4Fz3DvzEiYqaeDW.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "Prendere o lasciare",
+      "overview": "Lottare per stare sotto la luce dei riflettori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/B2QPiSkzmSGvq9ROUgirgr8bGP.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "La signora Rivera",
+      "overview": "Il futuro non sarà mai più lo stesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lDztNVXjYvqR2kzj8ErTXrERIk1.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "Trenta giorni alla fama",
+      "overview": "Take 3 o fai una pausa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/symh88z78lhgu5c1xrz9YQYdeoY.jpg",
+      "runtime": 45
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Segreti e bugie",
+      "overview": "Vengono rivelate notizie sconvolgenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7yZXaK97JB7ezrffWtYrXjwhIFq.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Chi è il papà?",
+      "overview": "Star ha problemi con il padre di suo figlio",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/etMxJdKiJfFWAtFk7rai3MpHHG1.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Una questione di famiglia",
+      "overview": "I legami familiari sono messi a dura prova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ysZPL50ZSJ28KTfUpW715rMQm2p.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Tutto cade giù",
+      "overview": "Carlotta si mostra forte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qVE5t4r0aXT2WIFSKDJqwQuHx32.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Un giorno saremo tutti liberi",
+      "overview": "Nulla è come sembra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ipNaD6QzWuD6YyG1byGj4Evf3hi.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "La posta in gioco è alta",
+      "overview": "Si alza il sipario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/smpAkZQLx7KicdEEN22CLSLvhW9.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Karma",
+      "overview": "Si raccoglie ciò che si semina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zoXhmLcTQc443GFWTkzuJ4H8U85.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Radici e ali",
+      "overview": "Alcune cose cambiano mentre altre restano uguali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFS9ET7yT1f2Hv7K2CUBAD9tsmK.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Zion",
+      "overview": "La vita di tutti è in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dBjealqE8NXjftz4PigifOPlJZa.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Quando cadono le stelle",
+      "overview": "Alla ricerca della giustizia per tutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l5gTg4ThDzB5Fw8vNohnKDFA0Tc.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Attenta al trono",
+      "overview": "È una battaglia per la corona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/foQTp39mpxt1pA2UgNHVf43CvJg.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Tossico",
+      "overview": "Le ragazze combattono contro la corruzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jLDTbvPOJEXqk92by63pEz1lrP0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "Regolamento dei conti",
+      "overview": "Uccidere o venire uccisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r50U17zK22COWnB6pAdqO0S6XzV.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "Grazia sorprendente",
+      "overview": "Il potere della sorellanza prevale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9GCI3HiKpRjafEnrWHlquena0VX.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "Appoggiati a me",
+      "overview": "La famiglia viene prima di tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l5yJ4Pi1KNbae7lGuSIPLLGOo6g.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "Dall'inizio",
+      "overview": "Un passo avanti e due passi indietro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/obczHLkb83wg5k3zxmkp5qIBzvW.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "L'orgogliosa Mary va avanti",
+      "overview": "La famiglia e la fama.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pz6cXV1VftMEEc2vWjbDrnOeWOt.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "Quando si rompono gli argini",
+      "overview": "In amore e in guerra tutto è lecito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hZyex4qW89LCCRmBtFB9H14uypf.jpg",
+      "runtime": 45
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Con il paese in crisi e il marito tenuto in ostaggio, la neoeletta prima ministra britannica chiede aiuto alla presidente francese in visita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rOnxL7IlGPL30elEd0KlLCxrcCI.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Dalton cerca un modo per soccorrere il marito senza informare il gabinetto. Ma senza l'aiuto di Toussaint, non c'è alcuna possibilità di salvarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/DyzR9SgytNtMtlgNdpcQVa94p0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Mentre il livello di minaccia terroristica nel Regno Unito diventa critico, i rapitori smettono di comunicare. Le due leader discutono un accordo che potrebbe salvare entrambe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j2io3zuGujzJP3wlxh1QW4PozQA.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Nonostante il dolore Dalton affronta il suo gabinetto ribelle, mentre Toussaint se la vede con il marito furioso. Malgrado tutto, le leader raggiungono un accordo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/thywMfSmxpRbSfDxyuEQmHp4D68.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Lo stato di emergenza è dichiarato in tutto il paese. Con i militari al comando, Dalton deve scoprire i responsabili prima che sia troppo tardi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zsoU6EFDtM7V7Pew6nXxzR8diiW.jpg",
+      "runtime": 47
+    }
+  ]
+}

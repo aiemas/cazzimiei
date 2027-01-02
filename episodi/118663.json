@@ -1,0 +1,74 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Un alieno arriva sulla Terra per salvare la sua specie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wQ6wFUW9nINOq7ABqTn3KqHFyRK.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Faraday scopre che la Missione è molto più pericolosa di quanto credesse.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kzUmBRq1W1L5VT4JgbLvXoFSgj3.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Un turbolento valutatore dei rischi si unisce a Faraday e Justin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hmj7BnWJgtUyZVan0FGYaPVFPxj.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Faraday, Justin e Hatch si ritrovano catapultati nello spietato mondo della grande tecnologia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xbye6dDcreXiiRewoqT5hM4Nk7q.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Faraday fatica a decifrare il decimo progetto di Newton necessario a costruire la macchina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dcZHntqDjIoD4PGCDUZOTeNCh4w.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Faraday scrive una lettera d'amore per sua moglie che è su Anthea.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zubxYEzwEWGdttsv8mTsMeec1W3.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Faraday e Justin decidono che uscire allo scoperto è l'unica possibilità per salvarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5vtHOE3WxDiwR0WUPNK7i6HqbnD.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Una sparatoria lascia il gruppo nelle mani di un agente della CIA fuori controllo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A99s3c8P5xd4WRHIO6rw6aOBR4.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Faraday e Justin devono combattere con Spencer Clay per le loro vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/quReVTdz33RYWW6gE1TWrfLvnfq.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "I segreti vengono rivelati, solo per essere sostituiti da misteri più profondi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c26Ubzaosqza0QWEdVxwDyxgkV4.jpg",
+      "runtime": 59
+    }
+  ]
+}

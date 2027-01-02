@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte I",
+      "overview": "Un nuovo proprietario e un manager in ascesa puntano a riportare i Red Sox alla gloria dopo decenni senza titoli. Non sarà facile però spezzare la maledizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/71pUwSlNsi575jPIuqlIerTq0Vb.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte II",
+      "overview": "Alcuni infortuni e il mancato acquisto di un forte interbase portano a una difficile stagione 2004. Le cose però cominciano a cambiare durante le Series contro gli Yankee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rwm0df0WBKi6illN85DumYAKkqE.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte III",
+      "overview": "Con tre partite di svantaggio sugli Yankee, i Sox lanciano una riscossa epica. Una base rubata, un lanciatore incrollabile e un home run di Papi aprono la strada alle World Series.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bPO9koZoBFc29IbzVneeKrcjNDn.jpg",
+      "runtime": 65
+    }
+  ]
+}

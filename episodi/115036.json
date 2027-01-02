@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Capitolo 1: Straniero, in terra straniera",
+      "overview": "Non più solo un sicario, Boba Fett si reinventa su Tatooine insieme a Fennec Shand.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/taTPQoXNrt8nmQf9blQUULDUZhl.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Capitolo 2: Le tribù di Tatooine",
+      "overview": "Boba Fett affronta nuove sfide su Tatooine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dX4VVci4gy0H7bX1lq3N6Gsu4av.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Capitolo 3: Le strade di Mos Espa",
+      "overview": "Boba Fett si trova a dover fronteggiare due differenti minacce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3B984p4X91TQk2scTohjvex174P.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Capitolo 4: La tempesta incombe",
+      "overview": "Boba Fett collabora con Fennec Shand.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aJPmQbeyYSFFxe17agHMcHvP23r.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Capitolo 5: Il ritorno del Mandaloriano",
+      "overview": "Compare un inaspettato alleato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aa9vQEdegoIdaUeeLfqH6c3ic0V.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 6,
+      "title": "Capitolo 6: Dal deserto uno sconosciuto",
+      "overview": "I misteri vengono indagati e Boba Fett apprende nuove informazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/msTyW8MTgqOVbtGIBw7asdrVUsz.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 7,
+      "title": "Capitolo 7: In nome dell'onore",
+      "overview": "Boba Fett e Fennec Shand affrontano un conflitto che si sta inasprendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/81gmlFYbuViK0Mcg4ydnE6stA4u.jpg",
+      "runtime": 62
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Buenos Aires, Argentina",
+      "overview": "Gli argentini amano lo street food, che si tratti di choripán o fugazzeta, ma la tortilla al formaggio di Pato Rodriguez fa impazzire anche gli chef più rinomati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rs1xOTM9PAAOvUtATAZzetBmpLx.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 2,
+      "title": "Salvador, Brasile",
+      "overview": "Feijoada in abbondanza, moqueca ben speziata e pirão sulla spiaggia: il cibo di Bahia risente dell'influenza africana e portoghese con tantissimo olio di dendê.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9CEB5UEAnEDFxmI0vmVnMOaWP8h.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 3,
+      "title": "Oaxaca, Messico",
+      "overview": "Le tlayudas tostate e i piedrazos all'aceto incarnano la biodiversità varia e i sapori intensi di Oaxaca. Scopri chi è Doña Vale, che prepara memelas impareggiabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vAm1bcTX0Vfpgc372HNN290Q26p.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 4,
+      "title": "Lima, Perù",
+      "overview": "Allegramente diversa ma singolare nel gusto, la cultura culinaria di Lima si basa su picarones al miele, anticuchos saporiti e un ceviche unico con ispirazione Nikkei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g6O6z7cyf6DuNPq7V2dGqRKLEd4.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 5,
+      "title": "Bogotá, Colombia",
+      "overview": "Luz Dary e le donne del mercato alimentare La Perseverancia reinventano i classici piatti colombiani, come le arepas e l'ajiaco, dando nuova linfa alla cucina locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9abg1StRGghOHT2s9lB5stwbUsy.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 6,
+      "title": "La Paz, Bolivia",
+      "overview": "La regina dei rellenos Doña Emi e altre cholitas lottano per essere riconosciute, mantenendo vive le tradizioni come i buñuelos all'anice e i cholas sandwich piccanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vJUSU2FBvcnYwQlNiVEWxKrPwt3.jpg",
+      "runtime": 31
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Lungo la frastagliata costa gallese, Bobby Jones trova un uomo morente in fondo alle scogliere. Mentre Bobby cerca di alleviare i suoi ultimi momenti, il moribondo pronuncia una domanda misteriosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jHks2t3pcIJ7O5iqs8QWs2OHcc7.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "In seguito a una morte scioccante che si pensa sia un suicidio, Bobby e Frankie sono convinti che si tratti di un omicidio. Insieme, organizzano un piano per infiltrare Frankie nella casa del loro principale sospettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/XCsgYf4yQi939tYrQiYh2eqpht.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Mentre Frankie e Bobby scavano più a fondo, iniziano a scoprire un'oscura cospirazione. Riusciranno finalmente a scoprire il significato di quella fatidica domanda?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/colr2LArWCfcbb45jV0DCR5zWeq.jpg",
+      "runtime": 58
+    }
+  ]
+}

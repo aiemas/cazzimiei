@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Neverland",
+      "overview": "Un'astronave si schianta sulla Terra. Una sorella cerca disperatamente il fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d4cydmliyqDZyBWkxkliiED4B0G.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 2,
+      "title": "Mr. October",
+      "overview": "Cresce la tensione tra aziende rivali, avviene una riunione e un segreto viene a galla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cdajiwi3frAqI0XIwsCH5q9P8Hu.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Metamorfosi",
+      "overview": "La squadra torna a casa con un carico inaspettato, e si svolge un esperimento inquietante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4pLJcZUh73j8wSQfB5vAX3jtORj.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Osservazione",
+      "overview": "Un’alleanza inaspettata interviene a difesa del pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iGotRwqvNKWd7fk2qqGqn35lQuH.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 5,
+      "title": "Nello spazio, nessuno...",
+      "overview": "Un’astronave in difficoltà porta alla resa dei conti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tyXp5unbk8PZ5T8AgqbebTbiLWP.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 6,
+      "title": "La Mosca",
+      "overview": "La tensione sale. Nemici potenti si scontrano e la curiosità porta a conseguenze letali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ppYjI7rPvsZznQr59XzysFUZTsY.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 7,
+      "title": "Emergenza",
+      "overview": "Un piano di fuga porta al crearsi di fazioni, a tradimenti e a uno scontro sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7DLRyfODm9aii0aLgYiuA6r2zwI.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "I veri mostri",
+      "overview": "Si affermano nuovi equilibri di potere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tssL6QBaKUkdXtmPUidrsREIEX5.jpg",
+      "runtime": 48
+    }
+  ]
+}

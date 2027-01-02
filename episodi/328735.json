@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "1122 King Road",
+      "overview": "13 novembre 2022. Una straziante chiamata al 911 porta alla scoperta di un quadruplo omicidio che sconvolge una pittoresca cittadina universitaria dell'Idaho.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7sA3ewZ1RV5rk1Oko085VzT97Cu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "L'intruso",
+      "overview": "Mentre la polizia setaccia senza sosta le prove e i filmati delle telecamere, il caso suscita grande attenzione a livello nazionale. In mancanza di risposte, si diffondono le voci.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tD1scHVggGhnlcb14Jw3Ral3TGl.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Questo è per sempre",
+      "overview": "Con un sospettato finalmente in custodia, amici e familiari attendono con dolore che sia fatta giustizia e lottano per mantenere l'attenzione sulle vittime, non sull'assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kADTqqoCE7EyK3tvUe6haaTZ7mt.jpg",
+      "runtime": 44
+    }
+  ]
+}

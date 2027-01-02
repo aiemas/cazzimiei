@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il gambetto di Re",
+      "overview": "L'impero mediatico di Rupert Murdoch lo ha reso uno degli uomini più ricchi della Terra. Un giorno i suoi figli erediteranno tutto... se vinceranno la battaglia per la successione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5BbWZDLq8tGlXXInA1bKJ2djTFV.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Non preoccuparti del ragazzo",
+      "overview": "Il lancio di Fox News nel 1996 riaccende la questione della successione. Quando emerge un potenziale erede designato, Rupert lo mette in competizione con un rivale esterno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3usfb10BeipkiZHbGLZoVpkwtvG.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Il crollo",
+      "overview": "I cambiamenti di Rupert al trust familiare fanno notizia. Mentre uno scandalo legato alle intercettazioni telefoniche travolge l'azienda, ombre del passato minacciano l'impero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cPOMoYbhgc99XSRYiOjgW97aclM.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "La fine",
+      "overview": "L'influenza dell'impero Murdoch non ha eguali. Mentre James e Lachlan lottano per il controllo, Rupert prende decisioni drastiche per preservare la sua eredità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tRIKMIv4Jfl6Fvs6nqRiasIz3Zj.jpg",
+      "runtime": 55
+    }
+  ]
+}

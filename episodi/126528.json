@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Dopo che Ander e Omar vanno a trovare Alexis demoralizzato in ospedale, una vecchia indiscrezione mette in difficoltà Ander.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fmibWqpuBRNfAPDlzZ7AmUcFVyk.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Ander cerca di rallegrare e distrarre Alexis invitandolo a un barbecue nella nuova casa di Rebeka.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/40wlqqqsUMcvyYQ7JdErR7qz46W.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "Dopo una chiacchierata a cuore aperto con Ander, Alexis prende una decisione finale sulla terapia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqPbsjm39RRCu1vQGyKjjNfZY5y.jpg",
+      "runtime": 15
+    }
+  ]
+}

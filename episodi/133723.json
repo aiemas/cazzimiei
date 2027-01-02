@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Helen Mirren conduce il game show in cui le case di Hogwarts si danno battaglia per vedere quale squadra ne sa di piu' sul mondo di Harry Potter. I Grifondoro affrontano i Tassorosso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5drpoVxqBSBGQlCgdBcoS4dAASd.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La battaglia delle case di Hogwarts vede i saggi e gli spiritosi Corvonero affrontare gli orgogliosi e ambiziosi Serpeverde in una prova di conoscenza del mondo magico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dZjyjF1cArywOiW29bqeamyVD98.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Le due case che hanno perso le sfide precedenti hanno un'ultima possibilita' di prendere parte alla finale. Tra gli ospiti: Dan Fogler e Luke Youngblood.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hZYDMzndu7tNgF3DHTGPyGFGn89.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Helen Mirren conduce la finale dell'epico game show tra le case di Hogwarts tra curiosita' sul mondo magico, numerosi ospiti speciali e scene famose tratte dai film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/19uOGHh6G9YqPG8xgRSMSf2uG21.jpg",
+      "runtime": 44
+    }
+  ]
+}

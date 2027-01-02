@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "1937. Nel clima di tensione internazionale, il regime fascista si aspetta che Guglielmo Marconi contribuisca alla creazione di una nuova arma. Una giornalista è inviata per scoprire i suoi progetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uB1b8QY8terKqKMRWX8aBA3H5cP.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre le pressioni su Isabella aumentano, Marconi incontra Enrico Fermi in procinto di lasciare l'Italia. Intanto anche gli americani si interessano alle ricerche dell'inventore italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nn8QRMUhlTOwDqd2OuaibFaWN9z.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Marconi cerca di parlare con Mussolini per proteggere Fermi. Nel frattempo, Isabella trova la casa svaligiata. Dopo alcune schermaglie con la donna, l'inventore interrompe le registrazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4ZjrcxXeWZWNK6xNbqRSL1HAc2X.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Marconi scopre la verità su Isabella. La situazione precipita velocemente e la donna è braccata dall'OVRA. L'unico che può salvarla è lo stesso Marconi che, però, è furioso con lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/unu4FULxjIH2Hg4cuPzAlqc3ppP.jpg",
+      "runtime": 50
+    }
+  ]
+}

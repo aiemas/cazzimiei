@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo non aver conquistato alcuna medaglia alla Coppa del Mondo 2023, Team USA riunisce una rosa di stelle per le Olimpiadi del 2024, ma la concorrenza mondiale è agguerrita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hJ142oS0DgcNb6snwiDdokDhrIH.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre il Canada esercita pressione sulla Grecia, la Francia e l'esordiente Victor Wembanyama sfidano il Brasile. Kevin Durant consolida la sua eredità in campo contro la Serbia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lY3WglfqXRkhWXqtDhF76ZcoaKi.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Steve Kerr riflette sul suo percorso olimpico e sulle sfide di allenare una squadra di MVP. Per la Serbia, l'eredità cestistica della Jugoslavia continua a farsi sentire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2yHtA3B1IBh6hGpGoYesKjJNWgT.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Bam Adebayo trova ispirazione in sua madre. Francia e Canada si incontrano ai quarti di finale dove Evan Fournier entusiasma il pubblico dei padroni di casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5BRUWfho0uhq3Kii6HTccqGgp2M.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Gli Stati Uniti e la Serbia affrontano uno scontro decisivo nella semifinale, dove una svolta sorprendente regala emozioni intense nel quarto periodo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lYuYDfW2G1w4Q8jTjE69puchfjn.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Le bollicine scorrono a fiumi per il bronzo alla Serbia. Con l'oro in palio, gli Stati Uniti acquistano e perdono vantaggio contro la Francia... finché non interviene Steph Curry.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/facsoHEJp4ELQ0WyQqHuWxnKA8N.jpg",
+      "runtime": 47
+    }
+  ]
+}

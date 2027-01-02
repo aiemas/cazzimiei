@@ -1,0 +1,186 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'origine della vita",
+      "overview": "Il fantastico viaggio ha inizio! Dalla creazione dell'universo fino alla comparsa dell'uomo e alla sua evoluzione. In questa puntata, gli amici di \"Siamo fatti così\" ci spiegheranno come funziona il nostro corpo partendo dalla loro unità più piccola: la cellula.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kB6FNgPG9izDkdfLwcxWMQXCs4t.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "La nascita",
+      "overview": "Dalla prima cellula fecondata inizia un processo che porterà alla creazione di altri miliardi di cellule e la creazione del corpo umano!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kMugiiReNR6A8gWWBPCtJY88ZEm.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Le sentinelle dell'organismo",
+      "overview": "Le forze di difesa del corpo devono imparare tantissime cose prima di affrontare i nemici che cercano di attaccarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cjUClznJNyfFQzfAHyhUoTNm56W.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Il midollo osseo",
+      "overview": "Cosa succede quando si guasta la fabbrica che crea i globuli bianchi, le forze dell'ordine che proteggono il nostro corpo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nBruebFsYHkIrizLXLT6psXMyMb.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Il sangue",
+      "overview": "Grazie agli anticorpi, i globuli bianchi e le altre forze di difesa riescono a sconfiggere i nemici che attaccano i globuli rossi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eWFEqZRw3RhvOrDmMHLoqHvuoXH.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 6,
+      "title": "Le piastrine",
+      "overview": "Il lavoro dei globuli bianchi non finisce mai, mentre le piastrine sono intente a riparare un danno causato da una ferita, i nostri eroi devono contrastare un attacco di germi e microbi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dVoF2ZoBPgmF4E0YyEyMjCP8gwN.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Il cuore",
+      "overview": "I globuli rossi giungono finalmente al cuore e qui Emo e Globine possono visitare il centro del nostro corpo, il motore che ci permette di vivere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/90Pl7BkZDjjLLtgGcPtPdh7gPea.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "La respirazione",
+      "overview": "L'ossigeno entra nel corpo dal naso o dalla bocca e sarà poi compito dei globuli rossi trasportarlo fino ai polmoni e in giro per il corpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zK5h8lKlEN3vYmgfh8zIrwPBQIz.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Il cervello",
+      "overview": "In questo episodio il Maestro mostra i segreti del cervello, il centro nevralgico che comanda il corpo, i sensi e molto altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6TEZJCw4yzZlyXYJYaNeMnJuWYX.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 10,
+      "title": "I neuroni",
+      "overview": "I neuroni, ovvero i messaggeri che corrono ovunque a folle velocità per portare le informazioni utili al funzionamento del corpo umano!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gHFWYSgEMxJrIHKfwWQFjPp0c8p.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 11,
+      "title": "L'occhio",
+      "overview": "Gli occhi devono fare un lavoro enorme per poter trasmettere le immagini al cervello! Ma cosa succede quando qualcosa ostacola il loro lavoro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iAJd4TD6jXKLnjUdwuoOiWSksOK.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 12,
+      "title": "L'orecchio",
+      "overview": "L'orecchio capta le vibrazioni dell'aria e invia queste informazioni al cervello che le elabora per restituirci i suoni del mondo intorno a noi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qtLOKHgGR7ne7786HJEYz9lOU9M.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "La pelle",
+      "overview": "Primo scudo di difesa del corpo umano, la pelle è un vero e proprio schermo che ci protegge da mille pericoli, ma quanto lavoro tra tagli, ferite e aggressioni esterne!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9LbWRsLLPaCJx0dsA0rHkRZaDFY.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 14,
+      "title": "La bocca e i denti",
+      "overview": "Un esercito di batteri grazie ad un carico di zuccheri sta attaccando i denti, una dolorosissima carie è il risultato del loro attacco!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2NdKCaOAIDirIbzUN6Eq0B2o8L8.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 15,
+      "title": "La digestione",
+      "overview": "Per fare muovere una macchina serve carburante e quello del corpo umano è rappresentato dal cibo. Lo stomaco ha il compito di scomporre il cibo e inviare ogni sua proprietà al giusto organo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gUBvomOU4RTkt4v7Vbup7070y2M.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 16,
+      "title": "Il fegato",
+      "overview": "Uno degli organi più importanti del nostro corpo è il fegato, produce proteine e globuli in grande quantità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bGMrnIodiN6wHxWJv0OggSyFT2E.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 17,
+      "title": "I reni",
+      "overview": "I reni sono i depuratori del corpo umano, gli elementi tossici vengono direttamente spediti alla vescica per essere eliminati. Gli elementi utili invece trattenuti per essere utilizzati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xwRCwvoVoeoLlsnKkIXEMOYt05n.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 18,
+      "title": "Il sistema linfatico",
+      "overview": "Il sistema linfatico è una rete vastissima che si estende lungo tutto il corpo ed è preposta al trasporto dei materiali alle cellule del corpo umano. L'accesso però è interdetto ai non autorizzati!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gR3qMLCpTSYlDMUmF1Lr540nDgm.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 19,
+      "title": "Lo scheletro",
+      "overview": "Lo scheletro ci permette di rimanere in piedi ed è l'architettura che protegge e definisce il corpo umano. Ma attenzione, perché un danno procurato ad un osso può essere molto pericoloso!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rqwoSm6XK4h7Sd0biuBArHdwHUR.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 20,
+      "title": "I muscoli",
+      "overview": "I muscoli ci fanno muovere, respirare, ma per fare il loro lavoro hanno necessità di un'enorme quantità di energia!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jAySyjybQglS6Qm0su0Aqncr4iu.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 21,
+      "title": "Guerra ai microbi",
+      "overview": "Le tossine e gli agenti patogeni attaccano una cellule ma le sue forze di difesa faranno di tutto per proteggerla, anche grazie a barriere preventive create dal nostro corpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fpLDU8qxcqZKfLcaZhQHqNULPnj.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 22,
+      "title": "La vaccinazione",
+      "overview": "I vaccini costituiscono un importante strumento che aiuta il nostro corpo a difendersi da svariate malattie, non utilizzarli potrebbe essere pericoloso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ouEBeEOVDC6eGNmFzcEI3TBeYp.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 23,
+      "title": "Gli ormoni",
+      "overview": "Il Maestro ci racconta come funziona l'ipotalamo, mostrando come questa struttura del sistema nervoso centrale invii gli ordini necessari per gestire il fabbisogno dell'intero corpo umano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e5I3wug17mJfqPcm8SJqvcDd30Q.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 24,
+      "title": "La catena della vita",
+      "overview": "La catena della vita è ciò che unisce ogni forma di vita del nostro pianeta, una correlazione diretta tra esseri umani, animali, alberi e natura!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nmdDsI8Er2oA59QHAcfOgHRQ0l3.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 25,
+      "title": "La vita e il sogno",
+      "overview": "Dopo una lunga e faticosa giornata, il piccolo Pierrot può finalmente riposarsi. Durante il sonno però l'attività del suo corpo non cessa e il Maestro è lì vigile a controllarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2C89BomrbU04XRINdjAbjMmQtnf.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 26,
+      "title": "Le età dell'uomo",
+      "overview": "Pierrot chiede all'anziano nonno come mai questi non sia più in grado di giocare con lui. Il nonno a questo punto gli racconta di un vecchio indovinello proveniente dal passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jhtyuDpEBqDlJLzUJQGjq8F0U1h.jpg",
+      "runtime": 27
+    }
+  ]
+}

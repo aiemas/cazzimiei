@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Denise non c'è più",
+      "overview": "Denise è sparita. Dove? Con chi era quella mattina? Molte piste, un mistero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cBpMH0l3sbRfeecsjOEsPvGskYq.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 2,
+      "title": "Denise deve sparire",
+      "overview": "La sorellastra, Jessica, è imputata al processo per il sequestro di Denise.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jgjTX3Byt5enhqKS37QVsIqSfl5.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 3,
+      "title": "Dov'è Denise?",
+      "overview": "Viene emessa la sentenza e Denise viene avvistata ovunque: è viva o morta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/phoMXGfmpAAnAX5h6XtE6h1vJKd.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 4,
+      "title": "Denise, ovunque tu sia",
+      "overview": "Denise è in Russia? Si riapre il caso, ricominciano indagini e avvistamenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hG8c3eRJYXk0JyLkfhn7dNDItoA.jpg",
+      "runtime": 70
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Capitolo uno: La terra",
+      "overview": "Nel 1939 l'aristocratica inglese Sarah Ashley attraversa il mondo per affrontare suo marito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3a0bC5Uf660obGBzxXL1Qb5ihkl.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Capitolo due: Segreti",
+      "overview": "Sarah scopre la verità su suo marito e su cosa deve affrontare ora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8FzoAhmVN1WboDX1hgaJgVbAR7J.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "Capitolo tre: Avventura",
+      "overview": "Sarah e Drover devono affrontare fin dove si spingerà Fletcher per vendicarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pBAfrdkEXpUiPZH8oFRICFgOars.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 4,
+      "title": "Capitolo quattro: Storia d'amore",
+      "overview": "Sarah e Drover devono essere più furbi di Carney e i suoi al Darwin per un accordo con l'esercito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7dSy2RQTTDGmcZ8Jc6poEBH3002.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 5,
+      "title": "Capitolo cinque: Tradimento",
+      "overview": "Tra il conforto della famiglia e l'attrazione della sua eredità, Nullah deve fare una scelta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fbdaumaRmdTy6HAGjBXLK6Z6IMU.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Capitolo sei: Guerra",
+      "overview": "Con la Seconda Guerra Mondiale imminente, Sarah fa un sacrificio per Nullah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cJV7agaoE3G4ahI6BDBqelQVN0Y.jpg",
+      "runtime": 50
+    }
+  ]
+}

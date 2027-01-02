@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte I",
+      "overview": "Matthew passa da buffone della classe ad aspirante attore, con la speranza di sfondare. La sua vita cambia per sempre dopo essere stato scritturato per la nuova sitcom \"Friends\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7aHCknL4JJmLiw7xU1e4VlF6L4r.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte II",
+      "overview": "La lotta di Matthew contro la dipendenza diventa di dominio pubblico e lui fatica a trovare un equilibrio tra carriera e una serie sempre peggiore di disintossicazioni e ricadute.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hbFp4YyLX7kl37k6T0amiyYlb6j.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte III",
+      "overview": "Dopo essere sopravvissuto a una grave emergenza medica, Matthew spera in una nuova cura farmacologica, che però lo spinge verso una tragedia letale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7dFJex9h13jn2u6NutcqU2DjLjx.jpg",
+      "runtime": 63
+    }
+  ]
+}

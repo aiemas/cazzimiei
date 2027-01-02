@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La versione di Johnny",
+      "overview": "Prove esplosive, archivio personale intimo e interviste legali approfondite: il documentario esamina il caso di diffamazione dell'Alta Corte del Regno Unito come mai prima d'ora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2YGfPNRvIAuZvr1AGVP34Yrzpz6.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "La versione di Amber",
+      "overview": "La relazione raccontata attraverso la prospettiva di Amber Heard. Testimonianze di vecchi amici rivelano la realtà nascosta al pubblico fino alla conclusione dell'esplosivo processo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gNBvtmEJ2yKlJf6zRH2EfMnXBZv.jpg",
+      "runtime": 45
+    }
+  ]
+}

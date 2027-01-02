@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Risvegliandosi in una realtà sconvolgente, Yusuke è accolto da una guida del Mondo degli Spiriti. Intanto malvagie forze ultraterrene scatenano il caos nel mondo umano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zauWAQiP3rxrkNubwDY8vFAsTvx.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un gruppo di yokai ribelli ruba tre oggetti pericolosi. Mentre Yusuke cerca di gestire i suoi nuovi poteri, alcuni bambini in un parco crollano misteriosamente a terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cwqUt9bMKWcUDvlFeDcqPom29O1.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Incaricato di riprendere l'ultimo oggetto pericoloso, Yusuke si infiltra in una villa. Più tardi Koenma lo fa seguire da un potente mentore per aiutarlo con l'addestramento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cmqYUPz0uL2S7lPjNpfALchLrYC.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Sull'isola Kubikukuri, la squadra di Yusuke si separa per affrontare i nemici. Rinchiusa in prigione, Keiko incontra Yukina ed escogita un piano di fuga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a7WmQt4pMLwAR1jcOiYXskzgmso.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Yusuke finalmente affronta Toguro faccia a faccia e scopre la scioccante verità. Koenma affronta Sakyo mentre il mondo dei demoni si apre rapidamente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9UZwmD248h5yuhbAn6a6Kc2b1CF.jpg",
+      "runtime": 54
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'anima della festa",
+      "overview": "John Wayne Gacy è il principale sospettato della sparizione dell'adolescente Robert Piest. Registrazioni mai ascoltate rivelano i suoi pensieri e come tutto è iniziato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7PpBF4sz1l376nSU23rBI0GajOa.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 2,
+      "title": "Un segreto ben custodito",
+      "overview": "Dopo una lunga confessione, Gacy inizia a comportarsi in modo strano, costringendo la polizia ad affrontare sia il suo comportamento sia l'indagine in continuo mutamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mLb6pAE8yF1ATgsW9iIT2GojYRJ.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Sano di mente quanto basta",
+      "overview": "Mentre l'avvocato di Gacy punta sulla difesa per infermità mentale, la polizia tenta il difficile compito emotivo di identificare e rendere onore a ognuna delle vittime.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tFJ4vtYvGv0JDrx1cs4yoh8yxF9.jpg",
+      "runtime": 60
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il comportamento sospetto di Adam dopo la morte del suo migliore amico induce Anna a istallare sul suo telefono un programma per spiarlo e scoprire cosa lo tormenta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x30Tm9kVxq8rZNZQjdC4deRJ6aU.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Quando Adam e Anna scompaiono nel nulla, la polizia trova il cadavere di una donna di mezza età nel luogo in cui il ragazzo è stato visto per l'ultima volta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jB5ZPKcCpxdQotxdcGHQhiZc6V5.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Anna visita il luogo in cui è stato rinvenuto il cadavere di Igor mentre Kaja e alcuni amici si mettono sulle tracce di Adam a Varsavia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dFVaXEEg1f2pqgLWppmVnlwxlP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Anche dopo il messaggio in cui Adam informa Kaja che sarà presto di ritorno, la ragazza continua a cercarlo, finendo per mettersi in una situazione pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/amJdQAuozK6iOROZQsBNpgZApsw.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Dopo l'interrogatorio presso l'Ufficio centrale d'investigazione per il commercio illegale di farmaci da prescrizione, Anna riceve notizie sconvolgenti sul figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/10H944q2JqhGqZvSQ2RQqigCNSB.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Mentre Błazej e Gajos tramano per far ricadere la colpa di tutto su Guru, i genitori di Adam individuano i telefoni utilizzati dal figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k0JMnMpczkQ5BeIgFlbBgDQl5Yw.jpg",
+      "runtime": 53
+    }
+  ]
+}

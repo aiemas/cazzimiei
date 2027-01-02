@@ -1,0 +1,889 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La collana",
+      "overview": "In questa puntata ad essere sotto accusa è Brandon Peters, figlio dì un miliardario, accusato di avere strangolato una giovane studentessa, Alyssa Yang. Jason Buli, facendo leva sui sensi di colpa di Bess Johnson, membro della giuria, e mettendo a nudo i segreti più nascosti di Brandon, riesce a farlo assolvere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6sYsYv6GKnGKieAalNrwBQP3p9J.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Volo 17-32",
+      "overview": "Lo psicologo Jason Bull è il capo di una società che analizza i giurati di un processo per elaborare strategie di difesa vincenti, in modo da aiutare gli avvocati difensori ad analizzare i testimoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dU5Z7Frqf3N8PrcHaCHHcHx0CqO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Inequivocabile",
+      "overview": "Bull e la sua squadra decidono di sfatare alcuni pregiudizi quando accettano di difendere Reese Burton, una ragazza accusata di aver ucciso un noto atleta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cE8x3F1Klum3PhyTXIvlfJByqQr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Callisto",
+      "overview": "Quando una giovane donna viene accusata ingiustamente, Bull e la sua squadra decidono di prenderne le difese e volano a Callisto, in Texas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4q0YmEKSueqmYNdC20VDRiRVSw6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Vero o falso?",
+      "overview": "Messo sotto pressione dalla Polizia, un giovane confessa l'omicidio della sua fidanzata. Bull e la sua squadra però decidono di assumere la difesa del ragazzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Mp80LhWEeVHIloSceNfMMohNSt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Rapporto medico-paziente",
+      "overview": "Bull cerca di aiutare il dottor Terry Robeson, un noto chirurgo piuttosto egocentrico, accusato di negligenza durante un'operazione dl rimozione di fibromi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fA8MMoeaLS0YUC7lsjljqLMrEjx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il cartello mai visto",
+      "overview": "Nel tentativo di difendere un uomo accusato di omicidio colposo, Bull scopre una connessione tra il processo del suo cliente e un deputato dello Stato corrotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mUFPosEF1LRPLzXrw7x5q6fkyxu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Troppo perfetta",
+      "overview": "I tentativi di Bull di aiutare la sua ex-moglie, Isabella Colon, accusata di omissione di soccorso vengono ostacolati da una serie di problemi irrisolti legati al loro passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/20jSzSCrJGFnRGKx6gXTHFLzAUg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Al fuoco, al fuoco!",
+      "overview": "Bull e la sua squadra devono difendere uomo accusato ingiustamente di incendio doloso e di omicidio. Inevitabilmente, il caso riporta a galla spiacevoli ricordi per Jason.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bCLLQIdei4nU7xI5HG7fI7qYQri.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Auto assassina",
+      "overview": "Bull decide di prendere le difese dell'amministratore delegato di una società accusata di aver ucciso un impiegato con una macchina automatica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sWPw9c83rQgFQnGBhSeljiaKhg0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Amore proibito",
+      "overview": "A Bull viene richiesta una consulenza su una causa civile su un'insegnante accusata di aver avuto un rapporto sessuale con uno studente minorenne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q2ff9aTVzi2RJ9YcGBtxU0FQaAO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "La sindrome di Stoccolma",
+      "overview": "Bull deve far riaprire il caso di un uomo condannato a 15 anni di reclusione per omicidio, quando la moglie del detenuto minaccia un'aula intera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g3hq75XXfVnwMe3gCnyLBKF0Ik9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "La caduta",
+      "overview": "Bull e la sua squadra aiutano un giocatore di e-Sport che ha fatto causa al suo ex manager per averlo diffamato, accusandolo di aver perso di proposito un'importante partita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lHJt9Yk6hH7A0dWqUYVycv7wIOc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Top Secret",
+      "overview": "Bull incarica Benny di difendere un'analista dell'esercito accusata di una soffiata, il tenente Tamsin Dale, che deve affrontare la corte marziale. Il caso però provoca dei problemi di fiducia tra di loro, dopo che Benny decide di non condividere dei segreti censurati del governo con il resto del team. Inoltre, Marissa obbliga l'ufficio a lavorare senza le consuete tecnologie...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kKVKhYLrVijURLY0UzqttpqOLsf.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Il crollo",
+      "overview": "Bull viene ingaggiato dalla Procura Federale per dimostrare la colpevolezza di un costruttore miliardario accusato della morte di quindici persone decedute nel crollo di un suo edificio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ziXmDHyuHaIimoEUeKCT250oevZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Caduta libera",
+      "overview": "Durante un lancio con il paracadute organizzato con tutto il suo staff, il governatore Dean Whitfield perde la vita. Dopo alcuni mesi dalla tragedia, la moglie decide di intentare una causa contro la scuola di paracadutismo. A seguire il caso, in apparenza semplice, sarà Liberty Davis, pupilla di Marissa e Bull. Liberty si troverà ad affrontare proprio Bull, che accetterà di rappresentare i citati in giudizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdMMTmhxGlrnxNEN6Rs93yuYIVc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Un nome, una garanzia",
+      "overview": "Chunk chiede a Bull di occuparsi del caso di Erin Howland, maestra elementare vittima di una frode finanziaria. Il processo si rivelerà più difficile del previsto, perché Benny non appare concentrato come al solito. Un suo vecchio caso, infatti, è stato riesaminato e, alla luce delle nuove prove, l'uomo che lui ha fatto mandare in prigione, per ben nove anni, è stato ritenuto innocente e, quindi, scagionato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/74HGN6q9ERVBqAj6G9HFUYBHdGH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Vestito per uccidere",
+      "overview": "Chunk porta Bull ad una sfilata e lo presenta a Nella Wester, sua amica, nonché vecchia principale. Mentre sta percorrendo la passerella, la donna, vestita, a sorpresa, con un abito da sposa, crolla a terra. Morta. Viene immediatamente arrestato Will Mercado, il suo assistente, ma Bull si ostina a credere alla sua innocenza, contro il parere di Chunk. Riuscirà a dimostrare di avere ragione anche questa volta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8WhMFN9SuN9Ei4E6fyovyo2GLQG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "La cheerleader",
+      "overview": "Jules Caffrey, un avvocato di successo, viene accusato dell'omicidio della sua fidanzata, Laura Wilson. Nel disperato tentativo di tirarsi fuori dai guai e ottenere giustizia, Caffrey decide di avvalersi dell'aiuto di Bull e della sua squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bsONAj6H2UXMasqflTtFFVjS7Bw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Ipnosi",
+      "overview": "Bull accetta di difendere un ragazzo, uno studente di college, che ha ucciso il padre ma afferma di non ricordare nulla di quanto accaduto. I video di sorveglianza sembrano inchiodarlo senza via di scampo, ma Bull pare intenzionato a ricorrere alla momentanea incapacità di intendere e di volere, causata da un'ipnosi. Chunk, intanto, indaga sotto copertura tra le fila di una specie di setta cui lo studente si è di recente unito. Si scoprirà che il padre non era il reale obiettivo del crimine. Il rapporto tra Benny e Bull, infine, affronta acque turbolente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qFw0xSGWhN6uUDrzqOvS69itul6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Come schivare una pallottola",
+      "overview": "Siamo alla resa dei conti per Benny che viene arrestato per intralcio alla giustizia e per aver contraffatto delle prove nel caso Watkins. Bull, aiutato da Marissa, si mette subito in moto, ma sulla sua strada trova J.P. Nunnelly, una penalista da urlo (in tutti i sensi...) con la quale instaura un rapporto sul filo del rasoio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lcB4qzLlPinWT74AIZiS0DgR6wH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Segreti",
+      "overview": "In seguito a un'esplosione in un hotel, sospettando un attacco terroristico, l'FBI ordina alla Heptex Corporation, leader mondiale di servizi cloud, di acconsentire all'accesso dei loro archivi per favorire le indagini e aiutare nell'identificazione dei terroristi. E' un classico caso di conflitto tra due diritti, quello alla privacy contro quella della sicurezza nazionale. J.P. Nunnelly chiede a Bull una consulenza sul caso, in favore della compagnia informatica. Nel frattempo, Danny, usando i \"vecchi\" metodi, quindi senza alcun accesso ai dati dei server, riesce a trovare una pista che potrebbe rivelarsi fondamentale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/djeJ3M0q2iX2VZBUrjSxIdeBFzh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Benevolo inganno",
+      "overview": "Bull viene convocato a Miami per un consulto su un altro caso di J.P. Nunnelly. Sei chili di eroina sono stati trovati a casa di Cecilia Novak, madre single. La donna è la sorella di Leo Novak, un trafficante, e Bull sospetta che l'uomo abbia nascosto la partita all'insaputa della sorella. E qui nasce un dilemma morale, perché Leo è un cliente dello studio di Nunnelly e, ovviamente, oltre a dichiarare la propria estraneità ai fatti, si sta premurando di pagare per le spese legali di Cecilia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vXvfjxh9mjoGt1pt34PjIJQJKWd.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "La vedova nera",
+      "overview": "Kara Clayton spara, uccidendolo, al marito, il bilionario Marcus. L'uomo si era rifiutato di rivedere i termini del loro accordo prematrimoniale. Kara, che presenta tre ferite da accoltellamento, si appella alla legittima difesa. Il suo caso viene seguito da Diana Lindsay, che chiede aiuto a Bull, ma questi è già in parola con i rappresentanti legali di Marcus. I due amanti, quindi, si ritrovano l'uno contro l'altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/catlPJ2h8L9yBMBZAHUVIQwARWi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Per sua volontà",
+      "overview": "Emily, adolescente colpita da glioblastoma di quarto grado, decide di porre fine alle proprie sofferenze. Per farlo chiede aiuto ad Adam Harris, il suo fidanzato. Questi acconsente e, in seguito, si ritrova accusato di omicidio. Bull accetta di seguire il caso e, impulsivamente, coinvolge Benny, le cui credenze religiose, però, finiranno con il cozzare con la linea difensiva dell'imputato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/imLc6uFqeprCl3m7QKbmjIh3mDP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Scambio di favori",
+      "overview": "Sam, studente di college e membro di una confraternita, viene rinvenuto cadavere nel fiume Hudson in seguito a una cerimonia di iniziazione. Il caso viene assegnato al vice Procuratore Richard Abernathy, ma tutto rischia di essere archiviato dalla giudice Judge Hanlon per mancanza di prove. Bull decide di aiutare la madre della vittima, Rebecca Whelan, a fare chiarezza su quanto accaduto. Nel frattempo, l'uomo si chiede come mai Marissa non faccia più straordinari in ufficio. La risposta è semplice, la donna ha trovato l'amore...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1QxHTiDtFhkLj4cecG6PEKHnOXr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "L'illusione del controllo",
+      "overview": "La famosa attrice Amaya Andrews fa causa a Bull per un consiglio che l'uomo le ha dato in merito a un'adozione internazionale. Marissa si ritrova nella lista dei testi dell'accusa e le cose si complicano ulteriormente quando Ron Getman, il legale che segue Bull, vuole optare per un controinterrogatorio particolarmente duro, cui Bull si oppone. Nel frattempo, Danny raggiunge l'Etiopia nel tentativo di localizzare il figlio adottivo di Amaya e sistemare la faccenda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m5LDtOkQxAbPt5zBd8ws3PQ85aN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Gioca le tue carte",
+      "overview": "Bull riceve una chiamata dal suo ex compagno di stanza del college, Mackya Benally. L'uomo è stato arrestato, accusato (incastrato??) per l'omicidio di Patwin Harjo, nato e cresciuto, proprio come Mack, nella Riserva Nawakwa. La squadra di Bull avrà non poche difficoltà ad adeguarsi alle regole processuali, molto diverse da quelle dell'ordinamento americano. Come se non bastasse, Mack non sembra godere della simpatia della comunità. Marissa, intanto, decide di invitare Bull a cena, di modo che possa conoscere il suo ragazzo, Kyle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pyz1s0jdwlr3LWIURhLSJhRRiFe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "L'eccezione alla regola",
+      "overview": "Un avvocato di 24 anni, figlio di Allison (Ali Marsh), una ex fidanzata di Bull, si presenta nell'ufficio del nostro eroe in cerca di aiuto. Ad Allison è stato diagnositico un cancro ai reni e la causa, secondo il giovane, è da ricercarsi nell'utilizzo di una sostanza chimica riversata dalla Warwick Furniture Manufacturing nella falda acquifera di Danville, una cittadina vicino a New York. Altri abitanti del luogo hanno manifestato problemi di salute. L'azienda, cercando di patteggiare, ha fatto un'offerta che mai basterebbe a coprire tutte le spese mediche. Bull suggerisce un approccio molto più aggressivo: si va in tribunale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2wNWbPGm2D3dYqhvuBIMe0PYFac.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Machiavellismo",
+      "overview": "Su richiesta del Capo dello staff del Sindaco, Bull accetta di collaborare alla difesa di Lacey Adams, una giovane insegnante arrestata con l'accusa di aver alterato il test della prova d'esame di un suo studente. Bull si rende subito conto delle buone intenzioni della sua cliente, che ha commesso l'illecito soltanto per aiutare un ragazzo meritevole. Ma basterà il buon cuore per tirarla fuori dai guai? Nel frattempo, Marissa scopre che Kyle ha ficcato il naso in aspetti privati della sua vita, comprese alcune informazioni finanziarie. Lui sostiene di averlo fatto solo perché tiene a lei e al suo futuro. Verità o menzogna?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a4HsGSLWZoFVOysczZHMV7vwh4S.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il diavolo si nasconde nei dettagli",
+      "overview": "Nell'ufficio della TAC viene consegnato del cibo da Simon, ex dipendente, nonché ex di Cable, che, tempo prima, ha lasciato entrambi senza apparente motivo. Cable decide di chiedere spiegazioni. Tra i due il confronto non è dei più tranquilli. Qualche ora dopo l'incontro Simon si suicida. Cable scopre che il suo ex aveva preso parte alla sperimentazione di un nuovo farmaco antidepressivo avviata dalla DEP Pharmaceutical. I genitori di Simon chiedono giustizia. Bull accetta di intentare una causa contro l'azienda. Dovrà affrontare l'esperto di controparte, Arti Cander, che si rivelerà un osso particolarmente duro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qwm9aLKnqgOZ2z0jTUkBMLB8oKJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Buon ringraziamento!",
+      "overview": "Si avvicina il Giorno del Ringraziamento, Bull insiste affinché la sua squadra inizi le festività due giorni prima in modo da poter rimanere da solo in ufficio e godersi sei giorni di completo relax senza nessuno intorno, ma proprio quando inizia la sua vacanza \"in solitaria\", viene coinvolto nella difesa di Booby Lewis, un pugile accusato di omicidio. Così, mentre i membri della squadra trascorrono le feste del Ringraziamento, in modo più o meno tradizionale, Bull affronta la difesa di Bobby senza il loro aiuto, fidandosi solo del proprio istinto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jOe0R8aCBGEZJHMjBW19UQvKNk8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Spirito natalizio",
+      "overview": "Mentre si avvicina il Natale, Bull è divertito quando incontra una bambina di 9 anni che vuole assumerlo per aiutarla a divorziare dai suoi genitori, ma è scioccato quando un giudice lo nomina come suo tutore temporaneo. Inoltre, Marissa scopre informazioni inquietanti sul suo fidanzato, Kyle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6IHzERnWPuHXX9Y3HzRunacfzwJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Istinto di sopravvivenza",
+      "overview": "Bull rappresenta Jemma Whitbeck, un'adolescente arrestata per aver rapinato una gioielleria con un uomo più anziano che è scomparsa con 18 mesi fa. Per convincere la giuria che non è colpevole, Bull sostiene che Jemma era in realtà una vittima del suo abuso e della sua manipolazione e non del suo complice volontario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tNR1RhiRIHQUqMN6G4AxHR2jQBk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Zone grigie",
+      "overview": "Quando quando il terapeuta viene denunciato per negligenza a seguito a un omicidio-suicidio di un paziente, Bull prende l’amico, il dottor Donovan Benanti, come cliente. Come teme che la perdita di prove potesse creare nuovi precedenti riguardo alla confidenzialità tra medico e paziente, Bull cerca convincere la giuria che i medici non sono direttamente responsabili delle azioni dei loro pazienti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qfDv5umghUziNfd4fDmO5RxqGcj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Colpo mortale",
+      "overview": "Rebecca Lexington, ricca e famosa signora, viene accusata di aver sparato, uccidendolo, al marito Jeremy per incassare il cospicuo premio dell’assicurazione (una cifra che si aggira attorno ai 25 milioni di dollari). La donna, che professa la propria innocenza, si rivolge a Bull.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4j59KawJsPR3o96TRBPSYpFfRvU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "In nome dell'amicizia",
+      "overview": "Il Governo degli Stati Uniti chiede la collaborazione di Bull per far condannare Malcolm Swift, un hacker accusato di avere violato il Sistema di Controllo del Traffico Aereo. Sarah Lynch, la ragazza di Malcolm, convince Cable, sua ex compagna di college, che Malcolm è innocente e le chiede di aiutarla a farlo scagionare. Cable, in nome della vecchia amicizia, accetta di aiutare Sarah, ma cade in una trappola e senza volerlo cancella le prove della colpevolezza di Malcolm.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gjkLId6rxsY8qd92vW5dfRlLtL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Lucida follia",
+      "overview": "Una boss del crimine di Brooklyn, che si finge malata di mente, uccide un poliziotto per una questione di traffico di droga e corruzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mh6ZG2F4SILE2QWwoaHqKNARR9H.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Seconda occasione",
+      "overview": "Bull riesce a far riaprire un suo vecchio caso in cui l’imputato, Derrick Graham, era stato condannato ingiustamente per l’omicidio di una ragazza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kpx1qQA9ILyZpUxvZn6L3YQx1xu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Insabbiamento",
+      "overview": "Bull accetta di aiutare la figlia di Chunk, Anna, quando la sua professoressa di giornalismo, Chloe, viene citata per aver sviluppato una app di incontri con l’intento di rubare delle informazioni per un esposto che lei sta scrivendo sulle coperture di aggressioni sessuali. Ma il rischio si alza quando la compagnia lancia accuse contro Anna secondo cui lei avrebbe, in realtà, rubato informazioni della proprietà allo scopo di rivenderle a un potenziale compratore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Fr3vdl5t4VfutoBBWWHbZ5Ivqg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Scienza e coscienza",
+      "overview": "Bull aiuta un dottore che ha superato il confine di stato per acquistare un olio derivato dalla marijuana che userà per curare i suoi pazienti in Virginia, dove l’olio è illegale. Il caso, tuttavia, si complica quando l’assistente procuratore degli Stati Uniti, Sylvia Banner la fa arrestare per il possesso di droga con l’intento di distribuirla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bLQRT02fgEyoEWJIIh3oA6wbAfC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Redenzione",
+      "overview": "Bull aiuta Jim Grayson, un rispettabile uomo di famiglia che è stato arrestato per aver cambiato la sua identità dopo essere stato involontariamente l’autista di fuga in una rapina fatale anni fa. Bull spera di poter convincere la giuria che Jim ha ormai espiato i suoi crimini passati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tS1cnmzvpaJ4g7Rx9JHur3J5Wqn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Amore malato",
+      "overview": "Un vecchio amico di Bull chiede il suo aiuto per aiutarlo a convincere una giuria che la sopravvissuta di un abuso domestica, che ha sparato a suo marito nel sonno, non è colpevole di omicidio. La donna infatti si è difesa e aveva paura per lei e il suo bambino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9C7aFcxSb5DZ96P9kbywpTUwkDd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Sfiducia (prima parte)",
+      "overview": "Nella prima parte del finale di stagione, Il team di Bull teme di essere impazzito quando si occupa del caso di Elliott Miles (guest star Frank De Julio), un uomo muto che rischia la pena di morte se verrà trovato colpevole di omicidio e incendio doloso. Inoltre, Bull è sbalordito quando apprende che la sua ex moglie si sta risposando.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ks8qDIbju1ZRUqnbDm4uUkaO85z.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Sfiducia (seconda parte)",
+      "overview": "A seguire la seconda parte. Il team di Bull è scosso quando il loro cliente, Elliott Miles, viene dichiarato colpevole di omicidio. Mentre il processo entra nella fase della condanna, la squadra deve trovare una soluzione per impedirgli di essere condannato a morte. Quando emergono nuove prove che potrebbero provare l’innocenza di Elliott, Bull deve trovare un modo per presentarle in tribunale senza essere disprezzato. Inoltre, Marissa affronta dure verità sulla sua relazione con Bull.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yje0538EbYZdHUoNasDxlL5u2di.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La terra sotto i piedi",
+      "overview": "Bull torna a lavorare dopo il suo attacco di cuore con un nuovo ricco cliente che la TAC deve rappresentare: una compagnia assicurativa citata in giudizio da una madre morente per aver negato la copertura del suo trapianto di fegato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bvFv9sF0eJ1NXlgZ9V0EsQCXCxP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il dovere di giurato",
+      "overview": "Bull si ritrova dalla parte opposta di voir dire, quando è al servizio della giuria mentre contemporaneamente difende una donna sotto processo per aver ucciso l'assassino di sua figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bTSEZaOaRQuikaCHbNVh8Hb1DIN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Istinto vs Ragione",
+      "overview": "Bull e il team della TAC sono al centro di una causa civile federale che divide la città quando sono chiamati dalla polizia di New York a difesa di un ufficiale di accusato di eccessiva forza durante la sparatoria di un uomo disarmato. Poiché mirano a selezionare i giurati che si concentreranno sulle circostanze della sparatoria, le politiche sociali che circondano il caso creano tensione all'interno dei propri ranghi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rQiYQ5sSb5fbyoMAT7O2u07ViZ8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Giustizia per Cable",
+      "overview": "Gli affari diventano personali per Bull quando la TAC assiste una causa civile contro la banca che ha finanziato i terroristi responsabili della morte di Cable. Inoltre, Marissa arruola la sua ex collaboratrice della sicurezza nazionale e cyber-investigatrice bancaria internazionale, Taylor Rentzel, per aiutarla con la causa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2UdVtRRZ0wgeUWgbBkrAM0zK9vS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il tassello mancante",
+      "overview": "Bull si occupa della difesa di un pediatra accusato di omicidio. A incastrarlo sembrano esser alcune tracce di DNA rinvenute sotto le unghie della vittima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iOSLGlgONGkKdi7cvV9lmUG78zv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Inferno in cucina",
+      "overview": "Bull e il team TAC aiutano il marito di Marissa, Greg , accusato di omicidio colposo quando uno dei suoi dipendenti muore in un incendio nel suo ristorante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/49KHClVUwYKxBK0sy7OyqIUqCfj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Senza emozioni",
+      "overview": "La T.A.C. si occupa di difendere un’ex paziente di Bull accusata di avere ucciso il fratello: la giovane Tally North è affetta da Disturbo Antisociale di Personalità che le impedisce di provare emozioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ciqI93w9xii43I1WxAMjxrRRz9z.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Colpevole di sfortuna",
+      "overview": "Bull assume un cliente pro-bono il cui avvocato difensore gli ha consigliato di dichiararsi colpevole di un reato di aggressione, e che ora sta affrontando un’accusa per omicidio colposo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/atPvGpDaHOfXeiFgUbfmV18CebN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Separazioni",
+      "overview": "Danny chiede aiuto ai colleghi quando il suo fidanzato, Gabriel, viene arrestato per essere stato illegalmente nel paese e viene minacciato di espulsione. Inoltre, Bull rappresenta un cittadino tedesco di nome Geoffrey Schreiber, ricco uomo d’affari, che è stato citato in giudizio da un museo per il possesso di un dipinto prezioso del valore di 10 milioni di dollari, promessogli dalla moglie prima di morire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a9eP1e8I1dTvI6XjAJcREck7Y1a.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Segreto confessionale",
+      "overview": "Bull accetta di far rappresentare dalla TAC un prete che viene accusato di un incidente fatale dopo che è stato trovato al volante del furgone della chiesa coinvolto nell'incidente. Ma il caso è complicato quando il sacerdote afferma che il conducente reale ha confessato, ma non può rivelare l'identità di quella persona a causa della riservatezza che deriva dalla confessione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kgwNdtLBFvI3gMRjN19YyIfjWwx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Tutti insieme separatamente",
+      "overview": "Bull e la sua rivale romantica ancora una volta, Diana Lindsay, uniscono le forze per creare due squadre di difesa separate ma collaborative quando la nipote di Diana e suo marito vengono accusati di rapina a mano armata. Mentre il processo inizia, la riunione di Bull con Diana è tesa dal suo nuovo regime post-infarto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2rNPsV1vFxRtZ1VEFuqcEEjO1Zw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Per un pelo",
+      "overview": "Bull costruisce la difesa del capo esaminatore medico di New York, Julia Martin, quando è accusata di manomettere le prove legate a un vecchio caso con cui ha iniziato la sua carriera. Poiché Bull teme che la propensione del suo cliente all'onestà totale possa influire sulle sue possibilità in tribunale, mira a riempire la giuria di persone inclini a credere che abbia fatto un errore piuttosto che cospirare per manomettere prove forensi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aLbM86ivPjJS6R2nCJNTkUsUbyC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Brutti precedenti",
+      "overview": "La nuova relazione di Bull con Diana, la sua rivale romantica di nuovo, è complicata dai suoi rinnovati sentimenti per la sua ex moglie, Isabella, quando si ritrovano per la morte improvvisa di lei e del padre di Benny. Inoltre, il fratello di un miliardario tecnologico deceduto si rivolge al TAC per chiedere aiuto per intentare una causa contro il medico che ritiene personalmente responsabile della morte del magnate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ldRMcEjUbZK5rtXAX4K9NTfsvg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Lasciarsi tutto indietro",
+      "overview": "Bull mira a sollevare ragionevoli dubbi tra i giurati nel processo del suo amico Nathan quando l'uomo viene processato per l'omicidio di sua moglie e il caso dell'accusa si basa su prove circostanziali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hwYHLXgQNs50hAtUG1n1R0fdx4c.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Frode finanziaria",
+      "overview": "Bull lavora al fianco del suo idolo, Walter Franklin, un leggendario avvocato che gli chiede di aiutare una famiglia a intentare una causa contro il governo degli Stati Uniti per la morte sbagliata di un uomo ucciso mentre era sotto protezione dei testimoni. Mentre il processo si avvia, l'ammirazione di Bull per Walter viene messa alla prova quando l'eminente litigator inizia a deviare dal consiglio di Bull in tribunale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTDomW8sjgLbtT97XGuJtb5xqQe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Doppio processo",
+      "overview": "Il team TAC lavora in tandem casi in cui Chunk rappresenta il suo primo cliente legale, Darius Lambert, un giovane che affronta le accuse federali di contraffazione, e Bull rappresenta il nonno di Darius, Willie Lambert, che potrebbe perdere la sua attività per l'FBI perché possiede il barbiere dove il falso le merci sono state vendute.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tesoBrTUaNy89635UZO3a0RLlne.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Le colpe dei padri",
+      "overview": "Bull e il team del TAC rappresentano un adolescente cresciuto in completo isolamento quando il giovane viene processato per omicidio dopo essersi impegnato in una sparatoria mortale. Mentre il processo inizia, Bull cerca di selezionare giurati che credono che il suo cliente protetto abbia agito sotto l'influenza sbagliata dell'unica altra persona che abbia mai conosciuto, suo padre sopravvissuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g7ElMIPAYV3NgoRnKfxCdV0g0H.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Non dire una parola",
+      "overview": "La romantica rivale di Bull, Diana Lindsay, mette a repentaglio la sua carriera quando segretamente fa venire Bull in Texas per assistere una coppia che lotta contro il suo ex cliente per la custodia dei nipoti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nhnN8Clp2hAEVtpb3CG2w92N4If.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Cacciatore di taglie",
+      "overview": "Danny chiede l'aiuto di Bull per il processo per aggressione al suo ex mentore dell'FBI, Trent Bolton, un cacciatore di taglie che ha rapito il marchio sbagliato durante il suo primo incarico. Dopo che Bull viene a sapere che il suo cliente ha ricevuto un suggerimento anonimo che lo ha portato a catturare la persona sbagliata, decide di adottare una difesa 'Errore di fatto', che afferma che le azioni del cliente erano basate su un errore fattuale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/subthDJtl6r9r07Y8HHsfCgwARw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Il figlio buono",
+      "overview": "Bull teme che i legami familiari del suo cliente avranno un impatto negativo sulla giuria quando TAC rappresenta il giovane erede apparentemente innocente, Connor McCandless, di una famigerata famiglia criminale sotto processo per omicidio con suo fratello. All'inizio del processo, Bull mira a convincere il suo cliente a separare il suo processo da quello di suo fratello, il che metterebbe i fratelli l'uno contro l'altro in tribunale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xyf2qi5UTDlS6LhSIAzvbJzlLN8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Arriva l'uragano",
+      "overview": "Bull aiuta a montare una difesa per il cognato di Taylor, Ralph Kelly, una guardia carceraria accusata di omicidio colposo per la morte per annegamento di due detenuti nel mezzo di un uragano. Durante il processo, Bull mira a convincere la giuria che il suo cliente ha cercato di prevenire un 'danno maggiore' quando ha abbandonato il comando della prigione per evacuare la sua stessa famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qLhMAXNWyEQxwOgqcjMogucmBru.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Statua di sale",
+      "overview": "Bull lavora per convincere una giuria che un presunto omicidio è stato in realtà un tragico incidente quando TAC rappresenta una donna accusata della morte della figliastra di 3 anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ECTZft6pE4dtopi6fQXMjfMzfF.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Le cose capitano",
+      "overview": "Mentre si prepara a diventare padre, Bull ha problemi sul lavoro. Deve difendere una giovane donna dall'accusa di omicidio involontario, senza l'aiuto del suo avvocato Benny.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5V3CgOW3ZGZXrqk9DQOSjDFx1Xc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Un fantastico viaggio",
+      "overview": "Un'imprenditrice, Whitney Holland, è accusata di aver truffato gli investitori che hanno creduto nel suo progetto \"Alveare d'acqua potabile\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ojvPBg3Hjy2xHPpeA0DLVKPsAWD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Rimedio",
+      "overview": "Eddie è un uomo che pensa di essere stato condannato ingiustamente di triplice omicidio da un team accusatorio che includeva anche Benny, all'epoca in cui quest'ultimo lavorava presso l'ufficio della procura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q67ywL4hJxShJYX34DdiLTxBGqy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Con le proprie gambe",
+      "overview": "Sadie Williams, giovane creatrice di una linea di make-up di successo, chiede aiuto a Bull per far revocare la tutela legale nei suoi confronti, ottenuta dal padre in seguito ad un suo crollo di nervi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Nah5E48yjdxM1Hh0GvAmSjZ3Gt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Giustizia in prima pagina",
+      "overview": "Taylor vuole a tutti i costi aiutare Jessica Lee, ballerina di un night club, che dichiara di aver subìto violenza da un noto immobiliarista, in una delle stanze private del locale...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pwUamgzCWJ7cSppgm9sdCjAVvqZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Nella nebbia della mente",
+      "overview": "Bull e la sua squadra sono alle prese con la difesa di Rachel Thomas, accusata dell'omicidio di suo marito. Lei sembra non ricordare nulla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nGQFOVVhzGVvhmKaGSfpxRRgb3X.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Dottor Morte",
+      "overview": "Bull ha difficoltà a difendere un suo cliente che ha confessato di aver accidentalmente ucciso il medico di sua madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/biYtcddHBfzJDoLWGwduBg7nHnX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Sani e salvi",
+      "overview": "Bull monta la difesa di un vecchio amico del college, Eric Crawford, accusato di omicidio colposo dopo che il figlio più giovane di Eric ha ucciso suo figlio maggiore con la pistola di Eric.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lRS9AMfBxoE0AnfgJZ0kPVVl04b.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il tappeto volante",
+      "overview": "Bull rappresenta una grande compagnia di assicurazioni ei suoi clienti, una coppia sposata che possiede una catena di pizzerie, che viene citata in giudizio per negligenza da un adolescente che è rimasto ferito mentre si arrampicava sul loro tetto. Mentre il processo procede, Bull si rende conto che il caso non ha vincitori chiari, poiché i proprietari potrebbero perdere i loro mezzi di sussistenza e l'attore non sarà in grado di camminare di nuovo e la compagnia di assicurazioni si rifiuta di risolvere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8tGVZtlwjOSWkqaKdl3yxm4Z6ag.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Legittima difesa",
+      "overview": "Il Natale si avvicina e Bull decide di occuparsi di una causa pro bono: una giovane donna accusata di avere ucciso con 6 colpi di pistola il suo ex ragazzo diventato il suo stalker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9R4QGjhUv1iHUyUbCdsrQMo4yLh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Ricorda con rabbia",
+      "overview": "Bull e la TAC rappresentano in tribunale un amico di vecchia data di Marissa, nella sua causa contro Peter Maybrook, ricco investitore di successo, per molestie sessuali subite quasi 25 anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pxBvnk4RgPAx6h0BebUqHpOnZjc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "La vita è un soffio",
+      "overview": "Una giovane promessa della lotta libera, entrato in una scuola privata grazie ad una borsa di studio, muore mentre si allena per perdere il peso in eccesso...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mvsWz9bjZPwsruhlg4gOhvqE4IW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Soluzione geniale",
+      "overview": "Due coppie di genitori si contendono un bambino nato in una clinica della fertilità. Per uscire da una situazione complicata , Bull proporrà loro una soluzione geniale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ovgKapWGGiliHbgSQwNz07J2bUE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "La giurata numero otto",
+      "overview": "Bull viene assunto da un medico accusato dalla Procura di Manhattan di essere stato ammesso in modo illecito al College che aveva frequentato da studente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nbXAKrQjslBpeFvw56nWt2Fj3O3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Fratello di sangue",
+      "overview": "Una vecchia amica di Bull con il vizio del gioco d'azzardo è accusata di aver ucciso il padre per prendere possesso dell'eredità. La T.A.C. la difenderà durante il processo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m3GNT68t30tZaVoaICfyCRBA6ql.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Tratta in salvo",
+      "overview": "Bull e Benny rappresentano una donna colpevole di aver rapito, anni prima, sua nipote per impedire al padre della ragazza di essere violento con lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d365lnbEviiwcDlmEmAJHQsgeJd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "La donna invisibile",
+      "overview": "Bull e Benny difendono una studiosa di armi chimiche ed agenti patogeni accusata di bioterrorismo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ctwlcTGHr4PgnGjpwT5TPgYED6J.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Collisione",
+      "overview": "La TAC rappresenta un macchinista ferroviario che, per la lesione cerebrale subita nella collisione, non ricorda nulla del grave scontro fra treni che avrebbe causato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cjzw4uCI2aJRLPdJEM5mF7BFVa2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Saggezza umana",
+      "overview": "Bull e Benny difendono un Giudice di Stato idealista accusato d'intralcio alla giustizia per aver aiutato una testimone a d evitare l'arresto da parte di due agenti federali nella sua aula di tribunale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qf5wSCSnwFAcmCdd9SRf2IW7izV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Immunità diplomatica",
+      "overview": "Bull e la T.A.C. sono impegnati in una causa contro una giovane donna che ha ucciso la migliore amica di Taylor in un incidente d'auto con omissione di soccorso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eBjuySNP89Zj3Djmg3vZjWebGQe.jpg",
+      "runtime": 43
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Effetto Corona",
+      "overview": "Bull ed il suo team cercano di adattarsi ai cambiamenti del sistema giudiziario messi in atto per fronteggiare l'avanzata del Coronavirus nella città di New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kNtexVLPsqM01PBbQJ9mRxivR59.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Un caso per due",
+      "overview": "La TAC affronta un potenziale conflitto d'interessi rappresentando sia l'accusa che la difesa nella stessa causa civile intentata da una madre nei confronti di un'artista ritenuta responsabile della morte di sua figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fbOysVSSTTedbHp4efC537O8DLW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Costretta ad evadere",
+      "overview": "Bull aiuta Chunk nella difesa di una detenuta, già sua cliente nel periodo in cui lui lavorava per la Clinica Legale della Facoltà di Legge, accusata di essere evasa di prigione...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8TBHKk2Nv1vmYDgoFEtZh31jWMS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Ex Factor",
+      "overview": "La T.A.C. difende Marissa ed il suo \"quasi ex\" Greg dalle accuse di riciclaggio di denaro e frode collegate alla gestione del ristorante di Greg.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4pIyVcotdLbFtBAKuw0hBeMGa84.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Miti infranti",
+      "overview": "Bull teme di non poter convincere la giuria che il suo cliente, un leader religioso, non abbia ucciso sua moglie perché la rivelazione di un segreto, riguardante il matrimonio, danneggia la sua credibilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eWDMlQGfW8veRNPpNvTcku45OQ2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Salvare una vita",
+      "overview": "Bull e Chunk rappresentano un medico del pronto soccorso che è stato citato in giudizio per negligenza: avrebbe ignorato gli ordini diretti di salvare un paziente in condizioni disperate per aiutarne un altro gravemente ferito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lAtjBUEjtGyUkMeSZtTQyi6qwez.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Capro espiatorio",
+      "overview": "Bull e Benny difendono una giovane madre accusata di favoreggiamento nei confronti del marito, un estremista responsabile di un atto terroristico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z0OirG4XUEPM30YbT46QPeWWPoX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Una vita per la vita",
+      "overview": "La T.A.C. difende uno scienziato accusato di aver rubato all'azienda farmaceutica per cui lavorava la propria ricerca scientifica sul Parkinson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mItjRAgRATLfzbsAEPFkokapsy5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Lo spirito del tempo",
+      "overview": "Bull usa la libertà di parola del Primo Emendamento per difendere il cliente di TAC, un controverso commentatore di notizie che viene accusato del suicidio di un uomo dopo che lei lo ha accusato in onda di omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aIarL2BZg5w0VpiaBoQLcQXbTxq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Eredità mortale",
+      "overview": "Izzy chiede a Bull di presentare una petizione alla corte per far riesumare il corpo della sua migliore amica quando il figlio della donna sostiene che sia stata uccisa, nonostante la sua morte sia già stata dichiarata accidentale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jzc2NSuN8sHQTUXnEcjxSVWbkMU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Verita e riconciliazione",
+      "overview": "Vengono rivelate le origini della TAC attraverso dei flashback in cui Bull, nel cercare di ottenere un nuovo processo per un uomo condannato ingiustamente, s'inventò una nuova attività come analista processuale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kMimWjPpO45sb8kTjR3gT84eUhd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Prova contraria",
+      "overview": "Il giovane Leo è accusato ingiustamente dell'omicidio del detective Kaminsky, l'uomo che 12 anni prima arrestò suo padre. La TAC fa presentare alla Procura la richiesta di annullamento della condanna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8iSHWRA2JF0g6yUeiTTynrjON6S.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "La legge della giungla",
+      "overview": "Holly Kerrigan spara e uccide il ricco filantropo Roger Navarre mentre partecipa al funerale di una giovane donna che si è suicidata. Quindi gira la pistola su se stessa ma viene placcata da un altro partecipante prima di premere il grilletto. Dice a Bull e Benny che vuole dichiararsi colpevole e accetterà volentieri la sua punizione, inclusa la pena di morte. Dopo aver ascoltato la sua storia e aver appreso che Navarre ha molestato diverse giovani donne tra i 14 ei 16 anni, Bull e Benny alla fine decidono di presentare una dichiarazione di non colpevolezza per infermità mentale. Ottengono un esperto per testimoniare che Holly probabilmente soffriva di una forma di PTSD, portando alle sue azioni al funerale. Come strategia di prova, Bull chiede ad alcune delle vittime di Navarre di sedersi in tribuna. Queste donne si alzano durante le discussioni conclusive, ognuna confessando di aver avuto un ruolo nell'aiutare Holly a uccidere Navarre, il che porta a un errore giudiziario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nlsWa8ToAaf7EMu35bpB7dlJmx8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Il ladro poeta",
+      "overview": "La figlia di Chunk, Anna, gli chiede di rappresentare Callum Hartwell, un quattordicenne dopo è stato accusato di furto d'auto e aggressione. Anna dice anche a suo padre che sta uscendo con il suo professore, Brooks, che ha circa dieci anni in più. Callum, che in precedenza aveva accettato con riluttanza il crimine tramite messaggio, viene concessa clemenza se nomina i suoi complici. Callum rifiuta, lasciando TAC con una dura battaglia al processo. Chunk diventa sospettoso del vivo interesse di Brooks per Callum e chiede a Taylor di indagare di nascosto su di lui. I suoi sospetti sembrano essere confermati quando Taylor rivela ingenti depositi sul conto bancario di Brooks. Tuttavia, Brooks scopre di avere ragioni legittime per i depositi, mentre Callum finalmente rivela i suoi co-cospiratori: la sua ragazza Vanessa e suo fratello maggiore Victor, che comandava.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/52sjDEv8hM3H8lK3c43WCouRxTi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Recupero minori",
+      "overview": "TAC difende Hank Alston, un ex ranger dell'esercito che ora è un esperto di recupero infantile. L'ultima cliente di Hank è Heather Shaughnessy che gli ha fatto causa per frode dopo che non è riuscito a restituire sua figlia dal padre russo che l'ha rapita e portata nel suo paese d'origine. Hank non deve solo dimostrare di aver lasciato il figlio di Heather in Russia per la sua sicurezza, ma che ha avuto successo nel recuperare altri bambini. Questo si rivela difficile perché i precedenti clienti di Hank vogliono rimanere anonimi per paura che i loro coniugi tengano un altro rapimento. Danny è in grado di rintracciare una madre i cui due figli Hank sono guariti, ma non vuole testimoniare perché il suo ex marito brasiliano, Beto, è attualmente in città. TAC individua Beto e lo mette sul banco dei testimoni, dove diventa un testimone ostile e alla fine ammette che è stato Hank a portare i suoi figli in Brasile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k0aLCZhQgKMaF056KUOhdeM5kN4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Fidati di me",
+      "overview": "Mentre Benny sale in vantaggio nei sondaggi per diventare procuratore distrettuale, Bull viene avvicinato da David Sherman, il procuratore distrettuale che si è recentemente dimesso in mezzo a uno scandalo relativo al contributo alla campagna rispetto alle accuse respinte a seguito di un crollo di una gru che ha provocato morti. Bull accetta con riluttanza il caso per la TAC perché deve a Sherman un favore da quando lui e Benny hanno lavorato su uno dei loro primi casi. Bull chiede a Benny di fidarsi di lui, senza indicare che lo stesso Benny sarebbe interessato se rifiutasse la richiesta di Sherman. Bull, Chunk e il team cercano di sostenere che le accuse contro Sherman sono motivate politicamente, dato che il procuratore generale che ha avviato il caso si è candidato contro Sherman per un seggio aperto al Senato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eJiajSlEdvM9aWlakF9U0cQFygh.jpg",
+      "runtime": 43
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Scomparsa",
+      "overview": "Astrid, la figlia di Bull, viene rapita. La T.A.C. deve fare appello a tutta la sua esperienza per trovarla. Bull sospetta che il rapitore sia qualcuno collegato al suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ujKQKwYUdwUENhQSqUC2QIPJ813.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Spionaggio",
+      "overview": "La difesa della TAC nei confronti di un cliente, processato per aver divulgato segreti governativi, è resa difficile dalle reazioni emotive di Bull; il quale, evidentemente, non ha ancora superato il trauma del rapimento di sua figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4tqCprFc8iFV6M1kckN85krxd2e.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Quando i ragazzi ricchi uccidono",
+      "overview": "Bull, che soffre ancora di attacchi d'ansia dal rapimento di sua figlia, accetta di difendere il figlio di un imprenditore, accusato di aver ucciso la sua ragazza del liceo 22 anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t0KjUXCVh3QpknvdoXSYXLxGYXE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il peso della corona",
+      "overview": "Bull si gioca tutte le risorse della TAC in una Class Action contro una ditta produttrice di pericolose sigarette elettroniche che hanno causato il ferimento di 146 persone e la morte di una.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cIPvIrG1egzsBppFOg4x53tz8q5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Re Bull",
+      "overview": "Per evitare che i suoi problemi con la Giustizia non siano d'intralcio, il team della TAC chiede a Bull di non prendere parte alla difesa di un uomo d'affari portato in causa da due delle sue tre figlie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f6Bqfu0d07bujMHzUQBtHNmx7xh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "L'angelo custode",
+      "overview": "Mentre Olivia cerca di capire se riuscirà a difenderlo contro l'accusa di corruzione, Bull, per distrarsi, accetta il caso di un'ostetrica accusata di frode professionale ed esercizio abusivo della professione medica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/76jceesSz0f3kvLGJlGP4ZCg7qs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Uomo di fiducia",
+      "overview": "I problemi legali di Bull passano dal professionale al personale quando nuove prove coinvolgono sua moglie, Izzy, nel suo processo per corruzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fdlZbFfKcq9NWbLldmpFxaCuFTg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "La nevicata",
+      "overview": "A Bull e Chunk serve un miracolo di Natale per evitare 15 anni di prigione ad una giovane assistente di un'agenzia sportiva, accusata di aver fornito una dose letale di droga ad una famosa atleta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bYKX6cYhV8bRoBhjMbLcdanHwKb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Algoritmi",
+      "overview": "Bull aiuta una donna a citare in giudizio gli sviluppatori di un programma per computer che ha erroneamente identificato suo figlio come un criminale, portandolo ad essere ucciso dalla Polizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v4OgOOXDPuGiHkYBvzW0BSpoSIy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Inchiostro rosso sangue",
+      "overview": "La T.A.C. difende una donna che ha ucciso il suo capo a causa dei disturbi causati da un tumore benigno che le comprime il cervello. Nel frattempo, Bull è costretto a cercare una persona che rimpiazzi Marissa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/YOPMWOReyCcM24gjE7W5kaDpPw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Questioni di famiglia",
+      "overview": "Primo scontro in tribunale tra la T.A.C. e Marissa dopo che quest'ultima ha lasciato la società di Bull per andare a lavorare con Bradley Lena. Taylor deve affrontare Erik che vuole l'affidamento di Mauricio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5uQKkwqi8n6csWxGZoF1X0IDrgX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "La famiglia è la famiglia",
+      "overview": "La T.A.C. aiuta un uomo a scagionarsi dall'accusa di frode, reato commesso dal padre. Intanto, Bull riceve la visita del fratello, Jake, con cui non parla da tredici anni, dalla morte della sorella Jennifer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ggqpe4t1eDTD1Sr9FF7PijoEghV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "La strada più difficile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5oI7rwmcWq2j3sJta818LkRHt2E.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Agorafobia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o1gQNjSwicKyaTvkvGVZ97X76Gm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "L'angelo della morte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bUVLOaryGRmTCVSgKYmRAdbsyLB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Conflitti di coppia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AnB5aIxJXqYLsxWNmok37dI9NPO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Amore per gli animali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xpw9aCw3qkz0ttrY5yJiWdaxfiC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Il migliore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ksCow9zKJB9q4rdvi4o3kmsUMv7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Aperture",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iuORf0Yg7DWHMc5BV6bWwNILavu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "La busta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/is8crjVM3n0mtuuBQOa4t88I6Fn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Un conto da saldare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hcK4yV4yviXqHHUmOzmt98AmSC1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Addio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zxliLvkWUX2Hv3MWhfO5QPvIhDN.jpg",
+      "runtime": 43
+    }
+  ]
+}

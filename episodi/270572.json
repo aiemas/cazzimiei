@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Piggy",
+      "overview": "Un gruppo di ragazzi sopravvive a un incidente aereo e tenta di organizzarsi su un'isola tropicale. Tra loro c'è il giovane Piggy che, insieme a Raph, prova a radunare i dispersi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ZP27SAbqK4Z668zQW5Mzg3ECt7.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Jack",
+      "overview": "Nel gruppo di ragazzi affiorano le prime fratture e l'ambizioso Jack, rompendo con Ralph e promettendo divertimento e caccia, decide di formare una tribù autonoma separata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w6Ab7VyVn8XLcnW6MCn9wYr6EmK.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Simon",
+      "overview": "Con l’arrivo di una tempesta, la tribù di Jack ruba il fuoco al campo di Ralph. La società dei ragazzi scivola nel caos e Simon, sensibile e introspettivo, ne paga le conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Z22etOCCcqFfOli4RAn7TlwMY.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 4,
+      "title": "Ralph",
+      "overview": "Mentre l’ordine continua a sgretolarsi, Ralph e Piggy tentano di mantenere una parvenza di civiltà, ma quando la tribù di Jack ruba gli occhiali di Piggy le tensioni esplodono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yCIzsiVnPeRNlJ8w9nt8vLoN8bd.jpg",
+      "runtime": 59
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L’ultimo Mondiale",
+      "overview": "Un’Argentina sicura di sé arriva a Qatar 2022 nella speranza di vincere l’ambito trofeo che è sempre sfuggito a Messi, ma il Mondiale inizia con un colpo di scena sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yOQ6t8dB7TPBKY6pVJcUKXaRY3K.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Possiamo sognare ancora",
+      "overview": "L’ombra di Diego Maradona, così come il suo splendore, aleggiano su ogni mossa di Messi mentre guida l’Argentina nel tentativo di restare in gara ai Mondiali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4UxrpvoWSjP5to2lY6kBlU3KUJl.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Il peso di una nazione",
+      "overview": "Mentre l’Argentina affronta una temibile avversaria ai quarti di finale, le passate delusioni di Leo nelle finali dei Mondiali e della Copa América incombono sulla squadra impegnata nel torneo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3U6mdycxla8k8SdTiZ6ZjMukGi3.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Redenzione",
+      "overview": "Messi, i suoi compagni di squadra e la tifoseria argentina ripongono le speranze di una nazione in una finale dei Mondiali indimenticabile contro la temibile Francia di Mbappé.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rvUh1VodFdX5FLCOHYyAtknHnQi.jpg",
+      "runtime": 44
+    }
+  ]
+}

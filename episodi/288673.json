@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Menarca",
+      "overview": "L'inizio di un nuovo giorno",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q6K86iDYMr8G0xQC5OxDHi34OWo.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Lingua Straniera",
+      "overview": "Nuove competenze comunicative di una cultura sconosciuta",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2BAJUukstdRp5JdJL4KgB1oFXEj.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Scienze Sociali",
+      "overview": "Come interagiscono persone, comunità e società",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rCayKt9PSctLY3Oo85nBvm1ibnq.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Arti Drammatiche",
+      "overview": "Voce, movimento e improvvisazione",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/br1jADm12G7gdN9rSlj3dn0VB4i.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Educazione Fisica",
+      "overview": "Salute, attività fisica e allenamento",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aosEmangiVoqjUIgCcTz8pEUFuS.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Economia Domestica",
+      "overview": "Competenze pratiche per vivere in autonomia",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ggtBh6ZtP3LQL6iHAt3FpT2y0j2.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Letteratura Romantica",
+      "overview": "Il potere delle emozioni e dell'esperienza individuale",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eQRCwK89aL7C0qEfEGrpkqfB2as.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 8,
+      "title": "Fisica Avanzata",
+      "overview": "A ogni azione corrisponde una reazione uguale e contraria",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wcCBQrz9zvQkaxlfFyClGGJGFEO.jpg",
+      "runtime": 49
+    }
+  ]
+}

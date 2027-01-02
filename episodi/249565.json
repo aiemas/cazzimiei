@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Cos'è successo a Charlie",
+      "overview": "La vita di Charlie Quinn viene sconvolta da una sparatoria a scuola, che fa riaffiorare dei traumi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rpAOZbkrAxAQ3hYR5TzvZX6X961.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Cos'è successo a Sam",
+      "overview": "Quando Sam Quinn torna per sua sorella, viene coinvolta nel seguire l'udienza di Kelly Wilson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hnxAPkAnk0L5X3TeuTqg67661Ye.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Cos'è successo a New York",
+      "overview": "Flashback della lite che ha allontanato Charlie e Sam. Sam gestisce abilmente l'udienza di Kelly.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ddwEnDk16RvN34BAKzPFFvF8wCr.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Cos'è successo a Rusty",
+      "overview": "Sam e Charlie indagano sul caso di Kelly. Sam passa un bel momento con Rusty, ma si conclude male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lWMoWLRZNriUh9rHm5cruf8y2Vj.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 5,
+      "title": "Cos'è successo davvero a Charlie",
+      "overview": "Charlie racconta a Sam cos'è successo nel bosco. Poi, una scoperta scioccante alla fattoria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7mYX7RkfpuWQEMBOuC6J3d8IRcV.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 6,
+      "title": "Cos'è successo davvero",
+      "overview": "Huck fa una rivelazione sconvolgente. Le sorelle scoprono cos'è successo davvero a scuola",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3k1fme6Lsg3U4Os5YVyvU3gMb6K.jpg",
+      "runtime": 56
+    }
+  ]
+}

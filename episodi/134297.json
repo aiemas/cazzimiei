@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La sirenetta",
+      "overview": "Olaf si tuffa a capofitto nel racconto del classico della Disney Animation \"La sirenetta\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gZRVGZsORxca8AkKvtadvoQun3k.jpg",
+      "runtime": 2
+    },
+    {
+      "episode_number": 2,
+      "title": "Oceania",
+      "overview": "Nel racconto di Olaf di \"Oceania\" della Disney, il pupazzo di neve interpreta anche Vaiana e Maui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oTClMop9EuRAJDQPQMOnkbcq3OK.jpg",
+      "runtime": 2
+    },
+    {
+      "episode_number": 3,
+      "title": "Il re leone",
+      "overview": "Olaf presenta da un'altra prospettiva del classico della Disney Animation \"Il re leone\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jtQwfG4KQZ9tPw3E5Kst5ztlRyp.jpg",
+      "runtime": 2
+    },
+    {
+      "episode_number": 4,
+      "title": "Aladdin",
+      "overview": "Olaf mostra agli spettatori \"un mondo tutto nuovo\" nel racconto di Disney Animation, \"Aladdin\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pSCOZ3om9Zz5tZi83BDctWzDS4v.jpg",
+      "runtime": 2
+    },
+    {
+      "episode_number": 5,
+      "title": "Rapunzel",
+      "overview": "Olaf \"scioglie i suoi capelli\" per questo racconto del 2010 della Disney Animation \"Rapunzel\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nIuE6OsDM1ARcthzaaMz2dUK2Yg.jpg",
+      "runtime": 2
+    }
+  ]
+}

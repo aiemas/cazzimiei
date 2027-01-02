@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Conquista il potere",
+      "overview": "Ti piacerebbe diventare un tiranno? Ci sono delle regole da seguire. Il manuale di ascesa al potere inizia con una delle dittature più violente: quella di Adolf Hitler.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s9nQwJfU5xgSaR5yNg3NEtMp0pE.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 2,
+      "title": "Annienta gli avversari",
+      "overview": "Una volta raggiunto il potere, bisogna mantenerlo guardandosi alle spalle. Nessuno lo ha fatto meglio di Saddam Hussein, né in modo più spietato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1eCBnRXPJQ6VbpOqrnB0lFvuDHb.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 3,
+      "title": "Domina con la paura",
+      "overview": "Quando tieni sotto controllo la popolazione, è meglio essere amati o temuti? Idi Amin era sicuro di conoscere la risposta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2JSmmPOGOJMheJYazse6DnkeF7V.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 4,
+      "title": "Manipola la verità",
+      "overview": "Intessendo relazioni pubbliche, riscrivendo la storia e applicando la censura, l'autocrate sovietico Joseph Stalin ha manipolato la verità per i propri fini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dx1aopHVdvABTaUBwaJZQRnC7av.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 5,
+      "title": "Fonda una nuova società",
+      "overview": "Libertà di parola? Diritto di assemblea? Da riformatore a dittatore, Muammar Gaddafi sapeva che le libertà civili vanno represse quando si crea una nuova società.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o7igYSqli0N4ufmnYpuVh8GYZmg.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Governa per sempre",
+      "overview": "Conquistare il potere è difficile, mantenerlo lo è di più. In Corea del Nord, la dinastia Kim ha il segreto per governare per sempre: affermare la propria natura divina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h7JB18MWw7i1As55x5ZL4RwN0AE.jpg",
+      "runtime": 30
+    }
+  ]
+}

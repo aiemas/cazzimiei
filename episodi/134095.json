@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Raduno di menti",
+      "overview": "Un detective dilettante riceve un misterioso invito al ritiro segreto di un miliardario solitario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dNS5N20wowE6EoxEWwxzqviLGzo.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 2,
+      "title": "Prime luci dell'alba",
+      "overview": "Darby crede che la morte a cui ha assistito possa essere un omicidio, ma nessuno le crede. Il dolore e lo shock degli eventi la spingono a ricordare il proprio passato sepolto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qiHJdGNgiHD760vIZvMejtmPDaH.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 3,
+      "title": "Sopravvissuti",
+      "overview": "Darby interpreta il ruolo dell'ospite perfetta per indagare sul crimine di nascosto. Scopre che potrebbe avvicinarsi alla verità quando le viene tolta un'altra vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cUlwBnarWGF9eX4edoMvmHK6dQ6.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 4,
+      "title": "Segreti di famiglia",
+      "overview": "C'è un assassino a piede libero e nessun luogo dove fuggire con una tempesta in arrivo. Darby esce dall'isolamento e scopre che il rifugio potrebbe non essere quello che pensava.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ptrurkjsEeujs9g7zhYBjamBrNi.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 5,
+      "title": "Cripta",
+      "overview": "Darby affronta il suo principale sospettato solo per scoprire che le carte in tavola sono cambiate e che si è creata un'alleanza inaspettata. Finché non muore qualcun altro e la sua stessa vita è minacciata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5N29bYJUyqzBHgiWWzWP7CZcJYd.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 6,
+      "title": "Scena del crimine",
+      "overview": "Darby scopre il ritiro segreto all'interno del ritiro. Nel passato, lei e Bill si trovano faccia a faccia con l'assassino della cerva d'argento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uRaYilynGRpqM7DP7vhGEvXY1IV.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 7,
+      "title": "Ritiro",
+      "overview": "Gli ospiti rimasti si riuniscono e scoprono l'assassino tra di loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x0kx4hyoj97MDRNPQYbd56d1PgR.jpg",
+      "runtime": 42
+    }
+  ]
+}

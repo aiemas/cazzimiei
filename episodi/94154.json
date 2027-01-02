@@ -1,0 +1,580 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il tentativo di spodestare il boss di un cartello di trasporti riporta il finanziere Miguel nella sua città in Messico. Una festa in un night club finisce in tragedia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5FpGnC6vjyZWe8VbfLQt5kqk7ny.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Lamberto convoca una riunione urgente dei leader locali del suo cartello, tra cui Epigmenio. Un funerale riunisce due vecchi amici. Asya riceve notizie gravi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pe4wU77vJQ8dACLLDSYrr43CLPN.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Miguel torna a Ciudad Jiménez, dove un incidente sfiorato gli fa conoscere una nuova amica. Chisca si abbandona a uno stile di vita rischioso per dimenticare un trauma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gBoXWpGJQkSPrczvXv7JSkT7xEI.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Sul campo da golf, Miguel fa una proposta a Carlos Duarte, poi va a Miami per fondare una società fittizia e trovare qualcuno che la gestisca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e4b59w94kZ3zLNdlEAuqt1Smbd7.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Dopo che Miguel torna a Città del Messico, Epigmenio ordina a Tacho di ucciderlo. Lamberto scopre una terribile verità riguardo alla morte di suo figlio 16 anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rY6IEpJTnr6kVvaUQnU1vH5F6dg.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Per Miguel e Adela una serata in un pub ha risvolti imprevisti che portano a una riorganizzazione all'interno di El Salado e a un cambio di residenza per i Garza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yzyaRPT5nIxhMc2LGKW1fiicMWq.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Epigmenio inizia a stringere nuove alleanze. Chisca rende la vita difficile ad Adela. Uno dei contatti nella mafia russa di Karina le dà la caccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ffwmuCA6aoSk3zMG7P336EAggrB.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Miguel cerca di eliminare una minaccia per i suoi piani: Sergei. Mentre interroga i genitori di Natalia, Héctor scopre un indizio. Chisca impara a usare lo spyware.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nS8nXisp4GQ2XJLWSdq3Z76lXgK.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Miguel prova a eliminare gli altri offerenti all'asta per il prototipo Grace. Jorge inizia a lavorare con Kenia e Flaco. Chisca pianifica la sua vendetta contro Valentín.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x0tgC8Iz4evGlu4V7VTHOAHsWDW.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Miguel mette in moto un piano d'emergenza per salvare Peligros e tenere in piedi il suo piano per l'asta. Intanto a Madrid, Chisca incontra Valentín.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gXe9F18e2jDlJNXE6V5PvlpEefW.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Héctor e Claudia esaminano il contenuto dell'armadietto e Jaramillo tortura Miguel per scoprire per chi lavora. Chisca trova un modo per attirare Valentín in Messico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qhlpweZlSyWuz5lzwCTnPX87WK8.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "Epigmenio si vendica contro Enano mentre in Colombia Miguel cerca di sfuggire agli uomini armati che lo inseguono. Adela aiuta Jorge a scegliere un regalo per Kenia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cJLHIC6bgl2z4wS6lZiBeDAONCJ.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "Chisca mette in atto un piano per uccidere Valentín, ma una svolta inattesa le fa avere un ripensamento. Intanto Jimena rivela a Miguel i suoi sentimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s3EHmmffjzaFeTxiqnFidihLgIn.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "Héctor fa decrittare il computer di Natalia da Flaco. Miguel porta Adela a Miami per una festa professionale. Valentín incoraggia Chisca a comportarsi male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/prAg15luMJwWdOODy1h9KW05T6y.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "In un'emergenza Jorge scopre la natura di Valentín. Howard mette sotto controllo il telefono del prestanome di Ecogreen. L'abilità alla guida di Adela è messa alla prova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sAeJtQiDksQ70i7u5CJDW9qXbiA.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "Vladimir cerca vendetta contro i rapitori di sua figlia. Héctor interroga l'ex collega di Natalia, mentre i fratelli Pacheco ricevono istruzioni speciali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2GRAjjYGkayeqOCPxXx8gFxT5kg.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "Durante l'incontro con i fratelli Pacheco, Miguel riceve una richiesta segreta di aiuto e Jimena si ritrova costretta a incontrarsi con Epigmenio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yrr4JFBe69qDI3Hp7xFmcXltWK4.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "I fratelli Pacheco fanno irruzione nel ranch di Ciudad Jiménez. Adela scopre il lato più freddo di Miguel ed Héctor fa visita in carcere all'assassino di Natalia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3XReOZRjYYyC0KRzJtlaCQs9m2Y.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "Miguel guida il salvataggio di Dora. Kenia è incaricata di distrarre Jorge per evitare che scopra la brutta notizia. La bomba sull'auto di Héctor è pronta a esplodere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uDGMyVOFbklkPCRUthkMb2t1pZ9.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "Jorge scopre perché Kenia l'ha invitato a casa sua, mentre Miguel prende una decisione che turba Jimena. Una telefonata porta Dora a chiedere a Peligros un grosso favore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/54qD7UKy2e8CWtEKAxWypC0UmsR.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "Adela tiene un discorso alla festa per il lancio della fondazione. Héctor va a Ciudad Jiménez per interrogare il proprietario del night club in cui è morta sua sorella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3b5BziPDeP7yXDHIaZQ0rFGrZVi.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "Tadamichi manda Miguel a stringere un accordo con la mafia serba, ma Epigmenio lo scopre e decide di interferire. Adela incontra un uomo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fupkc0BwN1Yrpqs6czcOYRGUHXC.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 23,
+      "title": "Episodio 23",
+      "overview": "Miguel cerca in tutti i modi di trovare la droga rubata. Jimena fa una proposta sorprendente a Chisca, mentre Héctor si mette in una situazione difficile con Juana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xWtgzHgqeHvniMGfyYr9SsNdBkE.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 24,
+      "title": "Episodio 24",
+      "overview": "Miguel organizza una distrazione per portare a termine un delicato scambio. Adela e Víctor escono insieme, mentre Héctor trova un indizio nel telefono di Juana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nyyyLY3sfJy72eyHeXumvayt2LL.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 25,
+      "title": "Episodio 25",
+      "overview": "Quando i suoi uomini cadono nell'imboscata di Halcón, Epigmenio si rivolge a Duarte. L'agente dell'IRS Howard va a far visita al CEO di Ecogreen.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uwtkbYhhgHslMOMbG3WbyWBUT5d.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 26,
+      "title": "Episodio 26",
+      "overview": "Jimena incontra Hans Pritken nel suo laboratorio e dà un'occhiata in giro. Víctor fa un gesto eclatante per Adela, mentre Héctor pubblica un articolo di denuncia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v3INVYV6VxY7TUzhcziQcfyQVhP.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 27,
+      "title": "Episodio 27",
+      "overview": "Dopo l'ultimo guaio di Chisca, Miguel la manda a disintossicarsi. Un uomo di El Salado mostra la sua vera natura e gli hacker scoprono come introdursi nel laboratorio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eR0qrSHvofW2liJvYhkoyB8KgOd.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 28,
+      "title": "Episodio 28",
+      "overview": "L'arrivo di Jimena nel laboratorio con Pritken complica la fuga della squadra. Miguel ascolta di nascosto una telefonata sospetta di Víctor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xdYIJvHZY3ZnMuSoLVSAgYFMJ3J.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 29,
+      "title": "Episodio 29",
+      "overview": "Miguel trova il modo di assumere Alí Farchala proteggendolo da Pritken. Jimena usa Chisca per guadagnarsi il favore di Miguel. Ángel e Chisca provano qualcosa di nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zAgNalM3gv4VvkrkWKTDUh5ANFc.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 30,
+      "title": "Episodio 30",
+      "overview": "Miguel è sempre più sospettoso di Coyote. Un viaggio nella loro città natale avvicina Adela e Miguel, mentre Ángel si vendica su Chisca per la sua infedeltà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iUzgHp9LU4ytysdoxBXuZ3ED336.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 31,
+      "title": "Episodio 31",
+      "overview": "La moglie di Héctor torna a casa nel momento peggiore. Miguel deve fare i conti con la sua paura di innamorarsi. Il video di Ángel giunge all'attenzione dei Garza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/buCwz7xuBhaGFtGn58G0ZtnVyFt.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 32,
+      "title": "Episodio 32",
+      "overview": "Chisca si presenta alla moglie di Valentín. Claudia avverte Ana che Héctor sta scrivendo un articolo pericoloso, mentre Jorge chiede a Kenia di concedersi a lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xJIBEHO5niOPg25zMh4oyHwAi4x.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 33,
+      "title": "Episodio 33",
+      "overview": "La reazione di Miguel all'articolo porta Adela a prendere una decisione. Epigmenio viene tradito da uno dei suoi, mentre Valentín dà un compito a Chisca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n6KlNCDVuuNoSz631IDGbsajvVQ.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 34,
+      "title": "Episodio 34",
+      "overview": "Héctor pubblica un articolo con le rivelazioni di Chano. Duarte scopre che l'IRS sta indagando su Miguel, mentre Adela affronta il vagabondo che continua a vedere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rfcSw2AOt1Tfw5yQxaiUKXFYNbq.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 35,
+      "title": "Episodio 35",
+      "overview": "Adela confida a Dora ciò che Gato le ha confessato. Zaragoza vede una prova del tradimento di Coyote, mentre Miguel cerca di negoziare una tregua tra Jun e Goro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ltXNdh3k94dCOBGolfOExDC2RTO.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 36,
+      "title": "Episodio 36",
+      "overview": "Miguel corre contro il tempo per salvare Tadamichi da una trappola, mentre Valentín riceve informazioni da Chisca. In casa Garza arriva un nuovo ospite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ArAnTmIcpUKNABWCpia2jiCVuJO.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 37,
+      "title": "Episodio 37",
+      "overview": "Miguel propone un accordo a Epigmenio. Mentre Héctor usa un bancomat e rivela così la sua posizione, Dora fa l'errore di usare una linea fissa per chiamare Zaragoza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7TMFigLj1KFZ7InrE7q5PMBggAF.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 38,
+      "title": "Episodio 38",
+      "overview": "Per farsi aiutare a trovare Héctor, Ana chiama Miguel, che viene convocato dalla procuratrice generale. Duarte si rende conto che deve liberarsi di un ostacolo: Miguel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mpwJtxMjlsncGlWSDdAnGvndyzC.jpg",
+      "runtime": 56
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nel caotico disastro che segue l'esplosione, una vita è in bilico, mentre un'altra è perduta. Ishiro cerca di tenere Chisca sulla retta via.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kSWP1WhIypBCDfcsaczVH6KBeQU.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La procuratrice indaga sul corriere che ha consegnato la bomba. Dora decide di tenere segreta la persona che si nasconde dietro l'omicidio dei genitori di Miguel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eto2HI5N60d5YgFfMrFEDZCbblR.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Héctor rintraccia i risultati della perizia balistica del caso di sua sorella. Chisca accede alla videocamera del laptop di Valentín. Miguel testa l'efilina su di sé.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m0SI9LzyQHsCnFnxRM9iuGUVhlv.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Ishiro è incaricato di rubare i telefoni di Adri e del padre per cancellare i messaggi incriminanti. Miguel scopre chi ha procurato la droga a Chisca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/897nGwFDBHl0Haz1I1wsf9EBXfW.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Dopo aver appreso che la procuratrice generale è in possesso di nuove prove, Epigmenio richiede un sacrificio a Tacho. Jimena cerca di riconquistare la fiducia di Miguel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ikfhSx0jrlVaAgxr3NwzWs2bics.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "L'agente dell'IRS Howard Toledo assume un hacker per introdursi nella rete informatica della Naga Company. Miguel si reca a Miami, dove un'attrice gli chiede aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6EKzOJTr2v3ptX5npvg9Tj88s0q.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "La Naga Company fa trapelare i nuovi film della Sunny Productions. La procuratrice condivide ciò che sa con Howard. Miguel va in Spagna per negoziare due accordi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQ3GMkCHCrIsW4TBsbN2sM5nTqU.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Miguel visita una cantina a Siviglia in cui vorrebbe conservare l'efilina, ma deve convincere la proprietaria a venderla. Adela incontra una donna vittima di violenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fsLiEn2H1hIwZpLfAVB4AUS67PU.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Chisca acconsente a rubare l'efilina dalla stanza di Miguel, ma prima deve seminare Ishiro. La negoziazione di Miguel con María Terry prende una piega inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9rsaD3wyM4MmsFg9B93LAKqljwc.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Il magnate dell'industria farmaceutica Hans Pritken scopre che il suo tecnico di laboratorio Ali è vivo. Valentín decide di eliminare il suo principale ostacolo: Ishiro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7dg0SNTv1y4pfEra7Ldc9O7ZTj.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Miguel prova una nuova strategia con María Terry. Héctor usa le nuove informazioni sulla moglie di Braulio per spingerlo a ripensare alla sua permanenza dietro le sbarre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/liTmRGR7i1NfIjBktYGZbzg6Pxz.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "Quando Chisca comunica a Valentín le buone notizie, lui e Piero escogitano un piano per lasciare la Spagna con il prototipo. Braulio chiede un favore a Epigmenio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/87LYubUEk3hxRj72gvLGhktQ5Gw.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "Epigmenio assegna a Lobo la sua prossima missione. Kenia riceve un messaggio che la rende nervosa. Miguel sorprende Adela con una serata speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pSijR6361q13SDHRZq2XWFY0lWV.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "Dora fa un giuramento sulla tomba del marito. Il compagno di cella di Braulio mantiene la promessa. Kenia adotta misure drastiche per proteggere Jorge.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rMMZschmZhsMcHayY1ZxBG6d2FD.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "Mentre la vittima della sparatoria lotta per la vita, Duarte affronta la reazione negativa da parte della stampa. Dora fa visita a Tacho in carcere e gli fa una proposta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z1IGMW9thVUQWtLUR7iXvtIjHV9.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "I sicari di Dora seguono Lobo fino al rifugio in cui si nasconde Epigmenio. Quando Braulio si sveglia, Ishiro e Peligros devono farlo uscire dall'ospedale del carcere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mzZNZCm5YnRDIYXIc2HJxY8ebYg.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "Jimena incontra Guido per parlare della sua app. Miguel porta Adela in Nepal, dove è in corso la produzione di efilina. Settimane dopo, la droga va in distribuzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gLbjbMT8Xgoc6LROWtRH2rX3wzg.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "Héctor ordina al medico di dirgli la verità. Peligros scopre che Epigmenio è ancora vivo. Kenia è obbligata a difendersi contro Christian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3gpqAsgaiSMKfBoh3Aja9AXO3HU.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "La tensione aumenta quando gli ospiti di Miguel arrivano sull'isola e sono sottoposti ai protocolli di sicurezza. Kenia corre un rischio per tenere fede all'accordo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jipRJRqqEbpzj5WOAgG2uGn4eL2.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "Kenia cerca di disfarsi del localizzatore in un luogo in cui non potrà essere trovato. Dopo aver fatto una dichiarazione che sconvolge Miguel, Epigmenio cerca un alleato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/umK3K8pBEizGTFgsHC7qcVLG3FA.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "Kenia confessa tutto a Jorge. Nella speranza di scoprire chi ha ucciso i genitori di Miguel, Adela va sotto copertura per fare amicizia con la moglie di Epigmenio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sKyWcSGSEVNViLpGVYlf7C2wtBC.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "Leopoldo, volto della Ecogreen, si rifiuta di firmare i nuovi documenti che Jimena gli presenta. Adela cerca di spiegare a Carmen perché è andata via all'improvviso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lIVL8wHeTLslRu8YxSImEK6jqDo.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 23,
+      "title": "Episodio 23",
+      "overview": "Howard ordina a Leopoldo di rubare a Jimena i documenti che dimostrano che la Ecogreen sta comprando la Pídenos. Duarte affronta un altro candidato alla presidenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4FPjqFLJvyEoMK4kj1mytq4eYJ.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 24,
+      "title": "Episodio 24",
+      "overview": "Miguel incarica la squadra di trovare un modo per recuperare il petrolio perso nella fuoriuscita. Spinto dalla moglie, Héctor torna al lavoro. Dora fa una visita segreta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bC37kRfid1FhJtvMQ4uaFBKK1zT.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 25,
+      "title": "Episodio 25",
+      "overview": "Tacho escogita una fuga dalla prigione e inizia a metterla in atto. Qualcuno scopre per caso la relazione clandestina tra Lobo e Carmen e ne ottiene una prova su video.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/724PbR0dYKXnZp6CtRhoPTDGhg8.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 26,
+      "title": "Episodio 26",
+      "overview": "Tacho affronta Epigmenio. L'hacker di Howard riesce a penetrare nella rete della Naga Company. Adela convince Carmen ad aprirsi con lei sui genitori di Miguel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iIwve8ICSWlZdRePHZqjs1WndeL.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 27,
+      "title": "Episodio 27",
+      "overview": "Miguel arriva a Miami, dove Howard ha preparato un'esca per intrappolarlo. Adela resta scioccata alla vista di Carmen. Ishiro prepara una serata speciale per Chisca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ghnrCQ3wD5kQPNwRjmzyoVEhSXp.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 28,
+      "title": "Episodio 28",
+      "overview": "Tacho incarica i suoi genitori di raccogliere informazioni sulle recenti attività di Miguel in Messico. Jorge sospetta di Kenia e decide di pedinarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ohQwq96trstVW64KDiaQiNNTL9s.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 29,
+      "title": "Episodio 29",
+      "overview": "Adela considera attentamente la proposta che ha ricevuto. La procuratrice generale riceve una soffiata sull'arrivo di una spedizione di efilina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ezQG792YS4ECtlNfwER26JlZXc.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 30,
+      "title": "Episodio 30",
+      "overview": "Howard minaccia di mandare in carcere Karina Grishenko per convincerla a far cadere Miguel in una trappola. Jorge chiede a Flaco di indagare sull'uomo che ha fotografato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gHYpdhekssHj8MrKssRjcAzgDkw.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 31,
+      "title": "Episodio 31",
+      "overview": "Adela deve trovare un modo di eliminare la propria foto dal telefono di Carmen prima che Epigmenio veda sua moglie. Ishiro intraprende la sua prossima missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lfE55i8cvvMEtneyJDIpu77E6jO.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 32,
+      "title": "Episodio 32",
+      "overview": "Un giudice offre a Edna uno spiraglio di opportunità per raccogliere prove compromettenti su Miguel. Howard scopre che Adela è a Miami e la mette sotto accusa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dLACPmg7aKtTnjxybb8F2AaiVQz.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 33,
+      "title": "Episodio 33",
+      "overview": "Adela cade nella trappola di Carmen. Hans Pritken costringe Jimena a chiamare il nuovo capo del laboratorio di efilina. La segretaria di Duarte dà una pista a Héctor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ugQnEh6G4Us3LzTnBVteZINMpbI.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 34,
+      "title": "Episodio 34",
+      "overview": "Quando Duarte mette in giro voci che potrebbero far crollare il traffico di droga gestito da Miguel, Héctor contrattacca pubblicando la foto che ha scattato in segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kf999sfUVuL4CaV7pegVbRvSvA7.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 35,
+      "title": "Episodio 35",
+      "overview": "Gli scienziati di Miguel indagano sull'esatta causa della morte delle vittime. Kenia prova a entrare nel sistema in cui Flaco ha salvato dati top secret.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bNrJ8Biq5pAb2TuV5N0UCg8fn2i.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 36,
+      "title": "Episodio 36",
+      "overview": "Flaco pedina Kenia. La ricompensa offerta a chi rivela dove si trova Epigmenio tenta uno degli uomini di Jaramillo. Edna ascolta per caso una telefonata orribile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qDhlpif07RHxXGEDOunYu4nvxYV.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 37,
+      "title": "Episodio 37",
+      "overview": "Kenia cerca di mettersi in salvo e Adela implora Miguel di risparmiarla. Dopo l'arresto della produzione di efilina i soci di Miguel prendono in mano la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/crwSM8imebvgWMMIdQGU981XtEZ.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 38,
+      "title": "Episodio 38",
+      "overview": "Jorge ricorda quanto aveva dimenticato. Héctor aiuta Edna a trovare Braulio in modo che questi possa testimoniare contro Duarte. I soci di Miguel decidono di sostituirlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uc5L1wyMBktlX4hWC08XmBkAJpa.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 39,
+      "title": "Episodio 39",
+      "overview": "Jorge chiede di parlare con Epigmenio. La testimonianza della segretaria di Duarte avvia un'indagine della scientifica sulla causa e sul luogo della morte di Natalia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A5aGzRRSvQxWEKquI81RnRXHvpY.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 40,
+      "title": "Episodio 40",
+      "overview": "Sconvolto alla vista della strage, Jorge si mette alla caccia di Epigmenio. Duarte cerca disperatamente di fuggire dal paese. Jimena esce di scena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jRbfrbDZuNeyAoa9svAqMHBY91v.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 41,
+      "title": "Episodio 41",
+      "overview": "Un mese dopo viene attuato il piano di vendetta per eliminare i soci che hanno tradito Miguel, tra i quali Piero, Kuang, Drenka e la mafia russa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A4Yb0HfbFfjx5bfeVS8w5Xu8yg3.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 42,
+      "title": "Episodio 42",
+      "overview": "Miguel ingaggia Héctor perché lo aiuti a incastrare il cartello del Valle per i recenti omicidi dei boss della droga e riveli a Edna dove si nasconde Epigmenio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hmnhlHHAkLRMNVHQjzuafWakf9B.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 43,
+      "title": "Episodio 43",
+      "overview": "Gary trova l'auto che l'aveva seguito fino da Kenia. Carmen chiama Adela chiedendole un incontro. Miguel nota un particolare strano nella registrazione audio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hiV0YthsmvMyB1ICRRJ8gdInuzG.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 44,
+      "title": "Episodio 44",
+      "overview": "Miguel va da Epigmenio per chiedergli della registrazione audio. L'arresto di Edna ha conseguenze inaspettate. Dora rivela a Miguel un segreto da lungo tempo nascosto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/26Db85REmZ5zWCSzJTsiJbcgvTU.jpg",
+      "runtime": 56
+    }
+  ]
+}

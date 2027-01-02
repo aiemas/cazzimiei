@@ -1,0 +1,886 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il signor Monk torna al lavoro",
+      "overview": "San Francisco. Adrian Monk viene chiamato da un amico poliziotto ad indagare sull'omicidio di una giovane donna. Nel frattempo il candidato sindaco, Warren St. Claire, tiene un comizio elettorale durante il quale un cecchino spara sul palco colpendo la sua guardia del corpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qpG7g69ioaknyrgMaLGIVbmvpf9.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 2,
+      "title": "Il signor Monk e la medium",
+      "overview": "La moglie dell'ex-capo della polizia, Harry Ashcombe, è scomparsa. Le autorità si mettono alla sua ricerca. Monk si offre di collaborare alle indagini per ritrovarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xNSaV5VEA7pi2tfSMX2zU2MD6R5.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il signor Monk e Dale la \"Balena\"",
+      "overview": "Prima di venire aggredita e uccisa, il giudice Kate Lavinio avvisa la polizia della presenza in casa sua del grasso Dale Biederbeck come omicida di un giudice. L'uomo, detto anche 'la balena', pesa 360 chili",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nYLuafjAH3qfoRVLm4DSHlocZj8.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor Monk e la ruota panoramica",
+      "overview": "Un rude poliziotto sale su una ruota panoramica con un informatore; quest'ultimo urla e viene trovato subito accoltellato. L'uomo si dichiara innocente, ma il problema è che se risulterà colpevole, si vanificherà la sua testimonianza contro un criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pwccITvn02ltU7Q7zYs8m44M4uu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il signor Monk va in manicomio",
+      "overview": "Monk entra nella vecchia casa di Trudy con lo scopo di preparare una cena per festeggiare l'anniversario del loro primo incontro: per osservazioni, viene internato per 48 ore in un istituto nel quale quattro anni prima è avvenuto un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o3diN6PyrSXWN6RGBfe1m8mmYUp.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Il signor Monk e il rapinatore miliardario",
+      "overview": "Il poliziotto Archie Modine spara ad un rapinatore armato di coltello che lo aveva aggredito. L'uomo non è un semplice criminale, è Sidney Teal, magnate dei software.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xpgQ4aYEoCHVxKSgpUe4szdy3Sz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il signor Monk e la donna perfetta",
+      "overview": "Lou Pratt, un noto avvocato, viene assassinato e tra le carte bruciate, vengono ritrovate quelle di un suo cliente, un documento riguardante Lloyd Grayson, un ex berretto verde, il quale aveva avuto dei contrasti con Pratt poiché gli aveva fatto perdere una causa contro il garage della vicina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x79viIOxqgVlvxokq6pdZnxJiCO.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Il signor Monk e il maratoneta",
+      "overview": "Una donna viene strangolata e buttata giù da un palazzo durante la maratona cittadina, e Trevor McDowell, amante e principale sospetto, ha un alibi di ferro: partecipava alla maratona, peraltro di fianco ad un vecchio atleta nigeriano idolo di Monk.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qCe8Ky4lVx2DYtEfzXR9JhImhYe.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Il signor Monk va in vacanza",
+      "overview": "Finalmente Monk, Sharona, e Benjy sono in vacanza, in un rinomato hotel sede anche di importanti convegni finanziari. Da un telescopio, Benjy vede in una finestra dell'albergo l'omicidio di una donna, ma quella stanza risulta pulita, e la donna che vi abita è viva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gTNNlxnvBpGAl6d1vMwDp46dle3.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Monk e il terremoto",
+      "overview": "Durante un terremoto, un milionario benefattore viene colpito a morte dalla giovane moglie, che fa credere sia stato un incidente a causa del sisma. Ma Monk sospetta l'omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oM9nXxjay4tOMYhlEcrBTPEoZUF.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Il signor Monk e il cantante country",
+      "overview": "Il manager del famoso cantante country Willie Nelson viene ucciso in un vicolo, dalle cui telecamere vi risultano essere entrati solo la vittima, Nelson, che voleva incontrarlo poiché lo sospettava di furto, e una vecchia cieca, che ha sentito gli spari e la voce di Nelson minacciare l'uomo. Ma Monk, fan con la moglie di Nelson, decide di aiutarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fbQmMlKnguOVP6HYJIfmYRasPlf.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor Monk e l'aeroplano",
+      "overview": "Monk e Sharona si recano dalla zia di lei, e prendono l'aereo. Monk vede all'aeroporto i coniugi Chabrol, e nota poi la moglie in aereo: sembra più alta, non si ricorda di essere vegetariana, non riconosce un vecchio amico. Il detective sostiene che il marito abbia ucciso la vera signora Chabrol, ricca ereditiera, e l'abbia sostituita con l'amante, una sosia perfetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vXEo6XP7kiEnxmtHq8NUMaVQWbO.jpg",
+      "runtime": 45
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il signor Monk torna a scuola",
+      "overview": "L'insegnante d'inglese Beth Landow cade dalla torre dell'orologio. Un apparente suicidio, ma Monk sospetta che sia una messinscena, e sia stato un omicidio compiuto dall'amante, Derek Philby, professore di scienze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lvQyQ7QC3z9GA20UanyOS1av9eZ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Il signor Monk va in Messico",
+      "overview": "Un ricco studente di San Francisco, in vacanza in Messico, muore durante un salto con il paracadute, poiché questo non si era aperto. L'autopsia rivela che la causa della morte è in realtà annegamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uHzi2365ZOWDOI1zhEhjpPP2JKy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il signor Monk e la partita di baseball",
+      "overview": "Il CEO Lawrence Hammond, al centro di una bufera finanziaria, viene trovato morto con la moglie. L'assassino ha sparato ai due mentre erano fermi in auto. Le ultime parole di Hammond sono state \"Grassoni consumano entusiasti quindici pizze\". Monk indaga, e scopre che la donna era legata sentimentalmente al giocatore di baseball Scott Gregorio, che ora gioca male e rischia di non riuscire più a battere un precedente record.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iZyYGI8PtzPIq09D0lrSa5iDsXs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor Monk va al circo",
+      "overview": "Un acrobatico killer irrompe spettacolarmente in un bar e uccide un avventore, presentatore in un circo. Monk sostiene che l'assassino sia l'ex moglie Natasha Lovara, trapezista nota come \"La regina del cielo\" che però ha una caviglia distrutta in seguito ad un incidente avvenuto due settimane prima dell'omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8h4ZUHdOqp44QcdWPgYv0ykNx78.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Il signor Monk e l'uomo più vecchio del mondo",
+      "overview": "Alla vigilia del suo compleanno, un uomo di quasi 115 anni muore in circostanze sospette. Karen, moglie di Stottlemayer, sostiene si tratti di un omicidio, e chiede al marito di aiutarla. L'uomo è in rotta con Karen e, cacciato di casa, si fa ospitare da Monk, ma la convivenza si rivela un disastro per entrambi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z6AYVnyfHP85e2E7PatPEnqIH6f.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Il signor Monk va a teatro",
+      "overview": "Gail, sorella di Sharona, è attrice in uno spettacolo teatrale in cui deve uccidere un personaggio interpretato dall'ex ragazzo Hal. Il coltello finto con il quale lo colpisce è in realtà vero, e l'uomo muore sul palco, durante la prima, di fronte a trecento spettatori tra cui Monk, e la stessa Sharona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1WPglzzq5Kxyiu79cJnlXkLszsf.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Il signor Monk e l'indiziato in coma",
+      "overview": "Monk sospetta di un ragazzo che crede che abbia ucciso sua sorella con un pacco bomba. L'unico problema che il suo sospettato è in coma. Intanto Sharona riceve una visita dal suo ex marito Trevor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jBnazEUU8JJLXwtG7IOAF2o6rDn.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Il signor Monk e il playboy",
+      "overview": "Quando l'editore di Sapphire Magazine viene ritrovato morto nel suo studio strangolato da un bilanciere, tutti pensano ad un incidente meno che Monk. Monk comincia ad indagare e tutti gli indizi portano ad un famoso playboy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4etjQagkfE532ONVAD0HBq3mOn9.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Il signor Monk e il 12° uomo",
+      "overview": "Monk è chiamato ad indagare su una serie di omicidi seriali, trovando un collegamento tra le vittime prima che il killer colpisca ancora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/klrkedxUxCdrBpcPs6hUWPcxhNX.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Monk e il fattorino",
+      "overview": "Monk indaga sulla morte del suo fattorino, che come ogni giorno gli lascia il giornale davanti a casa sua e proprio davanti a casa sua è stato trovato ucciso. L'assassino ha rubato inoltre il giornale che il fattorino aveva messo davanti alla casa del signor Monk, come se qualcuno non voleva che lo leggesse.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zWDMb2hljF1bypnoYhDymlNHSmC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Il signor Monk e le tre torte",
+      "overview": "Il fratello di Adrian, Ambrose, lo chiama perché crede che il suo vicino di casa abbia ucciso la moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pe3RWXCPA02mh09RsGoOERrY7Em.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor Monk e la star della tv",
+      "overview": "L'ex-moglie di una famosa star di un popolare show poliziesco viene uccisa a coltellate in casa sua, mentre lui era in giardino a parlare con dei giornalisti e dei paparazzi. Monk indaga e crede che sia stato proprio lui a commettere il delitto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5DtIxby3VGFYsX7pOFiRwio40O6.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Il signor Monk e la nonna scomparsa",
+      "overview": "Una studentessa di legge assume Monk per ritrovare i rapinatori che hanno preso sua nonna. La studentessa promette a Monk che se ritrovarà la nonna, parlerà con la polizia per il suo reintegro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a6qToYD2Gyqsb4AkRrLPKGC5LTn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Il signor Monk e la moglie del capitano",
+      "overview": "Un autista di un camion rimorchio viene ucciso da un cecchino su strada, il camion sbanda e si schianta contro la macchina di Karen, la moglie del capitano Stottlemeyer lasciandola in coma. Monk e il capitano indagano per trovare il cecchino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s6HINaz0VJ19pOxjzaaxoh9GVUI.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signor Monk si sposa",
+      "overview": "Il tenente Disher, che ha dei dubbi sul matrimonio di sua madre con un uomo molto più giovane di lei, chiede ad Adrien e alla sua assistente Sharona di aiutarlo a verificare se l'uomo davvero ama sua madre. Il primo elemento sospetto è il fatto che, subito dopo le nozze, il giovane marito ha convinto sua moglie dell'esistenza di problemi nel loro matrimonio: la coppia si è iscritta a un corso terapeutico per la cura dei problemi matrimoniali tenuto da un'associazione la cui sede è in una casa che era proprietà di un cacciatore di oro del periodo della febbre dell'oro negli Stati Uniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sh2ISxE6vO786pjOYfCF0BFfmXo.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Il signor Monk va in prigione",
+      "overview": "Un condannato a morte viene ucciso nella sua cella avvelenato 45 minuti prima della sua esecuzione. Monk si infiltra in prigione per scoprire la verità. Se Monk scopre chi ha ucciso il detenuto, Dale la Balena promette a Monk di dargli informazioni su Trudy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iGwmKtBGyPJDReRsDsUMIcW7wAg.jpg",
+      "runtime": 44
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Il signor Monk conquista Manhattan",
+      "overview": "Monk e i suoi amici si recano a Manhattan per rintracciare una persona che potrebbe avere delle informazioni importanti sulla morte di Trudy. Mentre si trova a New York, però, il Detective viene coinvolto in un altro caso di omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ungttDGgM9MsK21P4HsQz0TkJNj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Il signor Monk e la stanza del panico",
+      "overview": "Una simpatica scimmietta sembra implicata nell'omicidio di un produttore discografico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5FKxhEXr3iNG3O76wzbaI6fBxEy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il signor Monk e il blackout",
+      "overview": "Monk indaga su una serie di attentati ad una centrale elettrica locale provocando continui blackout in città. Il problema è che il sospetto principale di Monk è morto anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lGKcdUjLTaZmksRusMQzymxBEv.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor Monk viene licenziato",
+      "overview": "Monk distrugge inavvertitamente alcuni dati di un computer della polizia e un grosso funzionario gli fa togliere la licenza di detective privato. Alla fine riesce a riaverla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uqBlJkplIW8OtqpJ6ZLicrI7hfT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il signor Monk incontra il Padrino",
+      "overview": "Un mafioso chiede l'aiuto di Monk per scoprire chi ha ucciso alcuni dei suoi familiari. Stottlemayer incoraggia Monk al fine di incastrare il boss.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ml71nIRUAwictMxjEVwwlCFGjCd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il signor Monk e le visioni di Sharona",
+      "overview": "Sharona vede un uomo pugnalato che poi scompare. All'inizio crede di essere pazza, ma Monk scopre che non è così.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vjVG2Tewi8xT2RhmEV9Bi2hmtmF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il signor Monk e il dipendente del mese",
+      "overview": "Il signor Monk si fa assumere in un grande magazzino per risolvere l'omicidio di uno dei commessi",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tipmmcKmk32ybof3OaBUPCYPid0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Il signor Monk e il quiz",
+      "overview": "Il signor Monk va a Los Angeles per aiutare suo suocero a risolvere un intricato omicidio che ruota intorno ad un gioco a premi. Il proprietario del gioco scopre che un suo amico imbroglia nel suo gioco è Monk scopre come: quando il conduttore fa le domande suggerisce al suo amico le risposte e Monk fa lo stesso imbroglio vincendo il gioco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lBmrm5kr0D7PRhkS6SrunMB2xpj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il signor Monk prende la medicina",
+      "overview": "Il signor Monk prende una nuova medicina che attenua i sintomi delle sue manie ossessivo-compulsive, ma gli fa perdere gran parte della sua abilità nel risolvere i casi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d4p7yKC8bUSxFePYyoCcLE0zAhB.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Monk e la falsa pista",
+      "overview": "Monk deve trovarsi una nuova assistente, al posto di Sharona Fleming (Bitty Schram) che si è trasferita e ha risposato l'ex marito. Assumerà Natalie Teeger (Traylor Howard), che si è rivolta a lui dopo aver ucciso un ladro per legittima difesa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zm3OhLqpJQdisUOqduBaDCQUHNe.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Il signor Monk e il cobra",
+      "overview": "Quando tutti gli indizi in omicidio conducono a Sonny Cho, defunta stella dei film di Kung Fu, Monk deve trovare il vero colpevole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kuVapgKQeFwo0k4KmCD5WHGfd7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor Monk e la baita della paura",
+      "overview": "Quando Monk, sotto protezione per la sua testimonianza in un caso inerente alla mafia cinese, viene portato in una remota baita in mezzo al bosco, si imbatte in una morte sospetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/abHtvv7f8nKGkM0dz47qFbSKuHm.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Il signor Monk resta bloccato nel traffico",
+      "overview": "Monk resta imbottigliato in un ingorgo stradale, e scopre che la vera causa è un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4yWc0xCOawgW1L5SZ1DNwNaCtqz.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Il signor Monk va a Las Vegas",
+      "overview": "Monk va a Las Vegas perché il Capitano Stottlemeyer gli telefona sospettando che la morte della moglie di un ricco proprietario di casinò non sia un incidente. Il capitano è ubriaco e il giorno dopo non ricorda più niente; così Monk deve indagare per conto suo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ab2ccuIWwU5I6543cKzxEUArq7e.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signor Monk e l'elezione",
+      "overview": "Quando Natalie concorre nella carica di consigliere scolastico, Monk indaga su chi cerchi di ucciderla",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gTnWVKtS9z1Pi2cW7JphRZfZUhD.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Il signor Monk e un bambino da amare",
+      "overview": "Monk vuole adottare un bambino che ha trovato un dito mozzato in un parco. Questo bambino si chiama Tommy e alla fine scopre che due genitori hanno rapito un musicista di nome Daniel Carline e alla fine lo trovano in una casa con un capannone vicino e dentro ci trovano lui è altri prigionieri",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7WoAFhHPkDYbROtu5CzZZI4ShSQ.jpg",
+      "runtime": 44
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Il signor Monk e l'altro detective",
+      "overview": "Mentre Monk è bloccato perché sulla scena del crimine ci sono escrementi di cane, un altro investigatore privato ne approfitta prendendone il posto e usando gli escrementi come prova nel caso riguardante l'omicidio di una guardia giurata.Monk incontra un detective che all'inizio, secondo Monk, imbrogliasse e alla fine scopre che aveva ragione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rP1ODcG6yhwW2P6UrENxA8WB7K1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il signor Monk torna a casa",
+      "overview": "Un autista che viaggiava armato muore, colpito più volte dai proiettili sparati dalla sua stessa arma nel giorno di Halloween. Monk riceve inoltre la chiamata di suo fratello Ambrose che lo invita a trascorrere la serata insieme. Sulla scena del crimine, il capitano Stottelmayer trova un piccione che sta mangiando delle briciole di una barretta di nome \"NEPTUNE\". Monk va a casa di suo fratello il quale informa Adrian che a cena arriverà il loro padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yPuKxPjzEY0wL2uUbYWD0wsz8bJ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il signor Monk è malato",
+      "overview": "Natalie, dopo aver ordinato una pizza a domicilio, si accorge che il fattorino le ha dato il resto sbagliato. Per rimediare, prova a inseguirlo prima che se ne vada, ma scopre che il ragazzo è stato assassinato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yUXnyndYLEfYlIgLSZaC0fLeJeH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor Monk va in ufficio",
+      "overview": "Un impiegato che lavora in un garage viene ucciso per errore da un killer che in realtà aveva come obiettivo un uomo d'affari. Per risolvere il caso, Monk è costretto ad andare sotto copertura come impiegato d'ufficio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sWrjGtZ1XZ0nwYcSjSvTWqm1JTR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il signor Monk si ubriaca",
+      "overview": "Monk si reca in un hotel della campagna californiana per rivivere gli stessi luoghi in cui aveva trascorso la luna di miele con sua moglie. Lì però viene coinvolto in uno strano caso in cui un ospite dell'albergo è sparito, ma nessuno eccetto il detective si ricorda di lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/U5rJQLQ9bUCWZaKY1l8NBZcv72.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il signor Monk e la signora Monk",
+      "overview": "Proprio quando sembra che Monk stia finalmente meglio e il Capitano Stottlemeyer si è quasi deciso a reintegrare nella Polizia il detective, Natalie origlia una conversazione tra un signore e un'altra che sembra proprio la moglie di Monk.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jQmjb0SVG8ww7quEOg22Jlbxk54.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il signor Monk va ad un matrimonio",
+      "overview": "Natalie deve partecipare alla cena di prova per il matrimonio di suo fratello e, siccome ha bisogno di un accompagnatore, decide di chiederlo a Disher. Appena arrivati all'hotel, però, quest'ultimo viene investito da una macchina che si dilegua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bEF45XLufL2BLx1HoziCDz21vsz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il signor Monk bambino",
+      "overview": "Una vecchia compagna di classe di Monk arriva a chiedere il suo aiuto. Un tentativo di irruzione nella sua abitazione è infatti finito nel peggiore dei modi, visto che la sua donna delle pulizie è rimasta uccisa",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i95jNKJRyv97YK1ynTS30P9n7Dw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il signor Monk e la vendetta sotto l'albero",
+      "overview": "Un ufficiale di polizia muore dopo aver assaggiato un bicchiere del vino arrivato come regalo di Natale per il Capitano Stottlemeyer. Il capitano sospetta che il responsabile sia Frank Prager, un uomo che aveva già cercato di ucciderlo qualche mese prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xan4EQa6FZYDKSsKPMNEAvgFTPA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Monk va ad una sfilata di moda",
+      "overview": "Monk finisce per aiutare il suo negoziante di fiducia presso cui acquista le sue camicie, dal momento che suo figlio è finito in prigione per un crimine che giura di non aver commesso. La pista seguita dal detective lo porterà ad una sfilata di moda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tgF9YNGENlNC7lp0quaNR1Op2gT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il signor Monk e l'amnesia",
+      "overview": "Mentre sta investigando su una pista che potrebbe spiegare la morte di sua moglie, Monk batte la testa ed è vittima di una forte amnesia. Quando si risveglia, infatti, si trova in una cittadina del Wyoming ed ha una nuova moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sygNvS1OPvArqtapZc7xXRAbIQl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor Monk e il matrimonio del capitano",
+      "overview": "Stottlemeyer perde le staffe con uno dei suoi poliziotti mentre sta indagando su un omicidio avvenuto in un rottamaio. Egli pensa che sua moglie lo tradisca con l'ufficiale di Polizia e per questo chiede aiuto a Monk.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dWVSsZSuAwsXeE5s3hldPP1F0xI.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Il signor Monk e la grossa ricompensa",
+      "overview": "Monk è a corto di soldi e, per racimolare qualche dollaro in più del solito, si mette ad indagare su un furto di gioielli per riuscire ad ottenere la ricca ricompensa. Dovrà però vedersela con la concorrenza di un altro investigatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fY4VRD5QSmUuF0a9tVHcsyaTvcd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Il signor Monk e l'astronauta",
+      "overview": "Monk è alle prese con un caso quasi impossibile, l'omicidio di una scrittrice che stava per pubblicare una biografia che avrebbe rivelato tutti i particolari della vita di un celebre astronauta, che ora è il primo sospettato, ma ha un alibi di ferro: mentre veniva commesso il delitto, lui si trovava intorno alla Terra, in una navicella spaziale!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AetQQSbV0jcRO4n91hcfMWKv40D.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signor Monk va dal dentista",
+      "overview": "Disher va dal dentista e, mentre si trova sotto anestesia, assiste ad un crimine. Stottlemeyer tuttavia non vuole crederci, causando le dimissioni di Disher che, a questo punto, decide di assumere Monk per fare chiarezza sul caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fQkyrhkjwgezwAE48ph3FcepIGQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Il signor Monk fa il giurato",
+      "overview": "Monk, nonostante non sia il suo principale desiderio, è costretto a far parte di una giuria in tribunale. Si trova così a dover risolvere due casi contemporaneamente: convincere gli altri giurati che l'imputato è innocente e scoprire chi ha ucciso l'uomo ritrovato morto fuori dalla stanza della giuria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oTGW2dfThsy5DrHU64R94t4oTO0.jpg",
+      "runtime": 43
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il signor Monk e l'alter ego",
+      "overview": "Mentre sta lavorando per risolvere un caso di duplice omicidio, Monk scopre che un meticoloso attore è stato scelto per interpretare niente meno che Adrian Monk in un lungometraggio per il cinema. L'attore sarà però un intralcio per le sue indagini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xIKkc1TnT3Qqe6rU5znDjnISZ4u.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Il signor Monk e la montagna di rifiuti",
+      "overview": "Monk si trova sommerso da una montagna di rifiuti, quando uno sciopero della nettezza urbana a San Francisco provoca l'accumulo di tonnellate di spazzatura per le strade; spazzatura che sarà anche un grande ostacolo per il detective.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hwGJ5La8KylK6QqoPLH6TdRwr69.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il signor Monk e la finale di campionato",
+      "overview": "Julie e le sue compagne della squadra di pallacanestro si rivolgono a Monk per indagare sull'omicidio del loro coach. Per cercare di risolvere il crimine, il detective è costretto a fare lui stesso da allenatore della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gUffWk1ReMwA2Zd31OqOnQg1t1F.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor Monk non ci vede",
+      "overview": "Mentre Monk sta indagando su un crimine in una caserma dei pompieri, l'omicida riesce a provocargli la perdita della vista. Il detective dovrà quindi risalire al responsabile usando tutti gli altri quattro sensi che gli sono rimasti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r8JZdeSAbi0miNa0cK24zjWrmzt.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il signor Monk investigatore privato",
+      "overview": "Monk e Natalie decidono che per il detective è arrivato il momento di fare l'investigatore privato, visto che il suo impiego presso la Polizia non funziona. Ma il primo caso come investigatore privato finisce per essere molto più di ciò che sembra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y89xCMjH8ddtpQ8S2fCM7JoFOKF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il signor Monk e la riunione di classe",
+      "overview": "Monk partecipa alla riunione coi suoi vecchi compagni di classe e deve cercare di fare i conti con i ricordi di Trudy che emergono, ma allo stesso tempo deve fare in modo che uno dei suoi compagni non venga ucciso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wAB9ulbvBplRldoYmRGxPlh1rGR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Il signor Monk e il nuovo psicologo",
+      "overview": "La donna delle pulizie del Dottor Kroeger viene uccisa. Non potendo sopportare la situazione, lo psicanalista decide di andare in pensione. Monk però non riesce a trovare un degno sostituto e decide di risolvere il caso per convincere il suo terapeuta a tornare in servizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/foVXz2vQ3igjVXuFsa1bKtEJXDC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il signor Monk e il concerto rock",
+      "overview": "Monk si reca ad un concerto rock per riuscire a rintracciare il figlio del Capitano Stottlemeyer. Arrivato sul posto, tuttavia, si deve anche occupare delle indagini di un omicidio avvenuto proprio a poca distanza dal palco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ShRTt0CkBE532AEkghLP6vJcQA.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Il signor Monk incontra suo padre",
+      "overview": "Dopo ben 39 anni, Monk incontra nuovamente suo padre che è finito in prigione. Scopre che ora di lavoro fa l'autista di camion e con lui intraprende un lungo viaggio per tornare a casa e trascorrere il Ringraziamento in famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJpiP1nDqlRwTUKGrN56kMhJHn1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Monk e la stretta di mano",
+      "overview": "Monk si trova coinvolto in un complotto per compiere un omicidio quando un milionario, che è affetto dalla lebbra, lo assume per fargli svolgere un determinato lavoro. Come spesso accade, i soldi sono una delle cause scatenanti di tutti i guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kesJHd9HO5aQjoIsqBdKCWNbJIy.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Il signor Monk trova un amico",
+      "overview": "Monk è quasi sorpreso quando riesce a farsi un nuovo amico, un uomo semplice e alla mano che si chiama Hal. Natalie però non la pensa allo stesso modo e sospetta che il nuovo amico abbia in realtà qualcosa in mente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wl8Pfmc5PoiWKJZG5YtMGAqSfZC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor Monk maggiordomo perfetto",
+      "overview": "Quando una coppia benestante viene uccisa, Monk veste i panni del maggiordomo per poter indagare sul caso. Durante le indagini, il detective scopre una sua ulteriore fobia e le sue conseguenze: quella per le rane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2o0SMNoHwtncbYoC2s7EupjmSsH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Il signor Monk è in onda",
+      "overview": "Un conduttore radiofonico è il principale sospettato come autore di un omicidio. Monk, che sta indagando sulla vicenda, si trova tuttavia davanti all'alibi perfetto: l'uomo era in onda con un programma alla radio quando l'omicidio è avvenuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xEu6m1GSRZhmFL9LdJVOFVrufwj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Il signor Monk nella vecchia fattoria",
+      "overview": "Disher decide di andare in pensione e dedicarsi alla vita rurale in una fattoria che ha appena ereditato dopo la morte di un suo zio. Quando però inizia a sospettare che attorno alla morte ci fosse qualche interesse, decide di chiamare Monk per fare chiarezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2IWRxhlHPe4VcmQ38yQ0NBBhybz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signor Monk e l'uomo più morto che mai",
+      "overview": "Monk è alle prese con il caso di un misterioso serial killer. Le sue indagini sono però ostacolate da un agente federale che preferisce di gran lunga l'uso delle nuove tecnologie piuttosto che il metodo deduttivo del detective.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qlCw5n7DRtobMbWxGe3j9FL7e5j.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Il signor Monk va in ospedale",
+      "overview": "Monk viene ricoverato al pronto soccorso perché continua a perdere sangue dal naso. Egli si convince che si tratta di un'emorragia cerebrale e vuole chiedere un parere ad un altro dottore che, però, Monk trova senza vita sul pavimento del suo ufficio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eFjKqWHI28ncwMSZ8mdPR6KXf8T.jpg",
+      "runtime": 43
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Il signor Monk e la fan ossessiva",
+      "overview": "Marci Maven è una fan accanita del detective Monk. La donna chiede l'aiuto del suo beniamino quando il suo cane (morto da una settimana) viene implicato nell'omicidio della sua vicina, nonostante il crimine fosse avvenuto molti giorni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rnqlJV52N5ZMEMONKi7nOzr5oCX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il signor Monk e il rapper",
+      "overview": "Monk, inaspettatamente, accetta di dare una mano a un noto rapper che ha bisogno di ripulire la sua reputazione dopo essere stato accusato di aver ucciso un rivale. Il problema è che anche il detective pensa che sia colpevole",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6cPa15y8ZMzjsZ6xLeXMg7DoXDP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Il signor Monk e i nudisti",
+      "overview": "A Monk viene chiesto di indagare sull'omicidio di una donna. Questo però lo costringerà a recarsi in una spiaggia di nudisti e di scontrarsi con i suoi pregiudizi, che inibiscono anche parte delle sue abilità investigative",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gn00yK3gbN6jdMRaLOZrqqN8kk7.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor Monk e la fidanzata del capitano",
+      "overview": "Il signor Monk si trova alle prese con un caso molto difficile, visto che coinvolge due conoscenti. Egli infatti sospetta che Linda, la fidanzata di Stottlemeyer, abbia ucciso un collega, ma ha paura delle conseguenze che le sue indagini potrebbero avere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A2hYAsHRVWaXSZQSrVkbxLalf3o.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il signor Monk e la prova indelebile",
+      "overview": "Monk investiga su un omicidio apparentemente perfetto, compiuto da un uomo che ha ucciso la moglie e un intruso. Nel frattempo si trova anche a dare una mano a Julie con la sua vita sentimentale, visto che Natalie pensa che la figlia stia procedendo troppo velocemente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hzSQ2yU4GBXdr5Kgkp5RB8aDgsG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il signor Monk e il tesoro sepolto",
+      "overview": "Monk decide di partecipare ad una competizione con uno dei pazienti del dottor Kroger, aiutando suo figlio nel seguire le indicazioni di una mappa del tesoro. Il problema è che la mappa è in realtà legata ad una rapina in banca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eM58FsR7uD2v90WRoGVeeg8LELh.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Il signor Monk e il temerario",
+      "overview": "Monk ha qualche problema nel gestire le informazioni che ottiene sul suo storico nemico Harold Krenshaw, diventato famoso improvvisamente dopo essere caduto da una torre ed essere miracolosamente sopravvissuto",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnao97gj8OeobuYc1X1wD64S5Nt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il signor Monk e i sensi di colpa",
+      "overview": "Un uomo spedito in galera per omicidio da Monk (Tony Shalhoub), dopo quattordici anni viene scarcerato: a quanto pare non era lui l'assassino. Monk si sente terribilmente in colpa e così decide di aiutare in ogni modo l'uomo, che approfitta dei rimorsi del detective...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f9Eymmx8aljjzzFPeb2tNo5AIF8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Il signor Monk non dorme più",
+      "overview": "Monk (Tony Shalhoub) vede per strada una donna che non conosce, ma che lo colpisce, e da quel momento non riesce più a dormire: la donna gli torna sempre in mente. Gli viene suggerito di fare una passeggiata per conciliare il sonno, ma durante la passeggiata assiste ad un omicidio, o così pensa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a78EjWg1Rfh8nY0PjSpCMufR0g9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Monk contro Babbo Natale",
+      "overview": "Sono passati dieci anni dalla morte di Trudy, e l'anniversario del suo decesso è sempre un momento molto delicato per il signor Monk, anche perché coincide con le festività natalizie. Mentre l'ex detective si reca dal dottor Kroger per la sua solita seduta, una pioggia di orsacchiotti inizia a cadere sul parabrezza della macchina di Natalie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jgyeSHIW3naV2NCPC5Tsx5gcdae.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Il signor Monk e la setta",
+      "overview": "Monk decide di occuparsi del caso di una ragazza, una prostituta uscita da circa un anno da una setta, assassinata in un punto di ristoro. Un testimone oculare afferma che il colpevole è \"Padre\" un ipnotizzatore a capo della setta. L'unico modo è far infiltrare Natalie nella setta per smascherare Padre e risolvere il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/56YWNfIC2TSnQ879oSYHZISzBSL.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor Monk va in banca",
+      "overview": "Tra la refurtiva rubata dalle cassette di sicurezza della banca dove ha il conto Monk c'è anche un braccialetto appartenuto a Trudy a cui lui tiene in modo particolare. Il timore che il gioiello vada definitivamente perduto spinge Monk a occuparsi con grande impegno del caso...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yOBb5YUJMy1wPpJWNfFIg36Zhxl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il signor Monk e le tre Julie",
+      "overview": "n città vengono uccise a distanza di pochi minuti l'una dall'altra due donne dallo stesso nome: Julie Teeger. Ed è così che si chiama anche la figlia di Natalie (Traylor Howard), la quale comincia ad aver paura per l'incolumità della ragazza, alle prese con l'esame di guida.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Lqc0QW8gmkUr4Xyg1k4ylCwY2g.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Il signor Monk e l'arte contemporanea",
+      "overview": "Per combattere la sensazione di mancato appagamento che comincia a tormentare il Signor Monk, il Dottor Kroger consiglia al suo paziente di trovarsi un hobby per dare libero sfogo alla sua creatività.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/igP9c7iSgUy4tKajrR7GRJJg15c.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signor Monk è in fuga",
+      "overview": "Durante le indagini a seguito di una rapina in un negozio di elettronica alcuni indizi, tra tutti le impronte digitali rinvenute su un biglietto di carta, riconducono allo stesso uomo sospettato di aver fatto saltare in aria con una bomba l'auto sulla quale era appena salita la moglie di Monk anni addietro, uccidendola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zRbfvxdVnd5EL0ArGXLZGfe4iQi.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 16,
+      "title": "Il signor Monk e il tranello",
+      "overview": "Il capitano Stottlemeyer continua a fingere che Monk sia morto per coprirlo e nel frattempo cerca di raccogliere prove per dimostrare la sua innocenza. Quando però Natalie scopre la verità, rischia di rovinare tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mCmOEjj5qXOGvhdaUVwMG4rIypr.jpg",
+      "runtime": 43
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Il signor Monk compra casa",
+      "overview": "Dopo la morte del suo psichiatra, Monk è profondamente depresso e decide di acquistare una nuova abitazione, che spera sia proprio la casa dei suoi sogni, dove c'è un'indagine sulla morte di un anziano che appare molto sospetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Tr1nkNo67lh68GtjXv8FzTBI4e.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il signor Monk e il genio degli scacchi",
+      "overview": "Linda Kloster è la moglie di un famoso giocatore di scacchi. Inaspettatamente Linda si presenta a casa di Monk lasciandogli un cospicuo assegno, perché è certa che suo marito la ucciderà e vorrebbe che Monk, dopo la sua morte, gliela facesse pagare scoprendo la verità...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aGv5awbRTegpTMoDb25SNwue9gQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il signor Monk e la febbre del lotto",
+      "overview": "Dietro il duplice omicidio di una conduttrice televisiva e di un appassionato del gioco del lotto, si nasconde una truffa ordita dal fonico dello studio in cui si effettua l'estrazione dei numeri vincenti. Ne rimangono implicati anche Natalie e il capitano Stottlemeyer...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fe4m5pocjTbdGZcykAaD0iLjiLN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor Monk e la boxe",
+      "overview": "Una direttiva impone a Monk di superare un difficile test di idoneità fisica per poter continuare a collaborare con la polizia come consulente. Essendo molto fuori forma, chiede a Natalie di aiutarlo ad allenarsi, ma la difficoltà della prova lo convince quasi ad arrendersi...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p3wMcitCfRXrbDY9sxhRYVMT1Fz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il signor Monk va sott'acqua",
+      "overview": "Natalie riceve la visita di un amico del suo defunto marito, un sottotenente della marina americana scosso dall'apparente suicidio di un suo amico, nonché comandante in seconda del sottomarino nel quale presta servizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k8GJ2PVwWtbxObeEWrzPGn5NhC9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il signor Monk e la straniera",
+      "overview": "Un criminale di guerra, noto per aver commesso stragi nel suo Paese, la Zemenia, rifugiatosi a San Francisco sotto le mentite spoglie di un anonimo tassista, viene trovato assassinato a bordo del suo taxi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yD1rejLU7LM325Q0cFvc9bn52Uv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il signor Monk e il centesimo caso",
+      "overview": "Il detective Adrian Monk deve risolvere il suo centesimo caso di omicidio. Il conduttore televisivo James Novak, che ha seguito e ripreso l'indagine con il permesso della Polizia di San Francisco, dà un party in onore di Monk, per assistere alla messa in onda del suo programma 'In Focus', in una puntata dedicata alla vita del detective, e alla possibile soluzione del caso: quattro belle giovani donne strangolate da un serial killer...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5jFcgiK14YqegTvo3rk7u9dsD61.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il signor Monk sotto ipnosi",
+      "overview": "Monk sta indagando sulla scomparsa di Sally Larkin, un'attrice sposata ad un ricco immobiliarista dal quale si sta separando. Casualmente Monk incontra Harold, che gli consiglia il suo nuovo terapista, che cura tramite l'ipnosi. Monk, incuriosito, prende appuntamento e lo incontra...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xJFKZ8GVdSwzAWVt70CyqsYLQzz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il signor Monk e l'acqua miracolosa",
+      "overview": "Willie, un barbone, è stato ucciso e i suoi tre amici chiedono a Monk di investigare, in quanto si sentono in colpa per non aver creduto a Willie, che sosteneva di essere inseguito. La pista seguita dal detective porta ad un monastero che contiene una fontana dai poteri miracolosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zIPcHOBZeNcTA2DzthhYmOl8SRg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Monk e il fratellastro",
+      "overview": "Un uomo è ricercato per essere evaso dal carcere e aver ucciso Lindsey Bishop, un'assistente sociale molto benvoluta dai detenuti del penitenziario. Il fuggitivo irrompe in casa di Monk, che lo scopre. Sta per chiamare la polizia, ma si ferma quando l'uomo gli rivela di essere il suo fratellastro...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eHlGTbfY6DJvdvfXNRrOPkxlNMU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il signor Monk e la bicicletta rubata",
+      "overview": "Mentre sta investigando il banale furto della bicicletta di proprietà di uno scienziato, l'amministratore delegato di un'azienda che si occupa di biotecnologie, nasconde in realtà un grave caso di spionaggio industriale, Monk viene raggiunto da un proiettile e costretto a muoversi con la sedia a rotelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6cKzYVrhUJnPqMHo3HUC28R96WK.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor Monk e la signora della porta accanto",
+      "overview": "Monk diventa amico di una signora che abita nel suo vicinato mentre è alle prese con le indagini su un omicidio avvenuto al museo dei Guinness dove è stata uccisa la guardia della sicurezza e rubato Togo, il robot che mangia le uova. Dopo un po' però inizia a domandarsi perché la donna, Marge, voglia essere a tutti i costi sua amica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o17ItHD9rmVVMRXUu8t7wOiFPNy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il signor Monk va allo stadio",
+      "overview": "Due importanti squadre di football stanno per disputare i playoff del campionato al Summit Stadium e Monk ha ricevuto due biglietti omaggio da un famoso giornalista sportivo. Stottlemeyer è al colmo della felicità poiché accompagnerà Monk alla partita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cxZ9mELFdLxarHXhk0SINTQwrrn.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Il signor Monk e il bullo",
+      "overview": "Monk scopre con orrore che Roderick Brody, il nuovo cliente procuratogli da Natalie, è un suo vecchio compagno di scuola, che da piccolo lo terrorizzava, e a cui attribuisce gran parte delle sue fobie. Brody gli affida l'incarico di seguire la moglie Marylin, pensando che lo tradisca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nAJwyFkp18tQHgGkHfb4K6MyISQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signor Monk e il mago",
+      "overview": "Kevin, un vicino di casa di Monk un po' invadente, oltre a essere commercialista, fa il mago dilettante, e si occupa della contabilità del grande mago Karl Torini, a cui fa presente che le compagnie aeree, probabilmente, gli fanno pagare un sovraccarico durante le tournée all'estero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3pMiL37kxxfWZWvLdoEittIpdYS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Il signor Monk contro il Consiglio Comunale",
+      "overview": "Il misterioso omicidio di una coppia di turisti tedeschi, ritrovati senza vita su di un molo nella baia, è collegato all'uccisione di una consigliera comunale. Monk si batte per evitare la demolizione del parcheggio dove morì sua moglie undici anni addietro, ma la sua battaglia personale si incrocia proprio con questi omicidi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6dCbjiqARBkWXaW6KVhwADhbSBn.jpg",
+      "runtime": 43
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Il signor Monk e il Clan dei Cooper",
+      "overview": "La protagonista di una famosa sit-com, \"il Clan dei Cooper\" che andava in onda quando Monk era piccolo, Christine Rapp, scrive un 'libro scandalo'. Qualcuno cerca di ucciderla e Monk è ben felice di farle da guardia del corpo essendo ossessionato da quel vecchio programma televisivo di cui conosce a memoria ogni battuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iOHN0gCzp4jWDjuaWgVCuXDxP4Y.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il signor Monk e lo straniero",
+      "overview": "All'angolo sotto casa di Monk, Ansara, una donna nigeriana, muore travolta da un pirata della strada. Nel frattempo, Monk è chiamato dalla polizia ad indagare sul caso di Maria Fuentes, una governante uccisa a casa dei suoi datori di lavoro mentre questi erano in vacanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aaPWXGiXWCaXwqeK60YM97p7ati.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il signor Monk e gli UFO",
+      "overview": "Monk e Natalie stanno tornando a casa dopo essere stati a un matrimonio quando la loro auto si rompe nel bel mezzo del deserto del Nevada, nei pressi di un paesino sconosciuto ai più. Nella ricerca di qualcuno che li aiuti Monk vede un ufo ma naturalmente Natalie non gli crede, fino a quando anche lei non ne è testimone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xEG7Blg4KnWirqBSbHjZuGYCU1E.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor Monk e l'altro signor Monk",
+      "overview": "Un feroce killer professionista muore in un incidente, mentre era in procinto di commettere l'ennesimo omicidio su commissione. Un agente dell'FBI chiede a Monk, che risulta essere il sosia perfetto del killer, di prendere il posto di questi per cercare di scoprire chi era la vittima designata, indagando sotto copertura, per riuscire a scongiurare un complesso piano che ha come obiettivo l'assassinio di quella persona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3sNFuijfuQfAEU273E9cvTJ3ZJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il signor Monk al banco dei testimoni",
+      "overview": "Evan Gildea, un famoso scultore, è accusato di aver ucciso sua moglie Nancy, ma a difenderlo durante il processo c'è l'astuto avvocato Harrison Powell: quest'ultimo riesce a farlo scagionare mettendo in crisi Monk per le fobie e i mille problemi, mentre il detective è sicuro della sua colpevolezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q6Rvk7nGwuGJeqnE4sJIxqzjPvi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il signor Monk e il critico",
+      "overview": "Monk e Natalie sono a teatro per assistere alla prima dello spettacolo di Julie, la figlia di Natalie. Oltre a loro è presente anche un famoso critico, John Hannigan. Finito lo spettacolo, Monk e Natalie sono entusiasti, ma mentre tornano a casa s'imbattono nel capitano Stottlemeyer, che indaga sulla morte di una ragazza, Callie Esterhaus, che si è gettata dalla finestra dell'albergo dove alloggiava.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k8eZkE8gAjY5HkDYEh4jDZPqoUY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il signor Monk e le bambole voodoo",
+      "overview": "Tre persone muoiono apparentemente per cause accidentali, ma la polizia scopre che avevano tutti ricevuto una bambola voodoo che riproduceva le modalità del proprio assassinio. Monk si occupa delle indagini e allo stesso tempo cerca di rassicurare Natalie, terrorizzata dal fatto di aver ricevuto lei stessa una di queste bambole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/un4BD5vcQ2DqTS4wyGXSEREHrS8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Il signor Monk e la terapia di gruppo",
+      "overview": "Monk deve interrompere le sedute individuali di terapia con il dottor Bell perché l'assicurazione gli rimborsa solamente 2000 sedute psicoterapeutiche. Dopo qualche titubanza decide di accettare il consiglio del dottore di intraprendere una meno costosa terapia di gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4qQNB3TFLTDwLLD0tG0zFZHBZDp.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Il signor Monk e la festa a sorpresa",
+      "overview": "È il compleanno di Monk e Natalie vorrebbe festeggiare. Un \"terribile\" ricordo risalente alla sua infanzia, però, impedisce da sempre a Monk di festeggiare il suo compleanno. Natalie decide allora di organizzare una festa a sorpresa, ma riuscirà cogliere di sorpresa l'acuto detective?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7TBes3Er4ypgwVGGXIzUQCE2PNj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Monk e Sharona",
+      "overview": "Monk riceve la visita di Sharona, la sua ex-assistente che non vede da cinque anni. Sharona è a San Francisco perché il suo unico zio, Howie, è morto per un incidente avvenuto al country club e deve accordarsi con i proprietari sulla cifra del risarcimento. Monk, però, sente che c'è qualcosa che non quadra e che Howie potrebbe essere stato ucciso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nUYeqPFh5MmF7AaHRlvuztXt94H.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Il signor Monk e il cane",
+      "overview": "Stottlemeyer convoca Monk per indagare sulla scomparsa di un'artista, Amanda Castle. Quando arrivano a casa della donna, però, scoprono che questa aveva un cane che ora rischia di essere soppresso. Natalie, allora, propone a Monk di prenderlo in custodia temporanea e il detective, nonostante un'iniziale titubanza, accetta. Inaspettatamente, il cane gli fornirà la soluzione per il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yH5v6l9AjVu21d0IzgHOW1RMPjL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor Monk va in campeggio",
+      "overview": "Monk ha un'udienza per discutere del suo reintegro nel corpo di polizia. La commissione purtroppo non è unanime e basta il voto sfavorevole del capitano Frank Willis a decidere che Monk non può tornare ad essere un poliziotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9t6hIRQSedoBrYf08ytden4fUPX.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Il signor Monk testimone di nozze",
+      "overview": "Stottlemeyer sta per chiedere a T.K., la sua ragazza, di sposarlo. Ma, nel frattempo, deve lavorare al caso di un uomo ucciso e bruciato nel bosco. Egli inoltre chiede a Monk di fargli da testimone di nozze. I preparativi per la cerimonia e le indagini, però, non vanno lisci come dovrebbero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cPNokMTX0AAI43tX0eri6sJ4Qhy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Il signor Monk e il distintivo",
+      "overview": "Monk riceve di nuovo il distintivo da detective e viene reinserito nel corpo della polizia. Il ritorno in servizio tanto desiderato presenta però delle difficoltà. Nel tempo sono infatti cambiate le tecnologie e, soprattutto, Monk non è più libero di indagare come era abituato a fare, dovendo sottostare a un preciso regolamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yQiWDWyjWm2WIYmuQA0lQM6sKfD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signor Monk e la fine (prima parte)",
+      "overview": "Il signor Monk scopre di essere stato avvelenato da un complice nell'omicidio della defunta moglie Trudy. Ha solo tre giorni di vita a causa di un avvelenamento, ordinato da il \"Giudice\", e il terzo giorno decide di aprire il regalo che Trudy gli aveva fatto 12 anni fa, ma per lui \"impossibile\" da aprire. Vi trova una videocassetta, dove Trudy rivela di avere un segreto che riguarda la sua vita molto prima di conoscere Monk.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fRZxfETibMQb5zaXcoZVW0ho1PM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Il signor Monk e la fine (seconda parte)",
+      "overview": "Il segreto rivelato nella cassetta è il fatto che la moglie Trudy ha dato alla luce una bambina, nata dalla relazione con un professore universitario, ora giudice Rickover. Monk scopre che questo giudice ha ucciso la levatrice che aveva messo al mondo la figlia e fatto uccidere la moglie di Monk.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dKC4VNUWn4HlvYVfU5sswM4ntWm.jpg",
+      "runtime": 43
+    }
+  ]
+}

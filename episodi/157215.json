@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Alla Ricerca dei Giganti dell'Oceano",
+      "overview": "Bertie prova a filmare una gigantesca balena in cerca di cibo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/71hCLDKa2Nvev5m6iyxXNabEfVC.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Battaglia tra Belve",
+      "overview": "Bertie è in Africa per filmare un branco di leoni che affronta alcuni acerrimi rivali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8djDMDTm6ZZ4KUykoJjdX2VDnYB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "L'Isola degli Squali",
+      "overview": "Bertie è sull'Isola del Cocco alla ricerca di uno dei più grandi branchi di squali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b5H0vQxMIA3LvYCDba32xNwPwfZ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Il Regno dell'Aquila",
+      "overview": "Bertie Gregory è pronto a filmare le aquile coronate africane a caccia di volpi volanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1N4Ett6vG5kk98svVrj8Se4LEW3.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Alla Ricerca dei Delfini",
+      "overview": "La ricerca di Bertie, a caccia di delfini, ci porterà a incontrare magici animali in pieno oceano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9SEPcsZvgeEXkwRA3YdkulRcrxv.jpg",
+      "runtime": 46
+    }
+  ]
+}

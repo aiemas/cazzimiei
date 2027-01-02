@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Prima parte: trionfo",
+      "overview": "Dopo aver vinto Wimbledon a 17 anni, Boris Becker diventa il numero uno al mondo e una superstar internazionale. Ma le grandi aspettative sono un presagio di guai in vista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1HSA2KZEIaB6nz7HHCJ8enkWHf4.jpg",
+      "runtime": 97
+    },
+    {
+      "episode_number": 2,
+      "title": "Seconda parte: rovina",
+      "overview": "Dopo aver concluso la carriera in modo spettacolare, Becker continua a rischiare tutto. Per questo, si ritroverà al centro di scandali, finirà in bancarotta e, infine, in carcere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AeZDDAABCQRBzJqDmB5mjYyLGG2.jpg",
+      "runtime": 113
+    }
+  ]
+}

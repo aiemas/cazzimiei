@@ -1,0 +1,355 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Campo Cretaceo",
+      "overview": "Dopo aver sognato di vedere i dinosauri per una vita, Darius vince un viaggio con altri cinque ragazzi a Isla Nublar per un'avventura davvero unica",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8zJZe3Cbl0jBHVuHd6FIZHcL6is.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Segreti",
+      "overview": "Mentre il resto del gruppo visita il laboratorio di genetica, Kenji fa entrare Darius nella zona top secret del parco, proprio nel bel mezzo del pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/odaZuRA3gFfNdSPmYBKlE6Y7VuJ.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "La transumanza",
+      "overview": "Il gruppo salta nelle girosfere per aiutare un branco di dinosauri a raggiungere nuovi pascoli, ma l'arrivo di un temporale crea problemi imprevisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qfCO7yl6UdxamXN6a6RkiOaUsMw.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Quando tutto va in pezzi",
+      "overview": "Darius ricorda la promessa che ha fatto al padre. In un'altra zona dell'isola il gruppo si ritrova faccia a faccia con una nuova minaccia in libertà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8osQlGLNeqzqCR5xbthJWeQHkmr.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Buon compleanno, Eddie!",
+      "overview": "Dopo un incontro ravvicinato con l'Indominus, la gang si rifugia nel laboratorio di genetica, dove uno strano scienziato svela la verità sul dottor Wu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/etZS9sumv3HUVkfMQ3BVRvGG45F.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Benvenuti a Jurassic World",
+      "overview": "Il segreto di Sammy scuote tutti, ma non c'è tempo di arrabbiarsi perché uno stormo di pteranodonti riesce a liberarsi e li obbliga a nascondersi sottoterra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9XqlsYsuGHtuN6Xm1saPVfIiPFU.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "L'ultimo giorno al Campo",
+      "overview": "Il gruppo abbandona la laguna dei mosasauri e raggiunge a fatica la monorotaia, dove Ben ha la possibilità di affrontare le sue paure.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3R9lcITcPAJAtTHkttkcCcxlGej.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Fine della corsa",
+      "overview": "In una lotta contro il tempo, i ragazzi cercano di raggiungere il molo per prendere l'ultimo traghetto in partenza dall'isola. E se fosse già troppo tardi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pEwoN0UbJlrjrLv0E5Wk0zXtCVP.jpg",
+      "runtime": 24
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il faro della speranza",
+      "overview": "Ancora bloccati sull'isola e scossi per l'apparente scomparsa di Ben, i ragazzi fanno un ultimo disperato tentativo di salvarsi mandando un segnale di SOS.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3RJZoSuWCdE68pXiDEms6lm2uHk.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "L'arte di rilassarsi",
+      "overview": "Darius e Sammy affrontano un dilemma mentre cercano materiali al campo. I ragazzi iniziano a costruire una nuova casa sull'albero. Brooklynn nota qualcosa di strano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/da2AWHtl4Sfi3cqJYgQZRv6WpOV.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "La pozza d'acqua",
+      "overview": "Brooklynn, Sammy e Yasmina indagano sull'origine di strani rumori nel campo. Intanto Darius e Kenji vanno in esplorazione e si trovano davanti a uno spettacolo maestoso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j3KVd6ckzO6JR6xVLAw7VCRYBJs.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Salvezza",
+      "overview": "Un fuoco in lontananza indica ai ragazzi la presenza di qualcuno... una coppia di eleganti turisti ecologici insieme a una guida scontrosa. Ma ci si può fidare di loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dNjKnMuA6YQz3qIalEgSlOrjowG.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Coraggio",
+      "overview": "I ragazzi ritrovano un amico perduto da tempo, che racconta una storia entusiasmante e poi rivela che Mitch, Tiff e Hap non sono chi sembrano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yzIlvmj1uKON4qSPSJJAIUrUfEi.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Incauti",
+      "overview": "Darius deve fare una scelta difficile per salvare Sammy e Yasmina. Intanto gli altri campeggiatori cercano di capire se Hap è un amico o un nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sCzifZnnoPMGefAPI4jDz8di0mY.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Prima mossa",
+      "overview": "Brooklynn, Ben, Kenji e Yasmina fanno di tutto per scoprire un segreto e riattaccare la corrente al campo, mentre Darius attira Mitch e Tiff in una trappola con un T-rex.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dC1flLmsiNpb3Sh4xMOr9a7NNk1.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "La teoria del caos",
+      "overview": "Pieno di sensi di colpa, Darius è deciso a proteggere gli innocenti dinosauri dell'isola anche a costo di farlo da solo. Con un po' di fortuna, forse non sarà necessario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qR9D1ZhfnptdEo6mk17CXXi6fYD.jpg",
+      "runtime": 24
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Vista dall'alto",
+      "overview": "I ragazzi salgono in ovovia al Lookout Point cercando materiale per costruire una barca, poi devono trovare rapidamente il modo di scendere. Ben non vuole lasciare Bumpy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uZA8vq348plTnHCEeGrfypO18ys.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Un porto sicuro",
+      "overview": "Dopo aver trovato lo yacht abbandonato di Mitch e Tiff, i ragazzi festeggiano... ma la festa finisce quando urtano qualcosa di grosso durante la notte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qt8GaPK15YMHOrOJcd8ywt5yaWa.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Villa Kenji",
+      "overview": "Kenji porta i ragazzi alla penthouse del padre per recuperare ciò che serve... ma presto si ritrovano in compagnia. Sammy riflette su come sarà la vita una volta tornati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/axW9M9XiDdmwKyvcmR7XooXXfmz.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Una ragazza intelligente",
+      "overview": "Un inseguimento riporta Darius, Kenji e Yaz al vecchio centro visitatori di Jurassic Park. Altrove sull'isola, Brooklynn e Sammy trovano un laboratorio segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vTdlUP8IGTcbxSSYr0o2lNOuAMV.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "L'occhio del ciclone",
+      "overview": "Sammy e Brooklynn corrono ad avvertire gli altri di una nuova minaccia mentre Darius, ignaro del pericolo, cerca il dinosauro preferito di suo papà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uctsGlFRgO7AOjxdkoS3vnzbhPq.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Un'impresa rischiosa",
+      "overview": "Un'amica avvelenata lotta per la sopravvivenza... ora tocca a Yaz, la più veloce tra loro, recuperare l'antidoto prima che sia troppo tardi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tbcqI9DFm5fZYd5SFQ9SlUMORqh.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Una doccia fredda",
+      "overview": "Per i ragazzi è giunto il momento di raggiungere la barca e fuggire... finché Ben scompare perché decide che preferisce restare. Forse Darius può fargli cambiare idea.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i1EOhkhtmAVNPB1ZfTI88KLOUKX.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Fuga da Isla Nublar",
+      "overview": "Mentre sull'isola si moltiplicano i pericoli, l'appassionato di dinosauri Darius deve mettere da parte i sentimenti e prendere una decisione difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mMCJsSjZU6znGUofSLeigkpcVsr.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "A qualunque costo",
+      "overview": "Il gruppo è costretto a cambiare tattica quando una vecchia conoscenza ritorna a Isla Nublar. Ora lasciare l'isola non è più l'obiettivo principale...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jh8590HzA3FP7Kkile1jovaeSw9.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Non perdere di vista la missione",
+      "overview": "Mentre Brooklynn è tenuta prigioniera, gli altri escogitano un piano per salvarla... ma non sarà affatto un'impresa facile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u6q8VUXmOhEIlwQ0NK8GOZdYfsz.jpg",
+      "runtime": 24
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Sotto la superficie",
+      "overview": "In mezzo al mare tutto sembra tranquillo per i campeggiatori... ma poi scoprono un clandestino a bordo. Un attacco inaspettato li fa naufragare su litorali sconosciuti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h6U70rlnodqrpTBPucKGbSFqSqp.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Se non altro...",
+      "overview": "I ragazzi sono esausti ed evitano il pericolo nel deserto mentre cercano di capire dove si trovano, ma emergono più domande che risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ikXNfDDRUj0YYWBPhvvOg1OZYeZ.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "La dottoressa Turner si convince",
+      "overview": "Uno strano tunnel porta i ragazzi in una foresta lussureggiante dove trovano una misteriosa scienziata che studia il comportamento dei dinosauri. Possono fidarsi di lei?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/P1cEyfT8H5Y0IS3gF6kpI93Dka.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Un brusco risveglio",
+      "overview": "Con l'aiuto della dottoressa Turner, i campeggiatori escogitano un piano per lasciare l'isola attraversando un gelido bioma artico e fanno un salvataggio disinteressato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fpuSI14g7KD8NsuQimxwAKxVJ5.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Gioco d'astuzia",
+      "overview": "Dopo aver scoperto la verità sul capo di Mae, Sammy è pronta a infrangere le regole per fermarlo... proprio quando Mae sta per affrontarlo. Attenti ai robot killer!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7zgiNWpmqZVzKVS2j1ruTX4GzTn.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Missione critica",
+      "overview": "Con Mae in gravi condizioni e il piano di Kash sempre più chiaro, i campeggiatori giurano di salvare i dinosauri e fermare la Mantah Corp. Ma i malvagi BRAD sono ovunque.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hV1YRyz7cuPAQO6Xjx83RqEssmP.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Sopravvivere",
+      "overview": "Darius deve trovare una rapida soluzione per distrarre Kash e proteggere gli altri, quindi finge di odiare i dinosauri tanto quanto Kash mentre scopre tutto il possibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hBq8gR6eMoLtixwS8xjGI8rCi4Z.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Problemi tecnici",
+      "overview": "Brooklynn deve hackerare un robot per aiutare Darius, che è inseguito da un BRAD-X migliorato. Intanto Kash si prepara a convincere un gruppo di pericolosi investitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3rsDbBzDyOQ23MieAFUWUZYvEJE.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "Dino-sitter",
+      "overview": "Darius tiene Kash occupato giocando ai videogame mentre gli altri si infiltrano nella nursery. Yaz chiede a Brooklynn cosa pensa di Kenji.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ypNGK8zruzxeOnTTeaLnhh88tYi.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Presa di potere",
+      "overview": "Il rifiuto di Ben di legare con una nuova amica provoca rimpianti e porta alla decisione che è ora di sconfiggere Kash. Kenji e Brooklynn affrontano i propri sentimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9H2r3KaSOBQOptWJfSnGHcQ1YEk.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "Chi è il capo?",
+      "overview": "Proprio quando sembra che la situazione si normalizzi, il boss di Kash arriva sull'isola della Mantah Corp. e dà il via a un piano devastante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o5hMgw9FfeVzAn0wyvD4bviPLfO.jpg",
+      "runtime": 24
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Di nuovo insieme",
+      "overview": "Entusiasta di rivedere suo padre, Kenji vuole mostrare il meglio di sé. Sammy e Brooklynn decidono di scoprire insieme cos'è successo alla famiglia di Sammy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4cIJsIFeEnGK8Eg9AeHvc9PUOvT.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "L'ultima prova",
+      "overview": "Uno strano indizio spinge Brooklynn, Darius e Ben a capire i piani del signor Kon, mentre Kenji chiede a Brooklynn di uscire e aiuta il padre a prepararsi per un evento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2c3zGaoMqQ2GWSoFd5JgCwEbxPR.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Il combattimento",
+      "overview": "Kenji chiede agli amici di stare alla larga dagli affari del padre, ma loro sono disposti a tradire la sua fiducia pur di salvare i dinosauri dell'isola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eK9Pj96QgEmUlhc6gv8vK3aUjIx.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "L'evasione",
+      "overview": "Imprigionati a causa di un tradimento inaspettato, gli amici devono fare i conti con le proprie emozioni e meditare una fuga. Kenji segue il padre a Isla Nublar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/92O71qTX1TWbHowJJ8h5dbrro8k.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Una situazione movimentata",
+      "overview": "Alcuni preoccupanti eventi spaventano i dinosauri. Darius e Brooklynn cercano di trovare una soluzione, mentre Kenji sceglie da che parte stare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ufv0LTqqrMHItyKrfXEYBslKT9n.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Fuori dal branco",
+      "overview": "Kenji accetta un compito importante ma pericoloso, mentre sull'isola della Mantah Corp. gli altri cercano in tutti i modi di mandare in fumo i piani del signor Kon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aMIL5p2wNy2wJIy4S5p1GqeNCt6.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Il salto",
+      "overview": "Gli amici escogitano un piano per proteggere i dinosauri, Sammy può fare affidamento solo sulle sue forze e Yaz si confida con Ben.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jZFZ6nvUoBFDAb8YVSvMqlQlS6V.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Un taglio netto",
+      "overview": "Kenji nutre sempre più sospetti e comincia a indagare sulle attività del padre. Mae cerca di sfuggire al controllo del signor Kon e di seguire i propri sentimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vuxsA5JdejitpuoQTU0zi78hJJq.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "Il nucleo",
+      "overview": "Yaz è pronta a dire la verità a Sammy, ma l'isola scombussola i suoi programmi. Darius è in crisi e pensa di aver perso la propria strada.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1MTLrN9zHGpcztxRvl2J6K3aqkd.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "L'arrivo",
+      "overview": "Il gruppo deve agire in fretta per sconfiggere il signor Kon e i suoi scagnozzi, mentre Ben può contare su un aiuto inaspettato per salvare una vecchia amica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3BCN2CQcb4Q9vVnooIttVIesEiY.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "L'ultima battaglia",
+      "overview": "La battaglia per il controllo dell'isola della Mantah Corp. ha inizio e mentre Kenji è pronto a tornare dai suoi amici, Darius non è sicuro di riuscire a perdonarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AitSoDVABh3QIACpokcz81exXim.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "I sei di Nublar",
+      "overview": "Per salvare il futuro dell'isola e proteggere i legami più cari, gli amici devono combattere insieme più uniti che mai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aCYbJeJcI4dNOutGE86W18DFcm7.jpg",
+      "runtime": 24
+    }
+  ]
+}

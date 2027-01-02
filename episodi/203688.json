@@ -1,0 +1,88 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "I cani",
+      "overview": "Immagina un futuro in cui l'intelligenza artificiale traduce il linguaggio e il comportamento animale, e a come potrebbe cambiare la vita con i nostri amati cuccioli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/922EJHJBr4fadUNFP7VBjD5ealL.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 2,
+      "title": "Gli appuntamenti romantici",
+      "overview": "Scorri a sinistra, destra o... avanti? In futuro potresti trovare il tuo match con intelligenza artificiale, dati biometrici e dispositivi che valutano la compatibilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/88yGSJpyoFHIlIXnmoSf5hxnU3f.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Le piante da appartamento",
+      "overview": "Dal monitoraggio dell'inquinamento all'archiviazione di dati, biologi e botanici esplorano possibilità ed effetti della manipolazione delle piante sulle nostre vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/utu1diiwuX7z6AFV2kNUIrMKHbX.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 4,
+      "title": "Il gaming",
+      "overview": "Alcuni specialisti parlano di come si evolverà la realtà aumentata, del suo potenziale di trasformare il quotidiano e dei rischi legati alle esperienze immersive.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iIT7k4i1KREZfedbqjPH6E7i8qA.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Il turismo spaziale",
+      "overview": "Leader dell'imprenditoria e astronauti approfondiscono le difficoltà pratiche legate all'obiettivo di rendere i viaggi nello spazio più veloci e accessibili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m0w82f3FFwvhLt5RnV7pTIv7QZg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "I cheeseburger",
+      "overview": "Spinte da preoccupazioni etiche e ambientali, le startup di tecnologia alimentare usano l'ingegneria per reinventare un classico americano: il cheeseburger.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pJaeAGsgaR3qgyHgiDEWXx1o3wI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "La vita dopo la morte",
+      "overview": "Ologrammi, clonazione vocale, compostaggio umano: alcuni esperti esaminano il settore funerario e parlano dei nostri resti fisici, digitali e spirituali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ie8uP5cPv4pZOlQe7qn2ic2Q0Os.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Lo sport",
+      "overview": "Atleti e ingegneri esaminano i nuovi sviluppi dell'intelligenza artificiale e della robotica per eliminare gli infortuni che possono stroncare una carriera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/geYIkJ1vEPJdscqqFJGwU2f3RzH.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 9,
+      "title": "La moda",
+      "overview": "Stilisti e ricercatori esaminano la moda monouso e analizzano gli abiti compostabili che uniscono personalizzazione e sostenibilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xXaWjrMzQFEjFMUAyEVvcM3hlqg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "I grattacieli",
+      "overview": "Da città verticali a grattacieli sostenibili: inventori e progettisti prevedono un futuro con strutture ambiziose che potrebbero modificare l'aspetto delle nostre città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/baXbyiWZXQOMiUJjFJpkO6fFkKd.jpg",
+      "runtime": 18
+    },
+    {
+      "episode_number": 11,
+      "title": "La salute",
+      "overview": "Gli esperti parlano nel dettaglio di organi stampati in 3D, miglioramenti genetici e altre innovazioni mediche che rivoluzioneranno la sanità moderna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pl0ILQwYEmkpd0qQEetkXkBCh0Q.jpg",
+      "runtime": 18
+    },
+    {
+      "episode_number": 12,
+      "title": "Le cuffie",
+      "overview": "Musicisti, neuroscienziati e futurologi parlano del potere del suono e delle tecnologie emergenti nell'interpretazione dell'attività cerebrale in tempo reale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c80nYUIAiQcwmVIM6Tod6qNHweG.jpg",
+      "runtime": 18
+    }
+  ]
+}

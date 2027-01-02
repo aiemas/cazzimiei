@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il regno della mafia",
+      "overview": "New York è nel caos e la mafia governa indisturbata. Fino a quando una legge poco conosciuta e nuove tattiche di sorveglianza non avvantaggiano i federali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vTL3Bp6VGGGcvBTE3WHyggEnSs3.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Le registrazioni dei boss",
+      "overview": "L'FBI decide di intercettare i capi delle cinque famiglie mafiose, con la collaborazione del nuovo Procuratore federale del distretto meridionale di New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yYqi4om8vAUSfuqzOhyefnulxjd.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il giorno del giudizio",
+      "overview": "Per dimostrare una cospirazione tra i capimafia, l'FBI cerca di collegare la cosiddetta Commissione all'omicidio di un noto boss.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/63CSJmLQH39ERpWStPYu6SeMp9u.jpg",
+      "runtime": 62
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Signori, si comincia!",
+      "overview": "Nella scuola di Carmen Arranz cominciano gli esami di ammissione e solo i primi 20 saranno accettati. Tra questi potrebbero esserci Lola e Pedro, che si sono appena incontrati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qHp8VRXvTXOXcAlM7rmdNIMnpkf.jpg",
+      "runtime": 83
+    },
+    {
+      "episode_number": 2,
+      "title": "Questione di pudore",
+      "overview": "L'entusiasmo per l'inizio del nuovo anno scolastico diminuisce rapidamente quando tutti scoprono gli alti standard dell'accademia e i metodi degli insegnanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1w0wiueAt6QQxYBItVaVcBj0p4z.jpg",
+      "runtime": 83
+    },
+    {
+      "episode_number": 3,
+      "title": "Gli inizi sono sempre duri",
+      "overview": "Pedro si finge coreografo per poter lavorare presso la scuola. Ingrid aiuta Rober a esprimere sentimenti repressi. Cristóbal vede Adela uscire da uno strip club.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTiZvONmMZO73mYO6BLSjuA6LZs.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 4,
+      "title": "Dietro al sipario",
+      "overview": "È l'ora dei provini di Grease e Diana dice agli studenti che non sono pronti per una cosa del genere. Adela sa che Cristóbal l'ha seguita alla riunione degli alcolisti anonimi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2EbU5uc6E36b9mvMCYd3Cfv5rOd.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 5,
+      "title": "Questione di fiducia",
+      "overview": "Pedro fa tardi ai provini. Lola e Ingrid sono riprese in video mentre escono di nascosto e temono di essere scoperte e punite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2ZEJE2Sw8IHJcFkftZFKzRdkZPr.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 6,
+      "title": "Non si vuole capire",
+      "overview": "Gli studenti preparano la loro prima esibizione. Quando arrivano i genitori in visita, Pedro teme che le sue azioni siano scoperte. Claudia critica la recitazione di Ingrid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qg3nLJLPFKGbJfOuVIoEhpIZgim.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 7,
+      "title": "Amo ballare",
+      "overview": "Si avvicina il debutto, ma la critica è molto severa nei confronti dell'opera e di Diana. Lola e Ingrid non possono partecipare alle audizioni per punizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oULmenMKE4Ew3EDlcd6fRF447Du.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 8,
+      "title": "Non gettare la spugna",
+      "overview": "Vari studenti vedono un video di Adela in uno spettacolo di strip tease. Diana dice a Juan che ha abbandonato il musical e che sta andando a Londra per un po' di tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oqFsZkRDO1At2bhbXK6NVN62r8l.jpg",
+      "runtime": 88
+    },
+    {
+      "episode_number": 9,
+      "title": "Non arrenderti",
+      "overview": "Adela vuole ottenere la parte di una studentessa del quarto anno e Rober la accompagna ai provini. Diana torna da Londra sconvolta. Beni fa un provino per una serie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nBtUm1qIfGOPJvblHgaJNYsAV4c.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 10,
+      "title": "Il carillion",
+      "overview": "L'ex ragazza di Rober lo lascia con il figlio, ma più tardi è denunciato per rapimento. Silvia invita Pedro a casa. Adela scopre una scatola di pasticche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/giU5UQ3Wk2TAmyIYJtR1aOhoyKM.jpg",
+      "runtime": 88
+    },
+    {
+      "episode_number": 11,
+      "title": "Tutto per niente",
+      "overview": "Pedro scopre una borsa con una busta piena di banconote da cento euro e decide di tenerla. Adela chiede a Cristóbal di accompagnarla a una riunione degli alcolisti anonimi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ppT8hxYofmEj8UyLRadPebaMeKA.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 12,
+      "title": "Ritorno a Lastres",
+      "overview": "Diana lotta per la sua relazione con Juan. Pedro ottiene un lavoro come ballerino cubista. Lola vuole confessare il suo amore a Pedro, ma lui ha già fatto lo stesso con Silvia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qC3Yzumc8xz9WGxRYi4iwpCKy6f.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 13,
+      "title": "Che fai per le vacanze?",
+      "overview": "La madre di Pedro gli dà il denaro per la retta e lui restituisce i soldi rubati. Gli esami finali sono all'orizzonte e le tensioni aumentano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pzqaZpcL2pITusgp0hAf9sH1nQg.jpg",
+      "runtime": 90
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Sotto pressione",
+      "overview": "Adela scopre che tra i candidati c’è la sorella che non vede da 11 anni. La storia d’amore di Juan e Ingrid continua. Diana rimprovera i suoi studenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/DRnMF08IhG8N30z6gadu2JIjsb.jpg",
+      "runtime": 87
+    },
+    {
+      "episode_number": 2,
+      "title": "Sposati con me",
+      "overview": "La relazione di Ingrid e Juan si complica ulteriormente. Pedro, Rober e Marta vanno a un’audizione che si rivela essere una sfilata di biancheria intima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n5RNhqQgad7ebCH4KIBFhuhporo.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 3,
+      "title": "Dov'è finito l'anello",
+      "overview": "Il gruppo di studenti accoglie un nuovo arrivo. Lola, Silvia e Ingrid vanno alla radio per ottenere i biglietti per un concerto. Marta è sempre più attratta da Pedro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ynjQoc9z4S5GMw2fSKOL5tO1NjO.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 4,
+      "title": "In scena",
+      "overview": "Juan tenta nuovamente di suonare nei locali con il suo gruppo. Adela sceglie Lola come partner con cui esibirsi al Teatro Real.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/38ccip9lvqQ6sH2IRXtUnlDF6wi.jpg",
+      "runtime": 86
+    },
+    {
+      "episode_number": 5,
+      "title": "Baciami molto",
+      "overview": "Cristóbal e Adela continuano le prove per Cabaret. Juan, Cristóbal e Gaspar sono sorpresi quando vedono Diana e Cristina baciarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zX6Fr23fvd9sULFa6KqUrlxqJZM.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 6,
+      "title": "Montare lo spettacolo",
+      "overview": "I genitori di Marta e Adela si presentano alla scuola. Silvia e Rober vanno ad assistere allo spettacolo di Alicia Jáuregui, ma Silvia si addormenta. Pedro finisce in prigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/31A4ZsN77lndqQinkajfiFLSt8p.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 7,
+      "title": "Ultimo tango",
+      "overview": "Diana nega il permesso di partecipare al Concorso nazionale delle scuole di danza agli studenti del secondo anno. Silvia non vuole che nessuno sappia che è incinta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dyn8T1I9QtrNhyuJ0Ubj9vuOH8Q.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 8,
+      "title": "Non voglio ballare",
+      "overview": "Ingrid è scelta per esibirsi in tour con Rafael Amargo. Silvia attraversa un momento difficile e non accetta il sostegno di Rober. Il futuro del gruppo musicale è in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AqmhWiIvX3MVYONQjzVJArXjlC9.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 9,
+      "title": "Bliz sul palco",
+      "overview": "Il produttore pianta in asso i ballerini della scuola vista la loro mancanza di entusiasmo e Lola si sfoga con il gruppo. Silvia sarà la protagonista del prossimo musical.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wbJivEU3TFafLjSVjkE4V3A4Evc.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 10,
+      "title": "Guarda che Caracas è lontana",
+      "overview": "Il tour di Rafael Amargo viene anticipato e Juan crolla. Il produttore intuisce il grande potenziale di Lola ed esprime apertamente la sua fiducia in lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5vRsskSR6pbhfbs0LLV44LLAGeR.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 11,
+      "title": "Dille che l'ami",
+      "overview": "Ingrid ritorna e vuole partecipare di nuovo alle lezioni. Lola decide di lasciare il gruppo perché è stata bocciata all’esame. Cristóbal e Gaspar cercano un finanziamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v410uH021GKvAcb98J6NJPB3jXu.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 12,
+      "title": "Vestite per uccidere",
+      "overview": "Lola si sente fuori posto e decide di andarsene a causa dello scherzo di cattivo gusto di uno dei suoi compagni di classe. Tra Cristóbal e Adela sboccia l’amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9BKbiInQ9d31oD7I0hcWqoYINhq.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 13,
+      "title": "Intrappolate nel passato",
+      "overview": "Pedro, Jero e Lola hanno tutto quello che serve per partire per Londra, tranne l'autorizzazione di Carmen. L’infortunio al ginocchio di Adela mette in forse la data del musical.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a0d6PEusEApA27vK5u9n4zjucBk.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 14,
+      "title": "Gli auguri di Natale",
+      "overview": "Dopo essersi lamentata, Diana deve occuparsi dei biglietti di auguri di Natale. Pedro è geloso di Jero e Lola. Alicia cerca di migliorare i principi su cui si fonda la scuola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/52RNuBZKYv8WghHPFf12Fnf3Smg.jpg",
+      "runtime": 75
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Vorrei essere mamma",
+      "overview": "Diana inizia l’anno con ottimismo perché vuole avere un figlio da Juan. Alicia Jáuregui prova a sbarazzarsi di Adela e Jero tenta di riconquistare Lola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xnoK0AMYRDHDbJs5noDfn7M2eaT.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 2,
+      "title": "Senza via d'uscita",
+      "overview": "La nuova insegnante di Attività speciali viene scambiata per una studentessa. Lola scopre che suo padre ha cercato di uccidersi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6wCMFFPvOI12hOdkqvwSmky1woc.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 3,
+      "title": "Romeo e Giulietta",
+      "overview": "A casa di Lola la situazione precipita. Adela confessa il tradimento a Cristóbal. Silvia diventa l'assistente di Adela, un'attività che però si rivela ben poco interessante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dDG2xnCFKSazYVIxlfAsxQwgxxX.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 4,
+      "title": "Ossessione",
+      "overview": "Pável convince Lola a partecipare a una gara di ballo. Pedro sceglie Adela come tutor. Diana pensa di essere incinta e decide di fare un test.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jy0fIrHN45d1c6VniGnipeKjavW.jpg",
+      "runtime": 84
+    },
+    {
+      "episode_number": 5,
+      "title": "Fuga in avanti veloce",
+      "overview": "Román scopre che stanno per togliergli la casa. Lola scappa dal ristorante con una busta piena di denaro. J.J. porta gli studenti in piscina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/al89O24Aa2ZLlsrlLCdIolYeFLK.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 6,
+      "title": "Voglio conoscerti",
+      "overview": "Román si mette a fare le pulizie nel ristorante dove lavorano Lola e Pável. Silvia decide di correre un rischio. Carmen conosce qualcuno su Internet.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xiO4ezaJQPDfQysxYWmW3okVPGC.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 7,
+      "title": "Diventerò nonna",
+      "overview": "Lola e Marta diventano rivali per il ruolo da protagonista in \"Chicago\". Cristóbal svela alla madre di Juan che Diana è incinta. Ricompare Álvaro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4s8DzerG8EbnGnqyuoZjrg2kx1b.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 8,
+      "title": "Al galoppo",
+      "overview": "Róber e Jero partecipano a un'audizione. Pável va a trovare Lola per dividere le mance, poi la bacia. Cristóbal cerca di far avvicinare gli studenti al cabaret.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1y2WE0Shh1oKqjVQ7DAAHSCtRlk.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 9,
+      "title": "Fidati di me",
+      "overview": "Pável finge di essere il musicista cubano ingaggiato da Juan. Pedro è scelto per un master class a Londra. Per aiutare Marta, Adela ricorre ai suoi genitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3laDzuDIVknT3XBuAhwF3Gaoe4R.jpg",
+      "runtime": 89
+    },
+    {
+      "episode_number": 10,
+      "title": "Sul mio tavolo domani",
+      "overview": "Pável comincia a lavorare alla caffetteria della scuola. Róber si fa passare per Pedro a un'audizione. Gli insegnanti non sono d'accordo su come valutare Marta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kJCzKhPvn6xo45yEv6kyrrgh8re.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 11,
+      "title": "La grande illusione",
+      "overview": "Róber passa la notte con una minorenne. Antonio e Pável comprano un biglietto vincente della lotteria. J.J. fugge da qualcuno. I genitori degli studenti sono in allarme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5FMCCHKaEXo8J4eb5mxr36je1ET.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 12,
+      "title": "Presunto colpevole",
+      "overview": "Juan vuole evitare che il direttore di una scuola di Siviglia assuma Diana. Pável parte per Malaga. La notizia della denuncia di Róber è sulla bocca di tutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g3XGgmJOEfw1kxD6Rz4aKiWDJ1n.jpg",
+      "runtime": 84
+    },
+    {
+      "episode_number": 13,
+      "title": "Parata d'amore",
+      "overview": "La tournée è destinata al fallimento, ma Róber ha un'idea. Juan ospita Diana a casa sua per permetterle di riposare. Silvia riceve una lettera da Álvaro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bRLJZpIkojjRze1mmqgyB7ndZxA.jpg",
+      "runtime": 93
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Ritorno del passato",
+      "overview": "Gli UPA Dance fanno ritorno. Pedro cerca lavoro. Juan spera di chiarirsi con Ingrid, ma la situazione è complicata. A Lola non piace la fidanzata del padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/LkmL5fFoHNhHgic4tcJTEXEWkA.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 2,
+      "title": "Armi di donna",
+      "overview": "Lola vuole tornare con Jero. Pedro e Róber devono interpretare due donne. Adela rimprovera Carmen per il trattamento di favore che riserva a Horacio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7MjPG3v0ScC42DBTwFSB2eHp7V8.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 3,
+      "title": "Qualcosa da raccontare",
+      "overview": "Ingrid si sente trascurata da Juan, esausto a causa del bebè. Adela e Horacio si scontrano. Lola non vuole che suo padre si sposi e ricatta Puri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mqOC9V34fGZwfcgrxo8vOhUNliP.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 4,
+      "title": "Tango per tre",
+      "overview": "Juan chiede a Diana di andarsene e lei si trasferisce in una pensione. Pedro cerca di tener nascosto il suo nuovo lavoro, ma Róber lo scopre. Silvia dà lezioni a Pável.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qfiNddlgG3s7I7c7UW9tqTFGXjf.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 5,
+      "title": "Che sta succedendo?",
+      "overview": "Adela è preoccupata per Marta e pensa che il responsabile sia Horacio. Lola deve prendersi cura del fratello. Il cortometraggio di Silvia e Ingrid scompare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wdw2jDZbG15JHSx29CLKkofEMou.jpg",
+      "runtime": 81
+    },
+    {
+      "episode_number": 6,
+      "title": "La lattina",
+      "overview": "Pedro continua a impegnarsi a raccogliere denaro. Carmen vuole salvare la scuola. Per poter lavorare Diana ha bisogno di una babysitter. La madre di Ingrid fugge dalla clinica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/312p7g5LiDykPDaiZX6LA3gruGm.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 7,
+      "title": "Scusi se non le do la mano",
+      "overview": "Il padre di Silvia arriva in visita e lei porta Pável alla cena con lui e Alicia. Diana e J.J. vedono qualcosa sul computer di Juan. Lola e Jero litigano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n8vj2PP1FI2husn3eGCOCQ06Iot.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 8,
+      "title": "L'uomo invisibile",
+      "overview": "Horacio organizza un casting. A Róber capita un'occasione, ma lui ha per la testa altre preoccupazioni. Cristóbal è in crisi. Antonio scopre qual è il lavoro di Pedro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/blOidTLKWRPk59UyM4D9haLEHFf.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 9,
+      "title": "Sono o non sono",
+      "overview": "Pedro e Lola partecipano a un'audizione. Ingrid rimane coinvolta in un furto a scuola. Dopo una serata fuori, Cristóbal si risveglia e trova una sorpresa...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jLbhVWZSbBRY8ecG4NnjcAY362r.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 10,
+      "title": "Vibrazioni negative",
+      "overview": "Pável lascia Silvia. I ragazzi non vedono l'ora di andare a Berlino, ma devono racimolare il denaro necessario. Lola non vuole che Puri lavori nella scuola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5qoaoSmXePb3YOcSO02yh0TzY83.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 11,
+      "title": "Un bacio e basta",
+      "overview": "Lola non riesce ad accettare di vedere Puri a scuola. Róber e Marta partecipano a un'audizione. Diana e Cristóbal si avvicinano. Pedro riceve una notizia inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2QaaRoCtQ5zsFLhmOPRcKFOfJNp.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 12,
+      "title": "Salti estremi",
+      "overview": "Cristóbal e Diana sono più uniti, mentre Juan nutre sospetti. Jero e Róber lavorano come figuranti speciali. Ingrid ottiene il ruolo da protagonista, ma i suoi nervi crollano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1yZmXrmFyAr0VihkxLhBAPbKHM8.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 13,
+      "title": "Morte improvvisa",
+      "overview": "Róber viene a sapere di un'opportunità con gli UPA Dance, poi però la situazione subisce una svolta. Marta, Róber e Horacio partecipano alle prove. Lola vuole smascherare Puri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7gKEQ66NA3GRV1X3wLMh8NQES5C.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 14,
+      "title": "Cose importanti",
+      "overview": "Carmen chiede a Ingrid di esibirsi per beneficenza. Ci sono novità per Lola e Puri. Róber è concentrato sulla sua nuova carriera, ma ha un problema con la ballerina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5f3nMCq6MmCb9149osgg48UVke3.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 15,
+      "title": "Chi è la sposa?",
+      "overview": "Pável, Róber e Pedro si vestono da Re magi finendo nei guai. Arriva il padre di Ingrid. Una pubblicità di biancheria intima femminile provoca controversie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6JdhWq6ef2J8n3BOTh2ZvulIUNT.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 16,
+      "title": "Responsabilità?",
+      "overview": "Pedro e Róber vengono a sapere di una campagna del ministero. Pedro chiede a Lola di partire con lui per Nizza. Horacio vuole che Alicia cancelli uno spettacolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o0iAiE5NxPKZzYQDD7SnzUFT4j6.jpg",
+      "runtime": 73
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il mio matrimonio galiziano",
+      "overview": "Cristóbal e Diana iniziano una relazione. Marta va a un’audizione e cade in una trappola. Lola prepara una cena romantica per Pedro, ma è turbata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qHYRelVzRAlRTDN3v1fVHiOyvD.jpg",
+      "runtime": 83
+    },
+    {
+      "episode_number": 2,
+      "title": "La visita a palazzo",
+      "overview": "Juan trova alcuni documenti per l’adozione. Diana chiede a Cristóbal di andare a Siviglia con lei. Lola e Pedro sono selezionati per esibirsi a un evento importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1vlAnV36kbTR4YNjhBN8vo0mk4l.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 3,
+      "title": "Il valore della terra",
+      "overview": "Rober riceve un’offerta da un produttore cinematografico di Hollywood. Juan eredita un terreno dalla madre e decide di venderlo. Irene chiede consiglio ad Alicia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sdn3zvMXTOE7gpjtFMVsumMH4lY.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 4,
+      "title": "Gente di fiducia",
+      "overview": "Carmen ha l’opportunità di rientrare nel cast di “Le vedove”. Ingrid e Lola partecipano ad alcuni provini. La scuola assume Mariano, che cerca di introdurre cambiamenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l9B7myw0NJd6AabcJFuZOeeXc7f.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 5,
+      "title": "Partita a dama",
+      "overview": "Juan teme di perdere il lavoro. Il regista di Cats fa un'audizione agli studenti. Marta e Jero hanno bisogno di un'auto per il cortometraggio. Il padre di Lola ritorna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pgbsn0NSrbCETVMXOrmwgfcIyL9.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 6,
+      "title": "La casa del terrore",
+      "overview": "Lola è molto preoccupata per il padre malato. Rober chiede a suo padre di aiutarlo a pagare l’auto. Juan deve comporre la colonna sonora di un film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7PypdqZWEEZ06qyrnrmNnoIxJqQ.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 7,
+      "title": "Il salvatore",
+      "overview": "Il cugino di Lola s’innamora di Silvia e non nasconde la sua affettuosità in pubblico quando è con lei. Ingrid fa un provino per un lavoro come presentatrice televisiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hE7ENGDUrkdrh2f1ATDlY1yiRKp.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 8,
+      "title": "Matrimoni, bugie e videotape",
+      "overview": "Román chiede a Pedro di impegnarsi seriamente con sua figlia. Carmen richiede l’espulsione di Rober. Ingrid realizza un reportage mentre J.J. riceve una visita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/48rTgk9HQ7mRsq58RsclDQJNem.jpg",
+      "runtime": 81
+    },
+    {
+      "episode_number": 9,
+      "title": "L'asta",
+      "overview": "Lola e Pedro contattano una donna che li ha presi in simpatia. Marta e Ufo lavorano alle prove di uno spettacolo. Diana chiama Juan e gli chiede soldi per Juanito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4XHeHbHmn6VqWtwRsq85UhKW1CR.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 10,
+      "title": "Splendore nell'erba",
+      "overview": "Rober inizia il suo lavoro di consegne. Irene festeggia il suo compleanno a casa e prepara tartufi alla marijuana. Lola dirige la coreografia di una pubblicità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jcYxVDxQkdB4hwnDekSNWo8ciXC.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 11,
+      "title": "Togliti tutto",
+      "overview": "A scuola qualcuno ruba soldi a Juan. Rober inizia a lavorare come modello per aiutare Marta. Alicia fa riabilitazione con un massaggiatore che tutte trovano affascinante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kCvJHfWqcyFyxrtJ88QGZqGQBWE.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 12,
+      "title": "Il passo in avanti",
+      "overview": "Manuel torna dal Kenya. Juan riceve una videocassetta da J.J. Pedro è selezionato per un ruolo in una famosa serie. Irene cerca di prendere le distanze da Horacio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9mFyXgTzf3DIMePrgOOLgPR4Eud.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 13,
+      "title": "Una lunga storia",
+      "overview": "Il cugino di Juan viene a trovarlo. Rober dirige uno spettacolo. Pedro chiede a Lola di andare a vivere con lui. Ingrid acquista popolarità dopo essere apparsa in televisione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nr5NBTeQSmnMAg5anKLdYEb9l59.jpg",
+      "runtime": 87
+    },
+    {
+      "episode_number": 14,
+      "title": "Campane e tamburi",
+      "overview": "La scuola aggiunge una nuova classe. Pedro è selezionato per un film a Hollywood. Lola è la prescelta per il musical \"La bella e la bestia\", ma nutre qualche dubbio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sNacQwgElxUfz64I6YYZ663WQyL.jpg",
+      "runtime": 82
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Un uomo in casa",
+      "overview": "Lola, Ingrid e Silvia vanno a vivere insieme. Horacio dà a Silvia il ruolo di Erika. Rober cerca di trarre vantaggio dagli esami di ammissione, ma riceve una sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jGqGSuSant68rDCO8BX35R0awec.jpg",
+      "runtime": 84
+    },
+    {
+      "episode_number": 2,
+      "title": "Il concorso",
+      "overview": "Mariano punta su Rober, ma Carmen preferisce Marta, con conseguenze sulla coppia e sulla scuola. Lola e Nacho hanno dei problemi, mentre Juan va a cercare J.J.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s40AmVuwt2mkmWyHTbGrBekyxKg.jpg",
+      "runtime": 82
+    },
+    {
+      "episode_number": 3,
+      "title": "Ci stiamo guadagnando il paradiso",
+      "overview": "Carmen vuole che la scuola metta in scena Jesus Christ Superstar in una città, ma la versione indigna gli abitanti. Juan riceve un'offerta, mentre J.J. è indecisa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aJnC02qn3ry32rOyC1AVv2XtRAk.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 4,
+      "title": "Perché mi piacciono i film d'amore",
+      "overview": "Lola vuole essere scelta per uno scambio con una scuola di Los Angeles, Marta riceve una notizia devastante e Silvia cerca di conquistare il cuore di Horacio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2tV4rEeTYC8GgQnPBERpZ02NHRh.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 5,
+      "title": "Cambiare sponda",
+      "overview": "Horacio, che vive una relazione segreta con Silvia, fa qualcosa di inaspettato. Marta cade in depressione e Rober non capisce nulla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ejOryCDQ9dfPAX2EqlvBrJ3e1vs.jpg",
+      "runtime": 83
+    },
+    {
+      "episode_number": 6,
+      "title": "Il telegramma",
+      "overview": "Una Lola risentita si vendica quando scopre la storia d'amore di Pedro con un'attrice, mentre Nacho le nasconde qualcosa. A Carmen viene offerto un ruolo in un film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5pRlPPsmka06puoUJBh5skS6062.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 7,
+      "title": "Confusione a Las Vegas",
+      "overview": "A Las Vegas, Horacio e Silvia sono assieme ad Alicia e Irene e continuano a tenere segreta la loro relazione. Pedro ritorna, mentre Rober fa un'audizione per gli UPA Dance.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f0nsOvaaecIv1zRqQ1IciB8F6di.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 8,
+      "title": "L'esame",
+      "overview": "Puri sostiene l'esame di maturità, mentre la scuola prepara una serata di beneficenza. Eva e Mariano si conoscono meglio e Rober scopre cosa nascondeva Marta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uNsL0XG8zNAC0kP8r0uRVN4c6Ga.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 9,
+      "title": "Il cubo, la roulotte e il rimorchio",
+      "overview": "Silvia e Horacio vogliono andare a convivere. Qualcuno ruba i soldi dell'affitto delle ragazze. I consigli di Juan gli si ritorcono contro e Marta sta per essere operata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l0K9b3jZurM89JsUpytwNOKqXJn.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 10,
+      "title": "Ci resta solo la TV",
+      "overview": "Mentre Marta è ricoverata in ospedale, si presenta l'opportunità di far conoscere gli UPA Dance. Miguel Ríos visita la scuola e la nipote di Puri potrebbe salvare il gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A02sP1nyjgCsbXLYXe8w9yLlN9b.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 11,
+      "title": "Caccia al cinghiale",
+      "overview": "Rober riceve un pacchetto da Marta e decide di farle visita, una psicologa femminista accusa Mariano di essere un maschilista e Juan offre un lavoro a Nacho.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lXVD1DEufNtLswkNWxVkKrBsKWm.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 12,
+      "title": "La guardia matta",
+      "overview": "Carmen, Eva, Alicia e Irene vogliono organizzare un addio al nubilato per J.J. e Horacio ha intenzione di mettere in scena un musical con Erika come protagonista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iMv0tq28F04RNodXm6bAyNOETtz.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 13,
+      "title": "La lettera minuscola",
+      "overview": "Il manager degli UPA si innamora di Tania. Marta torna. Pedro è a Madrid per una prima, ma Lola non lo sa. Juan e J.J. lavorano insieme per un incidente successo a scuola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5JWX59adnFrQcDvKURJM7IUr05c.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 14,
+      "title": "Uomo in mare",
+      "overview": "Prima di partire J.J. scrive una dedica a Juan, che va a cercarla... ma si imbatte in un problema. Silvia e Alicia si scontrano sull'eredità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zl2VGG4rNUzLvgcM4L01l4MlzCZ.jpg",
+      "runtime": 87
+    }
+  ]
+}

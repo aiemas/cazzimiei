@@ -1,0 +1,1652 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Johnny al centro della Terra",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Johnny X",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6snOreeCyf8bk9TTfE5nkbb4eOF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Johnny contro Bling-Bling",
+      "overview": "Susan e Mary eseguono un piccolo intervento chirurgico al cervello di Johnny per moderare il suo disgusto per le verdure.",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Johnny l'impossibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j1gKyUvf4ZZ9nQV1CxOnF6mRl2C.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Johnny Test: Festa in piscina",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Johnny e il cane super-intelligente",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yqSS29z44cIt32pdpxwycuKpbqj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Johnny e la ricerca del tesoro",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Johnny e lo zainetto a razzo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vgDMoFrGoheEVdMUdfjjK0uyaPS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Johnny e la squadra di hockey",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Johnny e la casa degli orrori",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bYNi8mYBhPjHBaGQesGj6x76sDL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Johnny e i pantaloni intelligenti",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Johnny al lavoro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vrLI6D67MsBKa1svLvxKXSA6LWF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Johnny e i Mega Robot",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Johnny sulla Luna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rzuYXsLP9Ee6GlgtGOGhEisPXoa.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Johnny a Hollywood",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Johnny e il riavvolgitore temporale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rc3jluXT5bJE3TRZV1mfZ7xX7Ck.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Il ritorno di Johnny X",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Johnny super sonico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lcdjDAkjx665IejYA28owxv4Mu3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Johnny e la vita da cani",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Johnny e la peste rosa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mhXMBrS0kbxzeQnBebQROey5lGn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Johnny e il telecomando estremo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Il piccolo Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s3ZdU2P3r45ifUGrizh9QEbB0Hh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Johnny contro Brain Freezer",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Johnny e la neve",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTb1ZsKKO4y5VT18cdubD3SliUN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Johnny a palla avvelenata",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Johnny e il Monster Truck",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/muofnKkhrIXABPAYk9JLSzBpeon.jpg",
+      "runtime": 11
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Johnny pirata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/skix2C026qytNBejEY1bgvf2M5M.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "La Turbo-Squadra dei giocattoli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e4Iw06UDuIeeg7BPU3UNdxpb2wX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "JTV",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tkwqkLBtDQHiqoaj7I55hslukHf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Johnny contro Bling-Bling 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lwamGzghWOZA7OJNgeHGEuwMsZf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Johnnylandia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8nRitB0RGggjDS6yhbzcpCiPVXG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Johnny ha un nuovo papà",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jt2Px6s7SjtbLDsbSPgRGWh8xOG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "La febbre del sabato sera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dZtNPjcprqbcRZstColn8aHmkXF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Johnny e il chip alla menta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4UUXS1e1ISWBv4dNO9ksyU2xTC9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Johnny e il giorno degli animali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gkKLNc6EpCqY8Rugryj5nvHRmol.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Johnny grasso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j5YIjBtEuSI94ZtepvoFtYrGsc7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "La vendetta di Johnny X",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Pwaqe4ruD5BtggZVCdKOb9snSt.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Il regno incantato di Johnnia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8X4SPiZtQLoJjHHA0mUIQyfZ0Wp.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "La carica dei 101 Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lxRSF5HYPEX62OD9iCjsAQdQalb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Johnny e il tè con gli zombie",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Johnny in bianco e nero",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Johnny the Kid",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Johnny in discesa",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Johnny e il mostro di Pork-Ness",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Johnny X colpisce ancora",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Johnny e i Cyborg",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "00-Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Johnny della giungla",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Johnny contro Smash Badger 3",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Johnny l'ape",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Il buono, il brutto e Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Fai la nanna Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Johnny contro Bling-Bling 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Eh15PHLrc50tTf681l29Mw0bTN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Johnny lo sporco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9lKAxM4xIVs535FO3rzda7ju1qX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Johnny X e l'attacco dei pupazzi di neve",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/214rDCi718EWnzDoPQSFcBXKw1n.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Johnny contro Dukey",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bW52836Kl6TZ3H1Jjxv7XgcoSI6.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Qui Johnny!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uCb5DFLniDKYU2p4nrwkRT8reRe.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Johnny mela",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1BMczo8AvKySKf3W9gRwweDimuO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Johnny'mon",
+      "overview": "Un gioco di caccia ai mostri per dispositivi mobili è la nuova mania in città... finché le creature non entrano nel mondo reale, minacciando di assumere il controllo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fycUM8tYjDDvAw5NFWnQSRqdOUA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Il bagnetto di Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fESxl1BE5GzU5jryqZLXABl6O6j.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Johnny crea-mostri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hP1a4JmGN1hrAuhgPmTfSns8kVH.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Le vacanze di Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/irByeSZIbmYMHHr8CUrDREKnHE6.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Prossimamente su questi schermi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tpfXM3t2s6pBTaVwoaKD35EnCw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Johnny soldato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p0JLMWFpf9BOaEyygJj0amWDVVR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Johnny-ite",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ipRs0qPYCUrfv23AX00wyzrAL8o.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Johnny e i baffi",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Johnny Fu",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Fuga dall'isola di Bling-Bling",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Johnny e la scimmia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Johnny panchina",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Johnny gambe lunghe",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Johnny nello spazio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Johnny e la gara di go-kart",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Johnny profumato",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Il ritorno di Johnny'mon",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Johnny-Dukey-Doo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Johnny X: Un nuovo inizio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Johnny X: La fine",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Le nuove sorelline",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v27ArAsv2Ta4IMSKTGs2tamqIKt.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Porta Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AaNQZhyoNvtob0fjaQi7rF0nUhU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Gli scout di Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2JDvXPhMskGbKrERBZeKcqnWQVK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Johnny dell'età della pietra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8lYs06sgjTlEVqbBFD7niqmtTkG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Johnny scappa di casa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cxRNgujg0BzpXlRDPPmzybmbTQK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Johnny sul posto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dBendGWtx8N9HD9PzxHMEynkvni.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Dark Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/NwNp5fLUubVmpeV1EWweTc2wnQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Niente compiti per Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pOUQaBTxKJB09ZM70XWvDt0t0TO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Papà Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uYktiAZ11Xt1i1IQpJQH9RS4rO9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "La mostra canina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wnU6biKqzFRN066bHA4T7HQCyAu.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Dukey Jeckyll e Johnny Hyde",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fgjor4dTYCQflJ8VmohLlq6vGUU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "La bacheca dei trofei",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mpaYZFerrpji8atAHdu1D6JDb8i.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "I biscotti di Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sWMqzdNdI8wfPZpfUip58o1vV3V.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Le sorelle tonte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1e4NiTTgUkpA7v5mPXAJV0eQhPQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "La guardia del corpo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A3iaVQoaWdX8lJbXMt2TspQAflx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Tom e Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l1VDvQOkPE1lyejiUAeYK4BlRp9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Quantum of Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sb7QUhUk0bcxceZ3sVxi96SUmx3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Johnny e la gomma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/inOG5W61hOPDMrnxSj7ZPqPi8Xa.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Johnny vecchia scuola",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4KHGBE090nxtNhZKbEVOsyInwDG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Johnny sotto zero",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s5ep9opU3MSBhgsSHKJNf0jcJRd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Johnny Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1WPXD5JAKfnbm0chaFagQX8qc5p.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "I doppi buoni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1UeRXYxdBkWNNqLC34woc7UzNQo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Johnny a raggi X",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/46ppV5CG6LxpIxzFQZCFGODdbF4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "La distruzione di Johnny X",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ddFovKengMg5zIqNpoUzBFyPVbi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "iJohnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m1HlAURq3mFWpSO6okAQTVDSTFy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Johnny contro la mummia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lkduvFllP3Hh14zXRynTkegUPn9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Coltiva il tuo mostro",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Chi è Johnny?",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "La principessa Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Le 99 azioni di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "La grande gara",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Johnny in 3D",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Indovina chi viene a cena",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Il nuovo migliore amico",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Johnny contro Bling-Bling 4",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "La lotta delle sorelle",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Sunshine Malibu Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Ghiacciolo Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Re Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Johnny ri-animato",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Le frittelle di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Johnny Tube",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Pigiama party da Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Johnny ha una verruca",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Lo sciacquone reale",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Il giorno libero di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "La battaglia contro Dark Vegan",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Una borsa di studio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "La gara di barche",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Johnny in isolamento",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "Il vecchio Johnny Test",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "Johnny X colpisce ancora (di nuovo!)",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Johnny e gli scoiattoli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5e4B0cz6KP4gBqdZ337so2WXuPJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Johnny papà per un giorno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hqtQaaCs6ySjTfP7cHGCp5scPzd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Johnny in crociera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mLxNF2ICP3dNRfyNyFxWWHAJ2sn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Vietato ai minori",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rKkZTnOBlTm6EJuSkrqnmqtOxyA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Johnny senza macchia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nxkAGCJCJZM3ahILMUjBDSCnvJX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "La battaglia finale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/owjMw6PkN9XkBalnAM2V2uMu9eR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Johnny graffia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nrwZniIO6yNkmPePx3RETK5u3aV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Johnny degli abissi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hhPU1Dw05sg8FG6fr2yyA2fyH4M.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Johnny Swellville",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pSpJVCMWgNPS5tNDWqVH17eBaO8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Johnny irresistibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o0vjmuFjhEPCn5mLJEUKuPvRKqU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "La corsa del topo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tp2XlHNQQL1pqWeIQK6BdIvmMao.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Bianco, nero e Johnny ovunque",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4EuulaGnwNM4LzD5mtrIgVurz2d.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Johnny e il tosaerba",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6haNVssxpTlg2BQ3Xy8R4JkFShV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "La casa sull'albero suprema",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w0Q0apcNWIJrUCYF3a7c0JJub6p.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Johnny in campeggio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wBqJaf5DEwvHb8Vn8vYvr3oJZ78.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "La guerra degli scherzi 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/opObo8B5iViWNjbTS5X93x4PW4h.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Come diventare un cavaliere Jedi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sDy5P1jFonMWViRBotgOw7I9OUO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Il ritorno dei pantaloni intelligenti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h2eh30iLopp3fNcYGVa4L9fFayg.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Grazie mille Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/awlBiLpEX22eRT3XiMhydWpft1w.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Johnny Testosterone",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6XXnOTw8SQRuNZ5C5d8vFdFR7pL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Le chiavi del successo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aWeqRRN0nti5eubdNQA5ZAOw2Fm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "La giacca invernale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d1gPGZuZ5F1Iu42tI8Pl2CGH2Or.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Johnny Due-Facce",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qi5ZbrusXGmYNq4L4tGyysnVPvK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Johnny Susan",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cKEsrz2std2zBgLF7Qg55MBsROD.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Dolcetto o scherzetto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/id912ucX2NG6bxIgZKbsVH9KA83.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Incubo a Johnny Street",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pE5Rjp0LSmyl8a4a0ac4jZeGuAX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "A cena con Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Johnny alternativo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Johnny mano fredda",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Johnny sui pattini",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Un Natale molto Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "La palla di neve annuale",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Johnny al lago",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Johnny contro i germi",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Il record mondiale",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Mush, Johnny, Mush",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Il tesoro di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Crediti extra",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Il piede sinistro di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Johnny contro il Solleticatore",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Johnny e gli insetti",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "La ricerca di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "I cereali di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "È Du-Kay, Johnny+",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Johnny magico",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Johnny bambola",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Johnny McCool",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "È un'invasione",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "È tutto relativo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Johnny ricco",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "Johnny X... di nuovo?",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "Johnny verde",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Johnny e l'orologio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Johnny X-Factor",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Johnny dal veterinario",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Il fan numero 1",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Dragon Trainer Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Johnny e Clyde",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Johnny Kart 7",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Johnny parlatore sciolto",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Johnny e il fagiolo magico",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Johnny e Bling-Bling Bond Bond",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Johnny ha talent",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Johnny e il giardinaggio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Johnny con la testa tra le nuvole",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Stop in nome di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Johnny l'opposto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yQcOEL0koSToIjgbAHzM0JO75AX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Johnny al lavoro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/238Qbi7OgP8sqETnmeqDroxyXZf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Il 100° episodio di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Il prossimo episodio di Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1W6Hr0rHy7ZhH9QJfPtXwVqFD89.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Il tema supremo di Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tHjsw6NXQti9NP5RlAVEr4fZ3U.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Johnny passato e presente",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mcdZt4FwxtRDQy8w1m3LrP6fZWB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Le sabbie di Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nQ8E5Rsl4Q1w7xCi9ZYuIt5pJYv.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "L'abominevole Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Johnny contro il Dukenator",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Lo zoo di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Johnny che salvò Halloween",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "La bomba zombie di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Il nuovo super cattivo di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Johnny al comando",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Johnny scollegato",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Il mix di mostri di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Johnny e lo scoiattolo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Un'immagine vale 1000 Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Chiama J per Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "In viaggio con Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Johnny codificatore",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Johnny diventa virale",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "FrankenJohnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Johnny Express",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Crash Test Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Il baule di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Super Johnny Action Federation",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Johnny ferma Gil",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Piovono polpette su Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "È Pasqua, Johnny Test!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Johnny futuro",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Dukey vede Johnny fa",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Ecco Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Johnny's Hungry Games",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Piccolo Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Johnny videogiocatore",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "L'ultimo volo di Johnny X",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "L'ultimo capitolo di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    }
+  ]
+}

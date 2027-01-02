@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Scomparsa",
+      "overview": "L'astronauta Paula sta tornando da una missione. Il marito Sven e la figlia Charlie non vedono l'ora di riabbracciarla, ma ricevono una notizia sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kDEyOLDecaVXdE1qgCd1Ou1tcXf.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 2,
+      "title": "Paula",
+      "overview": "Nello spazio Paula inizia a interrogarsi, mentre il peso della sua scoperta comincia a farsi sentire. Sven e Charlie affrontano le conseguenze dell'incidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k89SqSaSz1HUMQ5BEydfy4OfVuh.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 3,
+      "title": "La scatola nera",
+      "overview": "Sven affronta nuove minacce e trova alleati inaspettati nella sua ricerca della verità. Paula si trova di fronte a un tradimento durante una fase critica della sua missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3gf5TLW6GvZBtcF0cVvb4Wne5VR.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 4,
+      "title": "Partenza",
+      "overview": "Costretto a sfuggire a un potente nemico, Sven ripone la sua fiducia in Charlie mentre cercano di risolvere l'ultimo pezzo del puzzle della storia di Paula.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hNTlhSmQvOPS570KqcUX0S8ZQ6Z.jpg",
+      "runtime": 56
+    }
+  ]
+}

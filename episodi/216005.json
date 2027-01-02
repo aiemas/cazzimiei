@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un bugiardo, non un fallito",
+      "overview": "Bernie Madoff inizia la carriera investendo in azioni di poco valore per poi creare un business secondario come consulente, attirando clienti con profitti incredibili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hDXp4KfXMevASsMadAYiW6DRVqE.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Top secret",
+      "overview": "Quando voci dell'apparente sesto senso di Madoff passano da Wall Street a Palm Beach, il suo impero si espande ai fondi speculativi ed è messo al vaglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lCJBPT0h9mnXk49g4M22C3BlcJo.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Chiudere un occhio",
+      "overview": "Alcuni concorrenti avvertono la Commissione americana per i titoli e gli scambi dopo aver studiato le cifre impossibili di Madoff, ma l'agenzia ignora diversi campanelli d'allarme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sDs5aNrTPYGdmu8KfuO71hEntAz.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 4,
+      "title": "Il prezzo della fiducia",
+      "overview": "Lo schema di Madoff è svelato durante la crisi dei mercati finanziari del 2008. Le vittime vedono le loro vite sconvolte e affrontano anni di ostacoli per recuperare il maltolto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uGChKq5FdStmuDVD2xwoSTIEcsh.jpg",
+      "runtime": 78
+    }
+  ]
+}

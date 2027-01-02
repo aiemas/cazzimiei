@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Potenza",
+      "overview": "Dopo una serie di arresti prima dei 13 anni, Mike Tyson sembra ormai un giovane senza speranza, ma il fatidico incontro con l'allenatore di boxe Cus D'Amato cambierà la sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j7vbkGnomlYGv94ovQ6ry3khNB7.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 2,
+      "title": "Avidità",
+      "overview": "Dopo un risultato storico sul ring, Tyson è sul tetto del mondo, fino a quando un matrimonio turbolento, un promoter subdolo e una serie di vizi non lo mettono al tappeto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgTi6kLPU2rvKzPIpo3qWqe3Ppp.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Fiducia",
+      "overview": "All'indomani della sconfitta, Tyson punta a riprendersi il titolo dei record, ma i suoi piani si sgretolano davanti a una condanna penale e al carcere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oKs5bDnuC3sLr5XgUie9WuZ0gGq.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 4,
+      "title": "Umano",
+      "overview": "La vita dopo il famigerato morso durante un incontro costringe Tyson ad affrontare il mondo fuori dalla boxe, in un percorso fatto di ritiro, rinnovamento e guarigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/thlahessR1egBUhru7q4VvZFnRz.jpg",
+      "runtime": 73
+    }
+  ]
+}

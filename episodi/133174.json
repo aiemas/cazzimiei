@@ -1,0 +1,558 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pilot",
+      "overview": "Un tradimento minaccia il club Eden. Amp chiede aiuto a Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f5Yci8xIzt8tCMyAt0L13xhpZnJ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Il socio silenzioso",
+      "overview": "Madam è sospettata di omicidio, e Amp si scontra con un compagno di stanza",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nFxgKpIawkWXgMIPPg032Yyn0PW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Ricatto",
+      "overview": "Madam espande il suo impero mentre un nuovo attore prende di mira l'Eden.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hhu9ck6ZI3BzoCOMunz98PEsuv8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Guardando Trouble",
+      "overview": "Segreti riemergono mentre Trouble brilla sul palco e Amp guarda la danza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ovfCcSrIGHr9AWKm1Et35eWMvc5.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Dirty Dancing",
+      "overview": "Amp esordisce tra i dilettanti mentre la polizia si avvicina a Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37Jq2bhJe6Jyf5DfOo8sEYWnXT5.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Quando la famiglia litiga",
+      "overview": "Madam si scontra con il padre mentre Amp diventa una stella dei dilettanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9bWsIfYfQjLgxHRA121mlzherDF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Criptonite",
+      "overview": "Madam scopre un'agente sottocopertura mentre Amp e Dime si avvicinano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fgrJtGsZunouf48FvDxC7QRpF1G.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "La direttrice del circo",
+      "overview": "Il GBI stringe il cerchio mentre Red mette Amp in grave pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iYCjGT6xk9Ngva6NVyINPBIdUi4.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "A tutto gas",
+      "overview": "Si superano i limiti familiari mentre Dime e Amp fanno scelte difficili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/47QzJFc44U48vdSazdhAyVYPGKa.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Tutti contro Madam",
+      "overview": "Tutto precipita, Doc è ostacolato, l'Eden preso di mira, Amp paga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wHLVrM0T4C52Odn308JufnbTva6.jpg",
+      "runtime": 42
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Amplificato",
+      "overview": "Madam apprende di essere stata ingannata e cerca il colpevole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p6FK82ZpiaZMc8Ir89h4lhRwZme.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "La vera Blue",
+      "overview": "Tentato da un'offerta pericolosa, Midnight mette a rischio tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Ci9iBil7EibiLDPLAlceUshli5.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "I soldi dei titani",
+      "overview": "Concierge trascina Madam in un circolo d'élite, avvicinandosi a lei",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6k5dEpFXN984xoCvzwyDugE1yE8.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signor e la signora Money / Kill Bill",
+      "overview": "Doc e Midnight sono ai ferri corti e Madam deve fare da mediatrice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lNDPuMC5CfQ5FAF3ONyo5Aaua8b.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Specchietti per le allodole",
+      "overview": "Blue si prende una piccola pausa dopo aver confessato la verità su Kat.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dze1mrUHEdazx4GZdshQcXxCzWb.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 6,
+      "title": "Un milione di modi per morire",
+      "overview": "Dime fa una scoperta inaspettata e pericolosa nell'appartamento di Amp.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sXJIvpjqPHnrE04bwX4lpY9wGSN.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 7,
+      "title": "Fare il boss è faticoso",
+      "overview": "Madam scopre con sgomento chi ha preso i suoi soldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zn8O4gqrf1JLpmGnEYtAcEud1ke.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 8,
+      "title": "Vediamo chi comanda",
+      "overview": "Madam scopre un tradimento tra i suoi fedeli e pianifica la sua vendetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wwY6tM8giBcfRO9tdJiMal0Enrg.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 9,
+      "title": "Il potere dei soldi",
+      "overview": "Madam sistema questioni irrisolte e rielabora il suo piano di vendetta",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6CG96qvAc80xTXcDNSD3NVn4TEZ.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 10,
+      "title": "Questione di orgoglio",
+      "overview": "Madam cerca di risolvere con Amp. L'Eden rischia il tracollo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wZhhDBtKBqei5rmFNN7UKfBd8Yo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Conseguenze e ripercussioni",
+      "overview": "Doc affronta le conseguenze delle azioni di Teresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aQHqafLZPbCBgA20WJxsfzmJCIz.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 12,
+      "title": "Mistiche avventure",
+      "overview": "Amp, Doc e Babyface sono nei guai, Madam scopre il segreto di Concierge.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3k4WDP4XaiZIf9sIJAp6Y0ea3QC.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 13,
+      "title": "L'obiettivo",
+      "overview": "La sbadataggine di Doc fa rischiare l'intera operazione di Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tLrkHvZTPOStpYvY2Spd1lDnxoU.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 14,
+      "title": "Ritorsione",
+      "overview": "Babyface capisce di essersi spinto troppo in là con Ms. Patty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hQdKZzf1D0kDPBa6ECoFHXHSDtQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Poliziotto buono, poliziotto cattivo",
+      "overview": "Madam si libera da una sedicente poliziotta e passa all'offensiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pY88QKQrgfIrQBlKgsjBp1r2XiV.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "Sai tenere un segreto?",
+      "overview": "Madam prende il controllo dopo aver smascherato un impostore nel club.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pyJXxYxiw9sqOC1xrLwOUiE5XF.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 17,
+      "title": "Affare o non affare?",
+      "overview": "Ms. Tandy, la giudice Ross e Lotus cospirano per vendicarsi di Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zD5jFof65KlPEs1ny452elhxrEU.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 18,
+      "title": "L'intervista",
+      "overview": "Madam affronta le ripercussioni della sparatoria che ha scosso l'Eden.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ArXFFsEQgLuUvWcpODfi9L9V6Gv.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 19,
+      "title": "Pericolo, pericolo",
+      "overview": "Un pacco recapitato a Concierge fa salire le tensioni al massimo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lMZvJIhcPCUUrTzfaogiAKZUyuw.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 20,
+      "title": "Mai adagiarsi sugli allori",
+      "overview": "El Fuego commette un errore dal quale potrebbe non riuscire a salvarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uCed1GE4IICXW26wul46TSxJhq.jpg",
+      "runtime": 47
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Sotto copertura",
+      "overview": "Amp perde il controllo mentre cerca di rimediare a un suo errore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/67AYe9TnHmn5U7BujxijRPTy3Ts.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "La cocca di papà",
+      "overview": "Trouble fa di tutto per dimostrare la sua lealtà a Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1hw11fqgGbUYphf0WyUK8cm7EqW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Nessuna via d'uscita",
+      "overview": "El Fuego inizia a capire di essere sotto il controllo di Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7600N5XdfTKyq5PHbI2TMtIoW2d.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "A voi la scelta",
+      "overview": "I soldi rubati appaiono all'Eden, e Madam va a caccia della verità",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zTmWR93vprO4oSlwniLLCqJ0t15.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Cose perse, cose ritrovate",
+      "overview": "Amp affronta Big D dopo una palese mancanza di rispetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4vf3VYYdoGOYlQD87KelnlIRhh.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Senza paura",
+      "overview": "La curiosità di Big D lo fa sorprendere mentre si aggira a ficcanasare all'Eden.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wTWnwxatG8lxOgvURJc9Hs02QUu.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Punto debole",
+      "overview": "Madam mette all'angolo Davis, che deve trovare una via d'uscita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tgJy8n1zObD5jcg4gytBDbnPSAY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Mai bluffare",
+      "overview": "La Detective Davis oltrepassa il limite, nel tentativo di convincere Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1SWQEYgExzLEPd3ooDGO3xberUp.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 9,
+      "title": "Faccia a faccia",
+      "overview": "Una sparatoria mortale con Fernando porta via a Madam una persona amata",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yDBRnYy6kRQrCFcAOYNWPT1YCky.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Nuove prove",
+      "overview": "I problemi familiari di Madam peggiorano dopo il lutto nella sua famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ywzNOzHXkKTSeXX40vaFZn4YUYR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Senza via di scampo",
+      "overview": "Madam evita la polizia e scopre una notizia sconvolgente sul padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gPLxJ9eS5WHsk5eozkGZUaTdLzk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Punto di svolta",
+      "overview": "Concierge fa un ingresso in grande stile al funerale del padre di Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7zacKon2NiPm8KCr83NKkA32r05.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 13,
+      "title": "Io metto cinque",
+      "overview": "Madam appoggia un candidato inaspettato alla carica di sindaco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vkZyDf78VvOooOhcByPp8TWTMOf.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "Deja vu",
+      "overview": "Madam si ritrova in guerra con un nemico mortale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p0tZZn3B8tYKlDdqllV5LOvEZj7.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 15,
+      "title": "Colti di sorpresa",
+      "overview": "Madam neutralizza un avversario nella polizia grazie al suo nuovo burattino",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9tO8WcNJz3llBTjJi9dcXYnjFvR.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Scacco matto",
+      "overview": "Madam trova in Big D un alleato mentre i rivali sfidano il suo impero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tNeHwTTWUs8R3APLkpE4sUpclpL.jpg",
+      "runtime": 44
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Ave Maria",
+      "overview": "Madam rischia la vita, il dottore è stato battuto dal detective Davis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jsglavWC3QysAZYDAby7H5cLBw1.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Sussurri distratti",
+      "overview": "Dime si avvicina a Big D. Babyface affronta un duro compito",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y1EbBcKgGYfnxXbbVuNDSfCZDRW.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "99 problemi",
+      "overview": "Madam mette in atto alcune strategie",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u3F7fa2EMaC16VhwDQn7daxdyLk.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Di nuovo in gioco",
+      "overview": "Tra Madam e Concierge scoppia una guerra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pVWT3YM5Ra48CauWA42ggaYz9tz.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Legami familiari",
+      "overview": "Il ritorno inaspettato di Toni, la madre di Amp, stravolge ogni equilibrio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6gstVwbLxQOkY5GmEYfM43wT9Gu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Faccia a gas",
+      "overview": "L'Eden è sotto attacco. Alcuni dei suoi ballerini si ritrovano nel mirino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aIWyXqbOTNxRR6SUywaKzau35Fm.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 7,
+      "title": "Giochi di potere",
+      "overview": "Madam fa una tregua, e l'ossessione di Quincy per Babyface viene a galla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uiRXgbQHICIla9sce0mhbzu2rVd.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 8,
+      "title": "Citati in giudizio",
+      "overview": "Babyface rinnega Quincy, mentre Midnight esclude Renee dalla sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v5YYqLdsCf3LUM8rCR8cFIocUfl.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 9,
+      "title": "Ratatouille",
+      "overview": "Madam ricorre a delle misure estreme per tenere a bada una spia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wxwnUisTmN9qyhdavZbnk4sNlJO.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 10,
+      "title": "La soffiata",
+      "overview": "Trouble accetta di testimoniare contro Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n56XtKwyqEdWN06Lb6beVJdkymT.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 11,
+      "title": "Doppiogioco",
+      "overview": "Lola presenta delle prove incriminanti contro Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hIaWp8rGLedH51e1WQaKthSGQNe.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 12,
+      "title": "Ginocchia deboli",
+      "overview": "Il processo di Madam rischia quasi di volgere al peggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Pz0Xkodf44KX7C96DR7Z5zayit.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Tutti per uno, uno per tutti",
+      "overview": "Mentre la paranoia di El Fuego cresce, Carla e Madam si alleano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mEB6fChOYTQs1KrhVZFE3dipzIL.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 14,
+      "title": "Traditori",
+      "overview": "Madam si vendica di Gene mentre Midnight si vendica di Renee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2UoouOxPrJT8h6gRzrU1Qo4fu0T.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Tutti gli occhi su di me",
+      "overview": "Madam testimonia tessendo brillantemente la sua attività criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/inalsp1WCcLaR9ug0b57VdCAUkw.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 16,
+      "title": "Accusa di omicidio",
+      "overview": "Dopo l'emissione del verdetto, Madam scopre una cupa realtà",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w0j1Qw9XZ7Okgqcad3W7bMJwgXE.jpg",
+      "runtime": 54
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Vedo la gente morta",
+      "overview": "Davis si avvicina all'aggressore di Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6qVyBSzS8XqTLolQxYtGPM2bvth.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Loro non sono come noi",
+      "overview": "Blue e Tommy cercano di identificare chi ha sparato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8rFE8jvMid3uR9AoP0cPIBowSCM.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Dimostra chi sei",
+      "overview": "El Fuego fa una scelta coraggiosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qYUQwjAq9p2G7SGUMCUEbCENEDs.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Uomo a terra",
+      "overview": "Doc affronta minacce, Madam reagisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/owDKw9xRwHUKacniLLg93y9hcmc.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "La verità dei fatti",
+      "overview": "Tommy scopre un indizio cruciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sxHBcNNkLrrXDj0SkJJsKnyC2vO.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "La resa dei conti",
+      "overview": "Amp affronta problemi familiari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xHE9PatMaBKSKVR203La5MJcb5z.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 7,
+      "title": "Confessioni",
+      "overview": "Carla scappa da Blue & Tommy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vgMsK2tGIKfyY0P9v5RpOehqVW8.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "Un uomo da temere",
+      "overview": "Big D riceve un'offerta allettante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oJtKVtfPsU8oG3biEdBXQzfeMRU.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 9,
+      "title": "La tana del coniglio",
+      "overview": "Carla risveglia la memoria di Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kSRM39ye3vyg5hRsqdLhxJH0thu.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 10,
+      "title": "Non sei stanca?",
+      "overview": "Concierge tenta Madam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/za1NtDl8xaMjZtHVMtJugno3cEB.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 11,
+      "title": "Chiamate un'ambulanza",
+      "overview": "La vita di Doc è appesa a un filo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xDHpWVCyJ6x1KilcRUIIRXox0dV.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 12,
+      "title": "Finzione",
+      "overview": "Toni & Carla hanno dei segreti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sm2D9piO46lRdGT5tOZjSKrXG47.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "O-V-O",
+      "overview": "Midnight chiede un favore a Doc.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oz81tmUi5do6SEEzGRH5x2pkJRA.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 14,
+      "title": "Mettiti in salvo",
+      "overview": "Tommy affronta il destino e l'amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r7pvAlwIzS0h2iqgBIM6YWZpKtX.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 15,
+      "title": "Smettila di nasconderti",
+      "overview": "Amp indaga sulla morte di Michael.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7f3ETwoJFddTZB46omca4IXflX1.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8muiWoUO9Q3vxI9x0RmwFJOd32P.jpg",
+      "runtime": 50
+    }
+  ]
+}

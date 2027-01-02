@@ -1,0 +1,81 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Da Polo a Polo",
+      "overview": "Un viaggio da un capo all'altro della Terra; dalle distese ghiacciate dei Poli, con rare e commoventi sequenze di cuccioli d'orso bianco che si avventurano sulla banchisa con la loro mamma, alle giungle tropicali pullulanti di vita con i meravigliosi uccelli del paradiso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4zWHyInBT0NaRAPdPgcvkBLAeK1.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Montagne",
+      "overview": "Alla scoperta di un ambiente selvaggio, ostile e inaccessibile, con riprese satellitari in alta definizione che mostrano in tutta la sua grandiosità la catena dell'Himalaya e immagini del rarissimo leopardo delle nevi, mai filmato così da vicino nel suo habitat.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vRhwAqLMtLXhRoErgmN1of7oovK.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Acque dolci",
+      "overview": "Un ecosistema unico e sorprendente: dalle esclusive riprese in immersione sotto i ghiacci dell'antico lago Bajkal, al bizzarro corteggiamento dei delfini d'acqua dolce nel Rio delle Amazzoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jLkcpWUzpKDhV2hvLUV9i7tCmq.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "Grotte e caverne",
+      "overview": "Un universo sotterraneo e misterioso che nasconde meraviglie inimmaginabili, come i cristalli più grandi al mondo filmati nella grotta di Lechuguilla, o le \"mucottiti\" della Cueva di Villa Luz, una grotta satura di velenosissimo acido solfidrico, ma popolata da primitive forme di vita. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4r8YOHyacPCD6y6kDXoe6OHd0zk.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Deserti",
+      "overview": "Un viaggio in uno degli habitat più ostile del pianeta: dal deserto del Gobi coperto di neve, alle straordinarie immagini di tempeste di sabbia nel Sahara e all'invasione di locuste nella Valle della Morte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qM01bIRIymlxGqZqLZdO644MCmX.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Mondi di ghiaccio",
+      "overview": "Temperature sempre sotto lo zero e mesi di buio totale; alla scoperta dell'habitat più estremo del pianeta, con straordinarie riprese effettuate nel remoto arcipelago di Kong Karls Land, in pieno Circolo Polare Artico, dove l'uomo non metteva piede da decenni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eJOHiD9FJta2f7AqOUD84Uj4Eq7.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 7,
+      "title": "Savane e praterie",
+      "overview": "Attraversando le grandi pianure del pianeta: dalla tundra artica alle praterie del Nord America, dalle steppe asiatiche della savana africana, con le avvincenti sequenze di branchi di leoni impegnati nella caccia notturna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sG6rGCCEwkTEZkrfzlv2nfuhEYY.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "Giungle",
+      "overview": "Le giungle ospitano una varietà e complessità di forme di vita straordinaria! Immagini drammatiche testimoniano comportamenti animali inaspettati, come quelle di scimpanzè che uccidono e sbranano un loro simile in una colonia rivale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7iMa0muGgCZSX9aC56Sg8lJt8y1.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 9,
+      "title": "Coste e barriere coralline",
+      "overview": "Un tuffo nei mari poco profondi, con le impressionanti sequenze degli attacchi di squali bianchi e le eccezionali riprese di stelle marine giganti che ingurgitano voracemente le stelle più piccole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kvfyRqB4YVe0nKJGfno4KfpUMaG.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 10,
+      "title": "Foreste",
+      "overview": "Un viaggio nelle grandi foreste stagionali del nostro pianeta, i \"polmoni verdi\" della Terra, con eccezionali riprese dalla cima delle piante più alte del mondo: le sequoie giganti, che superano i cento metri d'altezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fGc3gZZSGJkFL8EXJUuAgYbArAT.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 11,
+      "title": "Abissi",
+      "overview": "Gli oceani sono l'habitat più misterioso e inesplorato del pianeta.\n\nAlla scoperta delle creatue abissali, come l'inquietante calamaro vampiro, che usa la bioluminescenza per intimorire i predatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ioxN6ziRI6kSCK3kSBcjAUsk9A.jpg",
+      "runtime": 53
+    }
+  ]
+}

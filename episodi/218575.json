@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Tra Adèle e Arthur è amore a prima vista, ma Adèle inizia a sentirsi male in sua presenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zB2o8uh2kC9PLv2Gq50dMhnLo9.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Adèle e Arthur si desiderano intensamente, ma sono titubanti all'idea di tuffarsi nella relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6cwYgZOPcRDLIEQUD2L6d9K1xp.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Adèle e Arthur iniziano a lavorare insieme. Per evitare i capogiri, Adèle stabilisce delle regole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yHSsE3EeMvPT4s9UXqnZntzxf3Z.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Dopo la dichiarazione fallita di Arthur, lui e Adèle si rifugiano dalle rispettive famiglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bGJjGwroKucqD69oxGeiLuU4Pqr.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Arthur pensa di abbandonare il podcast, certo che Adèle e Trésor siano tornati insieme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gunSGQXt5eKJhL930ng0CzubGq4.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Adèle e Arthur si rincontrano, in seguito all'inaspettato successo del primo episodio del podcast.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sM6EQPSSXloGZMfdnwnuo0QBmHP.jpg",
+      "runtime": 34
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un demonio attraente",
+      "overview": "Due giornalisti cercano di fare luce sulla vicenda del famigerato serial killer Ted Bundy, raccontata dal criminale in prima persona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fbMbokGHk4dVipVCCxyE9BouxrW.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Uno di noi",
+      "overview": "Mentre gli investigatori cercano d'individuare il responsabile di una serie di omicidi brutali vicino a Seattle, una donna sfugge dalle grinfie dell'assassino nello Utah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1mjzXGMvskzBYShzVr7VpawEh14.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Non tocca a me sorvegliarlo",
+      "overview": "Dopo diverse fughe rocambolesche, Bundy arriva in Florida, dove è protagonista di un'ondata di atrocità. Poi un controllo stradale dà il via a un mistero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eGxONTFFZgVJjVLY9vv24UCQSeK.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "Brucia, Bundy, brucia",
+      "overview": "Il processo a Bundy per duplice omicidio si trasforma in uno strano circo gestito da uno squilibrato. Poi l'accusato prova a evitare in extremis la pena di morte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9zP46VpNlISQxLmnRNz4woE0BKx.jpg",
+      "runtime": 74
+    }
+  ]
+}

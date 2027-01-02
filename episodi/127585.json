@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio Pilota",
+      "overview": "L'ex gigolò Julian Kaye viene rilasciato dalla prigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2aMiYA5osbqz5Fh8fdJEJzrrO6b.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Bel Bambino",
+      "overview": "I tentativi di Julian di iniziare una nuova vita sono sabotati dalla sua ex amante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w04V4Qpk5nT2gus8BY9qajC2ZGQ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Rapimento",
+      "overview": "Julian cerca di interpretare il messaggio di una donna morta, mentre Colin è in fuga. Nel frattempo, Michelle si rende conto che suo figlio è in grave pericolo, ma lo è anche Julian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8dr1rnUbSddHwVhOYT5K2LuulUb.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Nulla è reale tranne la ragazza",
+      "overview": "Julian torna all'ovile di Isabelle per affascinare una nuova e complicata cliente. Nel frattempo, il passato di Michelle la raggiunge mentre cerca di salvare il figlio scomparso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjWztKgFMWlSYbAgQlBUt5zonXX.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Lo scappamento dell'orologio",
+      "overview": "Julian si affida a vecchi amici per rintracciare Colin. Sunday segue un nuovo caso di omicidio che minaccia di privare Julian della sua libertà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pLQQcMj75RdRwy6lNkuGYhEGY7B.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "Ragazza della domenica",
+      "overview": "Julian e Sunday riflettono sui ruoli che hanno avuto nella prima condanna. Michelle tradisce il marito, e Colin diventa una pedina per il riscatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d70D7Bd0LYcGnJ5xbstZB0UY16N.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Atomico",
+      "overview": "Julian cerca delle risposte. Sunday scopre un testimone che potrebbe identificare il primo traditore di Julian. Michelle e Richard cercano di ottenere il ritorno di Colin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6TWxxOCijp0yfOSH6pbaEuLf8c0.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "La valle dell'Eden",
+      "overview": "Julian recupera Colin da un improbabile salvatore. Sunday non taglia i ponti con i suoi casi. Michelle considera quali siano le sue necessità e quelle di Colin. Finale di stagione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p6ge02Cdc6Xm8sHpGhTXwyqWVwm.jpg",
+      "runtime": 52
+    }
+  ]
+}

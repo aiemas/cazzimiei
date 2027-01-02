@@ -1,0 +1,751 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il blocco",
+      "overview": "La leadership di Station 19 è messa in gioco da un incendio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/weCD9uOLkwIFSWB9sZsaVf6qaRn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Invisibile",
+      "overview": "Un incidente d'auto mette a rischio la vita della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o1ve6BgDQNSgsFY3V5nRnhKcliM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Contenere il fuoco",
+      "overview": "Jack inizia il suo turno da co-capitano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bXowlvnSTYUCmbJHLkVulhZthEe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Fuoco silente",
+      "overview": "Andy e Jack discutono sulle decisioni di spesa della stazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iKHKlWqRCrRF8zHbQjek0XIy00s.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Una forte scossa",
+      "overview": "Andy e Maya si uniscono per il loro primo appostamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mC0pyKo1id0ARK47i8Idx9mNlkK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Uniti si vince",
+      "overview": "I candidati partecipano all'esercitazione per l'esame da capitano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1UgDj3LrnhiRNfiFqTsLUaH0R8i.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Lascia che bruci",
+      "overview": "La squadra interviene nel corso di un incendio in un centro commerciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ZW0YO5ewnPXSWXVaLhcpUOxDcM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Ogni secondo conta",
+      "overview": "L'equipaggio sceglie chi debba essere promosso a capitano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iQAyJubDlkvyvfKWKGAddaTZb2a.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Hot Box",
+      "overview": "La squadra resta intrappolata nel garage di una casa in fiamme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vGnCha01HEmfbnY6ZsOb9WwdTYE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Non sono il tuo eroe",
+      "overview": "La squadra interviene in un grattacielo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/843S28HM1bbigB2X2EtpyZrfmom.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Nessuna guarigione",
+      "overview": "La squadra continua a combattere un inferno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9rEvuV49KZkAw1HnvdifoVpAY8M.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Sotto la superficie",
+      "overview": "Un ragazzo cade nelle condutture dell'acqua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j8nk0JKfdUVJPoHv2224MDQsCOq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Tutto da conservare",
+      "overview": "La squadra controlla l'abitante di un appartamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wKkCaPJBTSR2C1zLxAOe0QsRWcy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Oggetti smarriti",
+      "overview": "Ryan è preso alla sprovvista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xaCrvgCetqc6acRvhPfEea6xXpC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Un piccolo danno",
+      "overview": "Sullivan organizza un seminario di formazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7zPlxasdbZLVMoBaApmAbPhCkHP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "L'ultimo giorno sulla terra",
+      "overview": "Il padre di Ryan fa una visita inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uRUsFw0OJuRvSIgDflWCB4Hlzn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Oltre la tempesta",
+      "overview": "Arriva una forte tempesta di vento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6yezeq558d3igZMlrOA6WVNS2GK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Cadi e brucia",
+      "overview": "Andy e Sullivan sono intrappolati in un'auto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgUMXJFuM00LPspfvWb3jPhiQFA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Ho combattuto la legge",
+      "overview": "Una donna ferita ha un'amnesia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6RSWAnFVVBHZjmtJzVEog3L7H0B.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "un treno impazzito",
+      "overview": "Alcune persone sono bloccate in un vagone della metropolitana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ccMKTs2gSMj3JdwV06QVn1rwBX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Baby Boom",
+      "overview": "Un camper irrompe nella caserma 19.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s6VzoiqFl8FTjYbPyG5aZtkQjLE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Quando piove, piove a dirotto",
+      "overview": "Ben si prepara a lavorare per Medic One.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7KUsdawI4PTgOtMXtSSFlO9RBXu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "La notte scura",
+      "overview": "Un blackout crea situazioni pericolose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/emooy6StkhUlqRgXYD5gdvPqLGl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Fuoco amico",
+      "overview": "Pruit assume un nuovo ruolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2JeAx50VWq6MSpXjPrFzNUEX6CN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Sempre pronti",
+      "overview": "Un vigile viene ricoverato al Grey Sloan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gleEQr1rfjDy4U3YkYrt2862ebE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Per chi suona la campana",
+      "overview": "Un uomo è trafitto dall'asta di un lampadario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zzRqQywo7yrrDiq3RQqLaSqp3cS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Nell'inferno di fuoco",
+      "overview": "La squadra affronta un incendio a L.A.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mxPbZwuXCw8EENDTXO5VAnvzDVy.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Conosco questo bar",
+      "overview": "Dopo lo schianto di un'auto nel bar Joe's, Andy e Sullivan guidano la squadra dei Vigili del Fuoco per salvare le persone prima che l'edificio crolli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k0B96wXgF5iBhDQySM3Cj1TrGlZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Fuochi d'artificio al chiuso",
+      "overview": "Viene presentato il nuovo comandante dei Vigili del Fuoco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/FvLTZz6iKoZDM7w5EIt2czZreK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Elogio funebre",
+      "overview": "Pruitt soffre per un grave lutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rXQmISB34i4SuMotpISdfp4CWwu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La casa dove non vive nessuno",
+      "overview": "Ben e Jack pattugliano una zona ad alto rischio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l6QsZSrhqRDx58XowvQNs0GMlCI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Nel bosco",
+      "overview": "Maya porta la squadra in campeggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d5dyc41IiWEjgNb92VTqAitxo0A.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Ice ice baby",
+      "overview": "Quando una tempesta di neve si abbatte su Seattle, Travis deve rispondere a una chiamata difficile. Ben ha sempre più sospetti riguardo a un collega.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tB2mNCowmd9XcZSw2NpY8EQANXQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Satellite dell'amore",
+      "overview": "Mentre prepara il nuovo furgone per le emergenze, Ben si convince sempre di più dei suoi sospetti su Sullivan. Jack e Rigo sono costretti a lavorare insieme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sx9PH2RRXZaDuovJMpsSZZg4aI4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Nato per correre",
+      "overview": "La squadra si reca sulla scena di un incidente causato da un conducente ubriaco. Dean riceve dei consgli da Pruitt. Sullivan chiede aiuto alla Dott.ssa Amelia Shepherd.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVNOt3k0BgmkZ3PcGsqZOe3EwDv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Povero vagabondo",
+      "overview": "Pruitt prende una posizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f5wUuDVwEOJtJAgox6TTnBc3LTJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Qualcosa di quello che succede quando si parla",
+      "overview": "Dopo alcune esperienze intense e traumatiche, i Vigili del Fuoco ricevono la visita di una psicologa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/WUw72eH8hdUkpIKZBRmQa1jh7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Nessun giorno di riposo",
+      "overview": "Travis viene coinvolto in un pranzo imbarazzante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ostV6CWK600mhOjdNv8Fe7T0REv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Ci rivedremo",
+      "overview": "La squadra lotta contro un incendio a un magazzino di stoccaggio, con varie complicazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kpVE2UM8NStDzx8NqjAS1h8vgSx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Sognami un po'",
+      "overview": "Vic raduna la squadra per posare per un calendario a supporto di una giusta causa. Emmett svela a Ben di Sullivan, e mostra un lato più morbido.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pCs8Cr1y8LmaA8F51h35MQsce9C.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "I fantasmi che mi perseguitano",
+      "overview": "Andy e Jack lottano per salvare le persone intrappolate in una sala da bowling che sta crollando. Ben affronta Sullivan per i suoi problemi di droga. La madre di Maya le fa visita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6XFGm6YXD80Il8DzBGvkFOf2o0v.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Cattivo ragazzo",
+      "overview": "Vic e Travis si trovano nel mezzo di uno schema di corruzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hZ0MhTpNFKz2fKee40SHAxrtPcw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Più forte di una bomba",
+      "overview": "La squadra lavora per far evacuare una dottoressa dal Pac-North Hospital.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zNz2rRoc5pkwdXSoYJZMKmF3WCY.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Niente sembra lo stesso",
+      "overview": "La pandemia del COVID-19 colpisce Seattle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kUYG2gMfAxy9ObAApw5uqJIOcb8.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Mondo selvaggio",
+      "overview": "Sullivan si sforza di lottare contro la sua dipendenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6NMFYwssOD4uf05kiCQMip7oKOD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Siamo una famiglia",
+      "overview": "La carriera di Sullivan è in bilico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uyaDlGdteB0q2pSZ9RVtMLQOCkm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Non guardare il passato con rancore",
+      "overview": "Travis tenta di affrontare una crisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fF2M4hpicNrLLB3u0dVgADU8Kci.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Fuori controllo",
+      "overview": "Ben affronta una dura perdita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g4wkUOMzfq6Jj8wnosXwGybbSS7.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Allenarsi invano",
+      "overview": "Carina e DeLuca cercano di fermare Opal, la donna sospettata di traffico sessuale. Intanto, Maya lascia ad Andy l'incarico dell'ispezione annuale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x22xXDm2yPYuafZZCTvVAZk8g5r.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Imparare a volare",
+      "overview": "La squadra è chiamata ad un raduno di un culto, dove trovano il suo leader su un tetto determinato a dimostrare di saper volare... Intanto Travis ha una sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mtuMrjLaBkzIMnJfzWD7I6ZzZqu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Non fraintendermi, lui è mio",
+      "overview": "La vita sentimentale di Vic diventa sempre più complicata. Nel frattempo, Andy è frustrata dal fatto che Sullivan sminuisce la sua autorità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/M5Xx8pugbD3kUBJP9R5PqIUu9R.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Nessuno è solo",
+      "overview": "L'amicizia tra Vic e Travis viene messa alla prova quando si trovano a rispondere alla chiamata di due migliori amici in difficoltà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ztC3DFSSjMzJdKF6x3grtM0u44O.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Salva te stesso",
+      "overview": "Andy, Sullivan, Dean e Ben devono affrontare una scelta davvero difficile mentre cercano di salvare una coppia intrappolata nella propria auto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wfdTzZ7dteZ1slv32j8WD2zzl5F.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Succede di nuovo",
+      "overview": "Mentre Maya, Jack, Vic, Travis e Sullivan accorrono alla chiamata per un incendio su una pista di pattinaggio, una donna incinta e suo marito arrivano alla 19.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iy5r5iQt3v2Hx2oc9rHfv4ni6ST.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Alzati in piedi",
+      "overview": "Maya chiede alla dottoressa Lewis di aiutare il team a gestire il dolore nella complessa situazione seguita alle proteste nazionali per la morte di George Floyd.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zhA5qBp7lP7uGkH00NlqxKTMTyK.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Credo di galleggiare",
+      "overview": "Dopo il banchetto del Black Fighter's Coalition, Ben e Dean finiscono in una situazione in cui lottano tra la vita e la morte...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/avFhOFomxVsGAhAAXmF9pVFujBU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Piacevolmente stordito",
+      "overview": "Ben si decide finalmente ad affrontare i problemi di salute ignorati fino ad allora. Intanto, Carina e Maya riconsiderano la loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bFjYoj1vMk3qtcCnYsX0YOmvpuj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Dite il suo nome",
+      "overview": "Vic aiuta i suoi ad affrontare una perdita devastante, e i tre hanno una lunga conversazione su quanto sia angosciante oggi essere un nero in America.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fW2TIsFGICjsU1SfHV4JkVAUwPV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Per sempre, Amen",
+      "overview": "Maya affronta un problema familiare irrisolto. Intanto, la squadra gestisce una situazione che rischia di essere letale, e Andy e Sullivan sono messi alla prova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5sP2XsHXx8ITJ7uCRFKlqbKufkE.jpg",
+      "runtime": 44
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Fenice che risorge dalle fiamme",
+      "overview": "Le relazioni sono messe alla prova alla Station 19 a seguito delle azioni di Sullivan al matrimonio di Maya e Carina, che mettono alla prova il suo matrimonio con Andy; Dean scende a patti con i suoi sentimenti per Vic; Travis riaccende una vecchia fiamma.  Il crossover continua nell'episodio 01 della stagione 18 di Grey's Anatomy",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sqFfhbZDtLgh2fNdrQWaU4YJhrO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Non mi sento la faccia",
+      "overview": "La relazione di Andy e Sullivan continua a essere messa alla prova; Emmett si unisce a Dean e Vic per una chiamata di salute mentale; Maya si fa un esame di coscienza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a3iyNfFr9CZbgimF7QBxIgzxPb3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Un Caldo Maledetto",
+      "overview": "Quando un'ondata di calore colpisce Seattle, la Caserma 19 diventa un'area di refrigerio; Andy elabora i suoi rimorsi e trova un amico in Theo; Joey si trova faccia a faccia col suo passato durante un soccorso con Ben e Jack.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fQTpiWREKtLehOom7uoHd5aks1x.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "100% o nulla",
+      "overview": "Diane ritorna per dare aiuto con la formazione Crisi Uno per i pompieri della Stazione 19 e della Stazione 23; Andy e Sullivan continuano ad essere in contrasto; Jack aiuta un giovane autistico su un autobus cittadino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ptOtTpczq3qryuR0Q75DzICqYtj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Quello che abbiamo perso nell'incendio",
+      "overview": "Andy si rifugia a casa di Dean.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AeifEq4E4PNkRPCzqLr3QKLOTKl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "La tristezza di una bambina",
+      "overview": "Una celebrazione del Ringraziamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pS58Y0ksPQvTMXlm6j3XOYjeUHV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Una caserma non è una casa",
+      "overview": "Vic e Jack elaborano la perdita di Dean.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3V0TNmW1pCAYaq2tOuESHIoDJLD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Tutto quello che Desidero per Natale sei Tu",
+      "overview": "La squadra cerca un miracolo di Natale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wBYhLcnOuyV3b5BJmJBE7baPFs2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Partiti dal nulla",
+      "overview": "Un nuovo comandante comincia alla Caserma 19.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gIbyryvTkmg05fSfLLDsvA9os3d.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Alla ricerca del fantasma",
+      "overview": "Ben continua a combattere per la piccola Pru.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yH1COQzZlW6vjciVbzhB0RQ1U6R.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Le piccole cose che si fanno insieme",
+      "overview": "Un uomo si dà fuoco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rDhL1gUnpGJMSMko54akkMXGyZB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Nel mio albero",
+      "overview": "Sullivan dà a Beckett un ultimatum.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8PKC2K1VaZeTTMieqthU6GXkoFg.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Freddo Acciaio Blu e Incendio Dolce",
+      "overview": "Il passato di Sullivan e Natasha viene rivelato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jcMdI7Ywn73buOpKqggZzf59XY2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Soli nel buio",
+      "overview": "Le caserme affrontano un difficile addio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxwF8JZnQHb2mp1tyTtrB1muves.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Quando la festa finisce",
+      "overview": "Andy affronta un trauma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5wHwLh1F2TDIqYbe6RupIhk4Vor.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "La Morte e la Fanciulla",
+      "overview": "Il destino di Andy è ancora sconosciuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7TmP9t0Hh5jZESowdXdjZCF1kHA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Le strade che non hai intrapreso",
+      "overview": "Jack viene a sapere notizie della sua infanzia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yZ1PfhejLBTDWeQdhzM4DLfSaPT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Striscia Fuori dalla Pioggia Radioattiva",
+      "overview": "La squadra interviene in un incidente automobilistico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yG3qk7tU1lZa7Pw2uUG1D1ZDf2n.jpg",
+      "runtime": 43
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "I venti del cambiamento",
+      "overview": "La squadra della Station 19 entra in azione quando un violento tornado attraversa Seattle; in mezzo al caos, la squadra fa una scoperta sconvolgente sepolta sotto un albero; l'istinto da primo soccorritore di Travis si mette in moto a un evento politico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/irOLkWF2Apdn8js2mGDJRlvFXMb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Tutti hanno qualcosa da nascondere tranne me e la mia scimmia",
+      "overview": "Travis discute la sua posizione nella corsa a sindaco ed è determinato a far fuori Dixon; Maya ammette un ricatto; la squadra viene chiamata per un incendio in un complesso di appartamenti fatiscente che rivela una causa inquietante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8bkmBU9ft45jJX0VdqnAm3bMZH8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Ballando con le mani legate",
+      "overview": "La squadra della Station 19 risponde alla scena di un incidente d'auto in cui due adolescenti sono intrappolati all'interno di un'auto elettrica. La scena si fa sempre più tesa quando si presenta il padre dei ragazzi, furioso con suo figlio per aver preso la sua adorata auto senza permesso. Ben e Maya si ritrovano presi in mezzo a una disputa domestica che coinvolge una coppia che detestano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qcbVzcqIpFZb1KnJQfCfotXYnl7.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Demoni",
+      "overview": "Maya e Theo rispondono a una chiamata da una fiera di Halloween, la Stazione 19 ospita i bambini del quartiere per fare \"dolcetto o scherzetto\", e nell'edificio scoppia una guerra di scherzi. Intanto, Jack è perseguitato da un fantasma del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kMEVqLFxc09c2oG1OTdvVRurodx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Raccogliere i pezzi",
+      "overview": "La squadra lotta contro il tempo per salvare un gruppo di impiegati intrappolati all'interno di un impianto di riciclo delle batterie malfunzionante; Carina progetta una sorpresa speciale nel tentativo di riconnettersi con Maya; Travis si trova in mezzo alla politica sporca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bqIs64wCRV4GBExcOgXKYvM5I9g.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Tutti dicono di non farlo",
+      "overview": "Quando una tempesta di fulmini fa precipitare un elicottero, la squadra deve lasciare il campo antincendi per giovani donne ospitato dalla caserma, e Natasha chiede a Jack di aiutare Vic a guidare il campo; Carina e Maya litigano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mdd46tsXxytj1IM2RZ9W8U383W2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Costruiamo e poi rompiamo",
+      "overview": "Dopo un terrificante fulmine, l'equipaggio della Stazione 19 fa gli straordinari per spegnere l'incendio a casa di Meredith Grey. Nel frattempo, Maya viene portata d'urgenza al Grey Sloan Memorial Hospital a causa di un'emergenza medica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oSBWovhIaAH9fnhDV29Lo0EWZ0U.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Conosco un posto",
+      "overview": "Dixon minaccia Natasha in seguito alla sua scarsa capacità di giudizio. Nel frattempo, Jack è deluso dal suo primo giorno di ritorno. Diane fa visita a Maya e la squadra risponde a un incendio nel vecchio quartiere di Theo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hcRxbOqd421zOvUjR1DpQMw2PQM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Vieni così come sei",
+      "overview": "Theo si rende conto che c'è una ripresa degli incendi nel suo vecchio quartiere e si ritrova a tornare. Alla clinica, Sullivan saluta un paziente con una vasta ustione al torace. Carina cura una paziente incinta che le presenta un'offerta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4vFUAJP1eJKlLn7VcjvOsozNt1C.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Persino meglio della realtà",
+      "overview": "Una simulazione di addestramento antincendio va pericolosamente storta. Maya cerca di fare ammenda e Bailey incoraggia Carina ad ascoltare. Intanto la sorella di Jack si presenta alla stazione con un amico, un infortunio e una attitudine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1YfAWTfZ4792TiuCcwzGA4YTf86.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Potrei abbandonarti?",
+      "overview": "La squadra è costretta a fare una chiamata rischiosa che potrebbe costare cara dopo che il negozio di barbiere di Tomás ha preso fuoco. Diane si presenta alla stazione e viene richiamata in azione insieme a Vic e Carina. Beckett prende una decisione sul suo futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s4LwGyyO45j0Gsz6RtCkTrMDkz2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Non vi abbandonerò mai",
+      "overview": "Una chiamata di una star dei social media tramite un live streaming invia la squadra ad effettuare un salvataggio insolito. La campagna a sindaco di Travis decolla, con suo grande dispiacere. Di ritorno alla stazione, Ben cura un paziente con una diagnosi sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mneYoA1n1yxUxJvDNrrfL6OIBHM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Andrà tutto a pezzi",
+      "overview": "La troupe si ritrova nel mezzo di una disputa familiare e di una ristrutturazione andata fuori dai binari. Ben si schianta mentre Bailey e Carina vanno sotto copertura in un centro di crisi post gravidanza. Travis si prepara con Eli per diventare sindaco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/embarfGJj8gSJjOhSKWNKR6NWBo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Tira fuori tutto",
+      "overview": "Le emozioni ribollono alla stazione mentre la squadra si oppone allo stile di leadership di Theo. Carina chiede aiuto a Ben e Maya con un paziente in una posizione scomoda. La relazione tra Natasha e Sullivan incontra un ostacolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrLtb4kaZWtDG4BePQWFYkeUFZu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Cosa sei disposto a perdere",
+      "overview": "Una struttura assemblata in modo scadente rappresenta una sfida pericolosa per i nostri eroi, lasciando Ben di fronte a una scelta difficile da fare. Maya e Carina lavorano per rimettere in carreggiata la loro relazione, mentre Natasha deve decidere a cosa (o a chi) vuole dare la priorità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5m2J2i7uYKrVoy0EUlmIZpEdyV9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Panni sporchi",
+      "overview": "La squadra risponde a un tragico incidente in autostrada. Andy aiuta Natasha ad affrontare le conseguenze di una recente decisione proprio mentre Ben affronta le sue.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o8EL63euyGzuHjcc5apuype6mI3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Tutte le cose che ho fatto",
+      "overview": "È il giorno delle elezioni alla Stazione 19, con tutti gli occhi puntati sulla corsa al sindaco. Andy, Theo e Sullivan competono alla nomina di capitano, e Vic stringe un legame inaspettato dopo essersi ribellato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7MBU2y1ZwSOM9FslI8axE4jStCu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Vita mondana",
+      "overview": "L'equipaggio della Stazione 19 cambia la propria divisa per smoking e abiti da sera mentre partecipa al ballo dei vigili del fuoco, ma quando si verifica il disastro, entra in azione per salvare la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fushVPNURPruKfILn0WUNs2lGY2.jpg",
+      "runtime": 43
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Il lavoro di questa donna",
+      "overview": "La squadra è chiamata a rispondere in una situazione con ostaggi",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3kEcTRdT5NOShZawfGLN4IJ6Cix.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Santo cielo",
+      "overview": "Ben e Theo rispondono a una chiamata difficile per Crisi Uno",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5mvNcn6uyEtvh3BpKIAtsREiwx3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Colori veri",
+      "overview": "Maya incontra una persona importante del suo passato",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k6z9hAKYyWkcR5jeFt7IprZpDeb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Uomo problematico",
+      "overview": "Maya e Carina si adattano a diventare genitori",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dRquMX1U9xR46elEwn1hmbK8Rlq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "A modo mio",
+      "overview": "Maya aiuta Carina ad affrontare delle brutte notizie",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hX4njfqGEEW6mBF9ogaPWoeYxXb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Con così poche cose di cui essere sicuri",
+      "overview": "Il lavoro di Vic e Crisi Uno sono a rischio",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qf2QkETJX4UflWN5gDyYR8FseC2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Dare il massimo",
+      "overview": "Maya affronta il suo passato, Carina passa all'offensiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pMEjufUQ6uV6zjkNsyBhvvetesF.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Custodi del nuovo mondo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mTgxYY69QhMlellscfL31r3CeZB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Come posso vivere senza di te?",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bffRp2GaZEN8EbC06VRxst4d9Xf.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Un'ultima volta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gnq4LYbTpDLTn271uc8ZYLdVDdD.jpg",
+      "runtime": 44
+    }
+  ]
+}

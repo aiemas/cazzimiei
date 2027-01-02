@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il silenzio",
+      "overview": "L'ARA San Juan lascia le coste dell'Argentina per una spedizione importante. Si perdono i contatti con il sottomarino e la posizione di quarantaquattro persone diventa un mistero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lKySAlmCjLHeETCeWKQkoFDkbwG.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "La ricerca",
+      "overview": "La ricerca dell'ARA San Juan diventa un'operazione internazionale. Il governo argentino deve affrontare le critiche delle famiglie delle vittime quando i segreti vengono alla luce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bRfqJsMj6ceGrtlMh36km0vEUgm.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "La prima verità",
+      "overview": "Mentre le famiglie piangono la perdita di quarantaquattro membri dell'equipaggio, sorgono dubbi sull'affidabilità dell'ARA San Juan... e del suo capitano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4zVwB7mmYJWQuqtxCzYmkGpfTxJ.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 4,
+      "title": "La polvere sotto il tappeto",
+      "overview": "La causa dell'implosione dell'ARA San Juan divide governo e investigatori. Si sparge la voce che il sottomarino sia stato attaccato prima della sua scomparsa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2xIPLi7rX53LQNgL3IBaYNFLcSW.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 5,
+      "title": "Non è stato un incidente",
+      "overview": "Circolano teorie sulla causa dell'implosione del sottomarino. Documenti riservati portano a pensare alla possibilità di un attacco esterno da parte di un vecchio nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pafSOy40fDGLjn1UpumzCs65st9.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 6,
+      "title": "Acque torbide",
+      "overview": "Sale la tensione tra le famiglie dell'equipaggio scomparso e il governo argentino dopo le accuse di spionaggio illegale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t70Banb89rtQhi6VyI01T4i2OpE.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 7,
+      "title": "L'ultima possibilità",
+      "overview": "Un anno dopo la scomparsa del sottomarino se ne ritrovano i resti nell'Atlantico, ma la tempistica della scoperta suscita molti sospetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ytSXvexCmLl0Hj59GBcAhRdpA9B.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 8,
+      "title": "La scatola nera",
+      "overview": "La scoperta del relitto del sottomarino porta sollievo alle famiglie in lutto e sfiducia nel governo argentino sulla tempistica del ritrovamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9nQpbcM09sbWdlx2ZflsmMY9wiP.jpg",
+      "runtime": 29
+    }
+  ]
+}

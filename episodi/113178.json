@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Atlas",
+      "overview": "Sull'esopianeta Atlas, la forte gravità crea una densa atmosfera ideale per le forme viventi che possono galleggiare, fornendo un esempio di alta adattabilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9QGWYKU3C4ebKJoYFxRK7EGXjYB.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Janus",
+      "overview": "Formiche, scorpioni e lucciole forniscono ai biologi indizi utili per fare ipotesi sulla vita nell'esopianeta Janus, tra cui il pentapiedi in grado di adattarsi a tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/taWgLGs9Y8x1mjBliMGq78w6081.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Eden",
+      "overview": "Due stelle creano un'atmosfera ricca di ossigeno su Eden, dove una biosfera molto vitale sembra imitare i cicli stagionali di predazione e riproduzione della Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5fLCsa9x657Hw2qd6QpgCUo9lZa.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Terra",
+      "overview": "Una specie iperavanzata abita su Terra, l'esopianeta ormai condannato che orbita intorno a una vecchia stella. Ora dovranno usare robot per colonizzare altri mondi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jyw0t1bHKuxFuNrWrhSow2YpofC.jpg",
+      "runtime": 48
+    }
+  ]
+}

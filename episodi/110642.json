@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Ora Claire lavora per una ONG in Penamstan, ma scopre alcuni segni che le ricordano Raccoon City. Leon si dirige alla Casa Bianca, senza sapere che è sotto attacco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1CJpsDtQd8bMq8UpJJwKFCSIuDS.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Con gli agenti Jason e Shen May, Leon intraprende una missione sotto copertura a bordo di un sottomarino nucleare per infiltrarsi in una struttura di ricerca a Shanghai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3PvVpA4VKqBhSihDkjAYEMJeXuq.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Claire scopre una scena terribile a casa di uno degli ultimi sopravvissuti dell'unità Cani Rabbiosi. Shen May avverte Leon di una sinistra cospirazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pQCZCk8QoS9qsZavz00gW4mLkj5.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Il segretario Wilson minaccia Claire, chiedendole di abbandonare l'indagine. Leon e Shen May si precipitano al grande laboratorio di armi biologiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5SMRWdZXrQyn5QqukXSy13z2AYi.jpg",
+      "runtime": 29
+    }
+  ]
+}

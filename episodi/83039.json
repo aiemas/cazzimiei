@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Grassi",
+      "overview": "Nell'Italia settentrionale Samin visita alcune fattorie e prova le proprietà magiche di olio d'oliva, grasso di suino e formaggio, e aiuta a preparare dei piatti locali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2F12TEW50KsSe2Rg6OPi2K9PFx9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Sale",
+      "overview": "Dal sale marino alla salsa di soia, passando per il miso: un viaggio in Giappone mostra le varie forme di questo elemento e i suoi profondi effetti sul cibo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eWNwgiOFvmVF6xr9c75ycxgWC1Q.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Acidi",
+      "overview": "Per illustrare il potere rivoluzionario del sapore acido, Samin visita lo Yucatán. Qui arance amare, salse e miele Maya aggiungono una dimensione inedita a ogni pietanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4fPukTKfAGhk5YOKkJNRra8897l.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Calore",
+      "overview": "Samin torna in California, dove usa il calore per far sprigionare la ricchezza di colori e sapori arrostendo carne e verdure. Poi con sua madre prepara il riso croccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6plOAmPl7PG9NfnFI9dgqxfxjxo.jpg",
+      "runtime": 41
+    }
+  ]
+}

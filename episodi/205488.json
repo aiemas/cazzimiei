@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il ruggito di una Nazione",
+      "overview": "Mentre Donald J. Trump e la sua famiglia si impegnano nella campagna per la rielezione, i loro sforzi subiscono una drammatica battuta d'arresto quando il Presidente viene ricoverato d'urgenza in ospedale per Covid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pBlBcFIGS5H27NLxH5UD56VKuKg.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Caos e follia",
+      "overview": "A meno di tre settimane dal voto, il Presidente Trump e la sua famiglia si stanno preparando per lo sprint finale prima dell'Election Day.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jBaJ7ZDEfyDiqaQ4JrVYWSLn7RE.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "L'insurrezione",
+      "overview": "La democrazia americana affronta la sua più grande minaccia, poiché il Presidente Trump si rifiuta di accettare il risultato delle elezioni presidenziali del 2020.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vr7k3W34JOpCu6r7r2kWWGNaKCC.jpg",
+      "runtime": 49
+    }
+  ]
+}

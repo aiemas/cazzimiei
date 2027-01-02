@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La nube",
+      "overview": "Seveso, 1976. Una nube tossica fuoriesce dalla fabbrica ICMESA. I dirigenti minimizzano ma nei giorni successivi gli animali muoiono, la vegetazione si secca e i bambini si ammalano di una misteriosa malattia. Nascondere la verità, ormai, è impossibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fWOVg2999xljfb7eJfHw9knyUto.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "La zona rossa",
+      "overview": "Seveso viene evacuata. La Zona A è transennata e militarizzata mentre le donne incinta attrontano il dilemma dell'aborto. Inizia la bonifica: le case venono distrutte, la terra contaminata viene seppellita. 41 fusti tossici, però, spariscono nel nulla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cUesLcslexnUxZIS0M2CPTJJnc1.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "L'enigma",
+      "overview": "Una pista investigativa collega la produzione di diossina alla guerra in Vietnam: il mistero dei fusti si infittisce. Quando ormai sembra impossibile ottenere nuove verità, la scoperta di un archivio segreto getta nuova luce su quanto avvenuto a Seveso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37K7koPhlJX46TbzD4WblD23QQR.jpg",
+      "runtime": 47
+    }
+  ]
+}

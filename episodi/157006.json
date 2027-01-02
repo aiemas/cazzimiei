@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Non molto tempo dopo la sua elezione a Primo Ministro, Boris Johnson si trova ad affrontare una minaccia che sta invadendo non solo il Regno Unito, ma tutto il mondo: il COVID.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dzVaq2eMyK1vGTwO5b4g9k4Y90P.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Il Regno Unito vede i casi di COVID aumentare, mentre la situazione in Italia va fuori controllo. Johnson ne discute in tv, e la comunità scientifica inizia a parlare di lockdown.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kQ8R9OTTIOcOXhEZJuQeNQaySVH.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "I casi di COVID aumentano ancora. Gli ospedali e le case di cura cercano di fronteggiare l'emergenza, mentre il Governo si muove con lentezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jU8ITnNgFCJYr60MMisAqSrJzCh.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Il Regno Unito inizia il lockdown. Intanto Boris non si sente bene, e risulta positivo al COVID: ben presto i sintomi peggiorano, e Carrie suggerisce di farlo ricoverare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6NzbYpS4vzjzs2NcLuA0BaxvXZz.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Mentre sempre più persone si ammalano di COVID, un uomo vede Cummings e la famiglia a Durham. Intanto Johnson è ricoverato e i sintomi continuano a peggiorare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ytPyOgGwJgiFxdFRpWWJfXQqpp4.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Johnson continua il recupero, mentre una giornalista indaga sulla segnalazione di Cummings a Durham e il governo pensa di togliere alcune restrizioni. Poco dopo, Carrie partorisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pVLOfMK1giY72iQWeggHNkYCMGH.jpg",
+      "runtime": 77
+    }
+  ]
+}

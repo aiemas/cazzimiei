@@ -1,0 +1,947 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il duello",
+      "overview": "Yoda guida tre soldati cloni contro un esercito di droidi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ctVCIndPwX91TtJRU88ZQY1s8Sj.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Missione di salvataggio",
+      "overview": "I Jedi affrontano un attacco separatista dotato di un'arma nuova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/81HOGPiAPW33ZUxyfof2AAffy0G.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "L'ombra della Malevolence",
+      "overview": "Anakin guida un attacco alla nave da guerra di Grievous.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aaQY5tHmQSSFJBgqDmV4a0q5kgF.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Attacco alla Malevolence",
+      "overview": "Padme e C-3PO vengono catturati nel mezzo di una battaglia spaziale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w5ErWyt3nqaYlxe1ISEnuonhhAn.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Reclute",
+      "overview": "Le reclute devono badare a loro stesse durante un'invasione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iegMJzoLSxCddHJBgRdA9gZAhYt.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "La caduta di un droide",
+      "overview": "R2-D2 è disperso in battaglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fFC8Qh6hl4JPgKLsgAMjQBYRFyU.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "La stazione spia",
+      "overview": "Anakin deve trovare R2-D2 e distruggere una stazione spia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iuJVtpnsvCRZszuSipxGKoPNVVY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Jar Jar Jedi",
+      "overview": "I Separatisti scambiano Jar Jar Binks per uno Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iXdJuCp2rnP4gR6v0KLsV0e2lJ9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Il velo dell'oscurità",
+      "overview": "Ahsoka e la Maestra Luminara combattono contro Ventress.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vFSsskiw3TftUtX8d7BQc0uV7vn.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il covo di Grievous",
+      "overview": "II Generale Grievous si dimostra degno dei Separatisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dKpiHxrJ1wvUL2HBcWM25ikmjfc.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "La cattura del conte Dooku",
+      "overview": "II Conte Dooku viene catturato dai pirati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ggocqtynPU6GNNxAnlegdJdklpd.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Il riscatto",
+      "overview": "Anakin , Obi-Wan e Dooku formano un'alleanza per fuggire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5TrGKMFreoswPMst22DDHMVQHRE.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Atterraggio di fortuna",
+      "overview": "Anakin viene ferito e Ahsoka deve prendere il\n\ncomando.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rLnqdA7dAy0rgBG1CxxaH8DVtwM.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "I difensori della pace",
+      "overview": "Un villaggio deve scegliere da che parte stare nella guerra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6pR4zpahInAHrYOyjQxBHqlq6HA.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Guerra e pace",
+      "overview": "Anakin e Obi Wan si trovano nel mezzo di una guerra territoriale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8hWsqNNeQPYGQDc8x7pIJjZpzCb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Il nemico invisibile",
+      "overview": "Anakin e Obi-Wan scoprono che tra di loro c'è un traditore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1y7RvPoa3EHqU6MBZy1ulkqvFgf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Il virus Blue Shadow",
+      "overview": "Padmè e Jar Jar cercano un laboratorio dei Separatisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rcFQyTYuqtlWNogYmQnxVSgksWm.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Il mistero delle mille lune",
+      "overview": "II mortale virus Blue Shadow si diffonde nell'aria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4D8IZQ3mUf4gIoo1QgVPEP4ZPc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Tempesta su Ryloth",
+      "overview": "Ahsoka disobbedisce agli ordini di Anakin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mICnLTRdB5KNvwymDllPc3PDs6x.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 20,
+      "title": "Gli innocenti",
+      "overview": "Obi-Wan e una truppa di cloni affrontano un cannone droide.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iBPuNo9AKaNYM2T535mWYjhLeTi.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 21,
+      "title": "Quell'ultimo ponte",
+      "overview": "Con le sue forze sempre più esigue, Mace Windu deve convincere il Cham Syndulla ad aiutarlo a salvare la capitale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hQM2WMSpDmKAI2VNqO7M4ax3JZs.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 22,
+      "title": "Ostaggi",
+      "overview": "I cacciatori di taglie prendono il controllo del Senato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1xXGB9umQ9bY1KffERsMJuKvljK.jpg",
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "La camera dei segreti",
+      "overview": "Cad Bane è stato assunto da Darth Sidious per rubare un holocron Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5LtQU2LilowgxnF6VH2ISxmzsKx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il cristallo della memoria: Il trasporto maledetto",
+      "overview": "Anakin e Ahsoka inseguono la nave di Cad Bane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jjgTP3sksOkFJRGCmYk3CccRZup.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "I figli della Forza",
+      "overview": "A Cad Bane viene affidata una nuova missione distruttiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r1QcwNOPQGD2QLZWR5jNA47DEEN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "La spia: Una spia nel senato",
+      "overview": "Padmé indaga su una cospirazione dei Separatisti al Senato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vTvgJfZQEKvSB1LOmZyyOxbW9qO.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Attacco a Geonosis - Arraggio a Point Rain",
+      "overview": "Anakin, Ahsoka e Ki Adi Mundi guidano un'invasione per distruggere una fabbrica di droidi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5V78Zl4Chi0UeO3v3dttlz185gU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "La fabbrica di droidi",
+      "overview": "Anakin e Luminara Unduli fungono da diversivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1WkCf2s66vDGgSamGwrwZ3ninlZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "La mente alveare",
+      "overview": "Obi-Wan e Anakin cercano Luminara.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i1NhmdrwhUaCAEqNXGlRLozQVNV.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Gli invasori della mente",
+      "overview": "Ahsoka e Barriss impediscono il diffondersi di\n\nun flagello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lcIZUGB1NuzsChekUI2wV7LTMfD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Attacco a sorpresa: L'intrigo di Grevious",
+      "overview": "Eeth Koth viene preso in ostaggio dal Generale Grievous.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mSxQSMIqgpjUBJeuKaelGcxfMYe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il disertore",
+      "overview": "Rex incontra un clone disertore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qKcuqfjD7ohsLA6Cub8ZVfSC2xc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Alla ricerca della spada laser",
+      "overview": "Un astuto ladruncolo ruba la spada laser di Ahsoka.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4nX6x3kuNxRLgu7wUKVJ2LdZ8Eh.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "La ronda della morte",
+      "overview": "Obi-Wan è inviato a indagare sulle presunte illazioni della Duchessa Satine di Mandalore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4ifhYRHdOaIYeVhQ2ti9nSxvJdT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "L'onda del passato",
+      "overview": "Anakin scopre il passato comune fra Obi-Wan e la Duchessa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oF4m3jwIg7bpfuNj06cifYipZDb.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Le due verità",
+      "overview": "Su Coruscant, alla Duchessa Satine giunge la voce che la Guardia della Morte si sta mobilitando. In fuga dalle autorità repubblicane, Satine e Obi-Wan partono alla scoperta delle vere motivazioni del gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/unqrB7FYKWbG1WKTbktCLgDDFjX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "La guerra del senato",
+      "overview": "II Senatore Onaconda Farr muore in circostanze misteriose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w4jKJLJoesyqpZ7aZgHKo0H6Bic.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Gatto e topo",
+      "overview": "Obi-Wan e Anakin inviano delle truppe su Christophsis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ox3YZC93v9WQPfHohguyWajOzEQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Sette contro tutti",
+      "overview": "Dopo essere precipitati su Felucia, Anakin, Obi Wan e Ahsoka devono cercare aiuto dai coltivatori di spezie locali, ma scoprono che sono i coltivatori quelli che hanno veramente bisogno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vWMueJ5PP1DH2qkJ1AI0BX5LrNc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Lo Zillo Beast",
+      "overview": "Gli Jedi devono trovare un modo per fermare lo Zillo Beast.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Jhk93eo3TWhOybbRMthBa95MPt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Lo Zillo Beast colpisce ancora",
+      "overview": "Gli Jedi devono prendere una difficile decisione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yQX40CJkbpKrHpS99abAbXTxGgB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "I cadetti",
+      "overview": "Deciso a uccidere il Maestro Jedi Mace Windu, il giovane Boba Fett si finge un cadetto clone e si intrufola a bordo di un incrociatore Jedi per piazzare una bomba negli alloggi di Windu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sdPdj2t3eSo21LhFT7grDYkLV5F.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Il piccolo grande R2",
+      "overview": "Quando Boba Fett e i cacciatori di taglie a cui si è unito, conducono Anakin e Mace in una trappola mortale su Vanqor, tocca a R2-D2 salvarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dw6IFbXmCx6mUiop61VkNbzfkoK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Inseguimento mortale",
+      "overview": "PlO Koon e Ahsoka inseguono un giovane fuggitivo a Florrum.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uWv2XrGP0CDrkFRXCgZajaQR7O.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "L'unione fa la forza",
+      "overview": "Cinque cadetti cloni non sono in grado di lavorare in squadra. Mentre discutono sul destino dei cadetti, i cloni imparano a lavorare insieme e ad accettare il loro destino di soldati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/928tL9muL1c6ckMXaDRQLMmQFd7.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Clone 99",
+      "overview": "La Repubblica viene a sapere di un imminente attacco separatista su Kamino, e Anakin e Obi-Wan si precipitano sul pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/waYJojdoL4t8M7gSILOMSGjbsCa.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Missione umanitaria",
+      "overview": "Il pianeta Ryloth è sotto assedio. Il Maestro Jedi Ima-Gun Di richiede rinforzi alla Repubblica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Alscyu9womAhlTPgYe7hH9xNvsU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Sfera di influenza",
+      "overview": "Ahsoka svolge una ricerca per la famiglia del Presidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rLFVhyKTOAr0x85sr9BQ6FxW0Up.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Corruzione",
+      "overview": "Padmé Amidala scopre un complotto di Mandalore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8RUcl57T9vU7sRvqNIFw52uLJe5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "L'accademia",
+      "overview": "Ahsoka Tano viene scelta per insegnare su Mandalore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oOQVBSRwJ52MfOZFtJoIyONiueM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "La mano della vendetta",
+      "overview": "Ahsoka Tano ha delle visioni in cui Padmé viene uccisa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q4bBuJOtKMHwEovkGNp9cXLipyZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Piani diabolici",
+      "overview": "Durante un giro su Coruscant, C-3PO e R2-D2 vengono rapiti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7oBfp936G2m74Ipm971jOijrfbZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Caccia a Ziro",
+      "overview": "Ziro scopre di essere ricercato dal Consiglio degli Hutt.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m9CItqXESxRiZbPnEEvWne0qwwW.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Proposte di pace",
+      "overview": "Padmé Amidala e Ahsoka Tano sono dirette su Raxus.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2TKSd0AbwfNzAX5tbNxudvLnpTw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "La ricerca della pace",
+      "overview": "Padmé, Bail Organa e Onaconda Farr diventano dei bersagli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jCzBWbOx4aCMZ2XBU6JxccOBZXF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Le sorelle della notte",
+      "overview": "Al Conte Dooku viene ordinato di eliminare Asaj Ventress.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kynIqL6GMj80VvjWrsCeABdeihI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "La vendetta",
+      "overview": "II Conte Dooku fa visita alle Sorelle della Notte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mdakUK1w5re8IZv516VghGGPL0W.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Lealtà e tradimento",
+      "overview": "Anakin e Obi-Wan, indagano sul misterioso personaggio dietro le morti di diversi Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rDnSsll0sBFkJRn6jIgTP12ms1a.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "I guardiani della Forza",
+      "overview": "Una forza misteriosa porta Anakin, Obi-Wan e Ahsoka su un pianeta lontano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/95YcW353RSrthpbCmi12zx7Qmx7.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "La luce spezzata",
+      "overview": "Ahsoka Tano viene presa prigioniera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bpHl7zI15PXX8iHTlf8Qv81p97O.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Lo specchio del futuro",
+      "overview": "I Jedi rimangono bloccati su Mortis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xdLByP5afhHTBIQTKBsJBFreRII.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "La Cittadella",
+      "overview": "Una squadra di soccorso cerca di liberare uno Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8IUgHDkcqwChaBGuHTYJ1iQxUpq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Contrattacco",
+      "overview": "Obi-Wan e Anakin cercano una via d'uscita\n\ndalla Cittadella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kvWTo6J9rvA17vjWc54nGEfIAB5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Tentativo estremo",
+      "overview": "Anakin e Obi-Wan con la loro nave distrutta, guidano dei prigionieri fuggiti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j48AMjmmnmX2LWLQun2Sdf7mzQC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "La Padawan scomparsa",
+      "overview": "Ahsoka Tano e gli apprendisti rapiti sono in\n\nfuga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mQwy9qQzogjOAKGd3kFnCEcN99D.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 22,
+      "title": "Lottare per sopravvivere",
+      "overview": "Ahsoka Tano e gli altri prigionieri cercano di fuggire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yej1bj8fxYKsjf7N3KYDAvaMVtX.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Guerra negli abissi",
+      "overview": "I malvagi Separatisti agitano le acque tra i nativi del mondo oceanico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o6QA1YHQ6gz3V8dLkzWoTTbOdva.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'attacco dei gungan",
+      "overview": "Gli Jedi e il Principe di Mon Cala devono fuggire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u5XZOdWuCUMpti4zgRYRLgENmn9.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Prigionieri",
+      "overview": "II Principe Lee-Char prova a unire il popolo di Mon Cala.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z9WtlX8xDeYjzBHSd01JmWzgp6y.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Il guerriero ombra",
+      "overview": "Jar Jar Binks deve fingersi il capo del suo popolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sDTdgtOh3vLFm9hYyyG6GYK5R4z.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Missione umanitaria",
+      "overview": "C-3PO e R2-D2 esplorano uno strano mondo sotterraneo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Mvq4mIarnQw2yTf6KKQBAiCqu1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Droidi nomadi",
+      "overview": "R2-D2 e C-3PO hanno una serie di bizzarre disavventure.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mLKlEor3qOu46vvGHnos757FUIx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Le tenebre di Umbara",
+      "overview": "Rex e le sue truppe affrontano una difficile missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lwcRhyrQj7oEMbZX0oZghq5gUu5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il generale",
+      "overview": "I cloni conquistano una base aerea a Umbara.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zxunxapjjkhK8To3otZAauwzf7x.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Insubordinazione",
+      "overview": "Dopo la conquista da parte della Repubblica della base aerea Umbaran, il generale Krell ordina a Rex e ai suoi uomini di dirigersi verso la capitale pesantemente fortificata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5fFha7AnwGynZr21cgwOGoa4z9J.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "La carneficina di Krell",
+      "overview": "Rex fa una scelta quando emerge il vero volto del nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/evtxKCS09L50TUVVy3o2mfWOXdb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Il prezzo del pacifismo",
+      "overview": "Un'intera colonia di persone sul pianeta Kiros scompare nel nulla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/afjj0Npg7up7L3bQaUgvWlpzaZd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Gli schiavi della Repubblica",
+      "overview": "Anakin, Ahsoka, Obi-Wan e Rex si fingono schiavisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hjvATxHDZHIPUKnFMWEYwfODKS8.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Fuga da Kadavo",
+      "overview": "Anakin cerca di convincere una regina che è una schiava.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r3JtETLuWg6UFA719nvdXEILgyt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Un amico in difficoltà",
+      "overview": "Ahsoka partecipa alla crociata di Lux Bonteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b8TbtTiVXsCdPAePcnPouIM5dUa.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Il volto dell'inganno",
+      "overview": "Obi-Wan si finge un criminale per fermare un complotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/geEMhVDy7sxcFeeKBpMcZMk5Xtx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Amici e nemici",
+      "overview": "Anakin e Ahsoka inseguono un Obi-Wan sotto copertura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBFWNIN2lLkF9PQP3sPnlB41ON1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Il cubo",
+      "overview": "Obi-Wan compete con i cacciatori di taglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ncbvruAyoNjTrd2IqzA6mjxdMdL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "L'enigma della verità",
+      "overview": "II Cancelliere è in viaggio per Naboo per presiedere a una cerimonia pubblica, sorvegliata dai Cavalieri Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5taNGTTDoWsODCzYAxPgVnmpxSn.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "La vendetta di Dooku",
+      "overview": "II Conte Dooku è deciso a vendicarsi delle Sorelle della Notte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5pkyLD7qwY37Dg4kvbJ3jXux1JT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Mercenari",
+      "overview": "Una Asajj Ventress ormai sola e senza scopo si unisce a un gilda di cacciatori di taglie sotto la guida del giovane Boba Fett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e6Y4C89kFGtS7tZyrESB4FCCHXo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Fratelli",
+      "overview": "Savage Opress continua a cercare Darth Maul.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/GmqSu3L6QJX7bZfnLDtAvQPG9S.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Vendetta",
+      "overview": "Savage e Darth Maul si riuniscono per vendicarsi di Obi-Wan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ZkH4Xx7iUgwC4OJ1HeQAZ8ZnCr.jpg",
+      "runtime": 22
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il maestro e l'apprendista",
+      "overview": "Maul e Savage reclutano dei pirati con la forza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2kFHdybZdzaH0bBXnBdRInSrzNF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Guerra su due fronti",
+      "overview": "Gli Jedi vanno su Onderon per addestrare dei ribelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/C3RzCYWcj81Bq5kQTnKjBqceVz.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il leader della rivolta",
+      "overview": "Ahsoka controlla la ribellione su Onderon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oBcy28gInofdRh1nYZATakSBxPz.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "I due re",
+      "overview": "Un alleato inaspettato si fa avanti per aiutare i ribelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eo5VCy5muFt1RcsWFZyKHC7q4Y4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il punto critico",
+      "overview": "Scoppia una rivolta su Onderon e i ribelli la pagano cara.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5glhDizESigQmwGWJWLscIbqZNN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "La messe",
+      "overview": "I giovani Jedi affrontano un rito di passaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/whc4rULctGSZnctwWEqZZOegiTK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Una prova di Forza",
+      "overview": "Gli apprendisti Jedi e Ahsoka vengono attaccati dai pirati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aVTPWIQIA1ivZ0zf62HjcENnZi1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il legame",
+      "overview": "Gli apprendisti si infiltrano nel covo dei pirati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dxn566zoksjxkDIAPOJ5JSqP9O5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Un legame necessario",
+      "overview": "I pirati e gli apprendisti uniscono le loro forze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9zgW07nhFhBkzazV5qAJ75sokTb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Le armi segrete",
+      "overview": "R2-D2 fa parte di una missione droide in territorio nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aEG52IJAOGCHvd5wWFAEQ2qyi3S.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Giorno di sole nel nulla",
+      "overview": "R2-D2 e la sua squadra atterrano in un mondo desolato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cvgNxQVH9nzfm6TCzat87jAYFmJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Disperso in azione",
+      "overview": "R2-D2 e la squadra trovano un clone commando con l'amnesia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7jlyC4IVw239wLJ8qjG35Voa5vR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Punto di non ritorno",
+      "overview": "R2-D2 deve impedire la distruzione di una conferenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mBFEl9G6cMMc64w1ru59EPPLiRC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Ombre su Mandalore",
+      "overview": "Savage e Maul si alleano con la \"Ronda della Morte\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qM1IHczjj1mMprrsjihaVA0w0zD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "L'ombra della ragione",
+      "overview": "I Sith e la Ronda della Morte attaccano Mandalore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4b8LPLtSTONKgCEQWZLSfdg82sg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Il senza legge",
+      "overview": "Usando Satine, Darth Maul attira Obi-Wan in una trappola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qO93zEeFRhvzDgvCrWKyfiIoyFU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Sabotaggio",
+      "overview": "Anakin e Ahsoka indagano su un attentato al tempio Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTI7Jj2Hmkr7hPA9XIGKypKzqp9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Il Jedi che sapeva troppo",
+      "overview": "Ahsoka si ritrova a corto di alleati e alternative.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oQdI9flKLMNOa4hMIQ8gK70CilW.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Caccia al Jedi",
+      "overview": "La fuggitiva Ahsoka scappa a Coruscant.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8nuScBXbFKtbYcRCls3MfGHdEKd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il Jedi sbagliato",
+      "overview": "Sotto processo, Ahsoka viene sospesa dall'ordine Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yFQmsHjOx4BV3u28EiTG6IEto2F.jpg",
+      "runtime": 22
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "L'ignoto",
+      "overview": "Le forze della Repubblica sono bloccate in un combattimento contro un'armata di droidi su una stazione spaziale che circonda un intero pianeta. Anakin Skywalker comanda valorosamente i suoi uomini in un'offensiva disperata, assistito dai Maestri Jedi Tiplee e Tiplar. Nel frattempo un clone di nome Tup è affetto da una misteriosa malattia mentale, provocando la morte scioccante di un Maestro Jedi. Impossibile rendere conto delle sue azioni omicide, Tup viene sedato e rimandato sul pianeta Kamino per essere esaminato. Anakin accompagna Tup, ma durante il viaggio di ritorno sono vittime un'imboscata da parte dei Separatisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6iIJ4kgtN0lTP4kOjTJHR9jOLVL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Cospirazione",
+      "overview": "Nei laboratori sterili di Kamino, il clone malato Tup e il suo amico Fives delle ARC Trooper vengono messi in quarantena per essere esaminati a seguito dello scioccante omicidio di un Maestro Jedi. Con l'aiuto di droide medico AZI-3, Fives è determinato a andare a fondo della condizione di Tup e scoprire i segreti sepolti all'interno del programma di clonazione della Repubblica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4zBOKA3YEqtetOQN64B83V6XV3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il fuggitivo",
+      "overview": "Il corpo di Tup viene trasportato al soccorso medico di Coruscant, dove i medici personali del Cancelliere Palpatine lo esamineranno attentamente. Nel frattempo Fives rompe il protocollo di sicurezza in cerca di risposte sulla malattia mentale che lo ha colpito, venendo così a scoprire l'esistenza di una costruzione organica per scopi sconosciuti nascosta nel cervello di tutti i cloni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8J34JKIogsrqbHCl1kuCtFMA6If.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Ordini",
+      "overview": "Fives continua a spingere per avere risposte per quanto riguarda il mistero della contaminazione del cervello dei cloni e riesce ad ottenere un incontro con il Cancelliere Palpatine. La situazione però crolla rapidamente quando Fives è accusato di aggressione nei confronti del Cancelliere, ed è costretto a fuggire in profondità nel paesaggio urbano di Coruscant, mentre gli altri cloni gli danno la caccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/brBLhPA7qQx1WADUo3mrFa90EiL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Un vecchio amico",
+      "overview": "Mentre si trova su Scipio per finanziare una missione, Padmé Amidala viene chiamata da un vecchio amico, Rush Clovis, per aiutarlo a scoprire la corruzione che si annida nel Clan Bancario. Padmé e Clovis devono però eludere il cacciatore di taglie Embo per fuggire dal pianeta con le informazioni incriminanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xsfNc0p2CWhcZwqTjoOMIQ94gGA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "L'ascesa di Clovis",
+      "overview": "Tornato su Coruscant, Clovis (noto traditore della Repubblica) fa un dubbio accordo che lo mette a capo del Clan Bancario. Anakin, aumentando la diffidenza e l'odio nei confronti di Clovis, rischia di mettere a rischio il suo rapporto con Padmé, che ancora si fida del suo vecchio amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jBHcKVKSDjl42JGa09Cparj2ZBS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Crisi al cuore",
+      "overview": "Dopo aver fatto un accordo con il Conte Dooku per rianimare il malato Clan Bancario, Rush Clovis diventa una pedina nei disegni di Dooku. L'affare di Clovis con i Separatisti fallisce e porta la guerra al mondo bancario di Scipio, costringendo così la Repubblica ad intervenire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e92vEwlPcLinM50T81vs6rEhQT6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "La scomparsa (prima parte)",
+      "overview": "Il mondo di pace di Bardotta è minacciato da un'antica profezia, e i suoi principali leader spirituali sono scomparsi. La Regina Julia di Bardotta chiede aiuto al suo amico più fidato in Senato, Jar Jar Binks. Riconoscendo l'importanza di Bardotta nell'equilibrio spirituale delle forze mistiche, il Consiglio dei Jedi invia Mace Windu ad accompagnare Jar Jar Binks sul pianeta per indagare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6d9EoMkQQDE2n3RxeACqdwCTyI9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "La scomparsa (seconda parte)",
+      "overview": "La regina Julia del pianeta Bardotta è stata rapita dal culto sanguinario Frangawl per soddisfare una profezia oscura ed antica. Il rappresentante Jar Jar Binks e il Maestro Jedi Mace Windu inviati dal Consiglio ad indagare, devono riuscire a ritrovare la regina manca prima che il culto possa salire al potere. La Grande Madre, che vuole portare a termine il rituale per appropriarsi del potere, si rivela essere la Sorella della Notte Madre Talzin, che con la Magia Nera tende a sopraffare Windu, ma grazie all’intervento tempestivo, eroico e sbadato del rappresentante Binks, la sfera stregata che avrebbe dovuto contenere il potere della regina si rompe, la magia nera svanisce e Madre Talzin si dissolve.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/utA2wvyGJUhOx7wSh0829s2XzDk.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Quella perduta",
+      "overview": "Durante una missione, i Jedi trovano una spada laser appartenente al Maestro Sifo-Dyas, morto da tempo, spingendo così Yoda, Obi-Wan Kenobi ed Anakin Skywalker ad aprire un'inchiesta sulla scomparsa del defunto. Questo innervosisce il malvagio Cancelliere Palpatine / Darth Sidious, il quale ordina al conte Dooku di eliminare eventuali prove che possano portare i Jedi a scoprire la verità circa la cospirazione dei Sith che si annida in Senato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jH55XNtVgnanvWRu3ZIAKqKwtsE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Voci",
+      "overview": "Yoda è profondamente instabile quando sente qualcosa provenire dall'oltretomba: è la voce di Qui-Gon Jinn. Sapendo che è impossibile per un Jedi riesca a conservare la sua identità dopo la morte, il Consiglio Jedi comincia a preoccuparsi che Yoda potrebbe essere danneggiato dall'influenza del Lato Oscuro della Forza. Determinato a trovare delle risposte, Yoda fugge dal Tempio Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pZdXTCpGLfh0nYoFjltXCdITgWV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Destino",
+      "overview": "Seguendo le strade della Forza, Yoda viaggia nel cuore della galassia di un mondo antico che è una delle sorgenti della Forza e la fonte delle Midi-Chlorian. Yoda è costretto quindi ad affrontare le difficili prove amministrate dalle cinque sacerdotesse che detengono tutti i segreti dell'immortalità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2SDsSpEa6quug4dCIks0ioWlHXK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Sacrificio",
+      "overview": "Al termine di numerose ed estenuanti prove a cui è stato sottoposto dalle cinque sacerdotesse Midi-Chlorian, Yoda viaggia verso il mondo dei Sith, l'antica dimora di Moraband, dove deve affrontare un male antico. L'ultima sfida che Yoda affronterà è scegliere tra l'altruismo unito al sacrificio e il desiderio ingannevole di vendetta, sfida per la quale Darth Sidious e il Conte Dooku su Coruscant creano un diversivo nella Forza nella speranza di distruggere Yoda e l'Ordine dei Jedi; nella sfida Yoda si ritrova ad affrontare Sidious e Dooku insieme ad Anakin, che decapita Dooku e viene tramortito dai fulmini della Forza di Sidious, Yoda si sacrifica salvando la vita ad Anakin e allo stesso tempo rimane determinato ad affrontare Sidious, insieme precipitano nel vuoto, di Sidious ne rimane soltanto la tunica, segno che Yoda ha brillantemente superato la prova. Yoda e R2-D2 ritornano su Coruscant, ma il Jedi decide di tenere parzialmente nascosto ciò che ha appreso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jvAA6AxDR3LtfwFPy9irBPafPjx.jpg",
+      "runtime": 22
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "La Bad Batch",
+      "overview": "La Repubblica perde terreno contro le forze dell'ammiraglio Trench durante la battaglia di Anaxes. Il Capitano Rex spiega ad Anakin Skywalker e Mace Windu che l'esercito separatista è in grado di analizzare e contrastare perfettamente tutti i suoi piani. Il Comandante Cody si offre di infiltrarsi in un centro informatico nemico che centralizza tutti i dati della battaglia al fine di trovare una spiegazione per quest'attacchi nemici sorprendenti e senza precedenti. Una volta da solo con Cody, Rex afferma che tutte le tattiche che ha usato su Anaxes sono state sviluppate con Echo, arrivando alla conclusione che solo il suo ex compagno aveva l'abilità appropriata per contrastare le sue strategie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/meJlPRWO2TdNGS6ExZOzldwz9mg.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 2,
+      "title": "Un'eco distante",
+      "overview": "Prima di lasciare Anaxes, Anakin contatta segretamente Padmé Amidala per condividere un momento insieme. Il Jedi confida alla senatrice i suoi dubbi sul comportamento di Rex durante la sua prossima missione a causa dei suoi stretti legami con il suo compagno Echo, e lei gli risponde che deve sostenere il capitano come fa ogni volta Anakin quando ha bisogno di aiuto. Nel frattempo, Rex fa fatica a distrarre Obi-Wan, quindi non scopre cosa sta facendo Anakin. Ma il Jedi ha già capito cosa sta succedendo e quando finisce la conversazione tra i due sposi lo rende chiaro al suo ex padawan. Una volta su Skako Minor, la Bad Batch viene rapidamente attaccata dagli abitanti locali, i Poletec, in groppa alle loro creature volanti, i keeradak. Anakin viene quindi catturato da un Poletec che lo porta nel loro villaggio. Hunter riesce ancora a seguirlo aggrappandosi al keeradak su cui viene trasportato il Jedi, quindi riunisce l'intera squadra nel villaggio per liberare Anakin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t76jgzr2eOV8aLYywKhD3HVPPX2.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 3,
+      "title": "Sulle ali dei Keeradaks",
+      "overview": "Intrappolati su Purkoll, Anakin e Rex devono cercare di portare via con loro Echo, grazie all'aiuto della Bad Batch. Tech è responsabile della disconnessione del cervello del prigioniero dalla macchina della Tecno Unione mentre il resto della squadra tenta di respingere i droidi D-wing. Un decimatore viene quindi inviato da Wat Tambor per neutralizzare i soldati della Repubblica nella stanza in cui sono confinati. Fortunatamente, Tech riesce finalmente a scollegare Echo e, grazie al suo accesso al database della Tecno Unione, indica ai suoi soccorritori un'uscita di emergenza attraverso i condotti di ventilazione. Prima di andarsene, Wrecker riesce ad installare dei dispositivi esplosivi sulla macchina che ha tenuto prigioniero Echo per distruggerla definitivamente. Viene quindi salvato in extremis da Anakin quando il decimatore mette in moto i suoi tentacoli di energia per distruggere qualsiasi presenza organica nella stanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/okdbrRgw7g910qjXcqn6hfJlAcU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Questioni in sospeso",
+      "overview": "Mentre Mace Windu e Obi-Wan Kenobi lanciano un'offensiva su un complesso di assemblaggio nemico, Anakin, Rex e la Bad Batch devono accompagnare Echo in una missione sotto copertura nello Star Destroyer dell'ammiraglio Trench. L'obiettivo è quello di collegare il clone al sistema separatista per spiare le loro manovre. Questo piano non rassicura i membri del Bad Batch, i quali sospettano che Echo sia un doppio agente e che probabilmente lavori per i separatisti. Il clone riesce ad inviare con successo un segnale per far credere che la loro nave sia in realtà separatista, in modo che l'intera squadra possa entrare nel cacciatorpediniere senza preoccupazioni. Una volta a bordo, Tech riesce a collegare Echo al sistema separatista senza essere individuato dal nemico. Il soldato intercetta così un messaggio da Trench a Skako Minor che richiede un piano contro l'offensiva di Windu e Kenobi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o7hwdfJTAFw3CAJcE8bBI6Pdv8Q.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 5,
+      "title": "Via con Trace",
+      "overview": "Ahsoka Tano vaga in sella al suo speeder da corsa in cerca di una nuova vita. Sfortunatamente, il suo veicolo improvvisamente ha un problema meccanico e precipita nelle profondità del pianeta città, Coruscant. La togruta arriva nell'officina della meccanica Trace Martez, situata al livello 1313 di Coruscant. Trace si offre quindi gentilmente di prestarle gli strumenti per riparare il suo speeder nonostante i pochi soldi che Ahsoka può darle. Mentre Trace è impegnata nel miglioramento di una nave di classe Nebula, le due iniziano a discutere sulla difficoltà di vivere nei bassifondi mentre, a poco a poco, cominciano a fidarsi l'una dell'altra. Ahsoka infine confida a Trace di venire dai livelli più alti di Coruscant, ma la sua nuova amica le dice di non apprezzare i Jedi, poichè, a detta di Trace, sono solo bravi a iniziare le guerre, a controllare i cittadini e, contrariamente alle storie raccontate ai bambini, ignorare i più svantaggiati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1scmbti7QExWd9tQLkTC62YT2ut.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Prendere o lasciare",
+      "overview": "Ahsoka decide di aiutare Trace Martez a finire di costruire la loro nave usando le sue conoscenze meccaniche apprese all'\"accademia Skywalker\", nome da lei inventato per cercare di nascondere la sua vera identità. Una volta che l'iperpropulsione è installata sulla nave di Trace chiamata Silver Angel, le due sorelle Martez possono quindi lasciare questo garage che hanno ereditato dopo la morte dei loro genitori per vivere lontano da tutte le miserie che hanno subito al livello 1313 di Coruscant. Da parte sua, Ahsoka non sa ancora cosa farà nel prossimo futuro e decide quindi, sotto l'amichevole pressione di Trace, di rimanere un po' più a lungo in compagnia delle due sorelle. Per compiacere la sorella minore, Rafa accetta senza grande entusiasmo che Ahsoka li accompagni in una missione anche se rimane sospettosa di questa sconosciuta che è diventata la migliore amica di Trace troppo rapidamente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xSv5AGsmt7BESkzptFcJmAlqAlU.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "Debito pericoloso",
+      "overview": "Insieme alle sorelle Martez, Ahsoka vuole ingannare il Sindacato di Pyke ma tutti e tre si ritrovano in una cella. Nasce una discussione tra le Rafa e Ahsoka, arrivando alla morte accidentale dei genitori delle Martez durante la fuga del criminale Ziro the Hutt, che i Jedi consideravano come un semplice danno collaterale al loro tentativo di catturare di nuovo il gangster. Da allora, le due sorelle hanno fatto affidamento solo su loro stesse per sopravvivere negli inferi di Coruscant senza voler più sentire parlare dei Jedi e delle loro presunte imprese. Ahsoka capisce perché le due sorelle hanno una simile animosità nei confronti degli Jedi e quindi preferisce continuare a nascondere la sua vera identità. La conversazione si interrompe quando i Pyke prendono Rafa Martez per torturarla, in modo da estorcerle dov'è il carico di spezie che hanno perso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vQhLPwPwTaAotAHzCd4teBbspfz.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 8,
+      "title": "Di nuovo insieme",
+      "overview": "Ahsoka Tano patteggia con il capo dei pyke riuscendo a far liberare Trace e Rafa. Da sola, tenta poi di scappare e durante la fuga scopre l'identità della misteriosa figura che si cela dietro il clan dei Pyke, ossia Darth Maul. Ahsoka riesce inoltre a scoprire che Maul si trova su Mandalore e piazza alcune bombe come diversivo per poter fuggire, ma si imbatte nei Pyke. In un breve combattimento usa i poteri Jedi, ma nonostante ciò viene ugualmente catturata. Le due sorelle Martez intanto decidono di tornare indietro per salvare Ahsoka restituendo la spezia perduta. Si recano dunque su Kessel dove riescono a recuperare un carico di spezie. Trace e Rafa ritrovano dunque Ahsoka e scoprono però la sua ex appartenenza all'Ordine dei Jedi. Grazie alle bombe piazzate precedentemente dalla Togruta, il trio riesce a fuggire a bordo della Silver Angel e torna presso la sua base a Coruscant.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gcoq0f7P7Sw4A0d8u6ElkIsCW1U.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 9,
+      "title": "Vecchi amici non dimenticati",
+      "overview": "Su Yerbana, Anakin aiuta Obi-Wan e i cloni in uno scontro coi separatisti, attirando con l'inganno il droide tattico in avanscoperta. Dopo averlo distrutto, i cloni avanzano contro i droidi, sia via terra che in volo con dei jetpack. Poco dopo, l'ammiraglio Wullf Yularen chiama Anakin e Obi-Wan, chiedendo loro di tornare immediatamente alla nave ammiraglia a causa di una trasmissione importante. Una volta a bordo, i due Jedi scoprono che a chiamare sono Ahsoka Tano, la vecchia padawan di Anakin, e Bo-Katan Kryze, le quali chiedono aiuto alla Repubblica per attuare un piano congiunto per la liberazione di Mandalore e la cattura di Maul, il quale si nasconde sul pianeta. Poco dopo, sbarcate sull'ammiraglia, Ahsoka e Bo-Katan discutono del piano coi due Jedi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pHXTzwew6NVkWSLFcJyq21Jm51c.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 10,
+      "title": "L'apprendista fantasma",
+      "overview": "Al cospetto di Maul e tenuta sotto tiro dai mandaloriani di Saxon, Ahsoka invia un segnale di soccorso al capitano Rex. Maul chiede ad Ahsoka perché Obi-Wan non fosse venuto di persona; lei lo invita ad arrendersi, mentre Maul le rivela che molto presto sia i Jedi che l'intera Repubblica non avrebbero più avuto il controllo sull'intera galassia e che Darth Sidious avrebbe vinto. Rex arriva in soccorso di Ahsoka e Maul scappa. Ritornati in superficie, i due contattano il generale Kenobi, il quale rivela ad Ahsoka che Darth Sidius è il signore dei Sith e colui che ha orchestrato la guerra dei cloni, manipolando entrambi i fronti; la informa inoltre dell'impossibilità di ottenere ulteriori informazioni sul nemico in quanto Dooku è stato ucciso da Anakin durante la missione di salvataggio del cancelliere Palpatine. Obi-Wan conclude dicendo che non potranno essere inviati ulteriori rinforzi e neppure Anakin, poiché incaricato dal consiglio dei Jedi di spiare il cancelliere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xgruf0QTU2CV6t9ZPuBJWo9Y3SK.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 11,
+      "title": "Sconvolgimento",
+      "overview": "Mace Windu e Yoda contattano Ahsoka e le rivelano che Obi-Wan ha rintracciato Grievous fino a Utapau, indicando che la guerra potrebbe presto giungere al termine. Maul viene caricato su uno shuttle dai cloni per essere portato davanti al Consiglio Jedi su Coruscant. Ahsoka saluta Bo-Katan e lascia Mandalore. In viaggio nell'iperspazio verso Coruscant, Ahsoka percepisce il passaggio di Anakin al lato oscuro, pochi istanti prima che Darth Sidious emetta l'Ordine 66, dichiarando tutti gli Jedi traditori della Repubblica e facendo sì che i cloni di Ahsoka, incluso Rex, si rivoltino contro di lei. La Togruta fugge, riesce a sottomettere Rex, e libera Maul per usarlo come diversivo affinché distragga gli altri cloni. Con l'aiuto di tre droidi astromeccanici, Ahsoka scopre e rimuove il chip dal cervello di Rex, ripristinando il suo libero arbitrio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qDjAfr0lay9mssXtHJGnEYeT3Nq.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 12,
+      "title": "Vittoria e morte",
+      "overview": "Mentre Ahsoka e Rex tentano di fuggire dall'incrociatore, Maul distrugge l'iperguida, così che la nave esca dall'iperspazio ed entri nel campo gravitazionale di una luna. Mentre respinge l'attacco dei cloni, Ahsoka cerca di impedire a Maul di scappare con uno shuttle che avrebbe consentito loro di evacuare la nave, ma infine lo lascia andare per aiutare Rex. Riuscendo per un soffio ad abbandonare la nave a bordo di un caccia stellare Ala-Y, Ahsoka e Rex atterrano sulla luna, dove danno una degna sepoltura ai cloni deceduti nell'impatto; Ahsoka lascia cadere una delle sue spade laser. Qualche anno dopo, Dart Fener arriva sulla luna e recupera la spada laser di Ahsoka dall'incrociatore distrutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eyyOCR9U8djJPO7Bba7ffdqt7x4.jpg",
+      "runtime": 25
+    }
+  ]
+}

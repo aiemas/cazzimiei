@@ -1,0 +1,408 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Adolescenti in fuga",
+      "overview": "Melissa Sainte-Rose arriva da Parigi in Martinica, per prendere il comando della Polizia Criminale di Port de France. L'incontro con i colleghi non va liscio....",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/318rKRKVvRzQkUvnGtFOKL4LUPc.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Delitti in corsia",
+      "overview": "Mentre Melissa si adatta alla nuova vita, anche agli scontri con Gaelle, la squadra è chiamata a indagare sul ritrovamento di un cadavere in una rete da pesca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sbfArFVshwaTUnxH9ubdqgYcdZF.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Una nuova vita in Martinica",
+      "overview": "Melissa e Gaelle sono chiamate presso un cadavere trovato nella foresta di Reculee. Il caso apparentemente semplice è complicato da una leggenda locale...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cs4Ni8oDK6xO3nwzz3pLink4vn6.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Influencer",
+      "overview": "Un giovane personaggio diventato famoso su Internet viene ucciso. Le investigatrici fanno presto a scoprire che la vita della vittima era tutta una menzogna...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQDqQF9m1SV3lt2QEJYFedv95ta.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Doppia vita",
+      "overview": "La vigilia di Natale un uomo viene ucciso lungo la strada che porta all'Anse Caffard. Melissa e Gaelle indagano e scoprono che la vittima aveva una doppia vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7fjwjffH6X1nPNTdTxdtdeGRXVH.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Delitto al giardino botanico",
+      "overview": "Nel giardino tropicale di Balata viene ritrovato il corpo di un noto botanico: il cadavere è carbonizzato, e ha anche un'ascia conficcata nella schiena...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A7Xr5Vfqi56jxPL8a8tNhdc293z.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Bambola assassina",
+      "overview": "Il corpo della direttrice di un hotel viene trovato ai margini della foresta, ai piedi di un albero chiamato il 'fico maledetto'. La figlia della donna è scomparsa...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z2LhDnhWCFNLnxiV44ku1YU0PL2.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "Scomode verità",
+      "overview": "Sul finire di una piacevole festa in riva al mare, Gaelle sente un colpo di pistola risuonare da una barca che si trova al largo. Il capitano si precipita a bordo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nQXybgyicoKYcFwJX5HHRONi2OT.jpg",
+      "runtime": 50
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Un nuovo inizio",
+      "overview": "Dopo 5 mesi in mare, Gaelle torna al lavoro. Lei e Melissa hanno subito un caso: una donna, scomparsa da diversi anni, viene trovata morta nella piscina di un hotel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vIaNDyNuaLBMmWePBNLY3STfKcx.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "La giustizia su Internet",
+      "overview": "Mentre corre sulla spiaggia, Melissa vede un'auto in fiamme, e il piromane in fuga. Lo insegue e riesce a fermarlo: quello che scopre la lascia sconvolta....",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q89nJmEFPTXIND1T2vOHXozbjb9.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Omicidio alla distilleria",
+      "overview": "Elise Berthier, prima donna di colore a capo di una distilleria, si è fatta molti nemici. Quando suo marito muore, la polizia non crede all'incidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y0W5RGPFI28SbHnceeIqHheGlo7.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "La grande lotta",
+      "overview": "Una donna, medico che si batte per il diritto all'aborto, muore mentre gioca a paddle. Qualche attivista pro-vita potrebbe essere coinvolto nell'omicidio?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yOhqlYmNGSRlN3Mm9woWRvKy8iV.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Debiti di sangue",
+      "overview": "Una turista viene trovata morta nella villa che occupava: durante il sopralluogo, Aurelien trova il numero del suo migliore amico, ma tiene per sé questa scoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p8gOjUYwRUU4vaWaSaFBIZ6gYAg.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "La verità di una donna",
+      "overview": "Appena arrivata al Commissariato, Gaelle viene bruscamente presa da parte da un ragazzo, che l'accusa di aver provocato la morte di sua madre. E' possibile?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gJP5HKZbYK8AhZmrOPkYQMsemtb.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Doppia identità",
+      "overview": "Un giovane arriva alla polizia dichiarando di essere stato testimone di un delitto. Accorse sul luogo segnalato, Melissa e Gaelle non trovano traccia della vittima...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ePqcoE5iGSOWl2BkC6w9hsv8YP.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "Corsa contro il tempo",
+      "overview": "Melissa si risveglia dolorante nel bagagliaio di una macchina. Fuori, Gaelle ha scoperto la sua assenza e gia' dato l'allarme: inizia una corsa contro il tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/czvs4cVVHQW0I7gTVszgt0UOPxC.jpg",
+      "runtime": 50
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Un caso in alto mare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Hk3eflvKjS65JGpTi2uIhDzVKr.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "La fine del processo Barnabé",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTremdXrMe9XBIZhQQhKhVjdEGe.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Mister Martinica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pjEXC5NUcRzlaboJa8qWIgKI4Q4.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "Allucinazioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sGupwvYXQhpZXT1FNYaaMvMpo9k.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 5,
+      "title": "La rapina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5CpV3clz5RBhIqtKN0PIzjbdh4x.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 6,
+      "title": "La maledizione del Dorlis",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gZyOKNyfvtht3qTXS9rzqJ87Pfp.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 7,
+      "title": "Un segreto militare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2ZaSrd7thQcwPLchp9N3Ukim5fg.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "Padri e figli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nl01F4urLmDbmipfCSZ9PES5FTn.jpg",
+      "runtime": 50
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "L'ippodromo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dNvMHijl56zXxwzD7LNphgOxUbu.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "La fuggitiva",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rbwwZlJGpL2D3Up9HAeLTolhF9c.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "Delitto al campus",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1KUZnbJLR65OBNU4v3TEhlaw3sw.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "Il mietitore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ge25yO5h4WUrKk60zkod4CkCl9K.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "Una fan accanita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/chkpzPiVcYhhm19u6ctysTa92hD.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Il miglior amico dell'uomo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fvQ5myd4KuTK43z15PnctRalymp.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Tra la vita e la morte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Jd13f5KqbWDNm8Q7J2GHT2Q5si.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "La combattente",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nx2BWKOdDiOF7pEvgiU94juE02d.jpg",
+      "runtime": null
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Vendetta servita fredda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vpZQ4xldpQgIHfI6wPDBrQyK1RZ.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Man Doucelette",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/101mOP3OG9lsh3efZ5PptksV8sv.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "La vanità uccide",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oQvMlUbApFoV9utJDo5t6L31z3j.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Riconnettersi alla Terra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aKilcqXCQZegj8Q5tBDjVDMWfNJ.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 5,
+      "title": "Street Art",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vA6YYWy1zwQD3piu0xdWG3UeByT.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 6,
+      "title": "La tela dell'assassino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pd3JCcF5c8T1qoWAXSHn4jcvTgK.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 7,
+      "title": "Truffa in famiglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8aofiVF053ShztT0CkXSjuSHs9n.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "Vecchie ferite",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w3d6GGt9Glsu0JICPvxl1AUzSsR.jpg",
+      "runtime": 52
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Pole dance",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x8hOYST5QbojNjMWSsi59hgTPGq.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Giochi pericolosi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wr8A5CcELoHhS1PpnCAlj5Nlo6v.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Un bambino caduto dal cielo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4dydmXZl81NkASQSAu741WwgPak.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Escape room",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zuJ4rmDWi2qvfcu9vEdG6zVOAT2.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Ritorno alle origini",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q0gqh5MkY9kqgsInzb30WnKNWxp.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Il teatrante",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gnTO6sg0wgGRZnffh2bbtaqbCYH.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Questioni di famiglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p7eOuiNOPVqWkjbrsO8Kp2EUaxA.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 8,
+      "title": "Carnevale di sangue",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aIUSKLSINe5ueyoHgLltkQ7eC7i.jpg",
+      "runtime": 48
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Spiaggia n° 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mTlMmh73S3K169R9wpo0AMlSHRC.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Tracce cancellate",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xEA2NX5wdipetHpCqrhOGw0w3CW.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Il dipinto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iciUBlJEmJKNCNvykG7QVTharXR.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "L'ultima Melodia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/35OHMy5NuJ0q41bwnETxadUnOuK.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Il re delle pompe funebri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jXOJfcKktcYugiiqMwOrX01O6wD.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "L'ultimo abito",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ausbT6domFNJ8vvlF4T2GoQq0cB.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Sangue tra le piantagioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cp5bGCE4T1qTrM40lVHskSVEJqH.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 8,
+      "title": "Corpo di guardia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sY448Zew8oAtMBQ6brefGPCWrzo.jpg",
+      "runtime": 48
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Corsa contro il tempo",
+      "overview": "Il geniale ed eccentrico Walter O'Brien viene incaricato di formare e guidare un team di menti prodigiose per far front e ad una minaccia che mette a repentaglio la vita di centinaia di civili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qrRFryW2ktF59FMe0WNJfLiy4zP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Singoli punti di errore",
+      "overview": "La figlia del governatore viene infettata da un virus che sembra essere stato creato appositamente per lei. La Scorpion scopre che il Governatore stesso è coinvolto nell'accaduto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xURjz7w4dmANzfxzkyFmeXDdxEI.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Un ciclone",
+      "overview": "La squadra viene coinvolta dal direttore del dipartimento della sicurezza in un'esercitazione militare mirante a testare le loro capacità, che però fallisce. I ragazzi decidono di rifarsi indagando sull'esplosione di una bomba in uno studio legale che ha messo fuori uso internet: la situazione rischia di precipitare bloccando servizi fondamentali (semafori, energia, acqua). L'indagine è condotta da un agente della sorveglianza federale, Thomas Keeler che accetta la loro collaborazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zRYBqqJVMkWc8bN7qMJ5tr3gELm.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Viva Las Vegas",
+      "overview": "Contro il parere di Cabe, la Squadra Scorpion si dirige a Las Vegas per un lavoro semplice al casinò, ma una rapina porta all'arresto di Walter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t7iHj9N9m88AbjEfXpjFUTjNMXM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il plutonio è per sempre",
+      "overview": "Per bloccare un reattore nucleare di Los Angeles che è sull'orlo di un'esplosione , Walter e la squadra deve a malincuore chiedere l'aiuto di un ex membro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xQmOQtDz8tKQOWFRBtvzaKkLbab.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Veri colori",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5FCgKG4MngceFr3exWoTd8YhPF5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La festa del papà",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iOfnvmLL84U9eisafPeT7iGFB0W.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Affari pericolosi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dWLWvBvhUaZVb3FiNGFZDLf0Sbl.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Elemento criminale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gFmdJj1dLLGPmZgnNO1bpJmk2kz.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Talismani",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1i94yeR2BLXOwAhN5XRCqvodcJH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Vendetta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A2GcCC467NlOoOwgpanx4rxbXqs.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 12,
+      "title": "Domino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hQSphHuhXg2eWE5lObbEWmCjkX9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Gioco mortale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/NESOeFbO3quR8y7JptqedsQX6y.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 14,
+      "title": "Segreti di Stato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wJz3o2EAC6cg4P055EzZLcfttWp.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 15,
+      "title": "Il gioco delle parti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/553ZN14iBBJs7msERQY8PJCvb41.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Love Boat",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xf2HaokjVVG19LHCxSvZuA8yXPj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Verso sud",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/roHJh0f7zHpEKoezrmX2Gm7TlYi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Sull'orlo del conflitto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jgdxh9mqUmB709aklavqoPp23it.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 19,
+      "title": "Scintille d'amore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6F9nVg5ULnqJ2ikoY409kQUXxYR.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 20,
+      "title": "Incroci",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v9VtlowSZTy7QuaAJJ8anl0IpyI.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 21,
+      "title": "Senza respiro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/abV0tqoduEF4AMf3651J8C9Wmh1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Sull'orlo del precipizio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8x13AXe2UEtecHWAfBJ705QssnX.jpg",
+      "runtime": 40
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il Satellite Dell Amore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8LcAEjN8Rsty6m21eNUpqUTSroI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Cuba Libre",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9tP6WIXTTLcdvfJ94VurlxnHRrO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mgoPBO2OwXnrgkTWT1fYI24ujAI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Robot",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o4lhzTOV3xk1PG5K7mfj4va0J7O.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yxeSsG0Oq5TUOkti9nbnFwVi3I4.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "High-Tech, Droga e Rock n Roll",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8HcQx3rlro8dZi2qN2SKENtFJnP.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 7,
+      "title": "Un Treno Impazzito",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9EiFCy4tAIXP0DVXz0xRc1Qxvrp.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Area 51",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fR4L4c04kgNo1ZtMRQEI0qztZU6.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Per Denaro e per Potere",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tq1KxJLJ1PDp6Q5yNryuIytYXTz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Arrivi e Partenze",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r9Al0s640PhnToH9fdbc4egWs44.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Tutti al College",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Jc7xlF4P2AOgO69EPAhdode6C1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Crepe Pericolose",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jbWaItYTYqvBQSNeSY9iEOHd2GG.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 13,
+      "title": "Sottozero",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oI2dKdE7vIKU0CHqKSWm2dTDqnj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Figlio di un Militare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kMnaVviPx30b02MNZ6kwiZJe67E.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "La Bomba",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1JTPk3HyYTYeFqdCkNJAjDTD9e2.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Divisi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a2lsa2JgX9Ga0jeE7KkVyd0Rokg.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 17,
+      "title": "Adattamento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4qOwOHnf81JdGgK1NQWI7unoD3O.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 18,
+      "title": "Accettare le stranezze",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vq6D2ZkeKY6ZYVm1KMc93YkFP0K.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "Cuore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v9EuQF777TdjjeetpnlfeQb2XjZ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 20,
+      "title": "Missione Gibuti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yOH65UT7aBFDsQ8dSqDofNN8BDJ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 21,
+      "title": "La Tempesta Perfetta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3q54jcF48S4bi3btIKvK9CLtrWx.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 22,
+      "title": "Assalto a Fort Knox",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d95KIML37AEzdtwNFKAXe4r97Tf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 23,
+      "title": "Chernobyl 2.0",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lWYLwoGA68WqFDWGD4ajm16u3A9.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 24,
+      "title": "Salvare Toby",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qzDhVAjHJrMnQAsFH9qECiQhiHa.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Guerra civile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kV52OElXISWdpyOLi8Nxs8fnvVM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Ancora guerra civile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rN0QNEavlpZAaQ7jzJvDCEj1cuu.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 3,
+      "title": "Non è la caduta che ti uccide",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8legTr6kOPUpWEp2k9b8dH3ej9m.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 4,
+      "title": "Il bambino scomparso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/92AwdEUxgpMK2SzJ6AlYfoUEqMR.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Missione al museo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kIMiEsLtPtgOnlQjmVHpUzUMtmW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Un film dell'orrore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hpLxZczXRH6RSLhR94vKoW40zXl.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "Elezioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lF0zczwsQNQ7zFNHCDNOFRnUMQm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Una vera famiglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qrVKs5arhsszonM8U0xM9uFn0L6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Una madre difficile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w4l8lQWcxoybihiV8Kc8EgIK6oJ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "In fondo al pantano",
+      "overview": "Walter è costretto a nuotare nei pericolosi pozzi di catrame La Brea per salvare una donna intrappolata prima che finisca l'ossigeno. Altrove, Veronica aiuta Ralph a vendere i biscotti con la sua truppa, all'insaputa di Paige.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a8ZwlIqg4L6PbyhPd7XW4bpLx7s.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 11,
+      "title": "Trappola nella baita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8KWA6L6SRChjm5jekaFwOjKCTxO.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 12,
+      "title": "Cabe-tto di ghiaccio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/izLTkHkhMGhHOjqLR8PUUqGs4a3.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 13,
+      "title": "Soldi falsi problemi veri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7jVLoBYaGLYUFXap5PxVjgxPSln.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "La buca della verità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iSECaLISf0NaXCmgnrGVmKL1WHX.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Sharknerdo",
+      "overview": "SERIE TV - Il genio Walter O'Brien viene ingaggiato dalla Homeland Security per formare e guidare un team di prodigiosi nerd con un elevato QI per far fronte alle complesse minacce dell'era moderna.. - di aavv con E.Gabel R.Patrick  2015 USA",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tWxAATuWdHLbE9ijzGOwsimAQf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Scacco matto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2cfxvBE23K0T481FwMqLoJ2MkQX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Semi allucinogeni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/shuBV8WLl7fAt8SxTAPCqqk1rqc.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Non far scoppiare la mia bolla",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A306OBNbiIf2MHZdUdjbtwBLzJE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "La scimmia vede, la scimmia fa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lGfqkFiWgUOyFSht78s4hHh3d97.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 20,
+      "title": "In balia del vento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1tVOi29Hu5w2f4R7U2e2Wg9mq4J.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 21,
+      "title": "Il blocco di roccia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ayoK0ENNyX1vBx8a5BivGeyWtn4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Conflitto su Marte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tdV15euwdhi8yEsmd8Gww69U7qo.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 23,
+      "title": "Un matrimonio a rischio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/glJoLElDX7HbYf6ldkKp2j6oUWl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 24,
+      "title": "Sperduti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rBn6hyBJ8BWRWi4Dp3lGDhOLHaC.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 25,
+      "title": "Nessun uomo è un'isola",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/trvvTxIIzKhFjQ98qsIpoSjH1J1.jpg",
+      "runtime": 41
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Estinzione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qkPG0gsRivzP7Tco4lzNCFBmyWe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Ancora estinzione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kY0i18p7UvqK0aoZPFyEzaidmwP.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Crescere un cervo, un cervo femmina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7cMoARZOhKeaB1PMa9KaMP6Lrzs.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Il terzo incomodo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fSoAIcKWpJUVFny5jDG6CjsxXZa.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Trappola tecnologica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aCAfuGFzjAcsmqvANEpxHEGgAk3.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "La nave fantasma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/97h5Db9fEM0tf92U7EzyGJGYkv6.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 7,
+      "title": "Una nuova vicina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mQM8ajRVELlfrVihFhQRzvHo9W4.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "C'è del marcio alla Fiera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AgD0eHOaNZ8aMqsCn1mGZTsh8xU.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Piovono meduse",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9eYlsYQFzsM7xa2VOgySPYFc2u0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Una frana da sistemare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/czYCFyhJaxn0f8SMkoADgcTqZ70.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Chi ha fatto uscire il cane?",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jQDdXLBTKgYAIyfqPNtMSX3QJNG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "L'incidente di Natale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/paTAOJUOP1qUJRRe1vmcADF3ZgJ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 13,
+      "title": "Bunker Games",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qBbd6vr3c5FbNIL5Ij1H4gYrzMn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Tempesta solare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pphuo2aAI7CN7IAEaZENeSPtVpP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Cotti a vapore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fqJHRWS1Yw2rmw9CktZ95dbwta6.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Nerd, vento e fuoco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/faYeBZUCM4ZuLBfno3uwKqTBkQJ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 17,
+      "title": "Scemi e più scemi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ziSqGKZ4FAeVvGXOkZKAOlwDRIb.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 18,
+      "title": "Sosta in banca",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8PJm35gPAcGorH4w4ssF4ZahERz.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 19,
+      "title": "Alligatore sconfitto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mdUyov9e9pTXBtlsoUyAHmhWZQF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 20,
+      "title": "Palle avvelenate",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vEmI5TxcBsMMTuBst3qjMA2uM8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q08yE0rrcdGsveJA9o9MBkKNe2B.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/szO5SHMfCjspBSHUknAhvrrGmCZ.jpg",
+      "runtime": 43
+    }
+  ]
+}

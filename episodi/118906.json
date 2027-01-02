@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Tra Passato e Futuro",
+      "overview": "Sam deve affrontare l'inspiegabile scomparsa dei suoi amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8wylODPgKzZIosxQcwxCjnOZ4Xv.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 2,
+      "title": "Blackout",
+      "overview": "Victor e Romane devono imparare a convivere con la scomparsa di Samuel e Bilal.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rbE0XCUC70Cl1ZQ6DV6AOAyPG2U.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Tempo Perduto",
+      "overview": "Quattro anni dopo, Victor convince Romane a seguire il suo piano per tornare indietro nel tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aA4xSxbUz2pEKnAzmQztPbz77Yx.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 4,
+      "title": "La Fine dell'Innocenza",
+      "overview": "Romane e Victor rimangono sconvolti quando tornano indietro nel tempo nel mondo in cui vivevano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qgCWiCd1qQJXqnAIVvR14aUyzNq.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 5,
+      "title": "Un Piano Semplice",
+      "overview": "Sofia cerca di scandagliare i segreti del viaggio interdimensionale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/coRiP6rkwKy6iYahTzR2VdsTWSG.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 6,
+      "title": "H-4",
+      "overview": "Retz e Sofia hanno escogitato una strategia. Ma niente va secondo i piani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2jyzjctcCKXpzknNK348axrm5r0.jpg",
+      "runtime": 42
+    }
+  ]
+}

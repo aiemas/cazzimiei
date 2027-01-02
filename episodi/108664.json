@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Giorno uno",
+      "overview": "L'uragano Katrina arriva a New Orleans. Al Memorial Hospital, medici, infermieri e personale curano i pazienti e si preparano alla tempesta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yrYy66eKbDZsxsmHvL0f6auklLH.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 2,
+      "title": "Giorno due",
+      "overview": "Il personale e i pazienti pensano di aver superato il peggio, anche se le acque non si stanno ritirando. Circolano notizie di una nuova crisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6DeFA34ItzqfEY7btGDuUxIZxUE.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 3,
+      "title": "Giorno tre",
+      "overview": "Mentre la città si allaga, l'ospedale resta senza elettricità. Mulderick e il personale tentano di affrontare queste terribili condizioni e si preparano ad un'evacuazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wICVZT0e9txJ45aFNNfC28PyBO7.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Giorno quattro",
+      "overview": "Le condizioni continuano a peggiorare. Mulderick, Pou, e altri membri del personale cercano il modo migliore per aiutare i loro pazienti e di stabilire come ripartire tale aiuto in base alle priorità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qhjRz4TSeZRjdClxhL3EkW26nIu.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Giorno cinque",
+      "overview": "Con la crescente urgenza di abbandonare l’ospedale, il personale è costretto a prendere decisioni difficili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g1rJDTdg2fvw681q2Zu0OI443GA.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 6,
+      "title": "45 morti",
+      "overview": "Gli investigatori statali iniziano a indagare su ciò che è successo alle 45 persone trovate morte al Memorial in seguito all’uragano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jmHHSssfpLZnAQ93uD4QJSRIefd.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Nessuno conosce le difficoltà che ho vissuto",
+      "overview": "Nuove prove vengono alla luce mentre Schafer e Rider scavano più a fondo nella loro indagine sulle morti al Memorial.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wHSyVoBzR2T1q29B6Or1sNwYotp.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 8,
+      "title": "La resa dei conti",
+      "overview": "Pou lotta per difendersi. Schafer e Rider portano avanti il loro caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k1ZACVqfIiiRn9MUYKtj6USlGDh.jpg",
+      "runtime": 53
+    }
+  ]
+}

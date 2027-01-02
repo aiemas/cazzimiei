@@ -1,0 +1,203 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Ritrova la tua magia",
+      "overview": "La magia di Equestria fa le bizze e sta gettando il festival annuale di Maretime Bay nel caos! Riuscirà Zipp a scoprire cosa sta succedendo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tckwpCZCfCAvEmpoUFfUJp5FhXh.jpg",
+      "runtime": 45
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Ci pensa Izzy",
+      "overview": "Ruby fa diventare virale il colorato regalo di compleanno di Izzy a Sunny. Tutti i pony ne vogliono uno, ma la creatività di Izzy non è infinita!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b1Sxv0lXqXsliDrHPvxNViRdzuM.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Problemi di crescita",
+      "overview": "La magia è fuori controllo a Maretime Bay e lo sceriffo Hitch intende metterci un freno, ma ignora che un pony malvagio vuole impossessarsene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3VbfhOd4odTdITWgYBhGq4Pnbi.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Ritratto di una principessa",
+      "overview": "Mentre Ruby e Zipp sono impegnate con i ritratti reali, Opaline manda Misty in missione per far cadere in trappola le due sorelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hXMioLefuyOxWL3oRnMQvLf1ylt.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Un alicorno convincente",
+      "overview": "Sunny si trasforma a sorpresa in alicorno e diventa popolarissima. Ruby prende in prestito Sparky per incrementare i suoi zoccolike sui social media.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zJKkT9LcGup09tUMGzNmai67ivG.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Scambio di cutie mark",
+      "overview": "Sunny e Hitch imparano cosa vuol dire mettersi l'una negli zoccoli dell'altro. Opaline manda una spia nella Casa dei cristalli dove gli animali sono in preda al panico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8rpQk2WrF4tUwo9LGovNRVDAWew.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Il tradizionale pigiama party degli unicorni",
+      "overview": "Izzy invita la nuova arrivata Misty a un pigiama party con canzoni, lettere dello zoccolo, ponycorn e altro ancora! Ma Zipp ha uno strano presentimento su di lei...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/owfkirYn5RWajM29NHYy1uktBgc.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Pony detective",
+      "overview": "Quando la lanterna magica di Sunny scompare, la detective Zipp entra in azione. Misty sembra essere la principale sospettata... ma è davvero così?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/olAS0rdXi90woOX1EMC2acB5sZI.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Cercasi drago disperatamente",
+      "overview": "Dopo la scomparsa della lanterna, è la volta di Sparky! Tutti si rimboccano le maniche per ritrovare il piccolo drago di Hitch IPPP, il prima pony possibile!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/32qjPMbkgQD4YNWYSWhCv9m8DCF.jpg",
+      "runtime": 23
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Giornata dei desideri d'inverno",
+      "overview": "Viva la Giornata dei desideri d'inverno! Le Mane 5 onoreranno le tradizioni delle feste e torneranno in tempo per scambiarsi i regali sotto la Stella dei Desideri di Sunny?",
+      "thumbnail": null,
+      "runtime": 45
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Bridlewoodstock",
+      "overview": "Ruby vuole organizzare un festival musicale nei campi del Lumi-sboccio, ma Izzy la avverte che i rumori forti potrebbero attivare i problematici Troggle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eRiItBCE9CpW5gVAuPyMdJIPVMY.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Ricostruzione top!",
+      "overview": "Mentre i pony decidono come ristrutturare l'edificio abbandonato della Canterlogic, Zipp cerca di decodificare un messaggio criptico di Twilight Sparkle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/op2omGYk3swjYJ5SiOnbS85f0r9.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "I giochi delle maledizioni",
+      "overview": "Quando Queen Haven rimanda il brunch, Zipp e Ruby sospettano il peggio. Hitch partecipa alla Giornata dei giochi della maledizione, ma fatica a capire le regole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o5N5LCbryiiu1kKdGZZyP8lYF0s.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Occhio di bue su Sunny",
+      "overview": "Opaline mette in punizione Misty per non aver rubato Fuoco di Drago. Hitch e Sunny inaugurano l'apertura dei Canterlove Studios con un programma di cucina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/OFQjTGXtQdpmSXJtejqmrwjaiH.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Ballo in maschera",
+      "overview": "È il Ballo in pony maschera di Zephyr Heights e tutti sono invitati! Quando Misty esce di nascosto dalla tana di Opaline, i pony la portanon con sé alla festa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Lvl0vsKabUgIuQw8LhiCm9EfuN.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Tieni duro, Ruby",
+      "overview": "La mattina del suo grande annuncio, Ruby si ammala. Riusciranno le sue quattro migliori amiche a curarla in tempo per la sua attesissima diretta streaming?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c3yNAQos9tf81IR7aM7pVUkjfnF.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "La vera Misty",
+      "overview": "Sparky è nei guai! Per combattere la malvagia Opaline e impedirle di catturare Fuoco di Drago, le Mane 5 devono unire le forze con Misty. Ma si potranno fidare di lei?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rRROYrN75UlJKSJ9vFCCyIewp02.jpg",
+      "runtime": 23
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Una festa per i cutie mark",
+      "overview": "A Equestria è la festa annuale per i cutie mark! Misty però è nervosa all'idea di ricevere un riconoscimento insieme agli altri pony che hanno ottenuto un premio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ifDmlYLd620vJGJihkyd9R2yM31.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Alberi genealogici: Parte 1",
+      "overview": "Misty fa brutti sogni... o sono premonizioni del futuro? Il gruppo si dirige a Bridlewood per vedere se l'albero dei desideri può offrire qualche indizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7vBhFNoRah3d2M2cFEXG4nDt1GZ.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Alberi genealogici: Parte 2",
+      "overview": "Secondo i Breezie la chiave di Misty ha il potere di portarla dove più desidera. Potrebbe aiutarla a trovare risposte sulla sua famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t7FQgZI3r1oQZ9BoV90eD8fPSBv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Un padre a Bridlewood",
+      "overview": "Misty è super felice di ricongiungersi con il padre, ma mentre è di nuovo insieme a lui si rende conto che non ricorda molte cose del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6XncdQ1wiOEtT1rFdzmalJ4rWRY.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Strani odori al Mane Melody",
+      "overview": "Ruby trova una strana pianta che può lucidare all'istante lo zoccolo di un pony per un trattamento di lusso tutto naturale. L'unico problema? Puzza!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hrmSAih7sv8mmW5o7LZAnnkDPGt.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Notte da incubo",
+      "overview": "Durante la Notte da incubo i pony si danno da fare per programmare le loro tradizioni spettrali preferite, ma c'è un'ospite spaventosa che non si aspettavano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iPENi4FHXmgTC7ttAzuWvLJkooQ.jpg",
+      "runtime": 23
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "L'isola dei draghi",
+      "overview": "Per fermare Opaline, i pony chiedono aiuto ai draghi, che però non sanno se potersi fidare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v00EOlC9pGepDuPT6qwMB1wvx5R.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Le radici di ogni male: Parte 1",
+      "overview": "I pony hanno poco tempo per scoprire in che modo Opaline riesce a rubare i cutie mark. Per fortuna, anche loro possono ricorrere all'aiuto dei draghi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3OU0orOnObnSRZ0oL8ps71UnWZM.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Le radici di ogni male: Parte 2",
+      "overview": "Da Zephyr Heights a Bridlewood, Opaline ha una missione: prendersi tutta la magia dei cutie mark. Il vero potere però non arriva dalla forza, ma dall'amicizia!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h3bUhkiE2gajl7mJfJrbfQDkXRT.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Nuova terra, nuovi segreti",
+      "overview": "Attraverso l'Albero dell'Amicizia i pony arrivano in un luogo meraviglioso e luccicante chiamato Starlight Ridge. Ma gli Auroricorni del posto stanno forse nascondendo qualcosa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fJI6hXpziltaJpbrgirWiGfQj0.jpg",
+      "runtime": 45
+    }
+  ]
+}

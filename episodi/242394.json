@@ -1,0 +1,118 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Che la battaglia abbia inizio",
+      "overview": "La Scozia si prepara per la partita di apertura a Twickenham, dove non vince contro l'Inghilterra da oltre un secolo. Forse quest'anno ce la farà contro ogni pronostico?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tYKKNykFn5VW75Mzu3faEsCOFRJ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Una vita dura",
+      "overview": "L'Italia deve assolutamente dare il meglio nella partita contro l'Inghilterra. Ricordando bene l'infortunio dell'anno passato, Sebastian Negri affronta di petto la sfida.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sCo880BUNVLGtZnMknZLi6witOo.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Nervi a fior di pelle",
+      "overview": "È solo il secondo turno, ma la posta in gioco è alle stelle ora che la Francia, campione in carica dell'anno passato, deve affrontare il numero uno del mondo: l'Irlanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4NtAXkwk6B0jfJTspH1QeRnZrvV.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 4,
+      "title": "La seconda venuta",
+      "overview": "Il Galles è in subbuglio dentro e fuori dal campo e il vecchio allenatore ritorna a smuovere la situazione. Vincerà la sua scommessa nella partita contro l'Inghilterra?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x5q0gGjfS4E6vImECeP5zW8RuCt.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 5,
+      "title": "La défense",
+      "overview": "Dopo un inizio difficile per la Francia, campione dell'anno passato, tutto dipende dalla prossima partita. La squadra ritroverà la sua forma o dovrà dire addio al titolo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTv0o0qjipN2dN9eIVXgrTqLnQU.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Sotto pressione",
+      "overview": "Due squadre incappate in una serie di sconfitte si preparano ad affrontarsi tra loro nel turno successivo: c'è in gioco molto più che un cucchiaio di legno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2uuwMtYuhzigg8bKASA5mSFfsdJ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "L'ultimo ballo",
+      "overview": "Tutti i giocatori scozzesi vogliono essere scelti per il turno successivo. Ma ora che i migliori sono infortunati, per l'allenatore non è facile compiere una scelta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dOG5iszMDWgSf89QcxUpy2CFEWP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Il tormento o l'estasi",
+      "overview": "È il Super Sabato, l'epica conclusione del più importante torneo di rugby. Tutte e sei le squadre scendono in campo, ma ci sarà un solo vincitore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ecBS95z5r5zQrXjwZGjXHbN2ft.jpg",
+      "runtime": 47
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "L'opportunità bussa alla porta",
+      "overview": "L'Italia non ha mai battuto l'Inghilterra al Sei Nazioni. Con un nuovo allenatore e una strategia inedita, questa potrebbe essere l'occasione che cambierà tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i2770RndTykavBN5AAr3dbi0teL.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Prova di maturità",
+      "overview": "Il Galles non vince a Twickenham da oltre dieci anni. La squadra è giovane e senza esperienza: che risultato otterranno nell'importante sfida contro l'Inghilterra?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4nizET4pLy78TAz6XFREA0UgFQB.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 3,
+      "title": "Il cuore e la mente",
+      "overview": "Mentre la Scozia si prepara a difendere in casa la leggendaria Calcutta Cup contro gli acerrimi rivali, una tragica notizia sconvolge la squadra inglese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hcShYDOBicMlhMbQ5cXfvALI5Ia.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Tempo contato",
+      "overview": "Il nuovo allenatore dell'Italia è determinato a porre fine alla costante serie di sconfitte. Potrà mai avere una possibilità contro l'imprevedibile squadra scozzese?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vPd4uzqCquyivDQ6AD9cA4MajXf.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Occhi puntati sull'obiettivo",
+      "overview": "Tutti i giocatori della squadra inglese vogliono essere scelti per la partita contro l'Irlanda, mentre i campioni in carica puntano a conservare il titolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v9FfZo79qk5Sj6dCJwKKxau4BXP.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Grandi aspettative",
+      "overview": "La Francia e il Galles perdono terreno nella competizione. Quando i due allenatori sono messi sotto esame, entrambi decidono di portare nuovi volti nelle rispettive squadre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cp9bgcO6tyIXAaMR0wEja2Ra3zR.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 7,
+      "title": "Un sogno possibile",
+      "overview": "Una squadra ha perso finora ogni partita, mentre l'altra è l'eterna sfavorita. Chi interromperà la serie di sconfitte e chi invece tornerà a casa con il cucchiaio di legno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gLLjpfr6UB4dCVsQ8zcMFPJQAyA.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 8,
+      "title": "La resa dei conti",
+      "overview": "Arriva il Super sabato con la sfida finale del torneo Sei nazioni. Per il titolo sono il lizza due squadre e la posta in gioco è massima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5NZc92gjWnda8mz1FkXmmSG9XmQ.jpg",
+      "runtime": 48
+    }
+  ]
+}

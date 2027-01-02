@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Martire",
+      "overview": "L'omicidio di Detlev Rohwedder, ucciso accanto a una finestra nella sua casa di Düsseldorf, scuote la nazione. Ma gli addetti ai lavori sapevano che era in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bC9L5yd7iVetRsUTjgGilwnDxtZ.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Capitalista",
+      "overview": "Una lettera della Frazione dell'Armata Rossa rivendica l'omicidio, ma la mancanza di indizi blocca le indagini. Ora si fanno avanti ex membri della RAF.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3UorP7ScKiPpA7ZMCJVDcdosW2l.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Occupante",
+      "overview": "La precisione dell'assassinio solleva vari sospetti da parte delle autorità. Qual era il movente e chi ha tratto vantaggio dalla morte di Rohwedder?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wwBx8PaB46Jy9OSiuD8cwIJK710.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 4,
+      "title": "Vittima",
+      "overview": "Rohwedder diventa un comodo capro espiatorio mentre il popolo disperato e inferocito scende in piazza. Emerge un nuovo indiziato, ma il mistero si infittisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9v3WruyAGvfewBUCFbVfyhxhiIX.jpg",
+      "runtime": 45
+    }
+  ]
+}

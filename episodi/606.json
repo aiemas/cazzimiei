@@ -1,0 +1,896 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il caso è chiuso",
+      "overview": "A Peach Creek c'è un pericoloso criminale che ruba gli oggetti dei ragazzi e gli Ed vogliono catturarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2r3VU40Ews4ueGIkr1C4vgCWpiE.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Un simpatico incontro",
+      "overview": "Le sorelle Panzer si sono appena trasferite in città dove incontrano gli Ed e, a differenza di quanto si possa pensare, i rapporti tra loro saranno molto idilliaci!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bzhGIaErY8eC4T1KwVD7dWIuc71.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Acqua party",
+      "overview": "Gli Ed stanno morendo di caldo e per loro fortuna, Nazz ha organizzato un'acqua-party. Gli Ed partecipano ma i mini slip da bagno di Eddy si rompono e, per non farsi vedere, si nascondono nella piscina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nno8vSzx8AlARbTDNmxHIWREjPB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Il supermacho",
+      "overview": "Ed puzza più del solito e Edd e Eddy lo lavano per farlo diventare un macho.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iR7RFuD3XYHZ2DToYjGt27f4UKr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Alla corte della regina Sarah",
+      "overview": "Ed, Edd e Eddy diventano controvoglia i paggetti di Sarah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oRn3Cs77AtsQq0MmZ426FD3oeb2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Ben alzato Eddy",
+      "overview": "Eddy viene preso in giro da tutti perché è basso allora Edd rimedia al problema costruendo degli stivali estensibili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7KspJiaKxUYd6uZ1wCcBxdwceCa.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Il pianeta dei robot",
+      "overview": "Gli Eds, scoperta una nuova zona della discarica, fingono di essere su di un pianeta abitato da robot mangiatori di uomini. Ma il gioco sembra essere diventato realtà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iRGWT1NjIeWfROJWxXksHzRTCDi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Il club degli Ed",
+      "overview": "Gli Ed costruiscono un club.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fuNmBUut1CcYxGe3L3CMhVQ4Aqx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Profitti e perdite",
+      "overview": "Eddy scopre che Edd distribuisce part-time i giornali porta a porta per comprare un microscopio elettronico e ci mette lo zampino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9oLeBrp26K1NmerNClH5ccYTJ4N.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Safari fotografico",
+      "overview": "Eddy trova una macchina fotografica e si mette a fare le foto ai ragazzi per fare un calendario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3yMkk2Wdn3ctSZQd3ET5iLqj6A9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Sarah s'innamora",
+      "overview": "Sarah rivela di essere innamorata di Edd ma quest'ultimo non gradisce molto le particolari \"attenzioni\" della ragazza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/84gyq7N84D5hChDyUEGIBNXZAzG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Tana libera tutti",
+      "overview": "Gli Ed vogliono giocare a nascondino con gli amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3k4f8J1KjFxSS1tE6WxvTYpmPaW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "A me gli occhi",
+      "overview": "Grazie alla ruota ipnotizzante di Edd, Eddy ipnotizza il vicinato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h998fAbCRd8AY19NZdFdRwzVhyA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Un incontro di lotta libera",
+      "overview": "Eddy vuole rinforzare Edd con la lotta libera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/laFeZSIBCMg1ycKUMD88zwNKNHN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signore della burla",
+      "overview": "I ragazzi del quartiere sono vittime degli scherzi di un personaggio misterioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mm1cpZwXfPZ67EYs1eErj3rYXVy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Alla conquista della caramella gigante",
+      "overview": "Kevin ha delle spaccamascella e, per averle, gli Ed vogliono diventare suoi amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r5JYI1lLOmk103bJyFdKfQ1mIVK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "L'ultima moda",
+      "overview": "Gli Ed non riescono ad essere al passo coi tempi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6DAesF2hjvDK7zrcW3hnXvosO9M.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Ridi Ed, ridi",
+      "overview": "I ragazzi del quartiere sono ammalati e Eddy impazzisce perché non può architettare imbrogli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eA33BSh1bJzDwMDYjxONWIFkR9K.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Ed il sonnambulo",
+      "overview": "Ed è sonnambulo e inizia a divorare ogni sorta di cibo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8DC3vBg5Hy7hF9bVlwsKAJ7B1Rm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Un'allergia improvvisa",
+      "overview": "Ed si rivela allergico ai conigli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7wpDkTQfNuxlPd1jHjIPL3bv8J8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "L'uovo e la gallina",
+      "overview": "Eddy vuole un uovo per far nascere una gallina e avere molte omelette. Inizia una vera e propria catena di baratti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5tFa8j0fO25sy75t0SArv2G5VN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Pollice verde",
+      "overview": "Il padre di Edd vuole che il figlio falci l'erba in giardino e Ed e Eddy gli danno una mano, in stile Ed.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t6FTxM5bv2h9S1CpjGiDxtY3dG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Gli Ed esagerano",
+      "overview": "Dopo aver rotto la finestra di Kevin, Eddy inventa che i colpevoli siano dei fantomatici \"Sudicioni\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hM4TjT3e0OZHORa6eeLyoP4FHvj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Piccoli ranger",
+      "overview": "Gli Ed vogliono entrare nel corpo degli Urban Rangers.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hShjjbHQjYIbxDx9kySWrAIYXvQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Suona il campanello Eddy",
+      "overview": "A causa di una mosca incastrata in gola, Eddy perde la voce e può comunicare solo suonando un campanello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7y8oPOGWUsdoEIaUGSKRprNzbbG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Una fantastica crociera",
+      "overview": "Gli Ed fanno una crociera in gommone con Jimmy, Tavoletta e Jonnino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rp09CbKgmZY1jgjiFWqTWeMDLLL.jpg",
+      "runtime": 11
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Mezzogiorno di schizzi",
+      "overview": "Gli Ed trovano dei contagocce e li vendono con il nome di \"Pistole a schizzo\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/69rE6VuMlGDaFdkcZD3BYaEefUF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Cercasi nuovo amico",
+      "overview": "Jonnino e Tavoletta litigano, gli Ed decidono quindi di aiutare Jonnino a rimpiazzare l'amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mXt2UfiQYhfKDTbCJlxnz1Wik8f.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Maratona di ciclopi",
+      "overview": "In televisione c'è una maratona di film horror ma Sarah chiude gli Ed fuori e devono quindi trovare un modo per vedere i film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/viZetk8sYyhu6lRBpIk3WkUCK63.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Uno + Uno = Ed",
+      "overview": "Edd propone a Ed e Eddy di scoprire i misteri del mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/74snjlDRzUXTrRskL11djrKvto1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "L'uomo insetto",
+      "overview": "Eddy fa credere a Ed che tutti siano degli uomini insetto creati da Edd.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/38KmgjQsBxvaoWEG2WmeRZlvDLJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "La macchina dei record",
+      "overview": "Eddy vuole battere un record mondiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mfMpkmznMmg905CORrnqOj8jSh8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Il mondo dello spettacolo",
+      "overview": "Eddy cerca di fare soldi facendo diventare famosi alcuni ragazzi del quartiere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q1vzxdxAdoabX3oPksKDthdhvBP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "La finta fatina dei denti",
+      "overview": "Ed sta per perdere un dente e Eddy cerca in tutti i modi di toglierglielo prematuramente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/52tuhHEgubmbLWPCYGPzaURD5Om.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "L'amico invisibile",
+      "overview": "Ed inventa Jib, un amico immaginario che crea non pochi problemi alle truffe di Eddy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aLjFxi5qH4u4erTMtgBJX8zzVy4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Chi ha fatto entrare Ed?",
+      "overview": "A casa di Jimmy sta succedendo qualcosa e gli Eds vogliono scoprire cosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9IFKkQv104PQBsMbG396ZrRl3Za.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "L'unione fa la forza",
+      "overview": "Le Panzer vanno in vacanza... a casa di Eddy! Eddy quindi vuole farle sloggiare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vkKsMQgPLcTt2B2AOWLHFvkOnAy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Ed il senzatetto",
+      "overview": "Eddy fa trasferire Ed da Ralf per sottrarlo alle grinfie di Sarah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qORGx9OKrYuQxWgc1aktQr2m4V5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Una sera con Ed",
+      "overview": "Eddy crede di avere un flirt con Nazz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eSds8XB6J30k1eFuyppZbBLhshd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Di chi è la chiave?",
+      "overview": "Gli Ed trovano una chiave smarrita e si chiedono chi possa averla persa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ft9tDBH1si14YmeGwdageU11dNx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "La città dei grandi",
+      "overview": "Eddy si annoia e allora crea un'intera città costituita col cartone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k1eXVZUKOY79ogu9QS7yYbFL0bc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "La grande ribellione",
+      "overview": "Eddy, stufo delle regole, convince tutti a non rispettarle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/geRTDpaMA3MtoYavdvUafFChc9C.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Mariti per forza",
+      "overview": "Gli Eds entrano in una casa stregata ma si ritrovano a doversi sposare con le Panzer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3uCelQ9eVpbxQQRZF7sNTXDzt.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Il ranch marino",
+      "overview": "Eddy vuole creare un ranch marino con Ed. Purtroppo Doppia D non ha dormito e continua a dire stupidaggini e consigli del tutto errati a chiunque gliene chieda uno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xqgk5Ae4XkvvDxEVu4EvMoyhJb1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Tuttofare offresi",
+      "overview": "Gli Ed si offrono come tuttofare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rH9G5mNs5Z9XR5eA5zaq8K1X0mX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Eddy l'istigatore",
+      "overview": "Eddy trasforma Jonnino in un mostro per fare impazzire i vicini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qilhbZDiWxIheOFwxpOPAMM2WhF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "L'allievo di Eddy",
+      "overview": "Sarah lascia Jimmy agli Ed e Eddy ne approfitta per insegnare a Jimmy tutto il suo sapere in fatto di burle e scherzi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p3FQmFLCeHLFeS6V3meXASJ0IR8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Il gioco delle parti",
+      "overview": "Gli Ed giocano al gioco delle parti e si scambiano i ruoli: Ed fa Eddy, Doppia D fa Ed e Eddy fa Doppia D.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tiUGaLrOin0tJKickW0M1Dm4V56.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Il grande caldo",
+      "overview": "Gli Ed vanno al fiume ma Kevin gli ruba il posto. Eddy farà quindi di tutto per riprenderlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3gNlMid9a1qqco6DaePN9S85V4X.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Ed dai tacchi alti",
+      "overview": "Con l'assenza di Kevin, Ralf e Jonnino, gli Ed devono capire cosa piaccia alle femmine per fare imbrogli a Sarah, Nazz e Jimmy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lGqMSQC6PZlpZ5YDvvIb0crowcR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Natale, dolce Natale",
+      "overview": "Ed convince tutti che sia Natale quando è ancora luglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7tlBzA7ZkkORWgguDy5P7vWjTFO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Manie di protagonismo",
+      "overview": "Jimmy si fa male (per quanto sia possibile infortunarsi con una molletta tirata) e Eddy, geloso perché Jimmy ha l'attenzione di tutti, cerca di farsi male anche lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqJqYCm7NkyOpOhBZubUdq5Akv0.jpg",
+      "runtime": 11
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Nostalgia di casa",
+      "overview": "Ralf ha nostalgia del suo paese natio e gli Ed lo aiutano facendogli credere di esservi ritornato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8W7AedPV63a8xizD1tj70NxauMi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Il cocco di mamma",
+      "overview": "Ed e Eddy fanno uno scherzo a Edd copiando e modificando i bigliettini che gli hanno lasciato i suoi genitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7vw9Gu0Y3HMc7SwtfbTngp7cRMM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "C'era una volta Ed",
+      "overview": "Gli Eds devono raccontare una favola della buonanotte a Jonnino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gqIY5PY7s1FigqEP0FPUOunoEt1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Solo per te, Ed",
+      "overview": "Eddy ruba il diario di Sarah e gli Ed si mettono nei guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uzjHwYCvGSOduVLaxJutNffmOgr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Direttamente dal pianeta Ed",
+      "overview": "Gli Eds mettono in atto uno scherzo concepito da Ed.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AtJckvyjYThkSIzdrSpTSFNTo94.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "3 quadrati e un Ed",
+      "overview": "Eddy vuole far scappare Ed dal castigo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gOUgymugDHTEIDdE8XSW8YTAp3C.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Il duello degli Ed",
+      "overview": "Eddy insulta Ralf tirando una polpetta di carne di oloturia e allora deve battersi con lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rSnU8ug1r4H48HP4JVeXVL8qpBx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Caccia al tesoro",
+      "overview": "Edd, disgustato dall'ignoranza dei ragazzi, organizza una caccia al tesoro educativa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eWutXvTVliFfZx53hXgGs89MMYi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Un lavoro per Ed",
+      "overview": "Ralf ha bisogno di aiuto con il lavoro e Eddy gli propone Ed, che viene assunto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rsXgTacjOoK1j3cAtiCsoXTxDgo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Il palloncino alieno",
+      "overview": "Gli Ed vedono un palloncino e lo inseguono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i1gLXiGJzalztgLrXm5atFJB0Hl.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Un brufolo gigante",
+      "overview": "Eddy ha un brufolo mastodontico che aumenta di dimensioni di minuto in minuto e tutti iniziano a considerarlo un fenomeno da baraccone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yGEjKJzVBohKcc5wgClVP2CxE0n.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Per un pugno di spiccioli",
+      "overview": "A Eddy fallisce uno scherzo e accusa Kevin, cercando quindi di compiere la sua vendetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7lzwzulyiGCrrV4S5aHTROaTZa2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Tutti pazzi per Nazz",
+      "overview": "Gli Ed, Jonnino e Kevin vogliono fare colpo su Nazz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/68Eq32TB7EGNA3QA70ICIPB3gnC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Un pacco inaspettato",
+      "overview": "A Ed arrivano delle spaccamascella ma ci sono solo due caramelle. Doppia D, di fronte al sacrificio di Ed di cederle a lui e Eddy, vuole allora dividerle in tre parti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rUUfhaSfhbllyEmW4TrpLFEeRUH.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Tavoletta alla riscossa",
+      "overview": "Eddy fa di tutto pur di avere la paghetta di Tavoletta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/13tLFl9hlrIXQrOgHP60OJaE1zC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Il mio caro Ed",
+      "overview": "Edd cerca di istruire Ed e Eddy ad essere più educati e meno irruenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dgRVEK0HnRhDBQmvPhlgyMQnnYV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Sogno o realtà?",
+      "overview": "Ed fa un brutto sogno dove Jonnino è sua madre e quando si sveglia dimostra una irrazionale fobia nei confronti di quest'ultimo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1HMzFfG8D6jMjGA9XtfQ3Aljgy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Caccia al tesoro",
+      "overview": "Ed trova la mappa del tesoro del fratello di Eddy e scoprono che è sepolto sotto la roulotte delle sorelle Panzer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pcbF0cxlw82aiJicLk7ZsGiKOY5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "La fortuna degli Ed",
+      "overview": "Ed nasconde i giornalini di Eddy ma si dimentica dove li aveva messi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A5rp7EdLCwGPQvoBUSie6qs9q4w.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Questione di rispetto",
+      "overview": "Eddy annuncia (ovviamente mentendo) l'arrivo di suo fratello per avere rispetto dal quartiere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kiR1GC7YsAuZi5HdLkQhw923jEa.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "La paghetta di Sarah",
+      "overview": "Sarah dà a Ed la sua paghetta per compragli del fudge ma Eddy lo convince a comprare le spaccamascella e gli Ed sono nei guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/muplZOkJiNqrF3otAUIeuONweEu.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Incollati al muro",
+      "overview": "Eddy traveste Ed da mostro, ma Ed perde l'autocontrollo e attacca il quartiere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/omsbgHdzOEPAMElGEcOp5em4Kah.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Tutta colpa degli Ed (1)",
+      "overview": "Qualcuno ha fatto sì che gli Ed vengano incolpati di uno scherzo che non hanno mai fatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j0wC8fzBbTRgHIVnQIamy8ZGf76.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Una corsa contro il tempo",
+      "overview": "Al negozio di caramelle c'è un'offerta sulle spaccamascella e gli Ed devono raggiungerlo entro 10 minuti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A6i6i9VXRMa1OvxJitAK4H23ug7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Con Ed tutto è possibile",
+      "overview": "Eddy cerca di imbrogliare i ragazzi. Dopo il primo fallimento, rifarà continuamente lo stesso scherzo modificando lievemente il copione, andando sempre peggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xaT1pSBVf3tBDGOreB3W62JepLT.jpg",
+      "runtime": 11
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Ed nel cespuglio",
+      "overview": "Eddy vuole terrorizzare gli Urban Rangers durante una loro uscita nel bosco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8qO88kPQmPknwz1yGIPNI3OHsVf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Gli invisibili Ed",
+      "overview": "Gli Ed sono spariti e i ragazzi sono contentissimi, ma incominciano a preoccuparsi per loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iRoK2vpG6UjWaBSxoMj9rVLA7T7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "I doveri di un fratello",
+      "overview": "Sarah è ammalata e Ed e Jimmy cercano di aiutarla, ma si mettono a lottare tra di loro su chi dei due accudisca meglio la ragazzina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ez7BDpiGglgIPYuPG1wO4pD6Jwt.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "È nata una stella",
+      "overview": "Eddy fa un film per suo fratello per cercare di fargli cambiare idea sul proprio conto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8wtyO8oTIkb6ZBYhwnVCqvt8Msk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Doppio Jimmy",
+      "overview": "Eddy trasforma Jimmy in un lottatore di sumo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bsBOkJZUCSMr4p2Kqaow6rFBYO4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Ti suono se non suoni",
+      "overview": "Ed ha lezioni di violino e Eddy, contrariato, cerca in tutti i modi di distruggere lo strumento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fZbUNCqSeigwGqPoIfOiEbFNHjl.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Un esercito per Ed",
+      "overview": "Dopo un litigio tra le Panzer, Ed viene rapito da Marie e da Lee per far tornare il buon umore a May. Doppia D e Eddy quindi si rivolgono a Ralf.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yFmodoJcVstsXX4b5OlmYHwMR0b.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Monetina birichina",
+      "overview": "Sul marciapiede c'è una moneta irremovibile che tutti quanti cercano di raccogliere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/teMcsNuTNyARZQ1DECfE2SycM0M.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Chi troppo vuole, nulla stringe",
+      "overview": "Eddy apre una nuova azienda: la Ed.C.O.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eHvmiYLLVDO2pTckz3wKb3w9NTR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Il re del quartiere",
+      "overview": "Tavoletta viene nominato re del quartiere e Eddy decide di candidarsi per essere eletto al suo posto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jgILYynjn4UvZahc5caOirs1pcA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Un sassolino nella scarpa",
+      "overview": "Ed è infuriato con il mondo intero e Edd e Eddy vogliono fargli tornare il buon umore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iWSLUNtLFzV5qKxmDq4ESXLFNbh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Una fidanzata per gli Ed",
+      "overview": "Gli Ed, stanchi delle persecuzioni delle Panzer, decidono di ricorrere alla psicologia al contrario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v1x1wGgkNSsXigg2UCkxbQHxWIg.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "I vostri Ed",
+      "overview": "Kevin scopre che il secondo nome di Eddy è \"Skipper\" e affinché Kevin non lo riveli, Eddy deve ubbidire ad ogni comando impostogli da Kevin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oQAtcwybcVuLJIDhXVWWr6g9wzB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "I cari vecchi Ed",
+      "overview": "Gli Ed rivangano un po' del loro passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j40aOs3BqoXVEnZMTw7pzE1lCBx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Testardo come un Ed",
+      "overview": "Ed ha un nuovo amico: Sheldon, un rancido pezzo di formaggio puzzolente. A causa della sua puzza, che sta mettendo Ed e Doppia D l'uno contro l'altro, Eddy non riesce a mandare avanti il suo imbroglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e0PPCgruNXEtfjslnyKSnBjzTBz.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Spiacente, ha sbagliato",
+      "overview": "Eddy ruba il telefono maledetto di Ralf e iniziano a succedergli delle vere disgrazie una dopo l'altra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fbqfLKHdC0XoS0cuDtEGM8ueU1b.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Robin Ed",
+      "overview": "Capitan Testa-di-Cocomero e Scheggia Tavoletta Meraviglia hanno riportato i soldi presi con l'inganno ai ragazzi del quartiere. Eddy decide quindi di battere il suo nemico nei panni del Professor Imbroglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jD9RJY19ap8jLPtJyXJXFKbhOjD.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Un caso di Eddite",
+      "overview": "Edd, leggendo della cosiddetta \"malattia catroapatica\", finisce per essere convinto da Ed e Eddy di soffrirne e di avere le ore contate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lipyevEgQJEkJJHmfFEK16JG9lU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "La nave della discordia",
+      "overview": "Alle Panzer è stata rubata la nave in bottiglia di famiglia e mettono a soqquadro Peach Creek, ma non sanno che la bottiglia è incastrata sul dito di Ed!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/haDfOgjRb6rjf5q4iECezSx87Cq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Mettimi giù Ed",
+      "overview": "Un boomerang maledetto arrivato a Peach Creek provoca l'inversione del carattere delle persone che lo toccano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7rUTxMNXO9sQLC9cCIPMqqO1RgK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Il club dei ricchi",
+      "overview": "Jimmy e Sarah hanno un club dei ricchi e Eddy vuole assolutamente entrarci.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/icGG69faBNyzb8wZQQ6kCeDwHiO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "L'albero dei soldi",
+      "overview": "Jimmy ha avuto una delle sue giornate peggiori: Sarah e Jonnino si sono messi a litigare e Eddy l'ha truffato. Allora Ralf lo aiuta inventandosi un albero dei soldi con cui truffare a sua volta Eddy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qTyPSp4kJ6NiV7frnBIzOsYlDXP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "A corto di idee",
+      "overview": "Eddy è a corto di idee, allora Jimmy gli vende un imbroglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k07yFtSIoGFC2Eg1dzMaZNfGqZ3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Eddy la guida turistica",
+      "overview": "Eddy si offre di fare la guida turistica ai genitori di Tavoletta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fMO82yEOWagL8t9CZIMKexuBTSs.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Incubo o realtà? (1)",
+      "overview": "Eddy fa uno scherzo penosissimo e Edd gli mostra che i ragazzi stanno crescendo, Eddy allora si mette a vendere carriere. Alla fine però non si distingue più bene la realtà, e se gli Ed siano diventati vecchi o meno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6yeN0oy2AOd7R8OwhxFg9gKH8pV.jpg",
+      "runtime": 22
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Missione Ed-possible",
+      "overview": "Edd è stato segretamente incaricato di portare le orride pagelle di Ed e di Eddy a casa loro, e una volta che i due scoprono che a consegnarle sarà il loro amico faranno di tutto per fermarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/51Bu92rbXjx3DxBn9QNDatPbI46.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "In qualsiasi modo tranne Ed",
+      "overview": "Eddy racconta a Ed e a Doppia D di come ha rubato una spaccamascella a Jonnino, iniziando una serie di flashback.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AttAnAN4Edp2d29cGAEW0kK6Iu2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Boom boom fa Ed",
+      "overview": "A Peach Creek c'è un black-out e tutti quanti, trascinati dalla fantasia di Ed, iniziamo a temere che nelle fogne si aggirino delle talpe mutanti carnivore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2lK0n4fkILXM7240IGOZVWEoOw3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Ed vuol dire pulizia",
+      "overview": "Edd ha la doccia rotta e deve trovarne un'altra in cui lavarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjGtAWAsY1fiqUX7IRBx8GBMab7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Fuori il vecchio, dentro Ed",
+      "overview": "Eddy fa credere a tutti che sia ancora estate mentre invece sono già in autunno, e quando i ragazzi lo scoprono, si scatena il panico generale poiché l'inizio delle lezioni è prossimo. Il primo giorno di lezioni, gli Ed scoprono inoltre che sono stati messi in tre aule separate e Doppia D, sapendo che le tre comunque non frequenterebbero le lezioni, propone alle Panzer di fare a cambio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fZFQEcBrkbhBnHhKHFRR33BnVDq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Capitan Cicogna",
+      "overview": "Sarah e Jimmy vogliono sapere da dove vengono i bambini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hA7bc4HCbilLrjyDJKeHbYMSQzF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Ed non parla",
+      "overview": "Ralf teme che il lupo si sia alleato con Ed per attaccare il suo bestiame come quando era piccolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqerZlvExEZMKwkXrruHSXpEulA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Ed mano fredda",
+      "overview": "Gli Ed e Jonnino vogliono scappare da scuola, architettando un piano per farlo senza che nessuno se ne accorga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6JdmXdneN5Wm5YT6O2VOyCwRO8f.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Testa d'uovo",
+      "overview": "Ed batte Doppia D nella gara di spelling, scatenando una serie di eventi nella quale Doppia D comincerà a perdere la fiducia in se stesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vanSvKmE3LWayRbgO6muQRAPD1B.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Chi pensa a Ed?",
+      "overview": "Ralf affida i suoi animali a Ed mentre è via.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xdHRYMqIrzVQJfGvr39IH5RNR7q.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Prendi un Ed",
+      "overview": "Eddy si maschera da Carl per scoprire chi ha scritto che lui è \"un idiota senza collo\". Carl comincia ad essere popolare tra i ragazzi del quartiere e Eddy vuole restare nei suoi panni del suo alter ego.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1aRyrFKAL3LyP6SF1MRSKhIXcni.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "La verità o Ed",
+      "overview": "Eddy inizia a pubblicare sul giornalino della scuola delle notizie totalmente fasulle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fbU2b0sbSpq92KFVvZBq9KBclWk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Questo non ferirà un Ed",
+      "overview": "Eddy scopre che Kevin è aicmofobico e, insieme a Ed, si vendica di lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBK9zEF6wGBEyCBuVQMyICuy0NB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Ed monello",
+      "overview": "Kevin dice a Jimmy che le favole non esistono e Jimmy vuole provare il contrario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b9XZC8p5xnDjzpyisTxd07KnWC3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Il buono. il brutto e l'Ed",
+      "overview": "Eddy sfida Ralf a guadagnare il distintivo del \"Petto villoso della resistenza\", sfidandosi in una serie di prove ai limiti dell'estremo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oN1wkirATqC8en5amHVZs0H95gV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Tieni duro Ed",
+      "overview": "I Peach Creek Cobblers hanno una partita di football contro i Lemon Brook Lumpers e Ed ha il ruolo di mascotte, con grande disappunto di Eddy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Ps7WBkKhiiN3vHzjGs0iEwAS1Z.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "La festa degli alberi",
+      "overview": "Jonnino e Tavoletta fanno una festa e gli Ed ci vanno solo perché pensano che ci siano anche gli altri ragazzi, ma in realtà sono venuti solo loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cFAlVfdZT34HhDgvnbswTgutepy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Gli Ed sono finiti",
+      "overview": "Gli Ed, Kevin, Jonnino e Ralf scommettono sul fatto che Ed non mangerà intingolo, Edd non parlerà in modo complesso, Eddy non griderà, Rolf non mangerà carne, Kevin non dirà \"tonto\" a qualcuno e che Jonnino non parlerà con Tavoletta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d3eDHeahLayAsHNg5JzJg31Qh4j.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Un sorriso per Ed",
+      "overview": "Il fotografo fa a Eddy una foto orrenda e Eddy deve evitare che sua mamma la veda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9rhLMpXS8QEIDZ1YT6VuiNBkgx3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Corri Ed, corri",
+      "overview": "La scuola organizza una gita alla fabbrica di caramelle di Peach Creek, ma gli Ed sono in ritardo per l'autobus. In più Ed crede (per colpa di Sarah) che il cielo stia lentamente crollando.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nzruvm8I6ZJloeK5ihtRHpMTrFZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Una città chiamata Ed",
+      "overview": "Edd scopre che furono gli antenati di Eddy a fondare Peach Creek!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uhMSL24gbZKGDHJ4TWUZlxpbiGY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Per un pugno di Ed",
+      "overview": "Per via di una serie di incidenti, Edd viene considerato da tutti un bullo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4wFIzytJaTHWDCoVN5PHaQHDxP.jpg",
+      "runtime": 22
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Posso avere questo Ed?",
+      "overview": "C'è il ballo scolastico e Eddy è felicissimo mentre Edd è terrorizzato a causa della sua timidezza. Eddy quindi lo aiuta con un manuale lasciatogli dal fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j4iDp4r1yjjNqjDmovruEwUgxoa.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Non scherzare col ghiaccio",
+      "overview": "Edd fa un servizio con Eddy, Ed e Jimmy per non farsi male con il ghiaccio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gIgRzV8YtbmjY2KPAHcNXwxNoey.jpg",
+      "runtime": 11
+    }
+  ]
+}

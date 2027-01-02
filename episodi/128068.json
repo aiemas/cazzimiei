@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Guillaume",
+      "overview": "Dieci anni dopo la tragedia che ha sconvolto la sua famiglia, Guillaume è pronto a iniziare una nuova vita, ma la sua ragazza scompare all'improvviso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2eYVdYwNiPfqu4tZCSMrPKOieJ9.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Inès",
+      "overview": "Guillaume indaga sulle misteriose spese della madre e scopre un indizio sul passato di Judith. Nel 2010 la sorella di Sonia nasconde una prova cruciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tFib3mQaOwiFx4L0hkSQCnkWQHu.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Daco",
+      "overview": "La madre di Judith fa visita a Guillaume con il quale condivide alcune notizie sorprendenti. Un viaggio a Ivry spinge Daco ad affrontare i segreti del proprio passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AgBPvdNScU8oJjAwllXNzO3RUB2.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Nora",
+      "overview": "Guillaume affronta il miglior amico di Fred alla disperata ricerca di risposte. Nel 2015 un'amicizia appena sbocciata in Italia porta a un incontro stravolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hYfql3ZBoqtfC0ENNvN9PbzWECA.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 5,
+      "title": "Fred",
+      "overview": "Alcuni flashback rivelano la trasformazione del giovane Fred, mentre Guillaume finalmente scopre la verità sul fratello... e su quella fatidica notte di dieci anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4rLqDxu15KnKZJTRF0ITmirYzhH.jpg",
+      "runtime": 54
+    }
+  ]
+}

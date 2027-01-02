@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "L'imperatrice russa Caterina II la Grande si trova a dover affrontare attacchi al suo trono da ogni lato, mentre incontra il tenace e audace ufficiale Grigorij Potëmkin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nrAb5pKPlsT5XwgTIGVVY6Puyl6.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un Potëmkin vittorioso torna dalla guerra e trova una Caterina preoccupata, situazione che porta i due a parlare candidamente sia del loro passato che del loro futuro, mentre nelle campagne un cosacco suscita malcontento tra i contadini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pzOb2mv5g8M8ogY49ADD46Mv4SG.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La moglie del principe Paolo muore di parto, e il piccolo erede muore con lei. Caterina obbliga Paolo a trovare subito un'altra moglie. Intanto, Grigory vuole prendere la Crimea.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/46s4SGUB0eGNNZNjIktgGPpbAVt.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La pressione delle potenze straniere porta a un'aspra discussione tra Caterina e un Potëmkin malato. L'imperatrice lavora per cambiare la linea di successione al trono, mentre il suo regno è alle battute finali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1tqvc1p9QmnBBanPuxxdWOl4GL.jpg",
+      "runtime": 57
+    }
+  ]
+}

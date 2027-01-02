@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "1995. Mentre la città di Corby nelle Midlands inizia un progetto di risanamento, due donne danno alla luce bambini con disabilità nello stesso giorno e nello stesso ospedale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ugrzNwG59m461v9z3iHvD8aNRHw.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "1999. Una telefonata a sorpresa porta Susan a chiedersi se ci sia un legame tra le disabilità fisiche dei bambini. Ted è affranto e crea problemi tra i consiglieri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gljH8SCAABPu6ipr5yF1GaGBrIj.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "2002. Il gruppo di madri inizia a montare il caso contro il consiglio comunale e si scontra con un ostacolo che appare insormontabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2KfxGtkaAyoYpfxScGkrao6LiBm.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "2009. Le madri e il consiglio comunale si affrontano in tribunale. Mentre le parti presentano le rispettive prove, un testimone chiave potrebbe cambiare il corso del processo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u3etS5O8WTTdqoCYuR844rHWJTg.jpg",
+      "runtime": 66
+    }
+  ]
+}

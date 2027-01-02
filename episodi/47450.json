@@ -1,0 +1,232 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La fortezza",
+      "overview": "Sunny, il Falciatore più letale delle Badland, salva M.K., un misterioso ragazzo che nasconde un oscuro segreto, ma che potrebbe conoscere la via per uscire dalle Badland.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jdvHPiGLlOIFvYQmDesats1kcjr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Verso la guerra",
+      "overview": "M.K. trova rifugio in un posto impensabile e pericoloso mentre la lealtà di Sunny viene messa alla prova quando Quinn cerca di obbligarlo a commettere un gesto orribile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ffp23IstUagPTbCEblRORyz2NRq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "La cicogna bianca spiega le sue ali",
+      "overview": "Appena Sunny comincia ad addestrare M.K. il ragazzo fa fatica a imparare la disciplina. Nel frattempo Quinn cerca di punire la Vedova e ne affronta le conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h1c9sl8aYK10BjOwIOg43Qn0yYa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Due tigri sottomettono il drago",
+      "overview": "Sunny e M.K. cercano di capire come controllare il potere del ragazzo, mentre Quinn organizza un incontro con un barone rivale per combattere la Vedova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pgfAdQdz7ybztvQcyGEj5UXZs7U.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il serpente striscia in agguato",
+      "overview": "Mentre Sunny si assicura la fuga dal Forte, Quinn diventa sospettoso. Intanto le decisioni della Vedova la mettono in rotta di collisione con Sunny e M.K.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4VCxPxItVt2rTOhJuGzERhgy5Bw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Crollo totale",
+      "overview": "Sunny e M.K. combattono per sfuggire una volta per tutte al controllo di Quinn. Nel frattempo i nemici del Barone cospirano per abbatterlo e cambiare per sempre le Badland.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dPREyOEs3qBm0o4ZaH5K0T6f2Sk.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "La tigre spinge la montagna",
+      "overview": "Sei mesi dopo la puntata finale della prima stagione, Sunny incontra un nuovo antagonista e un nuovo inatteso alleato in un campo di prigionia oltre le Badlands. Il ruolo di Barone di Ryder è minacciato dalla Vedova e da Tilda. Nel frattempo, M.K. impara a controllare i suoi poteri oscuri in un luogo misterioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/knPifKqs32aU0S95UmJrkozN3Zk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Un raggio di sole",
+      "overview": "Il piano di fuga di Sunny dalla miniera gli si ritorce contro. Ritrovatosi ammanettato a Bajie, non ha altra scelta che combattere per la libertà. Lydia chiede un favore a Ryder quando la sua nuova vita viene pesantemente minacciata. M.K. cerca risposte al suo misterioso passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/56SFkvOXOm2vcJ993VtdaiVlvnV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Sole rosso, luna d'argento",
+      "overview": "Durante il viaggio di ritorno verso le Badlands, Sunny e Bajie si imbattono in un pericoloso nemico che conosce Sunny anche troppo bene. Sfidata da Ryder, la Vedova si prepara all'attacco finale con gli altri Baroni. M.K. scopre uno sconcertante segreto sugli Abbot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cwiLwURJqK25uFLaMEfagjl2wNO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il conclave",
+      "overview": "La battaglia della Vedova per il potere sfocia in uno scontro epico in cui tutti i suoi nemici si sono alleati contro di lei, mentre torna a galla un'antica minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/22wBKdnaG6MvCGQJBE4S0NqKw9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il fantasma di Ryder",
+      "overview": "Sunny e Bajie ottengono aiuto da una fonte improbabile, ma a caro prezzo. La Vedova pensa a un rischioso stratagemma, mentre M.K. mette in atto un piano pericoloso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w2u8y9Z1WfLBcxcUjrcxdlp28ZO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Cinico baratto",
+      "overview": "Sunny e Bajie si fanno un nuovo amico, ma dovranno anche affrontare un infallibile nemico del passato, mentre la Vedova stipula una scellerata alleanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ng1DPdEymipEvhLhzLfXWN8i6i4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La bussola",
+      "overview": "Sunny affronta i suoi demoni interiori mentre i suoi amici faticano ad aiutarlo. La Vedova mette in atto la sua vendetta contro i nemici con l'aiuto di un nuovo pericolosissimo alleato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/R81DLB8h0skiDvk0475uF4Txph.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Alleanze strategiche",
+      "overview": "Sunny fa un gioco pericoloso, costringendo i suoi amici a mettere in dubbio la sua lealtà. La Vedova scopre l'esistenza di una nuova arma e la sua alleanza vacilla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7msa3FoNPAW9siSC816iWPnuuwp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il libro e la bussola",
+      "overview": "Nel penultimo episodio, Sunny si affida a un improbabile alleato perché lo aiuti a sconfiggere un nemico comune, mentre Bajie scopre uno sconcertante segreto dal suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4OjXNLqcj6Ph5tWIbeo2n9dtHvK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Scelta forzata",
+      "overview": "Nel sanguinoso finale di stagione, Sunny affronta la più difficile resa dei conti della sua vita, mentre la lealtà di Bajie viene messa a dura prova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9VmcKv4XZH71Q84ejMz8UQ1QxQn.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Unitevi alla fenice",
+      "overview": "Sunny torna nelle Badlands in cerca di una cura per suo figlio Henry. La Vedova e Chau danno inizio a una sanguinosa guerra civile. Una nuova minaccia incombe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/huadfeyPO8KnlHyt1p0SgoYzru2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "La luna sorge, il corvo cerca",
+      "overview": "Sunny e Bajie chiedono aiuto a Lydia. La vedova si sforza di controllare M.K. Pilgrim tenta di stabilire un nuovo ordine nelle Badlands.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dlBKgXaCRnval0r1BGUhbemghUZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il leopardo cattura il coniglio",
+      "overview": "Sunny e Bajie si recano sotto copertura sul fronte della Vedova, alla ricerca di un passaggio per trovare una possibile cura per Henry. Tilda affronta la Vedova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/92OZszlqxOPSShMVj08bgMqZqvu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Ciechi assassini cannibali",
+      "overview": "Sunny e Bajie affrontano un nuovo letale avversario che ha un oscuro legame con il passato di Sunny. Chau arruola suo fratello nella battaglia contro Pilgrim.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8aBnIOAgMNkt404LIWsInQMDqYs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Porta la tigre alla montagna",
+      "overview": "Sunny e Bajie chiedono aiuto a un ex Maestro solitario. La Vedova deve affrontare un fantasma proveniente dal suo passato di schiava di Chau.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wudMg2csUfqWYcUZ7ytO5ER0tzp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Black Wind Howls",
+      "overview": "Sunny e Bajie chiedono un favore a qualcuno proveniente dal passato di Bajie. La vedova interroga un importante prigioniero che minaccia la pace provvisoria con Pilgrim.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i4sbERw0CQ5pp2JZFin4PtMhvTR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "L'ultimo ballo della libellula",
+      "overview": "Sunny collabora con River King per assicurarsi il passaggio alla fortezza di Pilgrim. La Vedova deve far fronte all'ammutinamento delle truppe insoddisfatte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gv8NbtIniWXdTvE82JEG00UYeev.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il leopardo cattura la nuvola",
+      "overview": "Sunny e Bajie arrivano alla fortezza di Pilgrim, ma si trovano di fronte a un infuriato M.K. La Vedova arruola Gaius. Moon e Lydia radunano le truppe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4JZ4dLf5eDTe3XrewDO7aLcZfH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "La camera dello scorpione",
+      "overview": "Sunny e Bajie affrontano Pellegrino che espone il suo piano mortale per le Badlands. La Vedova trova un terreno comune con il Maestro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/idVf5fNR2pReBLztt5axZ8Q19UX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Piuma di corvo, sangue di fenice",
+      "overview": "Pellegrino conduce la ricerca di Sunny che era stato gravemente ferito. La Vedova affronta i suoi demoni interiori nel tentativo di ristabilire il suo Dono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/opy4EYnMU74knIfwEMZFPpMwJcN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il cinghiale e la farfalla",
+      "overview": "Sunny e Nix cercano informazioni che potrebbero distruggere Pellegrino. La Vedova e Bajie si alleano con il Maestro. M.K. conduce Pellegrino a una grande fonte di potere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yGMfegSbc8y2zTBqbnGm8jqoK0W.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Zanna di cobra, artiglio di pantera",
+      "overview": "La Vedova e il barone Chau finalmente si affrontano. M.K. e Pellegrino accrescono le loro forze al Monastero. Sunny e Bajie scoprono un nuovo nemico, il Loto Nero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a3eHZ2fROvKzcGNbYEo2ouXXyUP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Loto nero, rosa bianca",
+      "overview": "Sunny scopre che una figura importante del suo passato lavora con il Loto Nero. La Vedova, Gaius e Tilda mettono fine alla loro sanguinosa guerra civile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j2bnAqVlIeNBJRE8bVLrWCa6onn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "La maledizione della pioggia rossa",
+      "overview": "Sunny, Bajie e Kannin tornano nelle Badlands. La Vedova fa una giocata rischiosa contro Pellegrino, coinvolgendo Cressida e Lydia nello scontro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r4oyjCM9ExFVsFqJJ83hipKJQaH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Requiem per i caduti",
+      "overview": "Sunny, Bajie e Gaius cercano un improbabile alleato nella lotta contro Pellegrino. Cressida ha una rivelazione inquietante. La Vedova mette in discussione il suo futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ltXx6NX3y0qcZgjGWF7IH5snPMZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Sette colpiscono come uno solo",
+      "overview": "Sunny, la Vedova e Bajie si scontrano con Pellegrino che tenta di ottenere il controllo finale delle Badlands. M.K. vuole vendicarsi della Vedova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nWnnbchYEf2cwirWEMgWFI885Ue.jpg",
+      "runtime": 43
+    }
+  ]
+}

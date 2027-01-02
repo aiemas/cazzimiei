@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Mentre indaga su quello che sembra un omicidio casuale, Glaspie cerca indizi presso la terrorizzata famiglia della vittima. Una testimone chiave nasconde le prove.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hJwExRHEpz7Pa1mE8qIfncLSu6V.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre interviene l'MI5, Glaspie e Bilk seguono una pista promettente. David è soggetto a pressioni politiche e rivela i segreti di Linh. Shaw affronta un nuovo trauma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8pKLNFkHBPUnwQYYMgDWJeYk2Yi.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Dopo un altro omicidio, Glaspie scopre un complotto più esteso. Karen perde il controllo. Jane affronta una resa dei conti. Un'informatrice chiede protezione all'MI5.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ozt1AcIDvbRWxMYTnCIFiOTaibk.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Glaspie si avvicina ai responsabili del complotto. Jane affronta una scelta straziante. David viene messo alla gogna politica e Shaw prende una decisione disperata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u9fqBpJHl7khbQpsmwuo868VGrd.jpg",
+      "runtime": 60
+    }
+  ]
+}

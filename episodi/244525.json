@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Baby",
+      "overview": "Baby incontra Emilio, che gli dà della droga da vendere per guadagnare un po' di soldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jkFzkpkIYhkwJZhd9kn1xuxltrg.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Sagittario",
+      "overview": "Baby vende l'hashish che Emilio ha comprato dai jihadisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sbNtSVbiyCwiEQAegZr06k3ooGZ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Linea di Confine",
+      "overview": "Emilio, con debiti di droga, manda tre ragazzi a Madrid con la dinamite per i jihadisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bfcgrR0yxtIKjXcqCb7JlUC3obC.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Il Corriere",
+      "overview": "Durante la tempesta, Baby porta i jihadisti alla Miniera Conchita per recuperare 600 kg di dinamite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jtL6125z3csSVs9gOk2v1IEpQUB.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Silenzio",
+      "overview": "Le vittime testimoniano in tribunale. Baby ed Emilio seguono le notizie dell'attentato da Avilés.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vOjVSV8iJt0CptG8DcpKIY3poNF.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 6,
+      "title": "La Maruca",
+      "overview": "Baby testimonia durante il maxiprocesso. La condanna di Emilio dipenderà da ciò che dirà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sAre1KMEYw5nr3tHA9uTy7E38pX.jpg",
+      "runtime": 37
+    }
+  ]
+}

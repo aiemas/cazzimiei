@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1: Il profeta",
+      "overview": "Costretto a lasciare l'Egitto e il titolo di principe, Mosè si rifugia a Madian. Un incontro misterioso lo spinge ad accettare una missione divina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6cgEYR9g7UN6G1V4B7UuPcq1JLH.jpg",
+      "runtime": 82
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2: Le piaghe",
+      "overview": "Mosè affronta il Faraone e chiede la liberazione degli ebrei tenuti in schiavitù. Il rifiuto del sovrano scatena le dieci piaghe d'Egitto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u0GMJpwMOojGpk0Yz9ibdK4qEco.jpg",
+      "runtime": 87
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3: La terra promessa",
+      "overview": "Dopo la decima piaga, il Faraone cede, ma poi cambia idea. Nonostante il Mar Rosso rappresenti un ostacolo alla fuga, un miracolo regala la libertà al popolo d'Israele.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjOVE3MEh3sRmla0YTlNJfyDkVI.jpg",
+      "runtime": 89
+    }
+  ]
+}

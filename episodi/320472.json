@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "La giovane star delle soap opera Kylie Minogue pubblica un singolo nel Regno Unito che la proietta direttamente al primo posto nelle classifiche... e sui titoli dei tabloid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zWgmqwxzolAeO6WRTKyVvrDmaJf.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La relazione di Kylie con la rockstar Michael Hutchence la porta a intraprendere un percorso di scoperta e a provare un nuovo look, un nuovo sound e una nuova etichetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ryvNolmXRpOGJlr1tXcZN34xdt6.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Sulla cresta dell'onda con nuovi successi pop, Kylie si prepara a esibirsi sul palco principale a Glastonbury... ma una diagnosi scioccante le stravolge la vita e la carriera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jcDUEK4igSjfb5xu09sH2xG4Rd7.jpg",
+      "runtime": 70
+    }
+  ]
+}

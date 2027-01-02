@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Entra nel mio ufficio",
+      "overview": "Non andrà a finire come vorresti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/avaOuuMGhci0mIR1rQDaS0PEmtZ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Cammina con cautela",
+      "overview": "Sei un investigatore. Indaga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jm6IM5Suxd3zKnSyLd7ef1XhF7V.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Doppio gioco",
+      "overview": "Prima lo dimostri, prima moriranno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pi81YdQAAXOgD4LypoDO76kKwcY.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Un errore che non ripeterò",
+      "overview": "Non so, credo che sia ancora in forma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mKiPRJrGUdtgOwo6AUV81rr1aNP.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Tradimento",
+      "overview": "\"Attenzione\" è per i consigli finanziari e la salsa piccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/laPPd7YkmXSGey4VyuQFS6ELTT3.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Incubo su una barella",
+      "overview": "Se non hai trovato la risposta, è perché non c'è.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yVAh5HmppUTdMqnoxpZVLuFzGWc.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "L'eroe di nessuno",
+      "overview": "Non posso proteggerti da morto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ar6dHtsfCb1e0bBXd70Gtu63Ek5.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "L'uomo mascherato",
+      "overview": "Caspita, cosa può fare un investigatore privato in un momento sfortunato?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aMsalh2p6NuBOQx6KhuZQOxsTFo.jpg",
+      "runtime": 46
+    }
+  ]
+}

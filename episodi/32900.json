@@ -1,0 +1,452 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Esiste un Creatore?",
+      "overview": "In base a recenti scoperte, le forze che governano l'universo sono perfettamente bilanciate: il cosmo non può che essere opera di un'entità creatrice. Ce lo racconta Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h1GKIpaGXYQQfJKjOz384FYU3hi.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "L'enigma dei buchi neri",
+      "overview": "Secondo gli astronomi esistono miliardi di buchi neri, gli oggetti dalla forza più misteriosa dell'universo: scopriamoli insieme a Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u1xa5h744evrDREmTjL3kw7QLTg.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Si può viaggiare nel tempo?",
+      "overview": "Per la Teoria della Relatività è possibile viaggiare nel futuro, ma viaggiare nel passato significherebbe infrangere la velocità della luce. Morgan Freeman ci spiega perché.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gYIzQOLzGoMtqgYmeNXscTy0TmR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Cosa è successo prima dell'inizio?",
+      "overview": "Il nostro universo ha 13,7 miliardi di anni, e oggi siamo in grado di rappresentarne i primi attimi di vita. Ma qual è la sua vera origine? Ce lo racconta Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/35eGjnoq3KJ5Azs0GGhmCFMjtHg.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Come siamo arrivati fin qui?",
+      "overview": "La Terra è popolata di vita. Ma in che modo la materia di cui sono fatte le stelle si è combinata per darle origine? E che cosa significa 'vita'? Ce lo racconta Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mz9TZFiDS7Pa35hYcWtu5nqUw7J.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Siamo soli nell'universo?",
+      "overview": "È quasi certo che gli alieni esistano; allora perché non li abbiamo mai incontrati? E perché gli strumenti di cui disponiamo non riescono a vederli? Ce lo racconta Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mgNrbRqRlYQEQp1EeK3WlfNXI6s.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Di cosa siamo fatti?",
+      "overview": "Nell'ultimo secolo la nostra conoscenza dell'universo è radicalmente mutata e, in base alle scoperte del Large Hadron Collider, cambierà ancora. Morgan Freeman ci spiega perché.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dwl63tbhskV9IlzU7uDLDZdcNTc.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Oltre il buio",
+      "overview": "Secondo alcuni, l'universo non è fatto di stelle, pianeti, gas e polvere ma in prevalenza di materia oscura, la cui natura è ancora sconosciuta. Ce lo spiega Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8BMisxJdxq2aEUbMCIhEEONmaUb.jpg",
+      "runtime": 44
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "C'è vita dopo la morte?",
+      "overview": "Cosa succede quando moriamo? Cessiamo completamente di esistere o una parte di noi sopravvive? Gli scienziati non sono mai stati così vicini a una risposta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4KqufS6ZI9m30Kumtl7I0VRfJhf.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Esistono i confini dell'universo?",
+      "overview": "Sembra che lo spazio sia infinito, ma è davvero così? Secondo le prove più recenti l'universo sarebbe finito; cosa potrebbe celarsi oltre i confini cosmici?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9cbGG7io9eeBpanWKoB1EsfLzPo.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il tempo esiste davvero?",
+      "overview": "Alcuni tra i più noti fisici del mondo mettono in dubbio la nozione del tempo, una delle caratteristiche specifiche dell'universo noto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pmVsXwfhiJBoXRtcjDm3VvMY9QO.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Esistono più di 3 dimensioni?",
+      "overview": "Armati di ambiziosi strumenti scientifici, alcuni fisici cercano di scoprire i segreti che si celano dietro le dimensioni superiori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rBMXOwrdzJjpx4B93VmsrNNsj09.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Esiste un sesto senso?",
+      "overview": "Quanto possono estendersi le nostre percezioni? Gli scienziati che studiano le aree più nascoste del cervello indagano sulla possibile esistenza di una 'coscienza globale'.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1BwBMNR6f1IGaF0WDHB04Px25Ck.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Come funziona l'universo?",
+      "overview": "Al di là di una visione superficiale dell'esistenza, scopriamo se un nuovo modo di percepire il mondo ci può permettere di svelare i segreti dell'universo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/on4ZjhXF63PjT3R1dMiIxQD6urj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Possiamo viaggiare più veloce della luce?",
+      "overview": "Propulsione a curvatura, wormhole e teletrasporto: se si può superare la velocità della luce, l'ultima frontiera della fisica potrebbe essere a portata di mano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q3R10fCreC8GDn8a5dG4CGE4Nyx.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Possiamo vivere per sempre?",
+      "overview": "Morte e decomposizione sembrano essere il fine ultimo di tutto ciò che esiste nell'universo. E se la vita non avesse fine? Gli scienziati vanno alla ricerca dell'immortalità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ikuisjjCSr3rDHXnWkGe0WiWRHG.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Che aspetto hanno gli alieni?",
+      "overview": "Gli esobiologi stanno creando una loro enciclopedia della vita aliena. Con una galassia di mondi esotici sempre più vasta, quali creature potrebbero emergere?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yWL4jZUXpCqdanTzcjEcDa4UGua.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Esistono universi paralleli?",
+      "overview": "È possibile che esistano molteplici versioni della realtà? Secondo alcune teorie, il destino dell'universo dipende da 'gemelli cosmici'.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/12b4d6l84Impm3IV5A5v047i9mv.jpg",
+      "runtime": 44
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Sopravviveremo al primo contatto?",
+      "overview": "Scopriamo con l'attore Morgan Freeman cosa accadrebbe se ci fosse un incontro del terzo tipo tra umani e alieni. Segnerebbe la fine del mondo o un nuovo inizio per l'umanità?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6wID9inOQwZSfZUp5oeYECzZl7l.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Esiste una razza superiore?",
+      "overview": "Le razze umane sono realmente diverse tra loro? Il progresso scientifico porterà alla nascita di una razza superiore? Scopriamolo inseme a Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yzBTd9QKF2opWblN5iM7vInSTdG.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "L'universo è un organismo vivente?",
+      "overview": "I segreti del cosmo risiedono nella biologia? Secondo la scienza, l'universo potrebbe essere un vero e proprio organismo vivente. Scopriamo questa ipotesi insieme a Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qQL3OPlKS5MtL7vB6JPzFgxLqi0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Cosa ci rende quello che siamo?",
+      "overview": "Siamo sempre uguali a noi stessi nel corso della vita? Cosa ci aiuta a creare la nostra identità? Scopriamo con Morgan Freeman gli studi sull'anima in relazione a chi siamo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lIHS1lAecuB7lXegFYLCHjBeJap.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il nulla è davvero qualcosa?",
+      "overview": "Come ha fatto il Big Bang a generare l'universo partendo dal Nulla? Lo spazio profondo è vuoto o nasconde forze che potrebbero distruggerlo? Scopriamolo con Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x9IRueMdBB9Idktv8pLcWdH8lJE.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "E' possibile far risorgere i morti?",
+      "overview": "Cosa accadrebbe se la morte non fosse più un punto di non ritorno? Scopriamo con Morgan Freeman se si può preservare il contenuto del cervello tramite la tecnologia digitale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jqelbtu0POtKMgG8LMrpGlaSlyu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "E' possibile eliminare il male?",
+      "overview": "I ricercatori sperano di capire come neutralizzare il male a livello cerebrale: in questo modo forse sarà possibile curare le psicopatie. Presenta Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFgHFOkqU8GOOZvojjMOW7Y77ve.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "I misteri del subconscio",
+      "overview": "Come riusciamo a svolgere attività complesse senza pensarci in modo cosciente e cosa si intende per istinto viscerale? Morgan Freeman indaga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5XnpV8RwQiG3jZzunOUoZXr3SJS.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "L'eternità avrà fine?",
+      "overview": "È possibile che l'eternità esista già e il futuro sia un viaggio nel passato per forgiare il presente o che il tempo sia una proiezione olografica?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5jYiDUKXpzfybCkT0IuhPOzwPn7.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Dio è stato inventato dall'uomo?",
+      "overview": "Dio ha inventato l'uomo o l'uomo ha inventato Dio? Dato che è nel cervello che l'uomo percepisce la realtà, immaginare Dio lo rende reale? Morgan Freeman indaga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cFVKm98HCQTRWm6XXHv5y4YQHLA.jpg",
+      "runtime": 44
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "La particella di Dio",
+      "overview": "Il premio Oscar Morgan Freeman tenta di ripercorrere gli studi degli scienziati che hanno cercato una particella per spiegare la nascita della materia e del nostro Universo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xGeGI3tJRZP72qmdPKhDTRnW55S.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Quando è iniziata la vita?",
+      "overview": "Dati straordinari rivelano che dentro di noi ci sono tracce di cellule dei nostri familiari, che permettono di mantenere dei legami tra una vita e un'altra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wDrZgPgtlqJv4X9Z0QOPaunAtn4.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Potremmo sopravvivere alla morte del Sole?",
+      "overview": "Gli strumenti per portare la nostra civiltà su Marte potrebbe essere pronti. I viaggi inter-galattici saranno possibili con una nuova tecnologia di propulsione?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uYYt5CTiYgIccT0rBy59PLTPHRg.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Come pensano gli alieni?",
+      "overview": "Morgan Freeman considera le possibilità di intelligenza aliena. Quali sono le piante o gli animali che potrebbero suggerire l'esistenza di forme di vita extra-terrestri?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yErVY7lksGXFmS81ZSxdPhW1iKp.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il sesso del futuro",
+      "overview": "La riproduzione umana affronta una drammatica rivoluzione: la tecnologia farà in modo che due padri o due madri possano avere dei bambini. Il sesso si estinguerà?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v8LB5XdoioEUbWT1sbGXGkQjjF0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Hackeraggio mentale",
+      "overview": "La nostra mente conserva i ricordi e i desideri come se fosse un computer 'biologico'. Gli hacker potrebbero, un giorno, riscrivere i nostri pensieri? Presenta Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTudAX1coEEdnMm5kPhRjhAp378.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "I robot saranno il futuro dell'evoluzione umana?",
+      "overview": "È possibile che i robot moderni si evolvano diventando più intelligenti degli esseri umani o in futuro dovremmo valutare l'ipotesi di doverci congiungere alle macchine?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/39lLXEK45fslVDRE927li9th2PC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "La realtà è reale?",
+      "overview": "Il premio Oscar Morgan Freeman cerca di scoprire cos'è veramente la realtà: viviamo in un mondo reale o si tratta di un costrutto della nostra mente?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8bV9G9VJid1gxPoRAITi4mFM58F.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Pensiero libero?",
+      "overview": "E se ciò che accade fosse in realtà già stato stabilito? In compagnia di Morgan Freeman, scopriamo le argomentazioni che sono a favore e a sfavore dell'esistenza del libero pensiero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/40jeDp1NBgRIEQn2wthhdRpOmDD.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Dio è l'evoluzione?",
+      "overview": "Le persone che credono nel 'Disegno Intelligente' sostengono che la vita non può essersi evoluta in maniera casuale. La vita è stata creata dall'evoluzione o da Dio? O da entrambi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wEGmqCNbO2fotE9WdM8wNJZiZM8.jpg",
+      "runtime": 44
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Dio è un concetto alieno?",
+      "overview": "Dio viene venerato anche su altri pianeti dell'Universo? Le divinità aliene e i culti praticati sono molto diversi dai nostri? La risposta potrebbe essere nascosta sulla Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9KVqII3oyVEW6RrblKLQHPm16xO.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Esiste la fortuna?",
+      "overview": "La fortuna si crea o è lei a decidere chi baciare? Insieme a Morgan Freeman, preparatevi a mettere radicalmente in discussione le leggi della natura e della mente umana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1lymzBvPBBBc4MGed7G3K3ylsO0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "La povertà è genetica?",
+      "overview": "I ricchi sono nati nel posto giusto al momento giusto? I poveri sono vittime di un sistema che non consente loro di arricchirsi? Il benessere può essere determinato dalla biologia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uz2hUCsZzKGeZlVVM7wtD1cp6rU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Il super potere",
+      "overview": "La stabilità di ogni potenza mondiale è connessa alla comunicazione digitale ad alta velocità. La dipendenza dall'interattività globale può rappresentare un pericolo per la nostra società?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gahWHCchsg76kayeRvmMNrBNh1T.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Cosa pensa l'Oceano?",
+      "overview": "Il suo corpo abbraccia il mondo, il suo cuore batte con un impulso millenario: l'oceano potrebbe anche avere un sistema immunitario in grado di annientare ogni forma di vita sulla Terra. Indaghiamo con Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s3KQV49ki6mP0d1YM7UJidwiyaj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "È possibile un'apocalisse zombie?",
+      "overview": "Gli scienziati hanno scoperto gli agenti patogeni che trasformano gli insetti in zombie. Ogni giorno il genere umano è minacciato dai virus. Rischiamo di diventare anche noi dei burattini?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxj2wITA3FypoBxBpVYb0rXCpzj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "La gravità è un'illusione?",
+      "overview": "La gravità rappresenta uno dei grandi misteri dell'Universo. Perché tutti gli oggetti dotati di massa si attraggono fra di loro? Insieme a Morgan Freeman cerchiamo una risposta a questi interrogativi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w3glVYxKEMiYC79TwRH6wdtan9v.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Diventeremo come Dio?",
+      "overview": "Morgan Freeman ci parla delle ultime scoperte scientifiche che sembrano attribuire alla specie umana capacità divine: l'uomo sa creare nuove forme di vita e usa grandi quantità di dati per risolvere qualsiasi tipo di problema.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hkZTBiQGeSMSDVu0AXs8EJQhlWb.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "La materia oscura",
+      "overview": "Sembra che viviamo in un Universo pieno di luce, ma gli scienziati ora ritengono che esista molta più materia nelle sue aree oscure. Indaghiamo con Morgan Freeman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7L9J5NFG9stl9y09zI6CGHenJpQ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Quando ha avuto origine il tempo?",
+      "overview": "Il tempo e lo spazio sono la stessa cosa? Il Big Bang ha dato origine all'Universo? Il tempo è un'illusione? Insieme a Morgan Freeman cerchiamo una risposta a questi interrogativi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/myHuOqHKxsgb1toFZUB05wFGVuH.jpg",
+      "runtime": 44
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Siamo bigotti?",
+      "overview": "Se credete di vedere tutti allo stesso modo vi state prendendo in giro da soli. Non importa quanto possiate essere aperti mentalmente, gli stereotipi influenzano il nostro giudizio sugli altri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/as0eFNUjjjp0fB8RHdkEhEaGSGY.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Si può tornare indietro nel tempo?",
+      "overview": "Ci muoviamo nello spazio, ma nonostante tutto siamo bloccati in una prigione temporale che avanza inesorabilmente. Riuscirà un giorno la scienza a portarci indietro nel tempo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8kvUhlQ3Go6h83ht14P5dXybgR8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Perché esistiamo?",
+      "overview": "Le teorie evolutive sostengono che la vita esiste per un motivo ben preciso: la riproduzione. Tuttavia, la nuova teoria suggerisce che oltre a trasmettere i geni abbiamo anche un altro scopo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/avyGqanOqATHZvJkzw9Isrjyixu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Viviamo dentro Matrix?",
+      "overview": "Il nostro Universo sembra assolutamente reale. Ma cosa accadrebbe se non lo fosse? Possiamo carpire qualche difetto nascosto nelle leggi che lo regolano e scoprire il suo codice segreto?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wILELYLqQ5s0fAd9uBktLFLX9MN.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Gli alieni sono tra di noi?",
+      "overview": "Le gocce di pioggia potrebbero trasportare visitatori da altri pianeti, presenze in grado di minacciare la nostra specie o contaminare la nostra tecnologia. Ma gli alieni sono già tra di noi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBZCH3GMN4UEOjVFf7GZRxVpOud.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Perché mentiamo?",
+      "overview": "I nostri cervelli sono strutturati per mentire fin dalla giovane età? La mente dei bugiardi patologici può fornirci una spiegazione. Che impatto può avere la tecnologia sulle nostre bugie?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zHgQIfOMHWwwXWIDGjlaUHVe8a2.jpg",
+      "runtime": 44
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Come pensa un terrorista?",
+      "overview": "Cosa c'è nella mente di un terrorista? La scienza sta tentando di analizzare il lato oscuro della rete terroristica per capire il loro modo di agire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gWydKgOLafkQXuoA5vss0OxtyI0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Privacy, addio?",
+      "overview": "Viviamo monitorati da un sistema globale di sorveglianza pronto a risolvere crimini e sventare trame terroristiche. Ma siamo realmente pronti per un mondo senza segreti?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lFvhSP2csbZZmHXKEb6PwPNb7zb.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Esistono più di due sessi?",
+      "overview": "La scienza rivela che il confine tra maschio e femmina non è così netto e che all'interno delle nostre cellule è in atto una battaglia dei sessi. Esistono più di due sessi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/knkJ6ffKenc2vwdCNi6naF93yiz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "C'è un genio in ognuno di noi?",
+      "overview": "Il talento si cela in qualche parte della mente umana. Possiamo aiutare la natura avvalendoci della tecnologia per far emergere il genio che si nasconde dentro tutti noi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yw9F4F6yxOC4mgaVn4ClohIYEEL.jpg",
+      "runtime": 44
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "La forza è con noi?",
+      "overview": "Una nuova ricerca ha individuato la presenza di una forza nascosta nell'universo, in grado di collegare ogni luogo del nostro mondo e unire futuro e passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3zAWzPmJLUD7SZ8ipMlqS9qzgHK.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Si può ingannare la morte?",
+      "overview": "Gli scienziati stanno osservando i processi di invecchiamento e immaginano un mondo in cui la morte possa essere curata come una malattia. Siamo prossimi all'immortalità?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdL3yzHEidlEEIEWmudY3AQmtW2.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Possiamo controllare il Pianeta?",
+      "overview": "Gli scienziati stanno svelando i segreti della natura per domare gli elementi, sfruttare l'energia e controllare persino la vita. Possiamo salvare l'umanità?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gg2CURaovfhTOQG3yBx8idG9Xrg.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Addio alle armi?",
+      "overview": "Ogni 17 minuti qualcuno perde la vita sotto i colpi di un'arma da fuoco. Il dibattito politico non riesce ad arginare questa ondata di violenza. Gli scienziati possono fare qualcosa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qapz0RrVDNRGDCOatv7yKV9hgXD.jpg",
+      "runtime": 44
+    }
+  ]
+}

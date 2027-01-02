@@ -1,0 +1,62 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Strade accidentate!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gJ60palA8cB4VFzZYapvbgp9Hwn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Incinta in paradiso!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oMThwD6I9RC96hzYwQQksD2DoMi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Trimestre difficile!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lElEAKlJdW0ZeQg1Tqi8NHHb98X.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Spinta finale!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ckHehYCIL8derJ4YgcindNEhgR.jpg",
+      "runtime": 56
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 43
+    }
+  ]
+}

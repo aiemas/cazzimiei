@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Le praterie dei leoni",
+      "overview": "Nell'oscurità delle praterie della riserva del Maasai Mara in Kenya, una leonessa non riposerà finché non avrà trovato i suoi cuccioli smarriti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o8XBbrvd27OnRpUptlXEeVzDXyM.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 2,
+      "title": "La foresta dei tarsi",
+      "overview": "Al calare delle tenebre, una famiglia di piccoli primati in Sulawesi si avventura nella giungla per trovare del cibo mentre protegge i propri cuccioli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3I2T7LjjRFN5PmxfCrODE2ZKqQS.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "La giungla dei giaguari",
+      "overview": "Un giaguaro in Brasile combatte per mantenere il controllo del suo territorio lungo il fiume all'arrivo della notte, che è il momento adatto per cacciare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a9lP3bgooHQvPJjpWPuRPAmfAFw.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 4,
+      "title": "I boschi dell'orso",
+      "overview": "Nella foresta boreale europea, un giovane orso bruno si scontra con i lupi e cerca un partner sotto le stelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Mu8egdZG8L7Qyk3gRQUjJfhovQ.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 5,
+      "title": "Città selvagge",
+      "overview": "Quando Los Angeles, Chicago e Toronto si illuminano di notte, forniscono un mondo di opportunità per gli animali più intelligenti che vogliono correre dei rischi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kXhsq62A4NRLrOJYXXH7t6SDLv0.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 6,
+      "title": "Le pianure dei ghepardi",
+      "overview": "Nel Maasai Mara, in Kenya, due fratelli ghepardi tentano una caccia notturna ad alta velocità con una gang di potenti iene alle loro calcagna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1jOsVOUtic9rBWQu4jHVz14Pbec.jpg",
+      "runtime": 30
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Le pianure degli elefanti",
+      "overview": "Una famiglia di elefanti africani sfrutta il fresco della notte per viaggiare alla ricerca dell'acqua, ma l'oscurità li rende inaspettatamente vulnerabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tByVfDJzOpTQe790IaLHUz1DkmG.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 2,
+      "title": "Le montagne del puma",
+      "overview": "Un giovane puma in piena età sulle montagne della Patagonia deve imparare a sopravvivere da sola dopo che sua madre se ne va per iniziare una nuova famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y4yMd0Tv8N2LB9NE397ni3FXQ0l.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 3,
+      "title": "La valle dei canguri",
+      "overview": "Cercando di sopravvivere alla notte australiana, una famiglia di canguri sfugge a un branco di dingo affamati che gli danno la caccia nell'oscurità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3zb53zZZD10evhm1tZdJGXmUCM0.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 4,
+      "title": "Barriera corallina",
+      "overview": "Appena cala la notte, il mondo della barriera corallina si trasforma. Un regno accecante di cacciatori nascosti e meraviglie naturali emergono dal buio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5gykkQtp1afj3197HiASxCj1w3J.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 5,
+      "title": "La costa delle foche",
+      "overview": "Sulla Costa dello Scheletro della Namibia, un cucciolo di foca lasciato a casa da solo deve affrontare sciacalli e iene in agguato per sopravvivere alla notte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37kXSrvHUiuicUwDljJMmYtHbbU.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 6,
+      "title": "L'inverno degli orsi polari",
+      "overview": "Una madre di orso polare, all'inizio dell'inverno artico, deve condurre i suoi cuccioli attraverso una delle notti più fredde e lunghe dell'anno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pI0OAZiEjD9atz8E3kJHyeqp6JV.jpg",
+      "runtime": 29
+    }
+  ]
+}

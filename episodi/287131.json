@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Incidente?",
+      "overview": "Vilnius, luglio 2003. L'attrice Marie Trintignant è ricoverata in ospedale dopo essere stata picchiata dal compagno, il cantante Bertrand Cantat. Lui sostiene che sia un incidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ezPWTXhEGm1cIXFtlJL4eRx0lz.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Passione letale?",
+      "overview": "Nonostante un'autopsia schiacciante, la difesa di Cantat cerca di minimizzare le sue responsabilità. La società francese è divisa in vista di un processo molto pubblicizzato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bTQncOqaAvZU0ngJRdI8myoGIeo.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "La maledizione Cantat?",
+      "overview": "Nel 2007 Bertrand Cantat si trasferisce dalla ex moglie Kristina Rady. La tragedia si ripete quando la donna muore nel 2010 in seguito ad alcuni inquietanti messaggi telefonici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mHGNXrOBuiPcDMzgQqqaqyGuwPb.jpg",
+      "runtime": 42
+    }
+  ]
+}

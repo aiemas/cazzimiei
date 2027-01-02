@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Benvenuti alla fiera",
+      "overview": "I concorrenti ripensano un leggendario snack su uno stecco tipico delle fiere e reinventano una torta a più strati ispirata al dolce che ha fatto vincere loro la coccarda blu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zoj01S0REjpHFCliybJBwmAVy8A.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Il giorno della frutta",
+      "overview": "Nella giornata dedicata alla frutta, i pasticcieri affrontano due sfide: ideare dessert innovativi a base di mela e dare sfoggio ai loro dolci estivi preferiti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cdpCHS1wC6WNfXW6rhkSBSC9JeU.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Torte e dolci a sorpresa",
+      "overview": "Da biscotti simili alle patatine fritte a cupcake di zucchero filato, i concorrenti creano pietanze famose e leccornie che attirano l'attenzione con all'interno una sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/54dd6BwubsSMZsdaeWMy1lielIj.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "La super sfida",
+      "overview": "In questa sfida doppia, i pasticcieri lottano contro il tempo per reinventare le girelle e creare decorazioni a tema tessile da usare per i loro dessert da coccarda blu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/47gIahNIzv4Tn6j5mD0GrvRJQEC.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "La fiera del cioccolato",
+      "overview": "I pasticcieri a squadre reinventano il biscotto con gocce di cioccolato. Poi si cimentano in una prelibata bundt cake al cioccolato decorata in modo incredibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/75oi1B2JsBiPBsn05wm9bmTOTW7.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Maiali e crostate",
+      "overview": "Dopo alcune ghiottonerie dolci e saporite a base di pancetta, una classica sfida di torte mette alla prova la capacità dei pasticcieri nella preparazione delle crostate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xqbPbQ9oW4K8VYC0qfth9COq1d8.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 7,
+      "title": "Una fiera da ricordare",
+      "overview": "I pasticcieri rimanenti competono per un posto in finale creando dolcetti da passeggio ispirati ai giochi del luna park e torte verticali destinate a sbalordire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gFaX89zQPCrcN3Wr46NZFmQQHjV.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 8,
+      "title": "Chi vincerà la coccarda?",
+      "overview": "In questa prova per il titolo, i finalisti raccontano le proprie storie attraverso una serie di dolci che mettono in evidenza la crescita personale e le loro aspirazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aVYc5sMm1LZovO96CRicKz1pbhO.jpg",
+      "runtime": 44
+    }
+  ]
+}

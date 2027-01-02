@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Gli Anni",
+      "overview": "Rick cerca di trovare il suo posto in un mondo nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nWePw5BvAmW8n9UtcPja4kdQBM5.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Andati",
+      "overview": "Michonne trova un aiuto inaspettato nella sua ricerca di Rick.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zct0RgLyKFoPx9WWD71irBGGtxC.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Via",
+      "overview": "Rick e Michonne devono trovare un modo per sopravvivere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/chYopvy2q6OEKVaa34Kqb6HQnw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Cosa Siamo",
+      "overview": "Rick e Michonne cercano di ritrovare l'amore che avevano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wVqeTSTIvRq00UVLkYu50YR4aiN.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 5,
+      "title": "Diventati",
+      "overview": "Persone pericolose rendono difficile il viaggio di Rick e Michonne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yhRO6XN0HCFzYCsNGrc76j4KwVk.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "L'Ultima Volta",
+      "overview": "Rick e Michonne devono compiere un miracolo quasi impossibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vz45pMbmZr5gr56m0aVBt3WXdAi.jpg",
+      "runtime": 50
+    }
+  ]
+}

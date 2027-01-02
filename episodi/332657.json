@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La Missione - Parte Uno",
+      "overview": "Una linea di bus diventa il fulcro della violenza tra gang e della disperazione in un desolato quartiere popolare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pX6cW4p1dRTq5SyBlbW3WQ7RtvQ.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 2,
+      "title": "La Missione - Parte Due",
+      "overview": "In seguito a un tragico episodio avvenuto sulla linea 187, Darrell, William e Roshawn si ritrovano dalla parte sbagliata della legge.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o66nvjyZPk2cALI2sPeaiBAtvhH.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 3,
+      "title": "Lo Sfratto - Parte Uno",
+      "overview": "I detective sono sulle tracce di Roshawn, mentre si diffonde la notizia del ritrovamento di un altro cadavere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ueUIqzFTaJLctQ9m268UuN1WAn7.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 4,
+      "title": "Lo Sfratto - Parte Due",
+      "overview": "Con cadaveri che continuano a spuntare ovunque, il detective Finley e la sua squadra devono scoprire la verità prima che il colpevole colpisca ancora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jiFgufNyJPu5zSHvneD4CYIUpzO.jpg",
+      "runtime": 31
+    }
+  ]
+}

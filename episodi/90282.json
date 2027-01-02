@@ -1,0 +1,362 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nella notte oscura dell’anima sono sempre le 3:30 del mattino",
+      "overview": "Il telegiornale del mattino più seguito in America entra in crisi quando diventa “la notizia”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/LLA11omdJMR2fFSK37OyRarwyl.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 2,
+      "title": "Un posto a tavola",
+      "overview": "Alex porta avanti trattative contrattuali mentre si prepara a ricevere un premio. Bradley riceve una nuova opportunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/35zwk4QrmD0kfqNkF5cX86WmPdK.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Il caos è la nuova cocaina",
+      "overview": "In un weekend di scompiglio, il TMS si prepara per il suo nuovo futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aQnUtJyha1kNLZwtzkOZYZedh4Y.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Quella donna",
+      "overview": "La nuova era del TMS presenta molte difficoltà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4cAbe8KbuvwXeiv4ZJxYfJFuHf1.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Nessuno ti farà del male, se ci sarò io",
+      "overview": "Un articolo incombente minaccia di capovolgere l'organizzazione del TMS.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7D2IPXDpqkZvb3jlB3NUlZX8DRc.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 6,
+      "title": "L’oscillazione del pendolo",
+      "overview": "Il TMS si occupa degli incendi in California, Alex e Bradley del loro burrascoso rapporto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zOWvzG2dEsbDe4Vpvyji8dypX1r.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Mare aperto",
+      "overview": "Bradley ha un’opportunità che potrebbe mettere a rischio il fragile rapporto con Alex.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vhLWMrEyI301YBXCe4su5gFAVUu.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 8,
+      "title": "In vetta si è soli",
+      "overview": "Il TMS celebra un compleanno mentre il paese deve affrontare un tragico evento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qdbToqS5m2pCXUKtH7jqtJmx8n7.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 9,
+      "title": "Strategie",
+      "overview": "Nuove alleanze e vecchi legami, mentre il TMS fa i conti con il suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gO8stHiBwm3jn45OuQZVkpX7YK2.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 10,
+      "title": "Il silenzio della verità",
+      "overview": "Il TMS affronta una giornata disastrosa mentre si avvia un piano per scuotere l’UBA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8mDAIuphLCPkUgxe1ZvAcQUa3Wb.jpg",
+      "runtime": 66
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il mio anno meno preferito",
+      "overview": "Polemiche e tradimenti colpiscono TMS mentre si avvicina il nuovo anno. Alex affronta una decisione difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hPLPPp6KhPQJy58WbxDe8lHb2Ej.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "È come l'influenza",
+      "overview": "Le star faticano ad accettare nuovi ruoli. Lo staff di TMS si riunisce per una cena importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p7oQkhVIk0yy7qFcuHQdTQnHjF2.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Laura",
+      "overview": "Bradley copre l'inizio della campagna elettorale, mentre Alex si prepara per il suo grande momento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4EbdhmqFv1rTcCILLKSyk9oLmsl.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Uccidi il vitello grasso",
+      "overview": "Una potenziale fuga di notizie da tabloid crea complicazioni morali. Il ruolo di moderatore del dibattito diventa fortemente contestato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/opiT8Qu9f2eQUyo8nE8Bl9RT7vg.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 5,
+      "title": "Fantasmi",
+      "overview": "Lo staff della UBA si dirige a Las Vegas, dove i misfatti del passato continuano a perseguitarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ypnMWwkU1GSSqVw2nZCyMUntUIN.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Una persona riservata",
+      "overview": "TMS dà il benvenuto a un volto nuovo. Bradley riceve una visita a sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5WesHVha6WvJEfHdinMYOFJQ3Tk.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 7,
+      "title": "La Vita Amara",
+      "overview": "Alex fa un viaggio per trovare pace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lNa2gEkb4gSJxhc8Lf76Wby0qhs.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 8,
+      "title": "Conferme",
+      "overview": "TMS fa a gara per segnalare una storia non confermata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sSm7oNOc2xo2K2WI2a6qIxmyt0L.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 9,
+      "title": "Testimonianza",
+      "overview": "Alex e Bradley cercano di accettare il cambiamento, mentre un nuovo libro promette rivelazioni scioccanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p8QO6MagM2PVzUB6AZRRJZbhq00.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 10,
+      "title": "Febbre",
+      "overview": "TMS affronta una crisi crescente che diventa personale tra Alex e Bradley.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7oArsNe9z2IiJLREsvPuRQK3aDG.jpg",
+      "runtime": 61
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La linea di Kármán",
+      "overview": "Una proposta audace per sostenere la UBA in difficoltà economiche incontra qualche intoppo, nel frattempo Alex e Bradley scoprono che ci sono dei limiti alla loro autonomia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9FB7WFFj2HG8LFXS9z197p4mCzf.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Il fantasma dentro la macchina",
+      "overview": "Difficoltà tecniche generano il caos alla UBA. Segreti sepolti vengono a galla mentre Alex stringe un'alleanza inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uZiGl6LOMlZ2mz4IQu09GkwI9m8.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Rumore bianco",
+      "overview": "Quando una negoziazione contrattuale diventa pubblica, le vecchie e le nuove leve si scontrano. Chris è in primo piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rXVZdMfUSDxHP7kD65fFTmjw0bM.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "Il via libera",
+      "overview": "Gli upfront di UBA portano tutti a partecipare a una festa negli Hamptons. Bradley e Alex riconsiderano una relazione problematica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lBFlHwQ5PD4HFJXO1IQYB2p4TpM.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Love Island",
+      "overview": "Mentre il mondo è in lockdown si formano legami inaspettati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bhJShVW4gBW6z0rqqWRwnC6gAJt.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 6,
+      "title": "La studentessa di Stanford",
+      "overview": "Un'intervista cruciale complica l'accordo Hyperion-UBA. Stella si chiede se rivelare i suoi trascorsi con Paul.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lcPSpEzolEoePyWjNhaqO0LFLEZ.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Un rigoroso controllo",
+      "overview": "La cruda realtà viene rivelata durante una notte sfarzosa all'insegna della moda. Cory e Bradley fanno visita a una persona che riveste un ruolo fondamentale nella potenziale cessione della UBA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kTtOw2tAoDthGsfscMMhAQdH6Tf.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 8,
+      "title": "Situazioni inconcluse",
+      "overview": "Alex e Chip non sono d'accordo su come gestire le voci sulla vita privata della conduttrice. Bradley inizia un'indagine che potrebbe compromettere l'accordo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xK5uUsPkMsK2ObX3sKZb6TZEx8J.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Valutare le probabilità",
+      "overview": "Alex e Bradley sono costrette a scegliere da che parte stare. Cory cerca un terreno stabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4Zbi9tRiFFOJwsLMs9e4CiM247.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 10,
+      "title": "L'effetto della veduta d'insieme",
+      "overview": "L'accordo Hyperion-UBA viene messo ai voti. Bradley affronta il suo passato mentre Alex considera il suo futuro nel nuovo ordine mondiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zUJPF8SBWp2uBjmIejAscgwH4HQ.jpg",
+      "runtime": 57
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Il mio Impero romano",
+      "overview": "Mentre la UBN si prepara per le Olimpiadi del 2024 a Parigi, una crisi inaspettata getta nel caos il network.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k0rofYvHdMnSD7XMUqp50bmsJzG.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "La rivoluzione verrà mandata in onda",
+      "overview": "Alex lotta per provare la sua innocenza. Un fantasma del passato del network torna in superficie con una storia inquietante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vWTICw2shIoRq1pqCh49ATVfHLr.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Momento cruciale",
+      "overview": "Alex viene colta di sorpresa da una riunione improvvisa durante una conferenza sul cambiamento climatico. Bradley incontra la sua fonte. Mia fa il colloquio per la promozione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uVLOfC5L2097WROMQzr7jNm5bjN.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Ama le domande",
+      "overview": "Una notizia dell’ultima ora spinge al limite la troupe sotto organico del TMS.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9HumJHKmkZCYiLTqcXWVVidDFrW.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Amari",
+      "overview": "Chris affronta il suo passato mentre circolano voci su Internet. Mia escogita una nuova strategia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hxLw9gYNZdBlb8nS40TjU5gtiIT.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 6,
+      "title": "Se allora",
+      "overview": "Stella si prepara per una presentazione cruciale per le Olimpiadi 2024, durante le intense trattative dei talent.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1fteommq15iOBJvzAD9fnPSwu6f.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Indiziato",
+      "overview": "La lealtà di Yanko e Bradley viene messa alla prova quando Claire riappare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kEr7q8Nm8CA11LeGVt2zDeQCHNG.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 8,
+      "title": "Genitori in trappola",
+      "overview": "Alex e Cory affrontano il significato di eredità. L’indagine di Bradley diventa pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hHHT4HQYiGkipMSNz51C5xMSy3D.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 9,
+      "title": "Un bel dì",
+      "overview": "Una serata all'opera fa da copertura per un appuntamento segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7YocMvYhR9v3c5a5jgeAvvsxgkF.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Knowing Violation",
+      "overview": "Alex si gioca il tutto per tutto per riportare Bradley a casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aWdYmBdrl1ipTMS3uxqfkYzhlBW.jpg",
+      "runtime": 56
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

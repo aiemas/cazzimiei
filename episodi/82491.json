@@ -1,0 +1,76 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "In fuga",
+      "overview": "A bordo della U.S.S. Discovery, il guardiamarina Tilly incontra un visitatore inaspettato che ha bisogno di aiuto. Tuttavia, questa improbabile coppia potrebbe avere più cose in comune di quanto sembri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r9YN95mngJFqbASySoh5h1nu81g.jpg",
+      "runtime": 15
+    },
+    {
+      "episode_number": 2,
+      "title": "Calypso",
+      "overview": "Dopo essersi svegliato in un'infermeria sconosciuta, Craft si ritrova a bordo di una nave deserta e il suo unico compagno e speranza di sopravvivenza è una A.I. dell'interfaccia del computer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pJvVBo3ncFEzNYTGNJvlZrqDldB.jpg",
+      "runtime": 18
+    },
+    {
+      "episode_number": 3,
+      "title": "La Stella più brillante",
+      "overview": "Prima di essere il primo Kelpiano a unirsi alla Flotta Stellare, Saru ha vissuto una vita semplice sul suo pianeta natale, Kaminar, con suo padre e sua sorella. Il giovane Saru, pieno di ingegno e di una curiosità non comune tra la sua gente, desidera ardentemente scoprire cosa si trova oltre il suo villaggio. Questo lo conduce su un percorso inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bIiiFVEn672DMI2GAFwRUdWzIMe.jpg",
+      "runtime": 15
+    },
+    {
+      "episode_number": 4,
+      "title": "Maestro di evasioni",
+      "overview": "Harry Mudd, tornato ai suoi vecchi trucchi del furto e del doppio gioco, si trova in una posizione precaria a bordo di una nave ostile, giusto in tempo per provare la sua ultima truffa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1XHE0I7bINL9EfXvyTfd3L2FugR.jpg",
+      "runtime": 15
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Durante il suo primo giorno a bordo della USS Enterprise, il guardiamarina Spock e il suo nuovo ufficiale superiore Numero Uno rimangono intrappolati in un turboascensore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c39cTNjSEVbMtRObFVNB6WSpfWk.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Il nuovo capitano Lynne Lucero è entusiasta di prendere il comando della U.S.S. Caboto. Questo finché non incontra Edward Larkin, uno scienziato scontroso che crede di aver trovato un nuovo e rivoluzionario uso per i triboli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mx91pqS2Bd5GURpI5IyvohkalKT.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Quando un attacco alla Base Stellare 28 lascia un prigioniero a sorpresa sotto la sorveglianza del cadetto Thira Sidhu, deve prendere una decisione che potrebbe minacciare la sua posizione nella Flotta Stellare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gJQldztXiQCMuAzNlKBRQbKDPP0.jpg",
+      "runtime": 9
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Ephraim, un umile tardigrado, sta volando attraverso la rete dei miceli quando un incontro inaspettato la porta in una sconcertante avventura nello spazio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iNk4oBpyyqzSLZiKKoWwaPajDYe.jpg",
+      "runtime": 9
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Quando una tempesta di fulmini nello spazio spaventa una giovane Michael Burnham, suo padre cerca di alleviare le sue paure con una storia mitica su una bambina coraggiosa che ha affrontato le proprie paure a testa alta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2t80orjcHM0YdeYGiVKqxbTW0fv.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Kima e Lil, compagne di classe di 12 anni, si trovano in disaccordo l'una con l'altra in un giorno che cambierà per sempre le loro vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yE7HpfJJJvevLY8uP76HXAODDPV.jpg",
+      "runtime": 8
+    }
+  ]
+}

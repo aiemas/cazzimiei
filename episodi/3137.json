@@ -1,0 +1,782 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Mezzanotte sulla linea di fuoco",
+      "overview": "Quando i Narn attaccano una colonia Centauri, Londo e G'Kar quasi si scontrano. Nel frattempo, i predoni stanno attaccando le navi da trasporto vicino alla stazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxZvirMIySCNncEe5cwUrfLE9hY.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Cacciatore di Anime",
+      "overview": "Una nave gravemente danneggiata viene portata nella stazione e lo strano alieno all'interno viene identificato come un cacciatore di anime - una razza immortale che può percepire la morte e presumibilmente rubare l'anima di qualcuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fzRscXqLk03F78zc75AU3oYn2YH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Di nobile stirpe",
+      "overview": "Londo si innamora inconsapevolmente di una bella schiava il cui proprietario vuole che rubi informazioni sensibili. Garibaldi scopre che qualcuno sta usando un canale di comunicazione limitato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5SxZVsxHmRfAykwCujZ3cpmCSP6.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Infezione",
+      "overview": "Il Dr. Franklin riceve la visita di un vecchio amico ed ex mentore, lo xenoarcheologo Dr. Vance Hendricks che vuole l'aiuto di Franklin per analizzare alcuni artefatti organici che ha trovato su un mondo morto. Ma gli artefatti sembrano avere una volontà propria e iniziano a manipolare l'assistente di Hendricks.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pUzckZthoE5N1n9GtK8beNHhy4K.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il parlamento dei sogni",
+      "overview": "La vecchia fiamma di Sinclair, Catherine Sakai, arriva durante un festival di una settimana quando umani e alieni dimostrano le loro credenze religiose dominanti. Un vecchio nemico manda un assassino a uccidere G'Kar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rvbitfbugaXuSDhXbF3yRbKf0uf.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Guerra delle menti",
+      "overview": "Gli Psi-Cops arrivano alla stazione per catturare un telepate canaglia, il vecchio istruttore del Psi Corps di Talia. Catherine Sakai è avvertita di non ispezionare Sigma 957 da G'Kar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fPVUw9Vu5HT4tONvkPsTiLXu2kA.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Preghiera di guerra",
+      "overview": "Un gruppo razzista sta terrorizzando i non umani su Babylon 5. Nel frattempo Londo ha problemi con due giovani Centauri che vogliono rompere con la tradizione ignorando i loro matrimoni combinati, e invece sposarsi per amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ncgQ2HuJ2Smp3CyKimxiKuh3VFO.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Un cielo pieno di stelle",
+      "overview": "Sinclair viene rapito e interrogato da due uomini determinati a dimostrare che ha tradito la terra durante la Battaglia della Linea.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pkfNhW6uuXTtbPbrtMXY6KlbW0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Seminamorte",
+      "overview": "Na'Toth attacca una donna aliena che è appena arrivata sulla stazione, sostenendo di essere la criminale di guerra Dilgar Jha'dur - conosciuta come Deathwalker. Nel frattempo, Talia viene assunta da Kosh per supervisionare alcune trattative piuttosto strane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Y7wZF1yRMrfel5CNThNNxkjYVh.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Credenti",
+      "overview": "Una coppia aliena arriva dal dottor Franklin con il loro figlio mortalmente malato. Il bambino potrebbe essere curato con una semplice operazione, ma la religione dei genitori lo vieta espressamente. Nel frattempo, Ivanova scorta un transatlantico stellare danneggiato attraverso il territorio dei razziatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nyOvA9vbGrWFQ508HtVQjFE7VWk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Sopravvissuti",
+      "overview": "C'è un'esplosione in una delle baie dei caccia pochi giorni prima che il presidente visiti Babylon 5. Un uomo morente coinvolge Garibaldi, che è proprio quello che il capo della sicurezza presidenziale vuole sentire, mentre lo incolpa per la morte di suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AetqOnE86zIr663VUnYObcP0jcb.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "A qualsiasi costo",
+      "overview": "I lavoratori portuali della stazione organizzano uno sciopero illegale dopo un incidente nelle baie di attracco. G'Kar cerca di prendere parte a una cerimonia religiosa di Narn, ma deve trovare un impianto G'Quan-Eth sostitutivo che è stato distrutto nell'incidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vSB9LdB3n2lN05y5AhBihYjpkxb.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Premonizioni",
+      "overview": "Un nobile Centauri arriva a Babilonia 5 per trasportare un'importante reliquia in possesso di Londo sul pianeta natale. E un uomo misterioso visita tutti gli ambasciatori alieni ponendo loro una domanda insolita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eYbFOCI0ovww6Uj5pIr89edFySC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "K.O. Tecnico",
+      "overview": "Garibaldi è sorpreso quando un vecchio amico arriva a Babylon 5 per combattere nel \"Mutai\" - una selvaggia arena di combattimento aliena. Nel frattempo, Ivanova ha difficoltà a gestire la morte di suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/RSKwFWGc6zKHDdJwa7TO134t4Y.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Il Graal",
+      "overview": "Un uomo arriva a Babylon 5 chiedendo agli ambasciatori alieni informazioni che possono aiutarlo nella sua ricerca per trovare il Santo Graal, mentre un gangster di Downbelow dà problemi di sicurezza cancellando la mente a tutti coloro che gli si oppongono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ucdTH3ysaKWP4Tkdr7JRKX0dof3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Affari interni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qpPeoUTOCapFKbUDjsX6fa7Sj5s.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "L'eredità",
+      "overview": "Un incrociatore da guerra Minbari arriva a Babylon 5 per mostrare il corpo di un leader Minbari morto di recente, mentre Ivanova e Talia combattono per il destino di una giovane ragazza con poteri telepatici appena scoperti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/duBjJIMspMl7Hx92kF6z0dQNyn7.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Una voce nel deserto, prima parte",
+      "overview": "Strani segnali iniziano a provenire da Epsilon 3, il pianeta sotto Babylon 5. Una nave scientifica viene inviata per indagare, ma viene colpita da un sistema di difesa sul pianeta. Nel frattempo, Garibaldi si preoccupa per un amante che ha lasciato su Marte, quando scoppia il combattimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7cHLXOucNG5L7duKnAGZ7npjKd6.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Una voce nel deserto, seconda parte",
+      "overview": "La situazione si riscalda quando un incrociatore pesante della Forza Terrestre arriva per \"proteggere gli interessi della Terra\", e i reattori a fusione su Epsilon 3 iniziano ad andare fuori controllo, e possono far saltare in aria il pianeta e Babylon 5.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eYZmamy9yJvKvfwzlqpmgCr6wxc.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "Babylon 4",
+      "overview": "Babylon 4 riappare nello stesso luogo in cui è scomparso quattro anni prima, e Sinclair e Garibaldi guidano una spedizione per evacuare il suo equipaggio. Nel frattempo, Delenn viene convocata dal Consiglio Grigio. La informano che hanno selezionato un nuovo leader - lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mlW53YGjRpnVNwOcF0ZynmKhsqn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "La natura della clemenza",
+      "overview": "Il Dr. Franklin indaga su un medico senza licenza a Downbelow, mentre Londo porta Lennier per un tour dei locali più squallidi di Babylon 5. E nella cella, un assassino condannato attende che la sua sentenza sia eseguita - la morte della personalità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ziEnlbdaDXXiiSL2UtWaFQR3YaW.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Crisalide",
+      "overview": "I Centauri stanno per ritirarsi da un quadrante di spazio perché i Narn li stanno molestando, quando Londo riceve un'offerta per risolvere il problema. Nel frattempo, Garibaldi cerca di scoprire cosa il suo informatore ha scoperto che lo ha fatto uccidere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jVgzOtONSWmZ08MBQnefLHtE0Mz.jpg",
+      "runtime": 44
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Punto di partenza",
+      "overview": "Sheridan arriva a Babylon 5 per sostituire Sinclair e occuparsi di un incrociatore Minbari rinnegato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5roNJfrHOGaJHauf9Jz09L1KfyP.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Rivelazioni",
+      "overview": "La sorella di Sheridan viene a fargli visita al suo nuovo comando, G'Kar ritorna con gravi notizie dall'orlo dello spazio conosciuto, il dottor Franklin cerca di svegliare Gribaldi dal coma con il dispositivo di guarigione alieno ottenuto dal dottor Rosen, e qualcosa sta accadendo. negli alloggi di Delenn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6IWXfDrYMEmOOYiwG2lXqqqoXIE.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "La geometria delle Ombre",
+      "overview": "Un misterioso gruppo noto come \"tecno-maghi\" si stabilisce temporaneamente a Babylon 5 e Londo è molto ansioso di avere un'udienza con loro. Nel frattempo, i Drazi causano problemi al neo-promosso comandante Ivanova con il loro insolito processo elettorale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dSUE56QZWUy9EgWwsPlmGwhVeDF.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Una stella lontana",
+      "overview": "Una gigantesca nave di classe esploratore arriva a Babylon 5 per rifornirsi: il suo capitano è un vecchio amico di Sheridan. Il dottor Franklin fa innervosire il personale di comando quando inizia a distribuire \"piani alimentari\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jLP5gyJJQsjcfcE3oMsCKH1GLp.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "La lunga oscurità",
+      "overview": "Una nave da esplorazione spaziale vecchia di 100 anni appare nei pressi di Babylon 5 con due passeggeri: una donna in sonno criogenico, il cadavere di suo marito e qualcosa di sinistro...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4A1LlhJQSUMF4uAX6SDwL14mkvD.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Un ragno nella tela",
+      "overview": "Un amico di Talia viene a Babylon 5 per negoziare un accordo per aiutare Marte a diventare più autosufficiente, quando un uomo che grida \"Marte libero!\" lo fulmina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wQXMFxyEdPbPXCrOj6FoMN0jyV.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Anime gemelle",
+      "overview": "Londo convoca le sue tre mogli su Babylon 5 per divorziare da due di loro, Talia riceve la visita dell'odioso ex marito, l'unico uomo che abbia mai lasciato il Corpo dei PSI, e Delenn ha la sua prima giornata di capelli sbagliati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vFcxY4HTBgR8NaX1QHl8VFxDq6b.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Luoghi oscuri",
+      "overview": "Bester torna su Babylon 5 per chiudere un'organizzazione clandestina che contrabbanda telepatici disonesti fuori dal raggio d'azione del Corpo PSI. Nel frattempo, Sheridan ha dei contrasti con la Forza Terrestre per l'affitto del suo alloggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1EUtg0dgCWpU5lgcRHTQOPYromb.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "L'arrivo delle Ombre",
+      "overview": "L'anziano imperatore Centauri si reca su Babylon 5 nonostante la sua salute stia peggiorando. Refa vede in questo un'opportunità per far sì che Londo metta pubblicamente in imbarazzo l'imperatore, mentre G'Kar si prepara ad assassinarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pWWM6cs0MwrXReJnKGCceW5ieTo.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Fanteria d'assalto",
+      "overview": "Babylon 5 ha notevoli problemi di spazio quando arrivano 25.000 soldati della Forza Terrestre. Guidati dal generale Richard Franklin, padre di Stephen Franklin, devono utilizzare Babylon 5 come punto di sosta per una rischiosa operazione militare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8IdkDFhEnwyVRcmki5NCOCXoD0F.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Solo nella notte",
+      "overview": "Mentre guida una squadriglia Starfury per indagare sulla scomparsa di alcune navi, Sheridan viene catturato da un vascello alieno. Nel frattempo, Delenn viene convocata davanti al Consiglio Grigio per discutere del suo recente cambiamento di aspetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3IaP7y0xDnMOI0GLH8AyxmxlF8Y.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Atti di sacrificio",
+      "overview": "G'Kar lotta per controllare i Narn su Babylon 5 mentre chiede aiuto ai vari ambasciatori nella guerra contro i Centauri. Ivanova mostra a un rappresentante di una nuova specie la stazione, in modo che possa decidere se gli umani sono degni della loro presenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wTAbkGBacMGZmXH6EpMnZrKSdlD.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Cacciatore e preda",
+      "overview": "Il medico del Presidente arriva su Babylon 5 in fuga dai servizi speciali della Forza Terra. Dicono che ha informazioni riservate che intende vendere a governi alieni, ma Sheridan scopre presto il contrario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1kkubyyyaIgYFsxeTDgbwFlxZsa.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Le vie dell'onore",
+      "overview": "Sheridan viene aggredito dal Minbari Lovell ed è costretto a ucciderlo per legittima difesa. Ma un Minbari che ha assistito all'incidente afferma che Sheridan ha aggredito Lovell - e tutti sanno che i Minbari non mentono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o47CsQ6GNwA0arX80E3MxmUaeSz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Costruire il futuro",
+      "overview": "Vediamo la vita su Babylon 5 attraverso gli occhi di ISN, completato da interviste, statistiche e anche alcuni spot pubblicitari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xB90x0OGTLJYAm4C3amqgR15BN2.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "All'ombra di Z'Ha'Dum",
+      "overview": "Sheridan è scioccato nell'apprendere che uno dei membri dell'equipaggio dell'Icarus, una nave scientifica esplosa con sua moglie a bordo, è vivo: il signor Morden. Un rappresentante del Ministero della Pace arriva alla stazione per reclutare personale per il Nightwatch.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/slgS7ceLiTMfAWG53L5VB6jQaiN.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Lame amiche",
+      "overview": "Londo riceve la visita di un vecchio amico che chiede il suo aiuto dopo essere stato chiamato traditore dal Centarum. Sheridan inizia ad avere allucinazioni dopo essere stato attaccato da un alieno morto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jmyIk3CgsYqRcl8hAHUxByM5wvN.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Confessioni tardive",
+      "overview": "Una piaga mortale e contagiosa al 100% sta uccidendo i Markab. Il dottor Franklin cerca di trovare una cura, ma viene osteggiato dagli stessi Markab, che credono che la peste colpisca solo gli immorali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xkX54XdiLSv8AtyqV0ALq2iGy8X.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Lealtà divise",
+      "overview": "Lyta Alexander torna su Babylon 5 con un messaggio della resistenza telepatica: uno dei membri dello staff di comando è una talpa del PSI Corps.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2nFY1Fcb4MI3Y7FZPAImpcYWCC5.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "La lunga notte nel crepuscolo",
+      "overview": "Draal si rivela a Sheridan, mentre Refa e Londo mettono in atto un piano che porterà alla sconfitta definitiva dei Narn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Y7pzT06l0JEQ7q3uKFVPFmdkQV.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Arriva l'Inquisitore",
+      "overview": "Kosh convoca un inquisitore per testare le motivazioni di Delenn e G'Kar cerca di mantenere la sua posizione di leader della popolazione Narn di Babylon 5 organizzando una resistenza clandestina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sQKl1HmrHk5atgJZvt9JmhaRBSH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Scende la notte",
+      "overview": "Due funzionari del Ministero della Pace giungono su Babylon 5: uno per occuparsi della continua espansione dei Centauri, l'altro per controllare i Nightwatch locali. Nel frattempo, un incrociatore pesante Narn cerca rifugio durante le riparazioni e Keffer continua la sua ricerca di prove dell'esistenza delle navi ombra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iTMGiVqwC2NG1iiv5mpLGUqHyqK.jpg",
+      "runtime": 44
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Questione d'onore",
+      "overview": "Un investigatore della Forza Terrestre arriva a Babylon 5 con l'ultima registrazione del tenente Keffer, chiedendo agli ambasciatori se riconoscono la nave in essa contenuta. Nel frattempo, Londo si allontana dalle Ombre e Sheridan porta la Stella Bianca alla sua prima missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cq3kxN7Bd0awOZ4aFahqI40w4vK.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Convinzioni",
+      "overview": "Un atentatore piazza bombe su Babylon 5 senza apparentemente alcuno schema. G'Kar incolpa i Centauri, Londo i Narn - e in tutto questo Lennier rimane gravemente ferito. Allo stesso tempo, un gruppo di monaci chiede il permesso di vivere sulla stazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/KLNktYC6HrmTUm1iuv8PeUNkW8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Giornata di lotte",
+      "overview": "Il nuovo governo Narn nominato dai Centauri invia un sostituto per G'Kar, mentre una sonda aliena minaccia di distruggere Babylon 5 se non ottiene le risposte a una serie di complicate domande scientifiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/odP6U2BluGewYBzjeRb5SNcje1b.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Visita a Getsemani",
+      "overview": "Uno dei monaci inizia ad avere visioni inquietanti e si rende conto che il suo passato potrebbe non essere come lo ricorda. Nel frattempo, Lyta crea un po' di scompiglio al suo ritorno dal pianeta natale dei Vorlon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w5bvTTNKvK3oHTovQW8NYjzc3BL.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Voci dell'autorità",
+      "overview": "Delenn decide che è il momento di provare a contattare i First One e chiede l'aiuto di Draal, mentre a Babylon 5 viene assegnato un ufficiale politico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qGTbGRRhOcsREgIafETqJlvQK41.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Polvere alla polvere",
+      "overview": "Bester arriva alla stazione per rintracciare uno spacciatore di \"polvere\", una droga illegale che conferisce a persone normali poteri telepatici temporanei. Anche G'Kar è interessato alla droga. La vede come una potenziale arma contro i Centauri, ma prima deve testarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tuOW6JhzeKg4jmu9Sx06MtqUSsk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Esogenesi",
+      "overview": "Marcus inizia a curiosare a Downbelow quando alcuni dei suoi contatti iniziano a comportarsi in modo insolito e un vagabondo viene trovato morto con una strana creatura legata alla spina dorsale. Ivanova indaga sulla lealtà di Corwin quando riceve una promozione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zK8FbU87xun0cB5jxRV2tFSWv33.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Messaggi dalla Terra",
+      "overview": "Un archeologo arriva a Babylon 5 con un grave massaggio: su Ganimede è stata trovata una nave Shadow inattiva. Deve essere distrutta prima che cada nelle mani del Presidente Clark.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cCJiMWG5kx9FK9DqWbNYnzqISoz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Punto di non ritorno",
+      "overview": "Clark ha appena dichiarato la legge marziale e, mentre i Nightwatch si preparano a prendere il controllo della stazione, Zack deve decidere da che parte stare. In un esercizio di pessimo tempismo, la profetica vedova dell'imperatore Turhan giunge finalmente alla stazione, concedendo a Londo la visita che la pregava da tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fOCGDJNGvuC2M7WYRSPWLRSLWrP.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Sogni spezzati",
+      "overview": "Il cacciatorpediniere rinnegato \"Alexander\" arriva a Babylon 5 e Sheridan è costretto ad annunciare la secessione della stazione dall'Alleanza Terrestre e a prepararsi per un attacco da parte delle forze di Clark. Nel frattempo, Delenn è costretta a recarsi a Minbar quando il Consiglio Grigio si rifiuta di agire in seguito all'aumento dell'attività dell'Ombra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7PSNXneHXmp4zxZnSSncoWkzDNg.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Cerimonie di luce e oscurità",
+      "overview": "Delenn si prepara a una cerimonia di rinascita, il computer della stazione subisce un interessante cambiamento, Londo \"incoraggia\" Refa a smettere di frequentare le Ombre e i resti dei Guardiani della Notte di Babylon 5 progettano di colpire Sheridan attraverso Delenn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6agjafYGAGxXGP10qWSDMRON4dJ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Sic transit Vir",
+      "overview": "Vir torna su Babylon 5 e scopre che ora ha una moglie e che due Narn sono alla ricerca del suo sangue. Nel frattempo, Ivanova indaga sulle attività del misterioso Centauri Abrahamo Linconi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3gSO1eqvoXQDWLJ5hc9bGX4IWei.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Consegna in ritardo da Avalon",
+      "overview": "Un uomo misterioso arriva su Babylon 5 vestito di cotta di maglia e armato di spada. Il suo nome? Re Artù - Figlio di Uther Pendragon, venuto ad aiutare quando ce n'è più bisogno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxxQ80cZxgnQvMkuI9v1CjMC1uw.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Nave di lacrime",
+      "overview": "Bester torna su Babylon 5, questa volta in cerca di aiuto contro un nemico comune: le Ombre. Nel frattempo, G'Kar chiede di essere incluso nel Consiglio di Guerra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iiqnkwtVsSaqqcusdnwMn3Z6gb2.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Intermezzo ed esami",
+      "overview": "Morden torna per assicurarsi di nuovo la collaborazione di Londo, Garibaldi affronta Franklin a proposito degli stimolanti e Kosh dà a Sheridan una vittoria contro le Ombre, ma a un prezzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7xxIw1IYc3beIN7tZ6dRaYGSxzm.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Guerra senza fine, prima parte",
+      "overview": "Ivanova riceve una chiamata di soccorso da lei stessa che implora aiuto mentre le Ombre distruggono Babylon 5. È datata otto giorni nel futuro. Contemporaneamente, su Minbar, Sinclair riceve una lettera di Valen, vecchia di nove secoli, che gli comunica la necessità di intraprendere un'azione drastica per evitare quel futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1JkDSSzebVWeAOHyvcvAX8oBhfk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Guerra senza fine, seconda parte",
+      "overview": "Mentre Sheridan è bloccato nel tempo, vedendo uno scorcio di una futura Centauri Prime in rovina, gli altri continuano con il loro piano per portare Babylon 4 indietro nel tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w4QLn9DJY6BpCVanQE8a7LAKjG4.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Il percorso",
+      "overview": "Arriva il nuovo ambasciatore Vorlon, Sheridan decide che è giunto il momento di testare l'efficacia dei telepati contro le navi Ombra, Franklin è in viaggio a Downbelow e si innamora di una cantante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n7G8n6ZJMFx2Ew5NP1Kj2nAmmhp.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Grigio 17 è scomparso",
+      "overview": "Garibaldi indaga su un'area in cui è scomparso un addetto alla manutenzione e trova un intero piano dimenticato dopo la costruzione, compresi i suoi abitanti piuttosto strani. Nel frattempo, Delenn sta per assumere il ruolo di Ranger One, ma Neroon giura di fermarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ntx31VNnWyp6pBJNDsFHdV7orlE.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "E la roccia gridò: nessun posto per nascondersi",
+      "overview": "Londo costringe Vir a partecipare a un piano per uccidere G'Kar. Sheridan fatica a capire le tattiche delle Ombre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/faVInaBR458RPuRXEjgiXzXZJB3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "La danza delle Ombre",
+      "overview": "Conosciuto il prossimo obiettivo delle Ombre, si prepara un massiccio contrattacco. Ivanova e Marcus si mettono in avanscoperta con la White Star, mentre la flotta resta in attesa nell'iperspazio. Allo stesso tempo, Franklin deve finalmente affrontare i suoi problemi mentre giace ferito a morte a Downbelow.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mxyr8UgeTnxqffsqXvx8Efkm3iO.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Z'Ha'Dum",
+      "overview": "Dopo essersi ripresa dallo shock di vederla, Anna dà a Sheridan un ultimatum: venire a Z'ha'dum con lei o non sapere mai cosa le è successo lì.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ytjHxf19R35H9ObxMmjJuIOcvIo.jpg",
+      "runtime": 44
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "L'ora del lupo",
+      "overview": "All'indomani dell'esplosione su Z'ha'dum, Sheridan è dato per morto e Garibaldi è scomparso. Delenn lotta per mantenere unita l'alleanza contro le Ombre e Londo assume la sua nuova posizione su Centauri Prime come consigliere per la sicurezza dell'imperatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fxUVilGBPrv5EVkMyxLciJYAH5m.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Che cosa è successo al signor Garibaldi?",
+      "overview": "Su Z'ha'dum, Sheridan fluttua tra la vita e la morte. Nel frattempo, G'Kar rischia l'imprigionamento per cercare di trovare Garibaldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fhGM5Fp8UW3yDilOHa2m8bOg1O9.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Ricapitolando",
+      "overview": "Ivanova e Marcus partono con la White Star alla ricerca di altri First One per aiutare nella guerra, mentre Londo cerca di convincere G'Kar a ingoiare il suo orgoglio in modo che Cartagia lo trovi divertente. Una misteriosa nave spaziale si dirige verso Babylon 5.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p7mFBKyAMiePl0Mp1K14t6oyrhp.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "A precipizio verso l'Apocalisse",
+      "overview": "Con i Vorlon che distruggono interi mondi, Babylon 5 fatica a gestire i rifugiati. Con un Vorlon a bordo, non possono fare una mossa senza che loro lo sappiano, quindi Sheridan decide di ucciderlo. Su Centauri Prime, Cartagia spiega a Londo come diventerà un dio quando i Vorlon distruggeranno il pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sXoxfG9Z8RiiVBS2wLauvnZQlHM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "La lunga notte",
+      "overview": "Quando iniziano a giungere notizie che le Ombre stanno distruggendo anche i pianeti, Sheridan si prepara per un'ultima resa dei conti con le Ombre e i Vorlon. Nel frattempo, su Narn, Londo prepara tutto: le catene di G'Kar sono state indebolite ed è stata acquisita un'arma non rilevabile. Stanotte Cartagia deve morire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iaRF1LsyrHkydniWmhtLxRLrKfK.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Nel fuoco",
+      "overview": "Nelle ore che precedono l'incontro tra le Ombre e i Vorlon e l'alleanza di Sheridan a Corriana 6, Ivanova e Lorien cercano gli ultimi First One, mentre Londo torna a Centauri Prime nella speranza di eliminare l'influenza delle Ombre prima dell'arrivo dell'assassino Vorlon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5NYDE5xICUPLbOhBWvJJMeIQDky.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "La fine di Z'ha'dum",
+      "overview": "Bester arriva a Babylon 5 con informazioni sui piani del Presidente Clark per screditare la stazione. Ma ha un prezzo da pagare: vuole che vadano a Z'ha'dum per cercare qualsiasi avanzo di tecnologia che possa aiutare a riportare in vita la sua amata. Garibaldi si dimette dalla carica di capo della sicurezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5YyPpXHAzPmc8yIIshomIxEMxYU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "L'illusione della realtà",
+      "overview": "Una squadra di giornalisti dell'ISN arriva alla stazione e vuole fare un servizio su Babylon 5. Sheridan si rifiuta in un primo momento, ma alla fine accetta in base alla teoria che almeno una piccola parte del loro conflitto sarà mostrata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hV1SotB4uUaZ95LznAZERWbbQKH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Espiazione",
+      "overview": "Quando il suo clan ha dei dubbi sulle ragioni che l'hanno spinta a prendere Sheridan come compagno, Delenn deve recarsi a Minbar per partecipare al \"Sogno\". Sheridan invia Marcus e Franklin su Marte per prendere contatto con la resistenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/olJCNJkiwU1mD4Ig4WKgSzwxHLp.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Viaggio verso Marte",
+      "overview": "Marcus e Franklin incontrano il loro collegamento con la resistenza marziana, ma vengono accolti sotto la minaccia delle armi dalla resistenza stessa. Nel frattempo, Sheridan affronta Garibaldi in merito al suo atteggiamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/34KESZiDWjTQit2z3k0REyQstfE.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Linee di comunicazione",
+      "overview": "Delenn indaga sugli attacchi alle navi delle razze alleate dei Minbari e incontra per la prima volta i Drakh. Su Marte, Franklin raduna i leader della resistenza alla causa di Sheridan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/57KdpWTy33TBwChoWhq0JEvVASb.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "La voce della resistenza",
+      "overview": "Garibaldi riceve il primo incarico dal suo nuovo datore di lavoro: aiutare una persona a salire e scendere dalla stazione senza passare per la dogana. È piuttosto sorpreso di sapere chi sia questa persona. Nel frattempo, Ivanova si prepara per la prima trasmissione de \"La voce della Resistenza\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m8e1NZeZEKED1ge4q1OqoqhJozh.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Intrighi e bugie",
+      "overview": "Sheridan elabora un piano eccentrico per convincere la Lega ad accettare le pattuglie della White Star ai loro confini, mentre Delenn cerca l'aiuto di Neroon per porre fine alla guerra civile scoppiata su Minbar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4H78y2dLxJff3BOVklivKjj3Om6.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "La colonna di fuoco",
+      "overview": "La casta dei guerrieri ha circondato lo stand della casta religiosa nella capitale di Minbar e chiede di arrendersi o di essere distrutta. Nel frattempo, Bester fa un'offerta a Lyta per il suo corpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k3SnBnYj7l3NNx0hshbNlRopDF2.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "La conquista di Proxima 3",
+      "overview": "Dopo che Clark ha ucciso 10.000 rifugiati disarmati, Sheridan si mobilita nuovamente per la guerra. Il primo obiettivo è Proxima 3, che viene bombardata fino a sottometterla. Allo stesso tempo, Londo cerca di convincere G'Kar a partecipare a una dichiarazione congiunta Centauri-Narn a sostegno della guerra contro Clark.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/khoefzn35K463AS4gFsUnWPaPZC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "La nuova minaccia delle Ombre",
+      "overview": "Mentre le forze di Sheridan continuano a dirigersi verso la Terra, a Garibaldi viene finalmente concesso di incontrare faccia a faccia il suo datore di lavoro, William Edgars, su Marte, e dopo un interrogatorio assistito da un telepate gli viene finalmente detto cosa deve fare per ottenere la completa fiducia di Edgars. Nel frattempo, il dottor Franklin scopre che Lyta può influenzare i telepati modificati dall'Ombra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zFKtqfLtuV08OJrf1mV5cZ0l03b.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "Il volto del nemico",
+      "overview": "Dopo aver organizzato l'arresto del padre di Sheridan, Garibaldi dà la notizia al suo ex comandante e lo esorta a recarsi su Marte per organizzare un'operazione di salvataggio. Ma Garibaldi droga Sheridan non appena arriva sul posto e lo consegna alle forze di Clark. Infine, Edgars rivela a Garibaldi i suoi piani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c0eFQhxBeFWWvKqrqMGH9wUULys.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "L'interrogatorio",
+      "overview": "In una stanza tetra, un interrogatore cerca di costringere Sheridan ad ammettere di essere stato sotto l'influenza aliena e di aver lavorato per sabotare la Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l3H7ioChBcPX6qaFV6FEEfszRzJ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 19,
+      "title": "Tra il buio e la luce",
+      "overview": "Garibaldi riesce a malapena a convincere Lyta e Franklin che il suo recente comportamento è stato causato da Bester, e i due organizzano un salvataggio per Sheridan. Nel frattempo, Ivanova viene informata che è stata tesa una trappola al prossimo punto di incontro della flotta da parte di un gruppo di cacciatorpediniere completamente nuovi e tecnologicamente avanzati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oLgBjc8u2IPwBnFD8cZrcK7WpyE.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 20,
+      "title": "La fine del gioco",
+      "overview": "L'unico ostacolo che rimane tra Sheridan e la Terra è una flotta vicino a Marte. Con l'aiuto della resistenza, Sheridan progetta di far salire di nascosto i telepati modificati da Shadow sulla flotta, sperando di disabilitarla abbastanza a lungo da permettergli di conquistare la Terra. Nel frattempo, Marcus è determinato a trovare un modo per aiutare Ivanova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3K4OpjmyNkarIKw6Apz7ZXbpOlo.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Una nuova era",
+      "overview": "Clark è morto e la guerra civile è finita, ma diverse questioni sono irrisolte. Ivanova è addolorata per la morte di Marcus, Lise è scomparsa e Sheridan deve ora affrontare le conseguenze delle sue azioni. Ha fatto la cosa giusta, ma in modo scomodo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8BIx8vR6aJQhbb9KNej4em2kcta.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 22,
+      "title": "La distruzione delle stelle cadenti",
+      "overview": "In un futuro lontano, qualcuno sta archiviando filmati relativi al destino della Terra e dell'Alleanza Interstellare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jtVs3QK9bEkgrs5c9nrZEaMatjR.jpg",
+      "runtime": 44
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Nessun compromesso",
+      "overview": "Lochley assume il comando di Babylon 5 e Byron le chiede asilo a bordo della stazione. Un assassino si impegna a uccidere Sheridan durante il suo insediamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kbx75JlbBmqBzq4jQu2Shuu8znT.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Il peso della colpa",
+      "overview": "Londo crolla per un attacco di cuore e deve combattere con il suo senso di colpa in uno stato di sogno. Delenn viene a sapere che Lennier sta progettando di lasciare Babylon 5 per unirsi ai Rangers.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3MuQV8hRu6Z3N6ZP0o42lZZtMue.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "L'inganno dei Drazi",
+      "overview": "Un piccolo mondo afflitto da razziatori chiede aiuto all'Alleanza. Garibaldi cerca di formare un'unità di intelligence di telepati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z5gjvPjafRjOiMvngL4XntV2zUY.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Eroi invisibili",
+      "overview": "Vediamo l'azione dal punto di vista di due addetti alla manutenzione mentre una razza di alieni selvaggi attacca la stazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jsmRYDev5gucTOQ9Fspu6vkdKRv.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "L'onore ritrovato",
+      "overview": "Quattro ranger arrivano da Minbar con un rapporto sulla situazione di Delenn, mentre un racket di Downbelow decide che è ora di sbarazzarsi di Zack.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sMNKAm10wFB3teX0IJ5ZvPz3SZe.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Ricercati speciali",
+      "overview": "Bester arriva alla stazione per arrestare i telepatici di Downbelow e Londo sfugge per un pelo a un attentato quando la nave su cui doveva salire esplode.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dlUi4TdScYv1xpLAaZDt0DHiip9.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Segreti dell'anima",
+      "overview": "Quando altri telepati arrivano alla stazione, gli abitanti di Downbelow iniziano a prenderne atto. La tensione cresce fino a quando uno dei telepati viene aggredito e gli altri decidono di vendicarsi, contro la volontà di Byron. Nel frattempo, Franklin cerca di scoprire perché gli Hyach nascondono parte della loro storia medica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l3MmeIjdJ0K40DynzXjGmEhrcHR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "La cometa dei Brakiri",
+      "overview": "I Brakiri acquistano una parte di Babylon 5 per una cerimonia religiosa in cui i morti dovrebbero tornare. I comici Rebo e Zooty arrivano per fare uno spettacolo sulla stazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1PPvRQ2ax8kzl1n8HTBKUr6nKZk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Nel regno dell'oscurità",
+      "overview": "Londo inizia a sospettare che non tutto sia a posto su Centauri Prime, quando un suo buon amico viene assassinato. Su Babylon 5, Byron cerca di costringere il Consiglio a concedere a lui e ai suoi telepati un proprio pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4S3EVs8ucXkAyfVDCGw3jsqaJlo.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "La tragedia dei telepati",
+      "overview": "I telepatici si sono chiusi in un'area di Downbelow e i loro trucchi telepatici costringono Lochley a chiedere aiuto a Bester. G'Kar trova un vecchio amico rinchiuso in una cella del palazzo di Centauri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4fKBgwTfgnok2cHNoSWA2jTVB3J.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Sacrificio finale",
+      "overview": "Arrivano altre unità di segugi e la lotta con la fazione violenta dei seguaci di Byron si intensifica fino a quando si impadroniscono di Medlab, con Garibaldi e Franklin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/84wHpmGPqUKhW5cEZz5JRpFDXBt.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Traffici illeciti",
+      "overview": "Sembra che l'Alleanza avrà una svolta nelle indagini sui recenti attacchi alle linee di navigazione, quando un possibile testimone potrebbe essere sopravvissuto all'ultimo attacco e essersi rifugiato sul pianeta natale dei Drazi. Garibaldi viene inviato a cercarlo, ma i problemi di alcolismo del capo dell'Intelligence complicano la missione. G'Kar torna su Babylon 5 per scoprire che il suo libro è stato pubblicato e che ora è una venerata figura religiosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eDeI12xt01iuYOGdghOY2AI78YU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Caccia all'uomo",
+      "overview": "Un telepatico uccide il suo compagno di stanza e fugge su una nave diretta a Babylon 5. Bester viene incaricato di catturarlo e porta con sé due stagisti PSI Cop per mostrare loro come lavora. Bester viene incaricato di catturarlo e porta con sé due stagisti poliziotti PSI per mostrare loro come funziona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iaYwaaiEp4GUZweZlWXQh821xsi.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Addestramento nello spazio",
+      "overview": "Delenn riassegna Lennier a una missione di addestramento dei Ranger al confine dello spazio Centauri, sperando che possa trovare qualche prova riguardo al coinvolgimento di Centauri negli attacchi della compagnia di navigazione. Vir subisce alcuni drammatici cambiamenti quando scopre di essere il nuovo ambasciatore Centauri in Babylon 5.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tDkJ3vaXxCxUHU7IEy8DLT4eX1m.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Il dominio dell'oscurità",
+      "overview": "Lennier indaga sui segnali di Centauri che potrebbero essere collegati agli attacchi. Lyta cerca di portare avanti il sogno di Byron di trovare un mondo natale per i telepati. Lise fa visita a Garibaldi solo per scoprire che ha ripreso a bere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5DlAtuI1APYGiGuZS4QOEIJzNim.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Guerra contro l'Alleanza",
+      "overview": "Le prove raccolte contro i Centauri vengono presentate al consiglio dell'Alleanza interstellare e viene emesso un boicottaggio contro i Centauri. Per reazione, i Centauri si ritirano dall'Alleanza e chiariscono che aggireranno il blocco con la forza, se necessario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zlJLwjKNx0pfY7CIWL4OfL9rV6i.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Attacco a Prima Centauri",
+      "overview": "Sheridan autorizza finalmente la flotta della Stella Bianca a partecipare alla guerra. Delenn si reca a Minbar per avviare un progetto congiunto Minbari-Terra per la costruzione di un prototipo di nave cacciatorpediniere della White Star. Vir assume Franklin e Lyta per indagare sul perché i Drazi non restituiscano i corpi delle navi Centauri distrutte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wka8YcourjhRpuI8z8pr0YDiuXk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Il nuovo imperatore",
+      "overview": "Mentre Centauri Prime viene bombardato, i Drakh, i veri padroni della guerra, si rivelano a Londo. Lo costringono ad assecondare il loro piano per allontanare i Centauri dall'Alleanza e usare ciò che resta come loro nuova casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/meXisbYQGL9alQyUuWjWSo3weH8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Accordo segreto",
+      "overview": "Earth Force ordina l'arresto di Lyta per aver finanziato il terrorismo contro il Corpo PSI. Sheridan affronta Garibaldi per il suo alcolismo. G'Kar è alle prese con la sua crescente massa di fedeli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gxv5HDsoMkmTesvl3iw5G0uaCMk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "Tempo di addii",
+      "overview": "Tessa Holloran, ex Numero Uno della resistenza marziana, arriva con un avvertimento per Lise e Michael: un assassino è stato ingaggiato per ucciderli. Nel frattempo, G'Kar si prepara a partire, anche se non tutti ne sono felici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1UIUZviDQn74xObTJVJ9MVTaDiJ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Il tradimento di Lennier",
+      "overview": "Siamo verso la fine del 2262 e i cambiamenti sono numerosi. Londo, G'Kar e Garibaldi sono già partiti e Franklin assumerà a breve il suo nuovo incarico sulla Terra. Infine, Sheridan e Delenn partono per Minbar, dove si trova il quartier generale dell'Alleanza appena terminato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AlLXTAA93lOolvyKaGXjXPmIPBM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Al sorgere del sole",
+      "overview": "Vent'anni dopo la sua morte e resurrezione a Z'ha'dum, Sheridan sente che la sua forza vitale sta svanendo e invita alcuni vecchi amici per un ultimo incontro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ueknjU2kL0uq7zt8fjXxfXss8K3.jpg",
+      "runtime": 45
+    }
+  ]
+}

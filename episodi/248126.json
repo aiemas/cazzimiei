@@ -1,0 +1,113 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il massacro del Carnegie Deli",
+      "overview": "I detective sono sulle tracce dei killer responsabili di una sparatoria che ha fatto tre vittime e due feriti in un appartamento sopra il leggendario Carnegie Deli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lkzo6r0VaTfr5v5fGwB784xcho4.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Omicidio a Central Park",
+      "overview": "Dopo il ritrovamento di un cadavere eviscerato nel lago di Central Park, due improbabili sospettati sono collegati all'omicidio ed emergono rivelazioni scioccanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jusBLMSLJajgMzMAwOvjXju9sHI.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Scomparsa a Wall Street",
+      "overview": "Un edificio di ventisei piani nel quartiere finanziario diventa una scena del crimine: una madre amorevole e addetta alle pulizie scompare senza lasciare traccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2MgjL2P87XNqWRGl8Mx6anemKRT.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Assassinio a Midtown",
+      "overview": "L'omicidio per accoltellamento di un uomo d'affari di successo resta irrisolto per decenni finché l'assistente del procuratore e un detective motivato non riesaminano il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tvuGQ2TSn4WgmcSdzIViVuhOfIM.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Il serial killer nell'East Harlem",
+      "overview": "Un serial killer che prende di mira giovani vittime nell'East Harlem sfugge alla polizia finché alcuni dettagli non collegano gli omicidi a crimini precedenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7yHuvLxUGvZbGWBvJoGEx63cGYy.jpg",
+      "runtime": 57
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "A caccia di Phil Spector",
+      "overview": "Un omicidio nella villa del produttore musicale Phil Spector immerge i detective in uno dei casi più sensazionali di Hollywood.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/weYBki4HYD0VMDs0dCGpmYMynsM.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 2,
+      "title": "L'omicidio del pilota di auto da corsa",
+      "overview": "Quando un leggendario pilota di auto da corsa e la moglie sono uccisi a colpi di arma da fuoco nel loro vialetto, gli investigatori individuano presto un sospettato calcolatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d4lPRZqTQCOt2KUGhVf9zFelI8g.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Assassinio in spiaggia",
+      "overview": "Dopo la scoperta del cadavere di una donna in spiaggia, il marito è sospettato dell'omicidio... finché una nuova tecnologia non aiuta i detective a risolvere il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n6elc3Q2p3afk6Z9j60uyAUWcTJ.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Scappatella a Hollywood",
+      "overview": "Quando il dirigente di uno studio di Hollywood scompare, viene alla luce una relazione tumultuosa che porta gli investigatori a sospettare che si tratti di un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/evBeZIm2ytHCnzSMJAFkj2jPGkj.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "La moglie scomparsa",
+      "overview": "La figlia di un ex senatore della California scompare, mentre viene ritrovata la sua macchina sporca di sangue. È stata uccisa per una vendetta politica... o per qualcos'altro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kDV3I9JyZl50hclIFQlDgqzatIE.jpg",
+      "runtime": 51
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iSiprYOHbNlj02cVvqccvNXiNr4.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bqGSQo4RVvUdEK9UG0PN9be1xs3.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pwNroFKkeoS3z2yE1Zk356Fuw1q.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z7tD64YWIZ4cnnIOTGtm8FA2ZCu.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kzgfFbOYM8jcb0YcHZr8TtsYarR.jpg",
+      "runtime": 65
+    }
+  ]
+}

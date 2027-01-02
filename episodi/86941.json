@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pronti a salpare",
+      "overview": "Un ex chirurgo dell'esercito irlandese si imbarca su una baleniera. È il 1859, e Patrick fa la conoscenza dell'equipaggio e del Capitano Brownlee, un uomo senza scrupoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8K6sbIUHmizEhel42jlE5ZNJzY2.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "L’uomo è ben misera cosa",
+      "overview": "Mentre l'equipaggio ha catturato la prima balena, Sumner riceve la visita di un giovane marinaio che ha subìto un abuso. I sospetti cadono su McKendrick.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/12ve3G6uhVSsMVM83gGLmDgYEk0.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Homo Homini Lupus",
+      "overview": "La baleniera prosegue la rotta tra i mari ghiacciati. Sumner crede che McKendrick sia innocente a causa di un infortunio alla mano che gli avrebbe reso impossibile strangolare Hannah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uJvlOicEjGFlBX2PDV3CfjhVYBU.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "I diavoli della terra",
+      "overview": "Dopo essersi accampato su una piccola isola, il gruppo guidato da Cavendish tenta di sopravvivere all'inverno. La necessità è trovare carne di foca per sfamarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yEh5CMyqNzFIiBByu5P23kmVRlY.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Vivere è soffrire",
+      "overview": "Il sacerdote si prende cura di Sumner, spiegando che ha trascorso molti mesi come missionario presso gli Inuit nel tentativo di convertirli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yBDspe0CxvEd2j8Qy3kayDzbo6v.jpg",
+      "runtime": 92
+    }
+  ]
+}

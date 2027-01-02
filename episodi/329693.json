@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Trauma 1",
+      "overview": "Prima Parte",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wAE0eXsQbTgqMyPFuBtBYTfT4LF.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 2,
+      "title": "Trauma 2",
+      "overview": "Seconda Parte",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wxGtmGVzoptxPOBXrKj96RlKGWq.jpg",
+      "runtime": 69
+    }
+  ]
+}

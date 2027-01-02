@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Capitolo 1: LSD",
+      "overview": "Dalle origini nel 1943 al microdosaggio attualmente in voga, l'LSD ha aperto molte menti e cambiato vite con l'aiuto dei guru della controcultura... e della CIA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uPxNINW728bi3TkUQ57KkCJ1c5R.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Capitolo 2: Psilocibina",
+      "overview": "A lungo considerati sacri dagli indigeni Mazatec in Messico, i funghi magici sono diventati oggetto di studi scientifici che ne valutano l'intenso effetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vv5texhGag6zbonEdozEBwQiMoY.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Capitolo 3: MDMA",
+      "overview": "Esaltata da psicologi e amanti del rave, l'ecstasy sarà forse il primo psichedelico a essere legalizzato, grazie al lavoro di molti sostenitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vyLMdWT6GrxzMNLjy2KCQIfOJgJ.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Capitolo 4: Mescalina",
+      "overview": "La mescalina è una molecola psicoattiva contenuta nei cactus San Pedro e nel peyote ed è considerata una medicina sacra dai nativi americani che hanno lottato per usarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aupLCuQmmIO0D9qTPtrnwNicU4r.jpg",
+      "runtime": 54
+    }
+  ]
+}

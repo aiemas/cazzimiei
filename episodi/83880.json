@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un pianeta",
+      "overview": "Scopri l'incredibile varietà di specie che caratterizza il nostro pianeta: dalle sule che bombardano i pesci a tappeto agli gnu in fuga dai licaoni del Serengeti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ofly0ODto1q4rWrK3GCWNCA5NC3.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Mondi congelati",
+      "overview": "All'implacabile frontiera del cambiamento climatico, i paradisi di ghiaccio di orsi polari, trichechi, foche e pinguini si trovano in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4dzDGlKY9twXikxsa9gcdu5DSQD.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Giungle",
+      "overview": "Le giungle e le foreste pluviali sono abitate da specie incredibilmente diverse, come uccelli pavoneggianti, oranghi intelligenti e formiche ambiziose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTGxJPJwIYsSYBS8q8hoJpnXaAv.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Acque costiere",
+      "overview": "Da spaventosi squali a modesti ricci di mare, il 90 percento delle creature marine vive in acque costiere. L'umanità deve vincere la lotta per proteggere questi habitat.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xbkbV1psch2SguYDVxWZEUbZPkg.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Dai deserti alle praterie",
+      "overview": "Le telecamere seguono gli elefanti nel deserto alla ricerca di sostentamento, le migrazioni dei bisonti nelle praterie americane e la vita sotterranea dei bruchi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jtNLNjOymbogpvIk2h153LClwwx.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "Mare aperto",
+      "overview": "Tuffati nei meandri di oceani bui e desolati che ospitano una miriade di creature, tanto affascinanti quanto strane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zEAqHqwerID1fPaT5MViSAdVgUA.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Acqua dolce",
+      "overview": "Il bisogno di acqua potabile è più forte che mai. Purtroppo la sua disponibilità sta diventando imprevedibile per un gran numero di specie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7rsVD50csrNGwnfTUEVbCI7tPbn.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 8,
+      "title": "Foreste",
+      "overview": "Esplora la fragile interdipendenza che esiste tra tutti i residenti della foresta, come le aquile di mare testabianca, i licaoni e le tigri siberiane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/baN5kX2BDZcdlM0Qym3ixnnosgt.jpg",
+      "runtime": 49
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Capitolo 1: Un mondo in movimento",
+      "overview": "Che si tratti di bufali, orsi polari, megattere o giovani albatross, la migrazione è una fondamentale strategia di sopravvivenza degli animali per nutrirsi, riprodursi e ripararsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bwd7f0xT7iQxS8vUM00rRNUcZ5B.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Capitolo 2: Inseguendo il sole",
+      "overview": "L'estate arriva nel nostro pianeta riscaldato dal sole: le api lavorano, le oche delle nevi si riproducono, i girini si svegliano e i leoni seguono gli gnu in cerca di cibo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sO9azhVLpDrw9w9SjdGWPbP5bbr.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Capitolo 3: La nuova generazione",
+      "overview": "Dovendosela cavare da soli finché non sono indipendenti, cuccioli di elefanti marini, piccole tartarughe, puma e granchi procedono con coraggio verso l'età adulta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gUmfJ6Ufdv9sMLPOXlyRsdzjmI3.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Capitolo 4: Libertà di movimento",
+      "overview": "Oche delle nevi, antilopi, formiche legionarie e balene grigie cercano di evitare i predatori e l'inquinamento. Scopri l'impatto della società moderna sulle migrazioni animali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7pPhCvjOzq9XaSNcpoJesZpGloY.jpg",
+      "runtime": 50
+    }
+  ]
+}

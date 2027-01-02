@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Quella che sembra una giornata ordinaria per il tecnico di produzione Arthur Melberg si trasforma in una giornata infernale in seguito a un misterioso blackout. Strandberg, famosa giornalista, chiede aiuto ad Arthur per scoprire cosa è successo. Il problema è che lui ha un appuntamento e, per non destare sospetti, deve svolgersi come previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1gHSrGBFYufPRdroi4ikm1pzxSP.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Strandberg è morta e la notizia è di dominio pubblico. Arthur è sotto shock. Mille si presenta alla sua porta e lo interroga sulla morte della giornalista. Questo spinge Arthur a tornare in redazione, dove trova la polizia ad attenderlo. Arthur e Mille fuggono dalla polizia, determinati a scoprire da soli la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a09DS7rA8fJeP53h8E4lHKuADO8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Arthur e Mille si nascondono nell'appartamento di Mille, ma quando al mattino la polizia arriva alla sua porta, diventano dei fuggitivi. Con Mille determinata a scoprire la verità, forzano l'appartamento di Strandberg e si introducono all'interno, scoprendo nuovi indizi che li conducono in una direzione diversa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6lkImxk4bDl2lgnhg90hn5OdNeN.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Non più nel mirino della polizia, Mille e Arthur continuano le ricerche per risolvere il misterioso omicidio di Strandberg e a tracciare indizi sulle interruzioni di elettricità. Mano a mano che si avvicinano alla verità, si rendono conto di non potersi fidare di nessuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o2c4QTLCcnHK2MAz7rJbqe9v1ti.jpg",
+      "runtime": 44
+    }
+  ]
+}

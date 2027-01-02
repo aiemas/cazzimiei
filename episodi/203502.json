@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Suo malgrado, uno studente arriva a scuola presto ogni mattina per avvertire i compagni dei messaggi che compaiono sulla lavagna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4u6PJcef2uWwpjk762eQWWe2Brk.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "L'incantesimo vendicatore",
+      "overview": "Dopo aver trovato una scatola nascosta nel soffitto della scuola, una studentessa lancia una maledizione su una rivale di cui è gelosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lzTjPvnVdRysfyKLERcfHshWEnJ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Bellezza",
+      "overview": "La studentessa più amata della scuola incontra una degna rivale quando una compagna diventa molto bella da un giorno all'altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cuhnt4umoHMrHLkCc1mLkbOCriS.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Il libro dei cadaveri",
+      "overview": "Una nuova studentessa scrive una maledizione contro i suoi bulli in un libro misterioso trovato nella biblioteca della scuola con conseguenze tragiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/95HqySaIoQPepkBTxRrCsVQcJXl.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "L'insegnante senza testa",
+      "overview": "Due studenti dispettosi indagano sulla misteriosa morte di un'insegnante aiutando nella ricerca della sua testa scomparsa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/94wOAVAkpMiftSwscr4ZHPsRtpC.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Pranzo",
+      "overview": "Uno studente un po' troppo zelante crea tensioni quando cerca di svelare la verità sugli ingredienti usati da un chiosco che vende pranzi molto in voga a scuola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/elOh25NK2gFgHFecryolEOkRhl4.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "La maledizione",
+      "overview": "Quando alcuni bulli obbligano uno studente intelligente ma pauroso a esprimere un desiderio al fantasma dell'infermiera della scuola, avvengono incidenti terrificanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oCwmsxqu9IreW4mYQMStxQJiXnz.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Una passeggiata a scuola",
+      "overview": "Uno studente coraggioso trasmette in diretta quel che scopre di notte sulla sua scuola superiore, per dimostrare che le storie di fantasmi non sono vere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oBXUKeqcShwDPYqaVoUNqzIcoCL.jpg",
+      "runtime": 49
+    }
+  ]
+}

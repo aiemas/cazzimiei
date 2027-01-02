@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Johanna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zChLZGkdpzSwUzdPp4hk6h9fJV0.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Controllo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n3NmQoxVAKZ3732VHbsXy1BS5Sc.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Campi di battaglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3HMeWlxu1yuvL6JmbScuVunmQJs.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Donne di guerra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r3z2o1uYZmPGJ7bPA2pLHBYFyAN.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Alleanze diaboliche",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3wYWIA9u3CiF86ns19PWoaJaakF.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "Regine della notte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Uutfo2Y4nscxQGPMmripJF2nvk.jpg",
+      "runtime": 45
+    }
+  ]
+}

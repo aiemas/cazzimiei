@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Primo episodio",
+      "overview": "Nell'episodio pilota di \"Butterfly\", David Jung, un uomo coreano-americano che ha finto la propria morte nove anni prima, affronta il suo passato quando la figlia Rebecca, che ora lavora come sicaria per l'agenzia di spionaggio privata Caddis, viene mandata a ucciderlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xaRipU8rMQSyqV9rpDS1ea9eGCf.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Daegu",
+      "overview": "David e Rebecca si ritrovano a fuggire dalla Caddis dopo uno scontro intenso a un posto di blocco della polizia. Ma il loro inaspettato ricongiungimento si rivela problematico per via del risentimento di Rebecca per l'abbandono del padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/33SNddUORsh3Exzr5ce4kySQpEn.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Busan",
+      "overview": "Rebecca, David e la sua famiglia scappano in un rifugio sicuro nella città costiera di Busan. Le tensioni familiari crescono e Rebecca fatica ad accettare la nuova famiglia del padre. Una scioccante rivelazione sul passato di David con Juno viene alla luce durante un confronto violento al porto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3RCFL9ZVEhuOgA6TFmMFpxHuYun.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Pohang",
+      "overview": "Dopo aver rapito Oliver, David e Rebecca usano le informazioni che gli hanno estorto per studiare un piano per attaccare Juno. I due tornano a Seoul, dove Gun e la Caddis aspettano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fdCN2YmZwAphzXJ6RHDbRe4dmYH.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Seoul",
+      "overview": "Juno interroga Oliver e scopre che l'ha tradita mentre David lo teneva prigioniero. Nel frattempo, David e Rebecca sfruttano la psicologia contro Juno per dividere Oliver dalla madre e distruggere la Caddis una volta per tutte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uVnX0erLUCgVcbKjyEuiP48i2ny.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Arrivederci",
+      "overview": "David cerca Rebecca dopo essere stata catturata da Juno e dagli agenti della Caddis in un inseguimento ad alta velocità e una brutale imboscata in una fabbrica abbandonata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5wR23XiJu0NvOzY6OMx9mrW7sGj.jpg",
+      "runtime": 49
+    }
+  ]
+}

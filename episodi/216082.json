@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "La vita tranquilla dell'ex presidente George Mullen finisce sottosopra quando gli viene chiesto di condurre un'indagine su un devastante attacco informatico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/21g2S1IetHHgNiDnFLfmMskat9I.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La commissione Mullen indaga su una banda di hacker. La presidente Mitchell valuta le ritorsioni. Un personaggio potente fa alcune richieste a Roger.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mqWDwTtNYVPYRKnb0RmMu9XtRcu.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "I primi arresti fatti da Mullen provocano le reazioni dei cittadini, in particolare dell'opinionista TV Evan Green. Alex riceve pressioni per indagare su suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3skvIi6EKl86Ftybyih7KftgL8i.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La commissione di Mullen è sotto crescente pressione dopo uno shock al sistema finanziario. Valerie indaga su Proteus. Roger deve prendere una decisione difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wefzP0WGXGSWfHHexWWHrmb3r2l.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Una tragedia personale riapre vecchie ferite della famiglia Mullen. Lo speaker della Camera Dreyer spinge per un cambio al vertice. Sheila testimonia davanti al Congresso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ge0hY7Me2ivvSz4dfBwT7dEwt8I.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Una nuova minaccia porta a ulteriori disordini in tutto il paese. Mentre si avvicina ai colpevoli, Mullen deve prendere una decisione straziante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m1bQkshHQU9WhSxY29xTiqIZYQx.jpg",
+      "runtime": 54
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La vision",
+      "overview": "Dopo aver raggiunto un obiettivo ambizioso con la sua startup, il programmatore autodidatta Daniel Ek cerca di risolvere il problema della pirateria dell'industria musicale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pP6u0HG51wMMcZCiOK6MYY3i6X1.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "L'industria",
+      "overview": "Durante il processo contro Pirate Bay per violazione del diritto di copyright, il CEO Per Sundin si rende conto che la sua replica potrebbe produrre l'effetto inverso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2F3Eigy89prvfMBSOAnuaX6dp5e.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "La legge",
+      "overview": "Una giovane e promettente avvocata lascia il suo posto in uno studio prestigioso per occuparsi delle complesse vicende legali di Spotify e affrontare le grandi etichette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dfw2XQNUIAELcyFEnfzjL4wHMUq.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Il programmatore",
+      "overview": "Stanco del suo lavoro, un talentuoso programmatore che condivide l'idea di Daniel di un libero accesso alla musica si unisce al team per risolverne i problemi tecnici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jTlZcanUgr9GOtvPEz5hp75xGym.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 5,
+      "title": "Il partner",
+      "overview": "L'eccentrico imprenditore e cofondatore di Spotify Martin Lorentzon ripercorre i primi cinque anni di \"finanziamento degli errori di Daniel\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wDbdRblRzqwv0q8MpVHYoA1Dd64.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "L'artista",
+      "overview": "La musicista Bobbi T sostiene che il modello di business di Spotify sfrutti gli artisti e affronta Daniel Ek in un'audizione al Congresso che potrebbe distruggere l'azienda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6uNcShUM0XB74w7gfdffBXnYpAs.jpg",
+      "runtime": 48
+    }
+  ]
+}

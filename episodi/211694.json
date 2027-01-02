@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Primavera",
+      "overview": "Sull'isola di Vancouver in primavera l'oceano porta nuova vita. Ma trovare il cibo non è facile per Cedar, una lupa incinta che è stata allontanata dal suo branco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7SN5jnzGhDismN3H7aOUsbaosXt.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Estate",
+      "overview": "Arriva l'estate e gli abitanti dell'isola si battono per le risorse sempre più scarse. Ma quando Cedar si avvicina alla tana della lupa dominante, succede l'impensabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/woTwxcULjtaK8OqWK7nwNUmxm1f.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Autunno",
+      "overview": "Una settimana dopo essere stato lasciato solo, il cucciolo di lupo Blaze cerca il branco. Gli animali passano l'autunno a fare rifornimento per affrontare il rigido inverno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6L0gUhtFt6rBlCTRFnRd7U8k5em.jpg",
+      "runtime": 45
+    }
+  ]
+}

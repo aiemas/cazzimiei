@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "C'era una volta nello Yorkshire",
+      "overview": "Negli anni '70, i brutali omicidi di prostitute nelle zone povere del Regno Unito non suscitano grande interesse finché non viene uccisa un'adolescente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBjovwmqj6UenMcAToGUNDaOkqe.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Da ora all'alba",
+      "overview": "Mentre l'assassino continua ad avventarsi sulle donne, la polizia spera che le tracce di pneumatici e una banconota da cinque sterline possano portare al sospettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2iGRCGMxhukmJcMg8p5AqCFOix9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Rivendichiamo la notte",
+      "overview": "La polizia divulga le telefonate e alcuni campioni della grafia di un sospettato. Le donne protestano contro le forze dell'ordine, incapaci di catturare lo Squartatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sPDieewgDhfWohdaytzgsjaFOu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Fuori dall'ombra",
+      "overview": "Più di cinque anni dopo la prima aggressione, la polizia compie un arresto, che innesca una bufera mediatica e scatena accuse per la cattiva gestione dell'indagine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fGBkk1GTT19RrSL6cCvOO1YiJN7.jpg",
+      "runtime": 47
+    }
+  ]
+}

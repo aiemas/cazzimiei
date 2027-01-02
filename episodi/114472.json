@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Resurrezione",
+      "overview": "Nick Fury scopre un'invasione clandestina della Terra perpetrata dagli Skrull.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ag0i8z3xfsmlOWHkVB3T19mT7XW.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Promesse",
+      "overview": "Fury lotta con il passato e il presente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cGVD3CaXswekowhRcJYZZhl85Y1.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Tradito",
+      "overview": "Fury scopre il piano di uno Skrull ribelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mS4jDXQmtVUluH05eGrmts4icUq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Amato",
+      "overview": "Fury deve fare dei duri sacrifici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8vyurkdULzw8CP1vnHz8lnKYRrK.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 5,
+      "title": "Raccolta",
+      "overview": "Fury riunisce i suoi alleati. Gravik affronta dei disordini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/psEdUcyKqyFJA5QJkLDpsB5OaCI.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 6,
+      "title": "Casa",
+      "overview": "Tutta la speranza per l'umanità è sulle spalle di Fury.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ob6rwqdxiDDhAbOEKYpsFkrK3iQ.jpg",
+      "runtime": 36
+    }
+  ]
+}

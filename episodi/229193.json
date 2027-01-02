@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Uno sparo nel buio",
+      "overview": "Nell'estate del 1978 una gita sull'Isola Cavallo in Corsica subisce una svolta tragica quando gli escursionisti rimangono coinvolti in un alterco con Vittorio Emanuele di Savoia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5yg4EKHbfl3C9bETEai0mHGG5hN.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Effetto a catena",
+      "overview": "Dopo la morte del fratello, Birgit chiede giustizia. Ogni tentativo sembra cadere nel vuoto, fino a quando non si presenta un'avvocata di Parigi disposta ad aiutare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nvUmfDS9ytqlYMBMIdyf5moQkVV.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Confessioni",
+      "overview": "Molti anni dopo i fatti Vittorio Emanuele finisce in tribunale. Birgit spera che la verità venga finalmente a galla, ma in favore del principe si presentano testimoni a sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5sms6M32of7bKTqRr5PC87vNYPP.jpg",
+      "runtime": 47
+    }
+  ]
+}

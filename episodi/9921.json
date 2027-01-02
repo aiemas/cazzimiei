@@ -1,0 +1,685 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il buono, il cattivo e il moccioso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x3hfk3xJaaai1DnAziPfXVEvQQ0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Fuga dal cortile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e5HcFRwGFGLIGjACWTc7q1dKEl8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "L'uomo mucca e il ragazzo ratto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mCImNUymftRNm2WXkewTL5e8Fyl.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Il migliore amico della mucca",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q7e6kiqIQ7evl3H8c4O3oQjETus.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Da maiale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cuod4oFucGjILmLzVgRouftm2yP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "La mucca spaziale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dLSteCQfx2D2EtLCB1psjYIKnVM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "In soccorso della signora Beady",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Rjor8xYsfGKPmwAsi6iG4IXNhK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Il contadino innamorato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4giD253A8anJPlotJ98PyuhCU0g.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Otis e l'ipnosi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rlaPtpvSMPM84VgseeLVpmFw6Eb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Peck è scomparso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d0CmbLH8WRJUjgi9iAfXzXnDaqD.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "I giochi olimpici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mKqnDB2Ro28udMyJDCP6VZe9C6N.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "La guerra degli scherzi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xGculr2ll6Hel0ZevPCwK6P0tOo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Luci, motore, muuu",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k14ooiDMze6EIfzOIWQKgUJW5nb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Animali contadini",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5n2BoVWPRd0lkO6Aj6Rz79n6Xuw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Mucca scatenata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/92KfAvZFGPSfGDBJCoIbKYKIlrP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "La grande fuga",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/la7KRTXtRgKBzAcyBGiu0mVSmiw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Diretta dal cortile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h7RUQWO1hVx7jcmiVDEK1GbbUG6.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Il senso della vita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kgThJaXBDcwBqJY0pMK3iLoxQjx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "La Stagione di Otis",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iKXKTWuoIqyx6LjluPnPT6YdA0m.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Una notte in gabbia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u0tJ7VQo29ClgSZJRyVoHGgLAjm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Animali da circo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ahKlHyj3bNMidsPhCFshp0fF533.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Il maiale reale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fX8E1RZRu00ynesUanWuvedRBVf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Una notte da star",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h51oPNu4cIT5q1RYHr3bbJimRhK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "I signori Furetto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n8rmmFxErnBq9Z5xAl4Cru869bc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Storia di due mocciosi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uZv9D0IRr9BUU7Q29Bf0OKG3ei1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Il nuovo cucciolo del moccioso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/53zJfQQCn51ePKYKNzip6n8WtBA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Casa dolce tana",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "La mamma di Otis",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Il circolo di Otis",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Le Cronache di Granarnia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "L'idolo del cortile",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Caccia al fantasma",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Mammelle impavide",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Otis' Eleven",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Un amore per Peck",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Otis contro Bigfoot",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Acrobazie in volo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "A scuola con Otis",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Corsa elettrorale",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Freddy ventriloquo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Nei panni di una donna",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 42,
+      "title": "Il ritorno dell'uomo mucca (1)",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Il ritorno dell'uomo mucca (2)",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Il matrimonio di Pig",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "La mucca sole",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Alter ego canino",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Salvate i fasolari",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Louie il pazzo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Cinque tate per il moccioso",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "La festa da ballo di Selvaggio Mike",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lkVfjdiMeWcQDn1yYjeAd4U51ro.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Affare non concluso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dIb57ofp2CbkgDb4E7P4VeWNDRX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Otis telegiornalista",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qKh6jCJGn011bxNv4wVTb0p469u.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Abby e Veronica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r1wb8xo2vXzC42y7Q1VNRWCuwsY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Un fienile da ricostruire",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wrBpH23nGRVPGOOQeyFFCkv37LV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Il parco a tema",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tbEgaxPwdKgKF2P0d8jkhU4FsKE.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dWkYPgySAXEglwStvTui9IPQb0S.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjkvvLmpETSZqZoOzmUxvvKjBwL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Un compleanno da sogno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AuvfieKMir24mc8UWPIkS1Iu6E.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Il capo dei castori",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qz9ggNOglutPgwK6VIBIptw1TJT.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Il piccolo Otis",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pnlhYRjK3szt8Bt3J5T5HAxOqqF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Animali in città",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tdMsTiImIP9OByMMbeak8hXaCYK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Moccioso e più moccioso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d29YInzNpbVEmKbSpumsdcqXT3V.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Dr. Puledra lo psicologo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kTQNfl4DNSqa2vbecILHeqV4OTz.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Fienili e manici di scopa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/weUQ9XtZCFqGEhgX6mLmkf4LqTC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Un robot malvagio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gIDBRvdrDr28MzxIf645S17EQaR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Otis il cuoco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tIGTC0IKs9QOq5eRQffnEASanph.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "La colla esplosiva",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rTUm5H5wbxkuK6X9K7vIm2fT533.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Il tesoro di Everett",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yMIJcE2QBjrsMKFvJybj0fPLBQr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Faraone per un giorno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cRtiaMb6YjTZ4ddaYLzufl2Wf6j.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Una balena fuor d'acqua",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBMvGdw0mehtDwejDqfnJugNS8v.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Il compagno di Duke",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/br28JQlZ3AdynDjYfVyBL5m1Gef.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "La partita di football",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9UANSMtMIAHvkEtTMs1TSs8kT2N.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "La fidanzata di Freddy",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wD4XbH3LAhffPB5lBWuxtQ7HiEP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "L'avventura di Halloween",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xT1Mi5jW6ppwJWuQK5rxXKacvRE.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "L'amico immaginario di Pig",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/do0xFbQshLbi4ndh5UD5KG4FksQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Tutti in prigione",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Otis salva il Natale",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 29,
+      "title": "Spiamo Bessy",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Freddy il genio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Peck Robotico",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Avventura in sala giochi",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "La sorellina di Duke",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Un Otis da rodeo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Un Pescegatto chiamato Eddie",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Beady e la bestia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Missione: Salvare il Bigfoot",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "La vacanza di Mrs. Beady",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "L'invasione dei cloni",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Un amore da somari",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "La caccia al tesoro",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Un padre ridicolo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "La mucca delle caverne",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Caccia al leprecauno",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Otis poliziotto",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Io e Plucky",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Il difensore delle talpe",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Alieni!!!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    }
+  ]
+}

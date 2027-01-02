@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Guardati le spalle",
+      "overview": "Ex alleati e nemici dei boss del crimine analizzano la storia dietro due fazioni in lotta per il controllo della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gkzOLPAD4E7fKlxmjbo3TcF4chQ.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Alle spalle dei boss",
+      "overview": "Dopo un tradimento che infligge loro un duro colpo, i boss del crimine risorgono con una nuova attività e una nuova potente amicizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37iRjlz60gIEf8PImYCHiZmquEz.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "La fanno sempre franca",
+      "overview": "Gli investigatori di diversi paesi elaborano insieme un piano operativo per colpire la rete globale dei clan dell'Ndrangheta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ymxDGuC3Q4DTazeT1yA90Ef3rZt.jpg",
+      "runtime": 55
+    }
+  ]
+}

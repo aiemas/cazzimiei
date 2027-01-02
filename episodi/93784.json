@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il loop",
+      "overview": "Una bambina di una piccola cittadina è incuriosita dal misterioso lavoro della madre presso un complesso sotterraneo conosciuto come il Loop.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/auUQcD9wRI8YIN3oKfTXeGWbI4Q.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Trasposto",
+      "overview": "Grazie a una scoperta fatta in un bosco, due ragazzi adolescenti hanno l'opportunità di uscire dalle proprie vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pUPUMAxanN0N9B9HcrSItrVbzDO.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Stasi",
+      "overview": "Una ragazza adolescente si innamora e cerca di rendere questo momento senza fine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vtz7CzR3v1ZbOseQFEemxEYWyeL.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 4,
+      "title": "La Sfera dell'Eco",
+      "overview": "Un bambino si imbatte in una struttura misteriosa conosciuta come la Sfera dell'Eco e deve affrontare la natura dell'esistenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8bCBkCiBnHgLeVelOlZHYFrVWA9.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Controllo",
+      "overview": "Nel tentativo di tenere la sua famiglia al sicuro, un uomo prende un'insolita decisione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2JMJP9yQSmhVmzfTaxgDtQn9Cis.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Parallelo",
+      "overview": "Un uomo viaggia verso un mondo sconosciuto in cerca di amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gqUnPraSrHSaqER3i6CZDdEseHs.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 7,
+      "title": "Nemici",
+      "overview": "Un viaggio verso un'isola misteriosa porta a una mostruosa scoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l45DS7pmO2AX5VhdUhib5RLjNUc.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "Casa",
+      "overview": "Un bambino si mette alla ricerca di suo fratello, nel tentativo di recuperare il passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h9ruc4rXCJEbgFxHAou7PtMG8iX.jpg",
+      "runtime": 51
+    }
+  ]
+}

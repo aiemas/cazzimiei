@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Abbiamo comprato un furgone",
+      "overview": "Nell'estate del 2021 Gabby e il suo fidanzato Brian partono in furgone per un viaggio verso l'ovest americano, ma una chiamata d'emergenza suscita allarme sulla loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/50vvuxaT15F0dx7qPoFboJCcy31.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Dov'è Gabby?",
+      "overview": "Giorni dopo essere stati fermati dalla polizia nello Utah, Gabby scompare. I genitori avvertono le autorità, che iniziano così a cercare lei e Brian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a6mjWaDD3cT8Csoat2Gys3nqyVx.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Da bruciare dopo aver letto",
+      "overview": "Le persone vicine a Gabby ricevono la notizia sconvolgente della sua morte. Mentre la polizia si mette sulle tracce di Brian in Florida, i sospetti sui genitori di lui aumentano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yzOESwekWcgZyNdyK6vCGGfwEFB.jpg",
+      "runtime": 41
+    }
+  ]
+}

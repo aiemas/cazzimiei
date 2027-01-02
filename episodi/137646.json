@@ -1,0 +1,62 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "I grandi felini",
+      "overview": "Maestosi, forti e pericolosi, i grandi felini un tempo erano considerati creature solitarie, ma ora cominciamo a renderci conto di quanto collaborino tra di loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cjANjYOAByaC4W9mNryvX3VJift.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "I canidi",
+      "overview": "Dalle volpi sulle strade cittadine ai lupi della tundra, i canidi contano su sensi acuti, slancio atletico e forte determinazione per conquistare il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7bC1ogc5MfrWc9ANsdgjh43LywR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "I marsupiali",
+      "overview": "Non è solo questione di marsupio, questi insoliti mammiferi sono pieni di sorprese, dai brutali scontri finali dei canguri alle chiamate di invito rimbombanti dei koala.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jm0AavV8j38hTHy8UpYS8E5GYIc.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "I cefalopodi",
+      "overview": "In mari e oceani sconvolti dai cambiamenti, i cefalopodi come le seppie e il polpo gigante del Pacifico devono contare sulla loro notevole intelligenza per sopravvivere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r84w3hSYsAwiy8XKjJhrSlh3UKm.jpg",
+      "runtime": 44
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "I primati",
+      "overview": "Intelligenti, sensibili e dedite alla famiglia, le scimmie selvagge fanno affidamento l'una sull'altra per apprendere e ridefinire i segreti della sopravvivenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/raeoZEXYS5JGdLUm5OH19oXDXDJ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "I rapaci",
+      "overview": "Artigli ricurvi, becco adunco, una vista formidabile: questi assassini volanti hanno a disposizione strumenti estremamente sofisticati per cacciare le loro prede.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hzGujdBixVENmgUI5I8ZgdqRT1B.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Gli orsi",
+      "overview": "Per poter controllare uno degli ambienti più ostili sul pianeta, gli orsi non possono affidarsi solo alla forza bruta. Il successo richiede muscoli, ma anche cervello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AsTYE4xyyk0OQtHbK1QMj3tnWHL.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "I delfini",
+      "overview": "Con la loro intelligenza i delfini danno vita a società complesse, inventano tecniche di caccia intraprendenti... e soddisfano il loro lato oscuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8CSSwpKb1fikY6qK322tHylfvfp.jpg",
+      "runtime": 45
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Ugly Betty",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fQa2TTcUFbt0SGZxnNa9bleoX4x.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Intrighi e... coniglietti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNlBfCJly0j7rXbjWFCAG40j93l.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Dal Queens con furore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o5poVo0x0wWH3GCX1AiTqlaBluO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Un giro sulla slitta di Fey",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sGCafcqOKIMozelXpcy0a7YcHmv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "La bugiarda, l'orologio e l'armadio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mTgGYhsB3ELDs3PlYXGhrO8tAsh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Segreti, segreti, segreti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qUKr0FjzZ4sbvvK5TzrcX8UVcIN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Risvolti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gvZlebMAuACMZCH9Kk4qb3TRpOp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Quattro giorni del ringraziamento e un funerale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oY0d8SkiGZGI8pXjq850DdiS8DG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Capo per un giorno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y2DIS6xPMYmArbmrfx4i1ioAKII.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "La finta neve",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Of4skGMBAUkVljITFfPdHklAMj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Tutto per una borsa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rQm3z6KpJs7wa0BnnL89LTQV8QN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "La scelta di Sofia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z3weLhHOKsYiI1IIHSIWPBe4c44.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "In o out",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xOXDyJEXweY1qQ9P0jZsruPdt14.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "La rivelazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z6IJJ91frXwWGu15cshT4ygyHoo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Fratelli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rQKdjgpqkzzhd7BYGz0lqw6FvH8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "La bufera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9d5H3fqFUWSTTg1mob8hd5MGYAy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "La ciliegina sulla torta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cn586rXShNyBcFygoMp2nIFDUU3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Non chiedere, non dire",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sxNP6SurGaOlYn5Sjg1ywHpbKcr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Fuori gioco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vu3s7U8sVaaIwpfUIoqULbzUqUP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Lo scandalo Petra-Gate",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/13RsqRYo47eGaKuSKmtMt0ajBQ4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "La giornata della segretaria",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t8vFTRE9LTAFrDmCTz4ugYAy8MW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Un albero cresce a Guadalajara",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fi2zrFaCxej0wsZDr5y8fZbHeWA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "East Side Story",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1y8EyufIoFa4zKyWjEb0Ew6Cdve.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il funerale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fXAOZk5YNR8umvb6pTHXnyw4Pva.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Affari di famiglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3jnY9UikI2KtzbTw0v0XHbjBn1h.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "L'attesa di Betty",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e5K7sh2iHUZiZfBYYanO5DRqMPZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Buon viso a cattivo gioco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Zv9RbVbsO5IWJD9uL0uWihFlwq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Niente è come sembra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4G2PUA4VWw2TaMw9ddR9jtAk3uw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Bugie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tPjxs6rY4sK2JJKsDn4dNLCCq3c.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il giorno delle nozze",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xoSBFAPLxrokw32dzBtoBMweHAA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Finché morte non vi separi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8N2aEMf2oOwGrcQ4MNfXUBTSrTt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Una nuova generazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xlW7NBwh0aH69CQkHR0YaDbtNnc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Ne resterà soltanto uno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sClpi0DKmO0lV1mMVYSHna3u6P0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Taglia zero",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lxBTbW3yh8kQ3Y1WlAnYihY2wYz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il profumo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sQryBFYCymnDYSuJgGT0nDPs84R.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Lenire il dolore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8qpscFXLqwlL7YvAMslbepRMBYu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Ventiquattro candeline",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fuc3mBp2NCSyf1OfLi2VIfCYDWs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Ardente gelosia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dB1SpOVEiSC6jd1t8exOwRfodx0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Baby Party",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v5IVlrv596peh8kCxhqRdhEUeVm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Un ritorno trionfale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bL7wL3G3uNzoxE6GWlZC92LoII1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Questione di scelte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pxK4AZsX0DwdyqLnATYU8A9Q7MP.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Una nuova vita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AjMKvB0t6QvgwVV50BIC8XghPik.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Lavorare per il nemico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/85kBDyWRFR47bE5ekvS3qPPyxDR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Crimini di moda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Nxs2zg7po1uFDXqSTKj2V71UcI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Betty Suarez Landia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJ61oQ84Vqwy3LjpBVWgucJrPtg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Le mutande della nonna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vg3gFyE5DbLE9NSCAekuob8LsE7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Ugly Berry",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8loom8o2xjxAQenZoyAyysc2CSt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Come un giorno di neve",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lykMyF3ebRNKcSClhjO2O0fKAcj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Tornado Girl",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fUHB02exhdFI1gwZhskeIjPKq1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "È il mio lavoro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xV8KbDlBadw03kwEQJOAXKIyVHT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Perfida Amanda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4zunpCxnpX5agRUmiFJA9Tq2ezX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Pubbliche relazioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Gwrr1oms0bAZ1GUqZFkoTSQdM6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Sorelle sull'orlo di una crisi di nervi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xI6LZZmgj6CP7XfgU2ftfQfLw1N.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Evitata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6htV2Fc22sooHi1g48pye33uuEH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Una fidanzata per papi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wkqmouWo281irel67JbG33RXJo7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Nessun luogo è come Mode",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vwbmKMXSnnzU8lTSHFDSPrP3Oz8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Il crollo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/voLA1d2Su5XnM0BpkTnqYagFqYv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Duello in cucina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kUGbUFvtgJSbbxUcakFwFsmKMFL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "La madre di tutti i problemi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kJ8KcK3urrVOTExBuv1z7PQ8sP7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "A proposito di sesso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qw3bhr8PPkNXxb37d0K66wc8QUW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Il test del coniglio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3YjQGMISiXp3sgGvncfxxfOdZ6d.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "L'identità del neonato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hGKvF9Qd9csiISF1oErR4f6TplR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Tra le stelle",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oAaxgcNW22ZAWguBNfYsvjf6z1V.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Palla curva",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A6NLT4OV2wg5eZtJswTwazLi4AW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 24,
+      "title": "Il problema della caduta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vCvswJmRAeW5NWjSIopY5ufQqUp.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "L'effetto farfalla (1)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uEgZrRvD0xhMfYc43NpCHPhSzhE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "L'effetto farfalla (2)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/RXNcIf6l6N8TReJdsrdoy3Pe4W.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Tinta su tinta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AoRZLLpuB2zvbNwGMcUa6GWgZhx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vd1598AEwtdT1cGGp2uUJVjCeaw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Nessun accompagnatore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mZkuMBF3pz6AZUgBmxkC7wnwWeB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Torna indietro Betty",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fvOEuhAMpCBw6sAkeqhYtWrs9yM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Al livello 7 con me",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2MHyxIapNnU022oTWCiJyT3zUiS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il triangolo delle Bahamas",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iIu6HughcJISnaK8jyQKSq2IRVS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Test di gravidanza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l5BieOOdCGGM58cCPPPZqy2ZCC7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "La passione di Betty",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iQC9y7M0JD3Uu9ZM709eI1vMbBV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Un'occasione per ricominciare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nK0h6CprUdU6e4hw4o8XGs1AxFk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Blackout!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/btm0d5PpzFU43RQMtZ8dQNmUKk8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "L'uomo e la bambina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3pM57ACApRGSFDl7AWn4RBYwEA8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "La settimana della moda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9ocgbxtceGFxeqq3gPMo1LzMLQd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Rivelazioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9SDMCUmC6qTZ29iMxpaOvEC8fLS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Tutto il mondo è un palcoscenico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Q9dmReem7gH99hXMxN99X8fSCb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Un sorriso da un milione di dollari",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xFC2pshz58CqcNa72wg4X2Hfp6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Il richiamo di Londra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uSlTKAKstAWZE4J4aMiuz2Do1ie.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Il Passato presenta il Futuro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8R9MMLOYmljm3lTbwueI6oyMfM0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Ciao arrivederci",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/71XF1iEV2A4quuZdr4Etgs7Y6f.jpg",
+      "runtime": 43
+    }
+  ]
+}

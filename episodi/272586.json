@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Ti ho avvertita",
+      "overview": "I detective Dani e Malik di Malmö fanno una visita indesiderata in un villaggio rurale per indagare sulla scomparsa di un adolescente. Ma per Dani è una questione personale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vR83wi1JaTsEx29iCv4WuLNWn4h.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Uomo sconosciuto n° 1",
+      "overview": "Con la scoperta di nuove prove e segreti sepolti, aumentano le domande sul caso. Dani e Malik seguono diverse piste per rintracciare una persona sospettata ancora senza identità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/koeYpAkJcXBFC4mUB0paUZCLZOt.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 3,
+      "title": "Fratelli",
+      "overview": "Malik infrange le regole per aiutare una collega affranta a gestire una prospettiva dolorosa. Elis affronta una figura minacciosa del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9DCiGGdFeNdXuD75AhZ0G5EMFzz.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Järven",
+      "overview": "Järven lancia un ultimatum per garantire la propria sicurezza ed Elis stringe un'alleanza improbabile per dimostrare una teoria potenzialmente pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/H3PfT5Mp06t2IObrG6ahjjXTAk.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Ape regina",
+      "overview": "Nuove prove inquietanti e dure verità vengono alla luce e sia la polizia sia la popolazione locale si affrettano a trovare i responsabili prima che sia troppo tardi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eb046jecXt3XD7Mf5tKU95bcOfY.jpg",
+      "runtime": 44
+    }
+  ]
+}

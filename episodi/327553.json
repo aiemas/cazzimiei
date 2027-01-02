@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "1",
+      "overview": "In questo primo episodio le 5 famiglie di pasticceri professionisti sono chiamate ad affrontare le tre prove di puntata, al termine della quale porterà una di esse ad essere eliminata.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "In questo secondo episodio, nonché semifinale, le 4 famiglie di pasticceri professionisti rimaste sono chiamate ad affrontare le tre prove di puntata, al termine della quale porterà una di esse ad essere eliminata e le altre tre ad accedere alla finale.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Terzo ed ultimo episodio, la  finale",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

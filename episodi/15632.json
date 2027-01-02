@@ -1,0 +1,626 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Ritorno a casa",
+      "overview": "Cleveland Brown e Cleveland Junior lasciano Quahog e partono per la California, fermandosi nella città natale di Cleveland, Stoolbend, dove s'imbatte nella sua vecchia fiamma dei tempi del liceo, Donna Tubbs. Cleveland, ancora innamorato di Donna, è deciso a ricominciare una nuova vita con lei, anche se i suoi figli non sono esattamente degli angioletti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gRC4zWllPgPCTCbMmYJl7KsTxXJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Da assassino a ballerino",
+      "overview": "Cleveland, intenzionato a stabilire un legame con la sua nuova figlia, le chiede se può accompagnarla al ballo della scuola per Padri e Figlie. Tutto sembra andare per il meglio, almeno finchè Cleveland non si trova nei guai per via del cucciolo della casa, mandando a monte la sua chance di dimostrarsi un buon papà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYxZ0yaN5eSKosD9vBywKOsQmlF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Figli e amici",
+      "overview": "Nel tentativo di dare a Cleveland Junior la possibilità di crearsi dei nuovi amici, Cleveland invita il figlio del vicino a casa. Tuttavia, una volta che il ragazzino arriva diventa difficile liberarsene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8MU8Kk08Dihhrax1dwnooCEg341.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Nascita di un venditore",
+      "overview": "Cleveland riesce a farsi assumere per un nuovo lavoro grazie all'aiuto di Tim. Nel frattempo Rallo e Roberta decidono di aiutare Cleveland Junior a entrare in contatto con i suoi sentimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oApYgsvSZw3MrfskLgG2OoSlpne.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il voto di purezza",
+      "overview": "Cleveland parla a Roberta dei rapporti tra uomini e donne e Cleveland Jr. si spaventa al punto da fare voto di castità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xjU1nnaCkN0vC46CwTLeeL3h9Fa.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Serata tra donne",
+      "overview": "Donna non è affatto entusiasta di frequentare soltanto le mogli degli amici di Cleveland, così si rimette in contatto con delle sue vecchie amiche single, alle quali racconta di essere ancora divorziata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rd2w0nWmaL1qqWI23T2Bd1q3J9H.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Il giorno del ringraziamento",
+      "overview": "Cleveland si prepara a celebrare il Giorno del Ringraziamento con la sua nuova famiglia e scopre un segreto sulla zia di Donna..",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1IfhUAOk29jAYsIbkkAhvCWhKew.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il bambino geloso",
+      "overview": "Cleveland Jr. e Roberta sono in gita scolastica e Donna e Cleveland si godono la casa deserta, o meglio ci provano perchè Rallo non fa che intromettersi tra i due. Nel frattempo Roberta si fa prendere la mano dall'atmosfera festosa della gita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iS5acKlcXQQXg6UM29YtlJd5Wbp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Babbo Natale nero",
+      "overview": "Cleveland, incoraggiato da un'abbondante dose di egg nog, spiffera la verità sul padre di Rallo e cerca di far riavvicinare padre e figlio in tempo per salvare lo spirito natalizio di Rallo. Intanto Roberta diventa una sostenitrice per i diritti degli animali e cerca di salvare una renna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qFHOAxcc8WSAdJV84B9TBYJJ2re.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "L'uomo dei bisogni",
+      "overview": "Cleveland visita il suo vecchio liceo e scopre che la squadra di baseball è stata sciolta. Con una settimana di tempo a disposizione, Cleveland decide di raccogliere fondi per ricostruire il campo di gioco prima dell'inizio della nuova stagione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iztOBCMoYZgg7I4GuqEsei3BCyY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "L'apparenza inganna",
+      "overview": "Per insegnarle una lezione importante, la nuova insegnante di Roberta la incoraggia a cambiare il suo aspetto. Senza sapere che si tratta di Roberta, Cleveland Jr. fa amicizia con lei e se ne innamora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3NEMFEsL2nekluAvB7ODMkxt9Xs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Guerra fra bande",
+      "overview": "Cleveland prende un gruppo di delinquenti minorenni sotto la sua ala protettiva, suscitando la gratitudine dei loro genitori. Insieme a Cleveland Jr. crea un club per far si che i ragazzi rimangano sulla retta via. Ovviamente le cose non vanno come previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xaXo8y8EPPNMTqO8JnUi2GOqnKC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Piaceri sepolti",
+      "overview": "Holt confessa a Cleveland che sente la mancanza di una persona speciale nella sua vita. Cleveland, determinato ad aiutare il suo amico, gli presenta una rossa amante dei gatti. Intanto Cleveland Jr. e Rallo attendono la nascita del pesciolino domestico di quest'ultimo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/51c8RM7upqdqaPUnoskZUyCVpH9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Junior e il mondo del lavoro",
+      "overview": "Cleveland trova lavoro al figlio come cameriere a Lo sgabello rotto, il bar dov'è solito andare a bere con i suoi amici. Intanto un'amica di Roberta ha preso con sé un cucciolo di chihuahua, così lei, per attirare l'attenzione della sua comitiva, finge di aver adottato un bambino africano, impersonato da Rallo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dszeEfU8IsbSN35No1sy9bYJM29.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Luna di miele",
+      "overview": "Cleveland e Donna si recano a New York per una luna di miele in ritardo, ma con grande disappunto Donna scopre che non saranno da soli in questo romantico viaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/poAJupCZSMyVEp8f1cTIVtKm6Na.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "La rapina",
+      "overview": "Cleveland e Donna vengono rapinati mentre stanno usando il bancomat e Cleveland rimane ferito. Intanto Rallo è convinto che Roberta abbia un male incurabile e Roberta se ne approfitta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ahy2aJ5Ep5keLPeraQgDfzIR4Xf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Una morte inaspettata",
+      "overview": "Quando a Cleveland viene diagnosticato un colesterolo alto, Donna gli fa iniziare una dieta a base di fibre, che però gli causa continue flatulenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jQJKMAxujIedogC4JCmYN6qvBBB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Amore fraterno",
+      "overview": "Rallo dà dei consigli a Cleveland Junior su come conquistare la ragazza dei suoi sogni e Junior decide di sfidare il fidanzato di lei a una gara di rap.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9AzX1M5m2c5Y3onPJpeykjI6hZt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "La parata della fratellanza",
+      "overview": "È arrivato il mese della storia dei neri e Rallo si informa sulla storia della sua razza. Cleveland, influenzato dai discorsi ribelli di Rallo, litiga fortemente con Lester, arrivando persino a picchiarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zXHiA2QNyBLYVT8eBYMeGXRMQlu.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "La febbre del gioco",
+      "overview": "Cleveland perde i soldi del fondo scolastico di Roberta al gioco, ma Kendra, una volta scoperto che Cleveland è stato imbrogliato, organizza un piano con Donna e Arianna per rimettere le cose a posto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aLhtPPLxVgRSzBNTkFCfm0MiqUO.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Il testimone",
+      "overview": "Alla lettura del testamento di Loretta Cleveland scopre che Cleveland Jr. erediterà tutti i beni della sua ex-moglie e che gli è vietato rivelarne l'ammontare o darne qualsiasi somma a Cleveland.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fly0EzU3D7GeGodKsmU0lNQjuiK.jpg",
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Compagni di giochi",
+      "overview": "Cleveland riescere a battere giocando a pallacanestro Rallo e i suoi amici, e la cosa lo induce a ricordare la partite da bambino, e in particolare le sconfitte inflitte a un ragazzino di nome Barry Obama che, come Donna lo informa, è ora il Presidente Barack Obama. Cleveland non prende bene la notizia, che gli impone uno sgradevole bilancio della sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fVDu2YTFEByDpnOnDQWikXaahw2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Cleveland Live!",
+      "overview": "Cleveland manda i ragazzi da Robert, in modo da poter festeggiare il suo primo anniversario con Donna. Roberta, intanto, va a casa di una sua amica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fDhwPdHcXYPDHWzG3i4ogKYTDko.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Viaggio in Africa",
+      "overview": "Quando Lester costruisce un dragster per l'imminente gara, Cleveland si candida come pilota. Nonostante le obiezioni di Lester, Tim e Holt appoggiano Cleveland. A Lo sgabello rotto, stufo del suo vantarsi, Lester sfida Cleveland a baseball.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6bdqW5jhwu1zM746YaaYMg1awBP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Un enorme pancake",
+      "overview": "Cleveland deprime lo spirito festivo di Cleveland Jr. negandogli il permesso di fare il giro del quartiere per Halloween, perché ormai grande. Di rimando Junior si reinventa \"cool\" e viene invitato a un party assieme a Roberta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/enJpvlBtwg6fFeFuDUHYqMKqGLN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Vincere a tutti i costi",
+      "overview": "Coach Cleveland diventa talmente ansioso di vincere il campionato con la squadra di baseball del liceo da giungere a imbrogliare quando perde il suo giocatore migliore a causa di un infortunio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jenHTUJSr7SsiRHLYinjhXA26cc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Roboporc",
+      "overview": "Cleveland Jr. e Kendra, vergognosi di farsi vedere in costume da bagno, si sentono esclusi quando la famiglia va a trascorrere un pomeriggio in piscina, e lanciano una petizione per i diritti delle persone in sovrappeso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2gE4YtT4gP7FUWApmfetVxVTYiq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Matrimonio a Las Vegas",
+      "overview": "La sorella vanitosa e invadente di Donna, Janet, e i suoi scatenati pargoli arrivano a celebrare il Ringraziamento con i Brown. Cleveland, bruciato dalle esperienze passate, non vuole avere nulla a che fare con lei e cerca di cacciarla da casa, ma il suo piano prende una piega inattesa quando Janet e Holt s'innamorano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vPLoTmh3b797MChEvVStU9xFMGF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Buon Natale, felice Hanukkah",
+      "overview": "Un insegnante di Rallo lo costringe a trascorrere il week end in una casa di riposo per fare compagnia agli anziani ospiti durante le feste natalizie. Qui incontra Murray, che gli parla della ricorrenza dell'Hanukkah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g9vstF4pIOI7Pq94fORhiGvfLtA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Birratona",
+      "overview": "Donna è frustrata dalla pigrizia del marito che non vuol fare nulla nei fine settimana, quindi cerca di indurlo ad aiutarla in casa e a fare qualcosa di più di sé. Per provare a Donna che può essere caritatevole quanto lei, Cleveland recluta i suoi amici di Quahog e Stoolbend per partecipare alla prima Passeggiata Annuale della Birra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iEq3PE5D6PPmZPnATi1b7TkeLK1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il rodeo",
+      "overview": "Donna chiede a Cleveland di trascorrere più tempo con Rallo. Cleveland si unisce a Rallo nel suo hobby preferito: cavalcare una pecora come in un rodeo. Donna non ne è entusiasta e i due devono dedicarsi alla loro passione in segreto; intanto Cleveland Jr. diventa geloso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iqLXzfpi2FGakNMGv5ytbUSW7dZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Corsa d'auto clandestina",
+      "overview": "Donna è ferita nel rendersi conto della distanza che si è creata tra lei e Roberta. Ne parla con Cleveland ma lui si mette a criticare i suoi metodi educativi; così lei si decide a metterlo alla prova per dimostrargli come è difficile gestire una figlia adolescente, e lo lascia con Roberta per una notte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/42gzRQdAIN9l22wLqY37TLSTrr5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "La promozione",
+      "overview": "Tim ottiene una promozione a causa della morte di un collega di lavoro, e la cosa gli dà alla testa. Intanto Rallo fa credere con un trucco a Cleveland Jr. che la tartaruga della classe è in grado di parlare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ppio3B3WnoDRC42EBui4bxCGCUB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Piccoli grandi uomini",
+      "overview": "Cleveland e Donna ottengono dei biglietti per una partita di basket all-star a Los Angeles, ma finiscono presto nei guai perché Cleveland si ubriaca e si mette a insultare i giocatori, che decidono di dargli una lezione di buone maniere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/quwarrlVNqMgEtJwaxyrgUn7T1J.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Il fidanzato di Terry",
+      "overview": "Cleveland fa due scoperte sconvolgenti: la prima è il fatto che Donna non ha mai veramente ottenuto il divorzio dal suo precedente marito, quindi il loro matrimonio non è valido. L'altra è che il suo migliore amico, Terry, è gay e si sta vedendo con un certo Paul.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9B6nCroWQFPDARcgS7t3NmRtOIn.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "La battaglia di Stoolbend",
+      "overview": "Cleveland scopre che il drive-in di Stoolbend, dov'era solito andare in gioventù, è stato chiuso per fallimento, ma riesce a salvarlo difendendolo presso l'assemblea comunale. Lì viene notato da B. Emerson Plunkett II, pro-nipote del fondatore della cittadina, il quale gli chiede di salvare anche il Parco dei Fondatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mPyuhZFPiLpLobCQteOY4YfDaCF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "La truffa",
+      "overview": "Cleveland scopre che i genitori hanno organizzato un mercatino in cui vendono tutti gli oggetti della sua infanzia. Infastidito, corre da loro e li ricompra tutti; ma Donna non vuole che li tenga in casa, così va ad affittare un magazzino. Lì incontra di nuovo i suoi genitori e capisce che stavano vendendo tutto perché non hanno più un soldo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lEGTVMhzxUezLYh0bVmhbsiMmZW.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Una seconda vita",
+      "overview": "Lester investe nell'idea di Cleveland del furgoncino delle birre, perde tutti i suoi risparmi, e quindi decide di suicidarsi. O no? Intanto Rallo è stanco di farsi tagliare i capelli dalla madre e apre il suo negozio da barbiere in cucina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x6INaGzUDXvMchmBUkBqrmNbShM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "L'essenza di Cleveland",
+      "overview": "Cleveland ritrova la sua ex compagna di classe, Patty la cicciona, che da grassona che era ora è diventata magra, affascinante e ha una cotta per lui. Donna è estremamente gelosa e sospettosa del fatto che la donna cerchi l'amicizia di Cleveland.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gdLBftiiE91trqqwKTgAkReMQzh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Incontri ravvicinati",
+      "overview": "Cleveland e i suoi amici si preparano alla gara nautica di Stoolbend, ma quando l'idolo personale di Cleveland si trasferisce in città, diventa la sua assoluta priorità. E quando il nuovo amico gli chiede di entrare nella sua squadra, Cleveland deve prendere una decisione difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yyeMwbgHs8PyPyNDbp1BOUCcKb8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Le ficolimpiadi",
+      "overview": "Cleveland Jr. fa amicizia con Robert, l'ex marito di Donna, e Cleveland è geloso perché teme che il ragazzo creda che Robert sia più figo di lui. Per convincere il figlio del contrario, sfida Robert nelle \"Ficolimpiadi\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hON5tUaOMi22mLjs8F9TCAzHXg1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Lo show di Cleveland",
+      "overview": "Cleveland è stato scelto dal suo capo come conduttore di un programma televisivo sponsorizzato dalla Waterman Cable, ma viene criticato molto negativamente. Intanto, Rallo deve preparare uno spettacolo scolastico assieme a Bernard e Theodore, ma ha dei problemi e si rivolge a Murray.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dw6DnsBjnLtrsFBa8oABx4Sh13t.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "La cioccolata hot",
+      "overview": "Cleveland ha appena terminato il suo fumetto Waderman e vuole andare a San Diego per presentarlo al festival Comic-Con. Qui scopre che Donna ha recitato come protagonista in un film di Robert Rodríguez, La cioccolata hot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tv5EbPLMlD6TTWqsFB0luPlZDHS.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Amici per sempre",
+      "overview": "Cleveland è sconvolto quando scopre che il suo migliore amico, Peter Griffin, è venuto a Stoolbend e non lo ha nemmeno avvisato. Nel tentativo di legare con i ragazzi, Cleveland li porta in campeggio ospitato da Ric Flair.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/owO43DOTgkGyXVwUm2qehQmNeZS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'uragano",
+      "overview": "La famiglia Brown si prepara per andare in crociera, ma arriva un violentissimo uragano. Contro i consigli della televisione e dei familiari, Cleveland rimane in casa, costringendo anche la famiglia a restare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6xHBSOI8cAdEUJOwKM9jZ33M79D.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "La notte di Halloween",
+      "overview": "Rallo e Cleveland tornano atterriti dai rispettivi pigiama party. Donna decide che è arrivato il momento che la smettano di essere così fifoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hVBnDafzj8zFW6HOrppbhjvuK2W.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Junior l'anarchico",
+      "overview": "Cleveland è molto imbarazzato da quando scopre che Cleveland Jr. è l'unico studente di tutta la scuola che è rimasto nell'istituto in un giorno in cui era lecito marinarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iCO4H2YDgGZ80TkYLtNq40ouEHM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Yemen Party",
+      "overview": "Cleveland si infiltra in un gruppo di supporto di sole donne dopo che Donna comincia a lamentarsi del modo in cui la tratta. Rallo e Cleveland Jr. cercano di fermare un bullo che assilla i ragazzini al parco giochi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iYAivCw5UG82DqRSBRdAWD0NwBn.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Vecchia a caccia di dote",
+      "overview": "Rallo scopre che la nuova fidanzata del suo maturo amico Murray è interessata solo ai suoi soldi: cerca, così, di impedire a Murray di commettere un grave errore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o8Td44uqRSkZJTb96dOXTgGYnWQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Poco duri a morire",
+      "overview": "Per passare il tempo mentre partecipano ad un noiosissimo presepe vivente, Cleveland racconta ai suoi familiari la sua personale versione della storia del film d'azione Die Hard.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3gHJtJbTHZwlTLEEN6UJ9IZjqQH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Fuga d'amore",
+      "overview": "Cleveland spinge Junior ad invitare a cena una ragazza e quando scopre che si è fidanzato con una bellissima sedicenne latina, Cecilia Moreno, lo racconta subito ai suoi amici del bar, i quali lo fanno diventare geloso del figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4xVHuFFLc2IoIIa9apDUAVRWkid.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Benvenuta señorita",
+      "overview": "Dopo che Choni si trasferisce nel quartiere, Cleveland decide che è tempo per interessarsi di più alla questione delle differenze razziali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFqOjfHGbr9B5Spg6MsFKu6XvXA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Ballando con Stoolbend",
+      "overview": "A Stoolbend si svolge l'annuale gara di ballo. Donna ha partecipato sin dagli anni '90 con l'ex marito Robert, ma hanno sempre perso contro i genitori di Cleveland, Treno Merci e Cookie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2StX9J4dBBypmV0ZElHffpJULDx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Magico Brown",
+      "overview": "Rallo si appassiona al mondo della magia ed esorta Cleveland a portarlo alla relativa scuola, dove vengono scambiati per un ventriloquo ed il suo pupazzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kyp5yix7e13BsO55HtNSbl7zjvc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Cleveland il sordo",
+      "overview": "Donna ha una crisi di mezz'età e Cleveland deve trovare un modo per andare a caccia con i suoi amici senza che Donna lo scopra. Tuttavia un incidente durante la battuta di caccia lascia Cleveland con una leggera sordità e questo crea dei problemi con Donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bCfdnaMWEypSXz9iOQe2UCsBdC2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Gamberi e pirati",
+      "overview": "Cleveland diventa dipendente da pillole alla caffeina per camionisti, così parenti e amici lo fanno ricoverare in un centro di recupero. Decide di scappare per poter partire per una crociera a tema (dove i suoi familiari sono andati senza di lui), ma viene catturato da dei pirati somali. Nell'episodio fa un brevissimo cameo Hank Hill, protagonista della serie animata King of the Hill.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eFWj7jgvXi0izlY2ssm9TCLns2l.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Sfida in famiglia",
+      "overview": "Quando Treno Merci inizia a passare molto tempo col nipote, Cleveland diventa molto geloso di Junior e chiede a suo padre perché con lui non si è mai comportato come un papà avrebbe dovuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zwcPdHy5lOnEwXDz31KgojJUnWG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Crisi d'identità",
+      "overview": "Cleveland vince una competizione danzante per accaparrarsi il biglietto per il concerto di Justin Bieber e viene dichiarato \"Il nero più bianco d'America\". Cleveland non riesce a liberarsi del nuovo status e cerca di scoprire quali siano in realtà le sue radici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c7uevcqK4b3EQWat90j0aDFOlK8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Il re dell'hip hop",
+      "overview": "Cleveland fa ingelosire Donna quando si avvicina troppo a una collega, Tori. Intanto Rallo e Cleveland Jr. girano un video del luogo di lavoro di Cleveland con una bella colonna sonora e una volta su YouTube cattura l'attenzione di un grosso produttore musicale. Ma le cose si mettono male quando quest'ultimo professa il suo amore per Donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ppGjZL3yKVvXF2fj3MndmMHq7sP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Burlone americano",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pbKQAzoO5xxEo8yrCiptLYWulPT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Un giro per il campus",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AwcmP11uoimoJlO7wNJpD8g82GN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Bugie per amore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8FVNqQiidYAL3hSBmooabmgJBHe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il genio della tazza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hkpbtoFE15gsyAdTepnm1LK5KMh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "La festa della mamma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uyZwQ3TAoZLoPgyDu8cHqaVRB18.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "La festa di fine anno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yAHA4CNjBuFzwpPqj4LcaMS3Aoy.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Fuga da Goochland",
+      "overview": "È il giorno di Halloween. Cleveland e i suoi amici tornano al loro liceo a Goochland in occasione della partita di calcio annuale. La sera stessa, Federline distrugge l'auto di Chet Butler, grande nemico di Cleveland, così devono trovare un modo per sfuggire dal loro nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3NCQ6pLlsis525v5XnYraZM3TPY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "A tutto rap",
+      "overview": "Kenny West, ormai famoso e ricco grazie alla canzone scritta in collaborazione con Cleveland, torna a Stoolblend. Cleveland lo incontra poiché era incaricato di riparare la sua televisione e scopre che Kenny appartiene alla segreta setta degli \"Illuminati dell'hip hop\" assieme a will.i.am, Questlove, Bruno Mars e Nicki Minaj.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3doRWVIWKCOpvrdtSVurphELQzl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Un Ringraziamento generale",
+      "overview": "Cleveland e i suoi amici accompagnano Holt all'aeroporto, ma quest'ultimo perde il volo. Così tutti insieme si recano a bere una birra, ma in giro non c'è nessun pub. Quando Cleveland scopre che Holt non ha programmi per il Giorno del ringraziamento, gli chiede di badare a Rallo mentre lui e gli altri vanno ad aprire un nuovo pub all'aeroporto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xSW7u8uLIhWzc0hFiI7OtNLilAq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Caccia al tacchino",
+      "overview": "Cleveland porta il figlio a caccia di tacchini, ma Cleveland Jr.si rifiuta di sparare al povero animale. Il padre allora impugna il fucile, ma sbaglia mira e, invece di colpire il tacchino, si spara. Finito in ospedale, capisce il dolore che prova un animale quando gli viene sparato addosso, quindi decide di manifestare con Cleveland Jr. contro l'uccisione dei tacchini nel recinto di Lester.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/11bJbQ88cbncFzuUtOeSZF215b2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Uomini e donne",
+      "overview": "Rallo è cresciuto e Donna confida a Cleveland che vorrebbe un altro figlio. All'inizio il marito è contrario, ma dopo aver visto il film Senti chi parla, decide di accontentare il desiderio della moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nH5GgYRRv3nsA2Mbpx7wzzHEogD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Angelo di Natale",
+      "overview": "Natale si avvicina e la famiglia Brown/Tubbs va a dare una mano nella cucina di un ricovero per senzatetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uDXwKpeoYfEz6tIWhxLOhhfeCsi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Il re della frode",
+      "overview": "Cleveland vuole far colpo su suo padre Levon, così chiede all'ex marito di Donna, Robert, di insegnargli a diventare un frodatore. Cleveland segue i consigli di Robert nella speranza di conquistare l'ammirazione di Levon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3h7RVsalgmTEcTffwxgdflV4duq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il Cleveland Show nel mondo",
+      "overview": "Un viaggio in giro intorno al mondo con la famiglia Brown-Tubbs con le versioni messicana, italiana, tedesca e giapponese di The Cleveland Show.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eMzkYRD2jhXuYHktxcF4ZQY0vcc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Voti nunziali",
+      "overview": "Cleveland e Donna rinnovano i loro voti nuziali, ma quando Cleveland legge il suo discorso in pubblico, Donna si rende conto che viene solo usata e che il marito non ricambia i suoi sentimenti. Così Donna trascina Cleveland da un consulente matrimoniale, il quale in ogni discorso sembra dare ragione solamente alla moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gthC1yu5gn1Xksh40T0tctnOQgu.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Anniversario di matrimonio",
+      "overview": "Cookie, la madre di Cleveland, lascia il suo marito Treno merci perché non solo si è dimenticato il loro anniversario, ma la tradisce con delle ragazzine più giovani di lei. Così, stanca di essere trattata male dal marito, scappa con George Clinton and the P-Funk All-Star dopo aver assistito a un suo concerto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rUwELqrp9BxWF1O7uIhCTIYPoXe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "L'eroe dei nullafacenti",
+      "overview": "A lavoro Cleveland firma un contratto dove accetta di prendere sei mesi di aspettativa dal lavoro. Ma non sa come dirlo a Donna, perché la dovrà obbligatoriamente aiutarla nelle faccende domestiche. Per evitare ciò, Cleveland finge di essere stato licenziato e di andare a cercare lavoro ogni giorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lu7lTTLZgyLyPbIEykgEew4HSQc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Brilli e citrulli",
+      "overview": "Donna porta Rallo a giocare a bowling. Ovviamente, essendo un bambino, gli viene messa la pista facilitata con le barriere di lato e quindi non sbaglia un colpo. Dopo una partita vinta a forza di Strike si convince di essere un campione di bowling, deridendo sua madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AgcPLWycbpExuvUqeH6FdYQPF2u.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Un roditore",
+      "overview": "La madre di Donna, dopo tanto tempo di assenza, torna a far visita alla figlia e alla famiglia. Durante il soggiorno a casa Brown, la famiglia scopre che un topo ha fatto la tana nella cucina. Donna e i bambini decidono di andare a vivere dalla nonna fino a quando Cleveland non avrà ucciso il roditore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/og2dk5yvdlVLV0wea6KTeIjkd6O.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "I postumi della sbornia",
+      "overview": "Donna si candida per il consiglio scolastico, ma cerca di tenere lontano Cleveland, che riesce di solito a metterla in imbarazzo col suo comportamento. Quando Cleveland scopre che la moglie paga un uomo per fingersi suo marito alle conferenze, va su tutte le furie e capisce di non essere apprezzato da Donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Tjr6Rr0o6ivlsOiLB4MS5QP8ou.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Sognando la California",
+      "overview": "Cleveland è infelice della sua vita a Stoolbend e supplica in tutti i modi la famiglia per andare a vivere in California e coronare il suo sogno di essere uno scout di baseball.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3kwmfSXbH7waWvdZvqHD9MXErsx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Sulle tracce dell'assassino",
+      "overview": "Donna subisce un torto da Arianna l'Orso e Cleveland si vendica per lei, scagliando di nascosto delle uova contro la casa di Arianna. Quando Donna lo scopre, è entusiasta del gesto del marito e, per ogni minimo inconveniente, manda il marito a lanciare uova contro chi le fa uno spregio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7oe6fAwRWGl34x0PmFUwFfet7ua.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Gastronomia molecolare",
+      "overview": "Donna costringe Cleveland a farsi visitare dal dottor Fist. La visita va bene, ma il fatto che nei giorni seguenti il dottore continui a chiamare Cleveland per ulteriori esami, lo preoccupa un pò.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tH5jq8n2NXZBkfnL6sD2ELxrI8R.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Schizzetto della libertà",
+      "overview": "Durante la recita di beneficenza degli scout, Donna nota l'educazione e il rispetto che hanno gli scout, quindi costringe Rallo ad unirsi a loro. Quest'ultimo è contrario e arrabbiatissimo, ma Junior cerca di convincerlo che poi non è così male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o2urCaIeGAXRGPqBNyrUbI4dJmZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Incontro pericoloso",
+      "overview": "Rallo va a trovare suo padre Robert a Stoolbend East e, siccome ha fatto tutto il viaggio da solo, gli vuole così dimostrare che ormai è diventato grande e non è più un bambino. Ma il babbo riceve una telefonata e deve necessariamente andare via per un giorno nel Maryland, lasciando Rallo solo nell'appartamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3GYUw1cRb42x6cgM4t7mp2PNd87.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Uomini e pidocchi",
+      "overview": "Rallo è molto conosciuto a scuola perché dà soprannomi divertenti che però umiliano i suoi compagni di classe. Un giorno arriva la comunicazione che la scuola molti alunni hanno contratto la pediculosi. Donna, controllando la cute di Rallo, scopre che anche lui ha preso i pidocchi, così è costretta a rasargli i capelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/da5ZtZDtHronINB2wEDVGZ4S3UC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Il signore e la signora Brown",
+      "overview": "Cleveland e sua madre Cookie fingono di essere marito e moglie per riuscire ad entrare in un club privato, composto per la maggior parte da persone molto anziane, che passano la loro giornata a divertirsi con giochi di società. Entrambi godono dei servizi offerti dal club, ma i rapporti tra loro si trasformano in quelli tipici di una coppia sposata da anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uYnoXbvzNyGq0CP2Fg96HtzYFWo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Treno pazzo",
+      "overview": "Cleveland nota che, per la prima volta, suo padre si dimostra gentile e ben disposto nei suo confronti. Ma, fatto visitare dal Dottor Fist, si scopre che Treno Merci ha abusato di medicinali e quindi è diventato pazzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kpzaiw6tQ9KzZC1vHUFwRWCHiNv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "La ruota della famiglia",
+      "overview": "Cleveland e Donna sono esausti di accompagnare ovunque Roberta, Junior e Rallo e sentono il bisogno di un aiuto così radunano tutta la famiglia al fine di convincerla a collaborare con loro per rendere le giornate il meno stancanti possibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jBGAZvmRH4usBuDMJlmr6Fa0USo.jpg",
+      "runtime": 22
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il peperoncino",
+      "overview": "Lieve, medio, piccante... infernale. Dalla paprika al Ghost Pepper, scopri come il peperoncino si sia saldamente radicato nella nostra identità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cradirI34L1Wn3LDweruiyKUlV5.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Il tonno",
+      "overview": "Un tempo snobbato e ora ricercato come bene di lusso: quella del tonno rosso è una delle storie più tumultuose del mondo alimentare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e2kOX1Ns1JETz8IHuQ9a3e8Qdcn.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Il sale",
+      "overview": "Il cibo che mangiamo. Il sudore sulla nostra pelle. Il sale plasma tutto ciò che ci circonda. La sua storia è la nostra storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Gwb3LNrejXusWBozl2mBLVecOq.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 4,
+      "title": "La banana",
+      "overview": "Esistono oltre 1500 varietà di banane, eppure la maggior parte di noi ne ha assaggiata solo una. Perché? E cosa ci perdiamo quando una sola varietà ha la meglio?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/14n40utR9agnY6Jny5dXopgaVpN.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 5,
+      "title": "Il maiale",
+      "overview": "Nella Spagna occidentale sorge La Alberca, un pittoresco villaggio i cui abitanti hanno un modo unico al mondo di celebrare un animale: il maiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/91nm2FsiQgLTzhJSFChP3pWLs6T.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Il riso",
+      "overview": "Per millenni, il riso ha alimentato l’umanità. Ma con l’aumento esponenziale della domanda globale, il futuro della produzione di riso è sempre più a rischio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Fd4ofviGrRLJSPWuJyCss5uVzF.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 7,
+      "title": "Il caffè",
+      "overview": "Segui un chicco di caffè dall’albero alla tazza per scoprire la complicata storia, le straordinarie abilità e le collaborazioni uniche che si celano dietro la bevanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/irZZt0LgqwbXPxqfykG69chJUao.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 8,
+      "title": "Il mais",
+      "overview": "Non più solo una pianta, il mais è un tassello fondamentale della società moderna. Ma cosa significa il suo dominio per il futuro dell’alimentazione e per noi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n0v0eT87ssY8xO7z8May3At1QIH.jpg",
+      "runtime": 42
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Incontro di basket",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nd3mJMRS578imlA3X0IkE0YwWCa.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Teorie speciali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xDwHzDs9fgZRiy5sD5ckWfBpFtv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Obbligo e verità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aYMvqiMRD1PPe77aUPAUuuy9Ri2.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "La guardia del corpo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6dkBqgT8Gww9ZtIwYfSWWXNDRvY.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Uno scherzo di troppo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ViJEm8m5Oy2Iv7SsvCSlOM7tl4.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Studenti sul set",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zutMNRyTgxzK8fw8HHxs2Ryc4pk.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "La febbre del teatro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5eYee7tEzrYrzQCOuikhcdxMqcT.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "L'appuntamento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fz3KbCLOxtwEuqs3GI2X5NYn1HF.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Il prezzo del successo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9aDBUsTdsFH6r9W2YTvBz0OyIkK.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Trattative d'affari",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cs4StdaBaDixDOEoU9gZJ9j7vRy.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Disk Golf",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vgc7aEYbh7VQ1tIyslgPLx8ndmF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Le affinità elettive",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sVRR2fgLFxHWAoEdeRvjdwVcNO1.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Festa in spiaggia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/htSBq0F4NWK5w1x13iRAG9pH0wi.jpg",
+      "runtime": 23
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Ritorno alla PCA",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/21D6rAd87j79NNATVW0lzpboPSj.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "La Capsula dei Ricordi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kCtbNd6RVlWoEdkLF3f575aABeg.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Una Presidenza per Due",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rNMdrlAXG8aGAsgfejpMYhHEYLX.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "La Casa Stregata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rCSBLYgDKLd4Pgp6UG9fqBl8bqW.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Una Ragazza per Dustin",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/R60OMF8wy4QIL8tjjmQgR21d9T.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Il Chase e Michael Show",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aOUdCRkAz4DJRvDTYYJWIgxmOwY.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Per un posto al sole",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gPk7NG8JCpUviowshiWyCZuxr82.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Sfide fra robots",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r0kPzVizqzDSkr6MBp7xJIj6X4s.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "A Lola piace Chase",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hUqmqbyT01Lsdv0jKWXE4uzyzDd.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Vacanze di primavera - Parte 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jtk2b9l2ytWJq6PAgXDqOzlabvj.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "Vacanze di primavera - Parte 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ArAVIvqYwqkzRbYN2vdUq474kjw.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "Persone all'asta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Es36qfQAyEkRGzBs4tD9gn1Hce.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 13,
+      "title": "L'Alpaca di Quinn",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4VY0SGdAY3cDokBG35SW9Wyz2n0.jpg",
+      "runtime": 24
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La notizia di Chase",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zG3vJaitYC8QYLxjtSvhbxwNCCB.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "La ragazza di Chase",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m1WBnakH9XLIMVkw0WpdQNxLuM.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Il nuovo preside",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tMk2VWpXCHTvgJzoQqT70OEFZxC.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Il tutor di Zoey",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/93a3IZ4MXt7yUds0JpMAgbDG1Nl.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Il grande Vince Blake",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4HPVadAoCfIhNhnanAAt0BOMyVm.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "La Società dei Martelli d'Argento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q275Cnko2yTqwumH2op3ZI57gYh.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Michael innamorato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u1B8boKoNrJkuoshwy5zGox2XXw.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Il torneo di wrestling",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uwcEH4feIV695DO3jmmyGuykbn7.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "Il palloncino di Zoey",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pFuHguEqHbVe4saXIwKXlzVmCZE.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Una festa dal sapore amaro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hBcQY5V5ZrhtjyetB8TZ0f1T8ea.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "L'appuntamento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tgoPCZVy3zs7JPTuig5cqHMu3fY.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "La radio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tcJZik5PaWIfHOrPw4TfQ706V5s.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 13,
+      "title": "Una rivale per Quinn",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ungYJV7BvHCWUANhtgSoozEpGlo.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 14,
+      "title": "Gara di ballo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1OW9Vmoe3CnQDjt4Wf4uOsJAOON.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 15,
+      "title": "Favori a catena",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5QCX9TSfAi3axOZB37kvE1k4Zn0.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 16,
+      "title": "Le costate di Zoey",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8tVSgm5PXWpcvJGNbkvSk14BT7x.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 17,
+      "title": "La maledizione della PCA - prima parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tqQ8aa5BqJUljv8wKFhJf1GrYOQ.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 18,
+      "title": "La maledizione della PCA - seconda parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/izFT1QNkJhRaZgFUDRtfaVQQvKq.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 19,
+      "title": "Il nuovo slang",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tewo3IDkHbP0XvTJMMx4V1VbPrx.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 20,
+      "title": "Un sorteggio... sospetto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rgEPzGMM2ilJA6TWHdd0N24voBD.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 21,
+      "title": "Chi la dura la vince",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6wDyLLnror9DEWWUILnNqUqFySn.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 22,
+      "title": "Miss PCA",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xBORrvPlPOV7XCoFWITrUBN13CE.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 23,
+      "title": "Il guaio di essere ricchi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/roMHPbmDtLMS8icvYnjDtCDSPZj.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 24,
+      "title": "Arrivederci, Zoey - prima parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ukL7Kde504wUugQzR4XCVREq8vd.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 25,
+      "title": "Arrivederci, Zoey - seconda parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i7VoH1N6Au76VOxl6gsaL5iYef8.jpg",
+      "runtime": 24
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Scambio di posto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVARYBaNIptKWPYOPld3ASJ0f06.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Una petizione per Coco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5shJcBoUCrFnAmySXemhfuV2CRs.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Arresti dormitoriali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yUNw51dTsXxhhLI3SAmkvgL7TTe.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Pettegolezzi amorosi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kLdDcClDKY0nx8mqVovpYJFzaVJ.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Chi s'arrabbia è perduto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rXa6gfkNat3qlsO1gWwFpGY1ZtX.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Prendersi e lasciarsi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2E1vO0ugYC1Sr76qzHtXq3fzRbX.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "La maratona di beneficenza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iSZzXE8HTYa14GiEAAXMgrBZeLs.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Il nuovo Vince",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eHcQ8gGZVcACyt9HdAtJr7u8UK4.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "Cena per due...di troppo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6CfRP44XB5ghoCT2Ti3KRjpk0hi.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "La guerra del caffè",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6SHZaZuWnmnHX0TYj3bTDkixgDN.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "Vinci la tua paura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3VpeIKkCwKKjRGk9TRoGXrO1kxy.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "Vecchi e nuovi amori (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7TREnsYZUzQiHo3UWLK6kIL2tPU.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 13,
+      "title": "Vecchi e nuovi amori (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3OKtoG1pUX9duuc3guM9ZR0rJqQ.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 14,
+      "title": "Sull'onda dei ricordi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x4qQinUzp31J3xOUrgGe4ncWekM.jpg",
+      "runtime": 24
+    }
+  ]
+}

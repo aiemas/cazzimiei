@@ -1,0 +1,62 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Le radici della cucina americana",
+      "overview": "La ricerca delle radici del cibo afroamericano arriva in Benin, dove gombo e igname spopolano e i piatti di pesce e mais di prima della schiavitù regnano in tavola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/27hpBXy1gqgjblvf2wYzREeUOtt.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Il regno del riso",
+      "overview": "In Carolina, Stephen valuta il costo umano del riso e la storia del maiale con la chef Gullah BJ Dennis e con chi mantiene ancora vive le tradizioni culinarie nere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1LRTG7gbfYzNR4y0Jnkm0XTMY2E.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Gli chef dei padri fondatori",
+      "overview": "Dai maccheroni al formaggio fino al prosciutto della Virginia, i famosi chef schiavi di Jefferson e Washington James Hemings ed Hercules hanno lasciato il segno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTUuUq6iLM8BS07dBGVo5yhAb2y.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Libertà",
+      "overview": "La punta di petto di manzo alla brace incontra l'agnello senegalese quando Stephen va in Texas per cavalcare con i cowboy neri e gustare le torte di Jerrelle Guy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5UXcWW8RTeuy7XXiAqzNUQkGIfN.jpg",
+      "runtime": 51
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Cibo per il viaggio",
+      "overview": "Dal gumbo ai fagioli dall'occhio, gli ingredienti africani definiscono i piatti caratteristici di New Orleans. Più a nord la Grande migrazione ispira la gastronomia di Chicago.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qRMTPU4krZ8RODgAKiX4tkDvk9C.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "La mecca della cultura nera",
+      "overview": "Ad Harlem lo chef Charles Gabriel svela il segreto del suo pollo fritto, mentre altri pionieri raccontano aneddoti sui legami tra i loro antenati e il cibo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/loMzepnkRK966bgIKAUKO1d3Mzr.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "La resistenza",
+      "overview": "Stephen conosce alcuni ex studenti attivisti di Atlanta e rende omaggio all'eredità degli chef e dei pasticceri che hanno alimentato e finanziato il movimento per i diritti civili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lnjWuCnGzNiyVz3evGYn3bEuyWj.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Nutrire la cultura",
+      "overview": "Un membro dei Black Panther ripensa all'importanza del programma per le colazioni gratuite. Alcuni esperti si ritrovano a una cena speciale e discutono di temi razziali e cibo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aV21ewdKddUjxIXGi1urxAq0u48.jpg",
+      "runtime": 51
+    }
+  ]
+}

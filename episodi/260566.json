@@ -1,0 +1,102 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Sette delle più forti squadre di rugby coreane scendono in campo per aggiudicarsi l'ambito trofeo. Tra crescenti tensioni, la loro prima sfida prepara il terreno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/QC3eInFoaAowWEJRl7ogZcXWde.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Il secondo round richiede strategia, velocità e forza. Korea University e Yonsei University si scontrano mentre un profondo orgoglio di appartenenza fomenta la loro rivalità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wbK22B8X71UjevvAXpf7QbaT23.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Nel round finale che decide gli accoppiamenti si svolge un'estenuante gara di calci. In questa intensa prova di forza, il destino di ogni squadra dipende da un solo giocatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qNOlrYu1YB48jPnNQoVbXujT6uQ.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La prima partita regala un'emozione inaspettata, dando vita a un'entusiasmante prova di forza che nessuno avrebbe potuto prevedere: alla fine, chi avrà la meglio?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xIkpR9vi4Iy1pbtkSMHu9wLqZqS.jpg",
+      "runtime": 86
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Nel secondo quarto di finale, le agguerrite rivali Hyundai Glovis e POSCO E&C tornano a scontrarsi in una competizione spietata, ognuna alla ricerca di un'occasione di riscatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fwKs2FwB8Jl2RqvyRGIKxAhd2sd.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Inizia il secondo tempo di una partita emozionante e i falli di una squadra fanno precipitare la situazione nell'incertezza. Ma l'incontro resta avvincente fino alla fine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/70oa868fvKXnurH4WMUPeYCbNqk.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Gli irrigatori entrano in azione per un quarto di finale sul bagnato. Una serie di calci piazzati dà a una squadra un vantaggio risicato, ma un incidente la rende vulnerabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mVek41Dhql93Jc2a4rG6IC6z2uG.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "I giocatori continuano ad affrontare la partita sul bagnato, consumando ogni briciola di energia. Poi le due squadre si scontrano nella prima semifinale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wAVNr6EAzPFUCLp09NvseQh1xgH.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "La prima semifinale inizia e una delle squadre ottiene subito un notevole vantaggio. Ma ben presto deve fare i conti con le conseguenze dei ripetuti falli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ygQsz4zYS3LDA8yoLAXhM7sKTr9.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "La prima semifinale si conclude dopo una partita agguerrita. Inizia la seconda, un incontro importante per una delle squadre... che con un'azione superba passa subito in vantaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nzbiMKB0ytuHnBxGPAIJijOGopM.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "La partita si evolve in una resa dei conti mozzafiato con le squadre impegnate in continui contropiedi, finché un discorso d'incoraggiamento non innesca una poderosa rimonta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x8f8jJh2iYvuiTNaSQ8v5x2HJ7r.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "Una partita avvincente vede i giocatori lottare fino alla fine e culmina in un emozionante festeggiamento. Ma presto inizierà la tanto attesa finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wxf5GR9kuHBgANlSjnYYVEDKu7w.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "Un'intensa finale si svolge con ottime prestazioni da entrambe le parti, soprattutto quando un calcio piazzato non realizzato si trasforma in una potenziale meta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zOQGIcdKQDCrQplvHt4RvqeyHcL.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "I giocatori danno il massimo ma la finale non lascia intravedere un chiaro vincitore. Mentre il tempo scorre e la posta in gioco è sempre più alta, chi si aggiudicherà il trofeo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A3XKwuKJ8RdTrnQmDYokpOhNx9k.jpg",
+      "runtime": 74
+    }
+  ]
+}

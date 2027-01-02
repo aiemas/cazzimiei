@@ -1,0 +1,880 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'alba delle tartarughe (prima parte)",
+      "overview": "Quando Splinter permette ai suoi figli adolescenti, le Tartarughe Ninja, di visitare la superficie per la prima volta, scoprono che il mondo di superficie non è così semplice come sembra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8bT1ni9HyOiJmHwhkIEmYPE96Wy.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "L'alba delle tartarughe (seconda parte)",
+      "overview": "Quando Splinter permette ai suoi figli adolescenti, le Tartarughe Ninja, di visitare la superficie per la prima volta, scoprono che il mondo di superficie non è così semplice come sembra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/snkURCmD2NNcwYsdKDcthvBP7bA.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 3,
+      "title": "Un carattere difficile",
+      "overview": "Durante uno scontro con i Kraang, Raph perde le staffe quando viene insultato da un caustico newyorkese di nome Vic che riprende le tartarughe e minaccia di esporle al mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uDdqUKRUMEvbCUnl9ySEANfPg2w.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Un nuovo amico, un vecchio nemico",
+      "overview": "Per dimostrare che le tartarughe possono essere amiche degli umani, Michelangelo usa un sito di social network per fare amicizia con Chris Bradford, un famoso artista marziale che è segretamente il miglior luogotenente di Shredder.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lhZOmlF9kId5ki3S7FMogTCq2l6.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "L'armatura di Baxter Stockman",
+      "overview": "Quando le Tartarughe escono di soppiatto contro gli ordini del Maestro Splinter, combattono Baxter Stockman, un frenetico ex inventore del TCRI che indossa un'armatura da battaglia meccanica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3aPhnlXeUmpkCglJ3dHcTqIjdFc.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Metalhead",
+      "overview": "Stanco di usare un semplice Bo per combattere l'avanzato Kraang, Donatello crea Metalhead, un robot telecomandato, per combattere al suo posto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lrLGexJcXgiBspbwgrAzN8eo3ho.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Lo strano caso del dottor Rockwell",
+      "overview": "Quando Donatello e April iniziano a indagare sulla scomparsa di uno scienziato, scoprono invece la cospirazione di una bizzarra scimmia psichica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eeoA6VxdSwjJTFoFr2KYnO5EpeO.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "I Dragoni Purpurei",
+      "overview": "Leonardo teme che il suo atto di pietà sia tornato a perseguitarlo quando Xever tiene in ostaggio il proprietario di un negozio di noodle locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/15hD7izqDRui6PIgRVwZb2PPE6i.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Scontro diretto",
+      "overview": "Dopo che April riceve un avvertimento da suo padre imprigionato, lei e le Tartarughe intraprendono una missione per salvarlo e impedire ai Kraang di far esplodere una bomba mutagena in città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bRbAfKHaZk3OV7jHseI98SZVrV8.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Panico nelle fogne",
+      "overview": "Le tartarughe devono difendere la loro casa nelle fogne quando gli scagnozzi di Shredder cercano di distruggerla con una pericolosa sostanza chimica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zKupg5RNskECG6EcNs3ha7FmWsU.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Acchiappatopi all'attacco",
+      "overview": "Quando le minacce simultanee dei Purple Dragons e dei Mouser meccanici di Baxter Stockman costringono le Tartarughe a dividersi in due gruppi, Michelangelo e Donatello cercano di dimostrare che la loro \"Squadra B\" è preziosa quanto la \"Squadra A\" di Raffaello e Leonardo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zGtJLyuDzpSwIf7S9yPuxmobYgI.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Il Re dei Topi",
+      "overview": "Michelangelo fa amicizia con un alligatore mutante, Leatherhead, che possiede uno strano pezzo di tecnologia Kraang.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4ttoo71D7afnddcWC9P6Y6IBkEW.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Un mostruoso mutante",
+      "overview": "Le Tartarughe devono combattere un nuovo nemico che minaccia di impadronirsi della città e della mente di Splinter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/57ZAm6zTjpe0zSRC8TU24lO3iM1.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Una nuova ragazza in città",
+      "overview": "Leonardo, stanco delle continue critiche di Raffaello, lascia che il fratello si cimenti per un po' al comando della squadra. Nel frattempo, Leonardo incontra una bella e pericolosa ninja che cerca di attirare Leonardo verso il lato oscuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t6pC1ht1VSUwKsZZqjrKPi7gbE9.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Mai fidarsi del nemico",
+      "overview": "Le tartarughe ottengono il loro primo assaggio di scuola superiore quando il progetto scolastico di April attira l'attenzione di Kraang.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q82NhdPFPBBAgLH7jv2AvKSPfn7.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Il Polverizzatore",
+      "overview": "Le Tartarughe incontrano il loro primo fanboy quando un aspirante eroe adolescente decide di combattere il crimine e travestirsi da \"Il Polverizzatore\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cDSqaDq26mtFBgxZwLyctLhcoB2.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "TCRI",
+      "overview": "Irrompendo nell'ambiente ostile del quartier generale della T.C.R.I, le Tartarughe scoprono il vero intento dei Kraang e decidono di fermare l'invasione dei Kraang una volta per tutte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/35fsCJdK8XzDG0AACT3rxcPeKwE.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Stermina scarafaggi",
+      "overview": "Mentre le tartarughe cercano di sventare un complotto per l'invasione dei Kraang, vengono cacciate da uno scarafaggio gigante e indistruttibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2zZz8JEsDzaJiqtLOIiO79NRDhk.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "Lo stratagemma di Baxter",
+      "overview": "Stufo di essere umiliato da Fishface e Dogpound e sconfitto dalle Tartarughe, Baxter Stockman cerca vendetta attirando entrambe le parti in un labirinto mortale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kWYJs9HgQF5mDommVmKiH3e7tgb.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "Il nemico del mio nemico",
+      "overview": "Dopo aver visto i Kraang in azione, Karai si rende conto della gravità della minaccia aliena e si avvicina alle Tartarughe per proporre un'alleanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ySKWBBTcLwRjuQH2sOZf43lYnG.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 21,
+      "title": "La vendetta di Karai",
+      "overview": "Mentre le tartarughe si stanno infiltrando in una base sottomarina Kraang, il clan del piede tenta di catturare April, costringendola a difendersi da sola in una battaglia di ingegno contro Karai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zL0XNCk2pQr2QVfOY1QchkaRTlt.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 22,
+      "title": "Il ritorno del Polverizzatore",
+      "overview": "Quando Shredder progetta di creare un temibile esercito di mutanti, le tartarughe non hanno altra scelta che fare affidamento sull'aiuto del nuovo membro del clan del piede: il polverizzatore!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9SI2qsxANPyemsPB2ZWdfUIde3S.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 23,
+      "title": "La vespa mutante",
+      "overview": "Michelangelo deve combattere i suoi fratelli quando cadono sotto il controllo di una vespa parassita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eJZo0eU9mgq4ErcfH8Mj1xyc067.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 24,
+      "title": "Operazione: fuga",
+      "overview": "Donatello irrompe in un centro di detenzione segreto dei Kraang per salvare Kirby O'Neil, ma finisce intrappolato all'interno con un prigioniero mortale noto come Newtralizer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFipndfVOg6sSucHn0fopbrhwQo.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 25,
+      "title": "Atto finale (prima parte)",
+      "overview": "Le Tartarughe si impegnano in una battaglia molto difficile mentre attaccano disperatamente l'edificio del T.C.R.I.. La loro missione consiste nell'abbattere il portale Kraang e salvare il mondo....",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y99PRrEr7iGLyTagNl6XocvNa7y.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 26,
+      "title": "Atto finale (seconda parte)",
+      "overview": "Le Tartarughe si impegnano in una battaglia molto difficile mentre attaccano disperatamente l'edificio del T.C.R.I.. La loro missione consiste nell'abbattere il portale Kraang e salvare il mondo....",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ni2MagCqNAo0Gl15lcEQ7Cr6FbV.jpg",
+      "runtime": 23
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "La mutazione continua",
+      "overview": "Le Tartarughe scoprono che i Kraang sono sopravvissuti al loro precedente scontro e hanno disseminato contenitori mutageni in tutta New York City.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jC7ez7WM9sTgqh3K2OxpPQIj6qq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'invasione degli scoiattoli mutanti",
+      "overview": "Mentre inseguono il mutageno, le Tartarughe riportano uno scoiattolo mutato nella tana. Quando inizia a moltiplicarsi, le Tartarughe devono dare la caccia agli scoiattoli mutanti e impedire loro di scappare in città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9FuUEYJeOpY6NiBLxnMf9BzVoG1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Obbedire agli ordini",
+      "overview": "Le Tartarughe affrontano un esercito di soldati robot; Karai cattura Leonardo e lo costringe a combattere contro ninja in grado di adattarsi a ogni sua mossa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k3GlC8IXj0jwEWFzC0BFAZlN6By.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Mutagen Man",
+      "overview": "Donatello sperimenta con il mutageno nel tentativo di trovare una cura per il padre mutato di April. Ma uno dei suoi esperimenti va male e viene liberato in città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eqrFwiM8P5fj2WKMcjNUxoxCE4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "La Tarta-Acne",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ouicx4wVvbV2PrVnNeQS6pQyuBN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Obiettivo: April O'Neil",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p2F0frVaF8tjkU0r6JOCCXWscNk.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Una nuova tartaruga",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h7ZcmldOqVRLkX36Fl9pZOjTIIl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il buono, il brutto e Casey Jones",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tayCSQ7NzhCgt5LmNIy6r0wxKlq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "La cospirazione dei Kraang",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lAPzxvAbUQKkT0lXYFoYeY7GuGv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il fungo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zkEADbDGzxxGzzSXbGy3mT1B9I7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Metalhead 2.0",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rJ6Xl9mGfBpazecH2JF9Hjd6zHA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Uomini e topi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oXGHCaeUAFa5JYWNWsIWSQQqpUA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "L'attacco dei vermi spaziali (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bcGeoRSeKjwnm8rbMVTWlJK6zK8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "L'attacco dei vermi spaziali (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9dKCTbqyf0f6URlTMzmvvudfTu8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Labirinti e mutanti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mcADb3mxoiKFIgrepvliNuTaBpc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "La mutazione di Baxter Stockman",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cOqNdH1f6Rcy0aN77KSVcPNwpt7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "I nuovi nemici dei Kraang",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2FHP5Akilb3j4foenCKBItz2nmy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Pizza Face",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h2c3jLw0MBwSy9LhdYd6QZsgNGK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "La rabbia di Tiger Claw",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ERqgFoxQGaEr4DbCgOLb0mGmpp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "La leggenda di Kuro Kabuto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bU0nlzOBgz5sNRoPRmFobp3Esp0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Piano 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nJQ4K1yAIBe9700FIFGX5xAUIKH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "La vendetta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/orqFqy7Jz9XmWcv4vQ7fsgz9zTK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Storia di un fantasma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ijvw9RafzbvfmgscT2O93igmdM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Nella Dimensione X",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zkXX3z4bTiU6LGr9xouIu6MHCCo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "L'invasione (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2VDjbAkAuhXwlaYPsixMNxiILfW.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "L'invasione (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jp5GKtiS5AhKZ4c5CCFvwPFrm6p.jpg",
+      "runtime": 23
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Nei boschi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oQkcD4nLIOlvC2LJeKNj9dYpsMb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il Bigfoot",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wgFzDC0VtIwXgkIJic3PqTipkH9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Segreti sepolti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fX2apx5cnm43DVDBcYyByqtp9Kb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Il regno delle rane",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n3Vqjcn8XjvocaQ6P5zaNqvk08A.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "I castori dei sogni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ou0rJH1gl6V1eIH8AfJd63rxq6W.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Speed Demon",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l4wXLSPnr298KU5vAd8FsKCgjew.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Gli occhi della chimera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oWf8FqeRGC4GHuRnWBmrwyrJrEE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "La ricerca dello spirito",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/riGGRdFy9r2Qntaw9XHovunM6La.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Ritorno a New York",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/82a4721aeG4AX6uzUx2jBorktS0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Caccia al serpente",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mvTBiHNzQzLUkMSjK5TZqhaDzY2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Il facocero e il rinoceronte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q3hzlcryGu0ghrb4bHKGRR3fr7z.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "La battaglia di New York (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aXzizgnzP8xD14ZgBmhIJKRgXCq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "La battaglia di New York (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p66NOko6c5n6emdEkhsOhWQy46N.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Casey Jones contro il crimine",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eoLyrIBVDWGdqGZC5xsx8aMUEZG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "L'uomo spazzatura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b3A0m9GfDmAtPUBut334i3hTks3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "La battaglia dei Mutanimali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1qXma2F3W9yCCXmFSHMRqiXdtRM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Mondo geco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bYxXM63rVuHyiMYUkU5zuT18P49.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Il veleno letale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zEnB4vJK1jujPPB6WBmSHd0OyGk.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Tra presente e passato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rSvOfJSwq7Ku9OnMumoNjakI72Y.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "La leggenda degli Yokai",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vCTu7YpkF6TcBTBpPFrfOc9OzvZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "L’attacco del Mega Shredder!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7T1IdacQSubiVsdyyBfUgIBJT5k.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "L'incubo Creep",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bJQnaAbBHMOiZiSsojsbgJu7jmK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Le quattro trappole",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/njWp83edVweqDXkQiczxQ97YP9t.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Un dinosauro nelle fogne",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ny2AjUO63111mYdZS1earsOf3Oz.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Annientamento: Terra! (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3FtUvnqt7MZ2uoSQEiJNom3sPL3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Annientamento: Terra! (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e29qabLexrWnbNdY4HipVGz5wc2.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Oltre l'universo conosciuto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d8kHmu6PVBp3DWL7BwlnURw9y2i.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Le lune di Thalos 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o4slpqwYWnPkOt5ao0wIvxnDGp0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Lo strano mondo di Wirm",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vTG3pe7AcwD1MYhUqKCvXDtatgn.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Armaggon il fuorilegge",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yte8Y3IIwsCECMdBBGe2PdY5iYZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "L'enigma degli antichi Aeon",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nxMwNC3EPzKEvwmd8u8oSJxXYo8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Viaggio al centro della mente di Mikey",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mBi71qpznbqFK6LBP2uIhHQPeFa.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Combattimento nell'arena",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wbsBbDgiPX86eVJMo0CEaSIx2el.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "La battaglia per la Dimensione X",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wIk36V3AZaIJAa9KyQ6Pseg70M9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "L'oceano cosmico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgBOCPrh8noZrI0Z84PTd5GqjpY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Tartarughe transdimensionali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bX9dYanB0oSo6XshqcQou6oN6gM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "La vendetta dei Triceraton",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q5qXpcrQHFQ0159djBNdekrGOn8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "La malvagità di Dregg",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/teL89LOEh7S0tronjAOLJDWQw6f.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Il fuoco eterno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2o4g0iwqMH2HJRTfYQJdru7ixg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Ultimo baluardo: la Terra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zSRNmTC8Y3Bl4KeICc2hZsB6UmR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Città in guerra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rlLexfEqTo8rWpLRPu34JAaqowi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "La fabbrica dei soldati robot",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w1BSlsC1YUErHPsn2KT9k7w0iy9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Il trio d'insetti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/91qa7yyLVbJd5Kb1FiWd7k3QdgZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Malavita e mutanti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/loOU2XIJW2w9HgkgBojhKeNRYZQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Pipistrello nella torre del campanile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBqyLw4A3ZKPt9WIjXnWggLZf0d.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il Super Shredder",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cSiyonD5V9FziuPr58an7wjzWco.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Un intrico oscuro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v0l5HsCznwEuDdrYErV5XgNkQqX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Il potere di April",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2sH3VMLD7ZOi674dUOZbKcHxwUX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Tokka contro il mondo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oySAGOvlHrWJUNY9GJbExS2dDew.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "La storia di Tiger Claw",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rT8DB4Y2FXcWhV2faLSNccIHwIT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Requiem",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j5C5hkQRTV06PPBl4fkWyBO5M2B.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Owari",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rH7eaebBLr1sFMiekzgYAcJaoaR.jpg",
+      "runtime": 22
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "La pergamena del Demodragon",
+      "overview": "\r\n\r\n",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jDfj6b1lg17UtbirJ7LdGAXyCpq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Uno spadaccino del passato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xbpGL7UrYMZ9jhkxGvq1iXAAvgj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il cuore del male",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6jiPhH8XtqIm9R0NznUohp64whY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "La fine dei tempi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bzJ2i5i83aow8bDufUnP3oivCu9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Quando i mondi si scontrano (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f6EKzfrprxQlOhzWdh2ZqomDbHI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Quando i mondi si scontrano (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5VFufqbJIfKkgPtqvmVT6ImzZXl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Il samurai errante",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7U7CqIpdaK7Usq9H1W6FyrCdTCp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Un viaggio spaventoso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sEYoXmly6rng0sBEJDANqKlQPp0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "La forza interiore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1husddtAWBEMw1AxXX4PKujDjEO.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il topo solitario e le quattro tartarughine",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYBepg7TyBSvMalG9BBlUvhA1Oy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "La guerriera del deserto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3GduvwajWIdeiJ6vpD83i31NbaZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Il deserto dell'impossibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9oXmAFiMAbRqfffzWk1Ju9BxAmi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Carmageddon!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/no4AtmJJstrOVyblA5vzmO2y15n.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "La maledizione di Savanti Romero",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aq31vGJOuUTWSubYL4gDT9mmfPQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "La cripta di Dracula",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sZQvnMdiYlEQamIfRrKGfgd1qiB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "L'esperimento di Frankenstein",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/68LYz147P1ogNVoZOUOivrYkwLu.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "I mostri sono tra noi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iwGXJGAjXRB2mWHoMEHBBNVBsOg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Ricercati: Bebop e Rocksteady",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z9whZRIEAIyBICtSbOquBTC8fFp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Il clan vive ancora",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t0GH8QroVVd2UKrqA4nni87m15f.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il grande successo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r6kD5iCcbZQe2fQ1HFye9Bfpvyo.jpg",
+      "runtime": 22
+    }
+  ]
+}

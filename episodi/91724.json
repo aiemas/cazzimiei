@@ -1,0 +1,74 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La guerra lampo",
+      "overview": "Rivoluzionando il concetto di guerra con la tecnologia radio, i panzer e i bombardamenti aerei, la Germania spinge le forze alleate verso il mare a Dunkerque.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYbF65IU2lbVsv8dE0xkPxlZfPF.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "La battaglia d'Inghilterra",
+      "overview": "Le bombe colpiscono l'Inghilterra, che evita l'invasione con sistemi di difesa grazie ai quali la RAF infligge un'importante sconfitta all'invincibile Luftwaffe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cKpDttpoGR1NkWZ0zdfV71G4ROd.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Pearl Harbor",
+      "overview": "Uno dei maggiori azzardi della storia militare è l'attacco del Giappone a Pearl Harbor che colpisce la Flotta del Pacifico, trascinando gli Stati Uniti nel conflitto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8otrZnSoxcqT8DRMb9RmzzlcOR8.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "La battaglia delle Midway",
+      "overview": "Nella battaglia decisiva del conflitto, l'intuizione di un crittografo e vari colpi di scena permettono agli Stati Uniti di tendere una trappola ai giapponesi a Midway.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fmXqBenV6KB9nKEpAYji4dM31z7.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "L'assedio di Stalingrado",
+      "overview": "La tattica tedesca del blitzkrieg in Unione Sovietica si ferma a Stalingrado, dove una delle battaglie più sanguinose della guerra segna l'inizio della fine dei nazisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1YCATbkkSpBnr66aT5IKMTByrfF.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "Lo sbarco in Normandia",
+      "overview": "Tramite un elaborato inganno, la più grande forza d'invasione via mare della storia attraversa la Manica per conquistare la Normandia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kJ5nCYFN9Xh54C7HjuQdph1DxX2.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "L'offensiva delle Ardenne",
+      "overview": "Il tentativo di Hitler di capovolgere le sorti della guerra con l'offensiva nelle Ardenne infligge gravi perdite ai due fronti e dà fondo alle ultime riserve tedesche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kQYz0j2LdyEnBp5na8CuPGDMwII.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "Il bombardamento di Dresda",
+      "overview": "Spingendo per una resa tedesca, le forze alleate bombardano la città di Dresda, uccidendo migliaia di civili e sollevando un mare di controversie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kcuBJXimHej21BdhMFk8PqnTvWS.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 9,
+      "title": "La liberazione di Buchenwald",
+      "overview": "In Germania le truppe americane scoprono il campo di concentramento di Buchenwald e gli Alleati fanno i conti con la spaventosa realtà dell'Olocausto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/etyvFnSTAUlWc0HAnoXEoNrk2tj.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 10,
+      "title": "Hiroshima",
+      "overview": "Per evitare una guerra via terra prolungata, gli Stati Uniti usano la bomba atomica contro il Giappone, causando una devastazione senza pari e cambiando la storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hgUAqSXJtIhEt3MQTW11pXuq6PS.jpg",
+      "runtime": 50
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'origine del male",
+      "overview": "La turbolenta infanzia di Hitler in Austria pone le basi per le sue forti ambizioni politiche. La fine della Prima guerra mondiale apre le porte a un'intensa nuova era in Germania.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/or8A5pVwFbwZy245r1OkbZHj6Xl.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 2,
+      "title": "L'ascesa del Terzo Reich",
+      "overview": "Hitler sfrutta la propria personalità pubblica e i fedeli seguaci per salire al potere e cerca di trasformare la Germania in una potenza mondiale in un clima di violenza diffusa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/icdr1ohvAiwnsIljh36fK7kBTZh.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 3,
+      "title": "Hitler al potere",
+      "overview": "La propaganda nazista domina le scene, mentre Hitler propone una serie di leggi mirate ai cittadini ebrei e spinge la sua nativa Austria a entrare nel Terzo Reich.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ngb9FIhM8e2pIs4rceaQs1Jxv1.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 4,
+      "title": "La strada verso la rovina",
+      "overview": "Motivato dal potere e dall'odio, un determinato Hitler cerca di espandere la Germania dando il via alla conquista di altri territori e alla creazione dei campi di concentramento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/75ro8cSbn3WVd6XZJEjTobFLv2t.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 5,
+      "title": "Crimini contro l'umanità",
+      "overview": "Con Hitler al comando delle forze armate tedesche, i nazisti invadono l'Unione Sovietica e provocano omicidi di massa e gli orrori dell'Olocausto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pnhrpbw2k0ye6pYsacQUsJQAy7.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 6,
+      "title": "La resa dei conti",
+      "overview": "Quando le sorti della Germania nazista si ribaltano, le forze alleate cercano di assicurare Hitler e gli altri leader del partito alla giustizia durante i processi di Norimberga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/54QBMaZ3sQVcriFZ00AsYjSfEli.jpg",
+      "runtime": 65
+    }
+  ]
+}

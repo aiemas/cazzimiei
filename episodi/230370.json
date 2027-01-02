@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Quando si sveglia confuso e disorientato, Marcin scopre che Piotr è scomparso e cerca di richiamare alla mente gli ultimi momenti insieme, ma la polizia si chiede se sia coinvolto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pKzd5uPuLY3kMJbMAODNV1KloKJ.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un incontro casuale mette Marcin e Jadzia in contatto con una ricca coppia, mentre Kinga ha la sua teoria su Piotr.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vl13X7B3XSOl3kraU5SSotsyXU7.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La scomparsa di altre persone complica le indagini. Un testimone chiave guida Marcin e Cezary verso una famiglia diffidente che non vuole dare risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kkGLn9TmZ2iZaes1mvK7hsQX2zL.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Marcin ricorda alcuni dettagli di un losco accordo, ma la polizia fatica a credergli e lui comincia a sospettare di uno dei suoi presunti alleati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hVQ6tRElY501LRdCDhpGP59Kx0f.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "I ricordi si fanno più chiari così Marcin inizia a capire come un buon samaritano si sia trasformato in una minaccia per un affare sempre più redditizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oD9a3W6Vdbh8xUJhu8tvAvc4PY4.jpg",
+      "runtime": 47
+    }
+  ]
+}

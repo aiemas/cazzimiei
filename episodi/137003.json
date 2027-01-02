@@ -1,0 +1,92 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La conta dei cadaveri: Green River Killer",
+      "overview": "Gli omicidi irrisolti di donne nel Green River a Seattle tormentano gli investigatori per decenni, finché la scienza che analizza le scene dei delitti non migliora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eZrKRpmxn29c8KcVBMHOOfmHzRu.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "A caccia di uomini: Aileen Wuornos",
+      "overview": "Il viaggio di un serial killer in Florida negli anni '90 lascia diverse vittime lungo la strada e spinge gli investigatori a indagare su una persona insospettabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vfiLmyZ8aWNy5U3ObfXCTdlcpUT.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Vere menzogne: Parte 1: Happy Face Killer",
+      "overview": "Sospetti insoliti, confessioni discutibili e storie mutevoli confondono i detective a caccia dell'assassino di una giovane donna nell'Oregon dei primi anni '90.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9YS9fvgzi5Pyj9Dd0ajbeTemJTY.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Vere menzogne: Parte 2: Happy Face Killer",
+      "overview": "Il ritrovamento di una lettera importante muove nuove accuse e sconvolge un caso ormai chiuso, sollevando dubbi sulla responsabilità dei condannati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zEpaMsBypIUsx3YrQM0hGklA8hW.jpg",
+      "runtime": 40
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Lega, tortura, uccidi: BTK",
+      "overview": "Un terrificante serial killer del Kansas ricompare dopo trent'anni. Gli inquirenti utilizzano test del DNA e l'aiuto dei media per evitare altri omicidi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6nHTSBldpNyDSzuuIAL27zj4wFM.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Il brivido di uccidere: Il cecchino seriale di Phoenix",
+      "overview": "Un cecchino seriale prende di mira passanti per le strade di Phoenix e i detective iniziano una caccia disperata a un criminale che uccide per divertimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ogUWGxZKpDhVqdIwNGDVzbHOgay.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Uomini scomparsi: Parte 1: Il killer del Village di Toronto",
+      "overview": "Dopo che vari uomini gay dalle fattezze simili scompaiono a Toronto, gli investigatori seguono una pista internazionale che porta a orribili sospetti di cannibalismo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3pgkJl6ohfdu1wivCbbFb78p3Pc.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Uomini scomparsi: Parte 2: Il killer del Village di Toronto",
+      "overview": "Altri uomini svaniscono ed è creata una nuova task force. Video di sorveglianza inediti e file digitali ripristinati forniscono un'ultima chance per trovare il killer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9YwXYpCfYmy7vmoEb893rdnEr6r.jpg",
+      "runtime": 40
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Capolinea: Il killer della ferrovia",
+      "overview": "Un uomo noto come \"il killer della ferrovia\" prende il treno per raggiungere le case delle sue vittime, le massacra, mangia il loro cibo ed elude la polizia per anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cZhleb6jL9gig6TW3wGpy0Bs9Y0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Terrore nella notte: Il killer dello zodiaco di New York",
+      "overview": "Nella New York degli anni '90 un assassino sceglie le proprie vittime in base al segno zodiacale. Riusciranno i poliziotti ad arrestarlo prima che completi tutti i dodici simboli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7gXguAxGU5bCaepRS4B7Og3edRW.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Caccia all'uomo: L'attentatore del parco olimpico",
+      "overview": "Una bomba esplode alle Olimpiadi di Atlanta del 1996 e mentre gli agenti dell'FBI indagano su successivi attacchi si rendono conto di essere diventati bersagli a loro volta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4VI0f8pbY73mMNULGPdkKdvKROt.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Addestrato a uccidere: Il cecchino di Washington",
+      "overview": "Nel 2002 un cecchino uccide sei persone alla periferia di Washington ed è messo in relazione con una serie di attacchi, scatenando una massiccia caccia all'uomo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fIQhTM7wxoLOxPgtTwrmtEKKoMB.jpg",
+      "runtime": 45
+    }
+  ]
+}

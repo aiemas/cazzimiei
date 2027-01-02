@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La nave inaffondabile",
+      "overview": "Dopo aver colpito un iceberg, il capitano capisce che il Titanic sta per affondare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gbzJqtJPoZstnhfcI0RBbqRalkf.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Una possibilità di salvezza",
+      "overview": "Il piano del capitano per evacuare passeggeri ed equipaggio dal Titanic che affonda va in pezzi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bKIGtwRPTl487ioPH7rO3mBUy48.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Il momento dell'ammutinamento",
+      "overview": "Il Titanic affonda rapidamente. È corsa agli ultimi posti sulle scialuppe di salvataggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nvjihCM3hoSgh4JEWq8UT1enU50.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 4,
+      "title": "Nuotare e affondare",
+      "overview": "Mentre il Titanic scompare tra le onde, migliaia lottano per sopravvivere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5cvjfMujyrF4XSmNXjhFHfxi1T9.jpg",
+      "runtime": 59
+    }
+  ]
+}

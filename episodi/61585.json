@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "In una cittadina del Maine vanno in scena le vicende di un'insegnante di matematica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tmm2Q2eyFnXCiuWfGtpXDJf25ax.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Olive convince Kevin, tornato nel Maine, a prolungare la sua permanenza per partecipare alle nozze di Christopher. Durante la cerimonia gli animi si scalderanno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s66qtcQrfnKhSYFVN0ddijo7bCS.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "In seguito a un increscioso episodio avvenuto durante una cena, Christopher suggerisce a Olive e Henry di iniziare un trattamento psicoterapeutico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6t3owXPcPKQGBjJYVAXJkgXH2ck.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Olive arriva a New York per passare alcuni giorni con Christopher e sua moglie, ma una notizia la costringe a tornare nel Maine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nrsWmdVqwr1qMwrcQzAZBXQiTeh.jpg",
+      "runtime": 63
+    }
+  ]
+}

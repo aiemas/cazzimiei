@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Fred",
+      "overview": "Fred West è preso in custodia e interrogato riguardo alla scomparsa della figlia. Inizialmente nega ogni accusa, ma poi la terribile verità inizia a emergere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wyf9avDq7sg3SyAsoerMbpWlPsO.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Rose",
+      "overview": "Nel corso delle indagini la polizia scopre di più sulla relazione oscura e perversa della coppia, deducendo che Fred non può aver agito da solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rIoSaJ5orZGMZ1fCNeHN5vO8SHW.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Il processo",
+      "overview": "La ricerca dei corpi si estende oltre Cromwell Street e le prove trovate dimostrano che Rose potrebbe essere più coinvolta di quanto la polizia avesse mai sospettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mgBRTDWyzp0xoQHq0kHFqGwpTEH.jpg",
+      "runtime": 53
+    }
+  ]
+}

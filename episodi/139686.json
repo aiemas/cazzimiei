@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo aver licenziato il suo avvocato, Hero si rivolge direttamente alla giuria e descrive la travolgente relazione con la fidanzata Kyra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/PtcF9vPytKHMA1VPOjrjDzJybT.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Dopo aver rintracciato Kyra, Hero scopre la sconvolgente verità sulla sua misteriosa scomparsa, scontrandosi nel frattempo con Jamil.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vBcmt63lVlA16HfS9dhfeqOIAbr.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "A corto di tempo per ripagare l'ingente debito con Jamil, Hero si rivolge a un vecchio amico che ha un piano rischioso per tirarlo fuori dai guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/muv8tUBFyHvsKvFT2j6qiC1qbOc.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Jamil trama vendetta durante la sua convalescenza in ospedale, mentre Hero e gli altri fanno il possibile per uscire dalla situazione in cui si trovano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sKNuIj1gItyQpyWp3bYXSRx4LV1.jpg",
+      "runtime": 55
+    }
+  ]
+}

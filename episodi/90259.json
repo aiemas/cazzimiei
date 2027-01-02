@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Venerdì - Il padre",
+      "overview": "Un uomo finisce su un'isola al largo della costa britannica: qui scopre un mondo idilliaco, il cui fascino però ha qualcosa di perverso che ben presto inizia a sopraffarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fOhcF4tn3sV3s1RzzSGNRmVFESe.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Sabato - Il figlio",
+      "overview": "Mentre Sam continua a cercare una strada e un modo per fuggire dall'isola, lui e Jess incappano in una serie di eventi sempre più inquietanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eQIE2ZFsDDutmwNjUFw0WlrXvCE.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Domenica - Il fantasma",
+      "overview": "Dopo essersi svegliato in una casa misteriosa, sconvolto e spaventato, Sam è sempre più deciso a scappare per sempre. Ma Osea nasconde altri segreti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mMFdSt5ca6Mb2VWfQ6tV2axVn3h.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "Lunedì - La madre",
+      "overview": "Helen e le sue due figlie, Ellie e Talulah, fanno una gita a sorpresa sull'isola, ma si troveranno a dover affrontare l'aperta ostilità degli abitanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9dIll4QrrekJDjZbgnIaop77FvY.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Martedì - La figlia",
+      "overview": "Helen deve assistere e aiutare la nascita di una creatura che si rivelerà fatale, e nel mentre è costretta a interrogarsi sul proprio passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3nHqwIwGIQxOv4atN35gwAsSjk.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 6,
+      "title": "Ultimo giorno - Oscurità",
+      "overview": "Tutti i legami anche più occulti vengono rivelati, e la famiglia di Helen rimane coinvolta in una terribile battaglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rtc5W20OEVim2nKnVEP3yviRIWK.jpg",
+      "runtime": 57
+    }
+  ]
+}

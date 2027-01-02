@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Terim ha l'intuizione di modificare la filosofia di gioco della squadra e il Galatasaray conquista una serie di titoli consecutivi del campionato turco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1hzeB3WD6FiQmNsUTSFUReY4QaE.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Nonostante sia la squadra sfavorita, Terim guida il Galatasaray in un percorso travolgente verso la vittoria della Coppa UEFA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rVSHC6wWC1DeIsEMKT2OYu7IJTg.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Dalla panchina della nazionale turca alla serie A italiana, l'esperienza di allenatore di Terim conosce vittorie entusiasmanti e perdite faticose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kZHmodNddtp8dVksy7jWBSgsxPA.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Terim racconta il percorso straordinario della nazionale turca agli Europei 2008 e il suo ritorno in veste di allenatore del Galatasaray.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wLFHKSTb9kAC1KdX9hksycnXTr2.jpg",
+      "runtime": 56
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Venerdì 13",
+      "overview": "Candy Montgomery svolge attività quotidiane e Allan Gore cerca di rintracciare sua moglie Betty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x1mtOJFAjdgllTVE5JcrF9FAo59.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Moglie felice, vita felice",
+      "overview": "Candy e Betty cercano di riempire i vuoti delle loro vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/muLdijf0vKsEJV2PyxbPrPAzs9N.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Accanimento",
+      "overview": "Candy e Betty assaporano nuove amicizie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tsCECKDqMItBaiQZ26B1tJV1FBd.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Ragazza copertina",
+      "overview": "La verità si avvicina ai Montgomery. Allan affronta le conseguenze del giorno precedente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ey2eQX6SsXMXvzeqscP8XYMQZnG.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "La battaglia",
+      "overview": "Candy racconta la sua storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/up7sKD83spBmqgxOBzJ4kAO5n87.jpg",
+      "runtime": 52
+    }
+  ]
+}

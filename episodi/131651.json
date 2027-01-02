@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Campanelli d'allarme",
+      "overview": "Interviste e agghiaccianti registrazioni d'archivio descrivono il caos seguito agli attentati dell'11 settembre, le cui origini risalgono agli anni '80.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lpdGhIMV9jjEJbnqYCLVIRZNYuT.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Un posto pericoloso",
+      "overview": "I sopravvissuti raccontano gli orrori dell'11 settembre. Subito dopo gli attentati, George W. Bush inizia a preparare l'aggressiva risposta militare dell'America.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aMRIi4NQgMRWxpU7by6uI311mDZ.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Il lato oscuro",
+      "overview": "Scoprendo che i dirottatori hanno approfittato di lacune dei servizi segreti, la Casa Bianca giustifica un programma di sorveglianza e gli \"interrogatori potenziati\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cb8OBG0sWT203e1Iq9uSW88fenb.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 4,
+      "title": "La guerra giusta",
+      "overview": "La guerra in Afghanistan manca di una strategia coerente e vanifica i successi iniziali, generando delusione, corruzione e il ritorno dei talebani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jriSt5J3VqDZzxExvnfoXCdrEve.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 5,
+      "title": "Il cimitero degli imperi",
+      "overview": "Dopo due decenni gli USA cercano di porre fine alla loro guerra più lunga, ma il ritiro potrebbe far ricadere l'Afghanistan in un regime di violenta repressione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rCXqmn6b6MbqxgsgwPClSvjUOVF.jpg",
+      "runtime": 67
+    }
+  ]
+}

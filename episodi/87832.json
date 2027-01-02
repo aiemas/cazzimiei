@@ -1,0 +1,67 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Bangkok, Thailandia",
+      "overview": "Segui la storia edificante della chef dello street food Jay Fai, che ha rivisitato la zuppa tom yum e vanta una stella Michelin per le sue omelette di granchi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iEoHyGSPxnOC2vnXwzaxx5JCSU4.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 2,
+      "title": "Osaka, Giappone",
+      "overview": "Toyo è lo chef spassoso e appassionato di un popolare izakaya di Osaka, la città dei buongustai che ha reso famosi piatti dello street food come okonomiyaki e takoyaki.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2RdisCxDdGOYq6ec03XMcHIue5i.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 3,
+      "title": "Delhi, India",
+      "overview": "Dal chaat saporito e croccante al chole bhature speziato, questi cibi da strada di Delhi sono intimamente legati alla tradizione familiare e alla storia politica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tzzU3ZVmKfUT38MvZ2rbP2ozU8L.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 4,
+      "title": "Yogyakarta, Indonesia",
+      "overview": "Il jajan pasar è il più antico tra varie delizie dello street food che vanno dal gudeg ai noodle di cassava. E la ricetta di una donna è tramandata di madre in figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v2T310OlUGqWJxI1IYch95kHxt0.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 5,
+      "title": "Chiayi, Taiwan",
+      "overview": "Pudding di tofu, zuppa di teste di pesce, stufato di capra: i chioschi di Chiayi a gestione familiare sono un baluardo delle tradizioni culinarie di Taiwan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zgVVI3VfSzXzfN360fsO3S6tAlK.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 6,
+      "title": "Seul, Corea del Sud",
+      "overview": "I chioschi del mercato di Gwangjang offrono alcuni dei cibi più amati in Corea del Sud: dai granchi marinati nella soia ai noodle tagliati al coltello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hyid5lAmC2FZHMlRSqoPrW5YtJB.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 7,
+      "title": "Ho Chi Minh, Vietnam",
+      "overview": "Lumache e Cơm Tấm sono alla base della cultura del cibo da strada di Ho Chi Minh, frutto di storia e tradizioni familiari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cerK11RWwxYPCxkmFTW31aCVa30.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 8,
+      "title": "Singapore",
+      "overview": "Putu piring, wonton e noodle, granchi in salsa piccante, riso al pollo: gli ambulanti di street food di Singapore regalano una spaccato della loro vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h9fun5IsfdfUh25UcpXYObCE1Sb.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 9,
+      "title": "Cebu, Filippine",
+      "overview": "Grazie alla ricchezza del mare e della terra, Florencio Escabas prepara una zuppa a base di anguille apprezzata dai tanti abitanti di Cebu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6DeXc7ZtuksfdS69miiijAGTxpk.jpg",
+      "runtime": 32
+    }
+  ]
+}

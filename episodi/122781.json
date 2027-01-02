@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio I",
+      "overview": "Anno 50... no, aspetta, è il 78 a.C.! In un villaggio della Gallia, Panoramix sta lavorando a una pozione magica e Obelix non ha ancora una forza sovrumana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z5oy1f1prjCByJ8yRqEoHlLkfmO.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio II",
+      "overview": "Determinato a sconfiggere gli irriducibili Galli, Cesare decide di usare le loro stesse leggi per batterli. Nella foresta, Panoramix si imbatte in un gruppo di romani molesti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r3pwxf7yFoxEnPXfahbCVIziCCR.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio III",
+      "overview": "Un capo gallo-romano sfida Abraracourcix. Nel frattempo un centurione spia Panoramix, che cerca di preparare la pozione magica con risultati esplosivi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nkycX30qB20mxW6Pm0f6MU3zuBy.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio IV",
+      "overview": "Con l'avvicinarsi della battaglia, i Galli cercano disperatamente un altro modo per vincere, creando ancora più problemi tra Asterix e Obelix.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kEB58UQ10qikeVH1zrUHHBRa4jE.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio V",
+      "overview": "Mentre i piani scellerati dei romani per la Gallia raggiungono un punto di non ritorno, Metadata mette in discussione la sua lealtà e Asterix fa di tutto per salvare il villaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2BFE4PN4AyEklT3E8fIBJJKcq1v.jpg",
+      "runtime": 38
+    }
+  ]
+}

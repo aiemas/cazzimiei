@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Vincere alla lotteria",
+      "overview": "Desiderosi di una nuova vita e un nuovo corpo, gli aspiranti concorrenti partecipano ai provini di \"The Biggest Loser\". Gli ascolti volano, ma il programma mantiene le promesse?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z78eMlaPR2YMHzZxKQZ9T2DP7wm.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre i concorrenti affrontano prove estreme sotto lo sguardo dei medici, il programma continua a macinare ascolti, anche se emergono accuse di comportamenti scorretti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wtHIPSJHuNeWZIl76PaLwXxkiHl.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "L'ago della bilancia",
+      "overview": "Travolto da grossi scandali, \"The Biggest Loser\" interrompe la produzione. Intanto, molti concorrenti riprendono peso e si ritrovano a rimettere insieme i pezzi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eBPTevEAG0g2zjxsFhucp74M3GT.jpg",
+      "runtime": 44
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Resuscitato",
+      "overview": "Londra, 1782. Diciotto anni dopo la morte del padre, Lucie Manette scopre che potrebbe essere ancora vivo. Quando l'unica pista, il francese Charles Darnay, viene arrestata per tradimento, chiede aiuto all'avvocato Sydney Carton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hLPtyPV5uofHkBKLZ4VXVgG6zGR.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Fratture",
+      "overview": "Lucie e Charles partono per Parigi alla ricerca del padre di lei. Il loro rapporto cresce finché il passato di Charles riaffiora. A Londra Lucie si avvicina al tormentato Sydney Carton, mentre Thérèse Defarge prepara la sua vendetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h8Dli5ahxNIjTzLcxe0YPBhYlg.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Uomini D'Onore",
+      "overview": "Mentre Lucie cerca di ricostruire la vita del padre a Londra, Sydney e Charles si contendono il suo amore. La Rivoluzione esplode a Parigi e Thérèse, assetata di vendetta, fa una scoperta nella Bastiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jrsNaTqO9M0avPhWCjneMq02d75.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Un Uomo migliore",
+      "overview": "Con la Rivoluzione ormai nel caos, Charles viene arrestato a Parigi. Lucie si affida a Sydney Carton per salvarlo, ma durante il processo una rivelazione sconvolgente cambia tutto. Intanto Thérèse cerca la sua vendetta finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vNKWPkNXdnJKBcb3GrQsCYQ5MFu.jpg",
+      "runtime": 70
+    }
+  ]
+}

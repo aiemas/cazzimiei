@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Lavori",
+      "overview": "Un assassino infrange tutte le sue stesse regole. Un uomo porta a nuove vette l'assistenza agli anziani. A un informatico piace il lavoro... duro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fHONi4p4KlExDeVaWKOLTyyzGhB.jpg",
+      "runtime": 17
+    },
+    {
+      "episode_number": 2,
+      "title": "Successo",
+      "overview": "Un uomo soccombe a un'evacuazione apocalittica. Una giornata dietro le quinte con un'icona dei film d'azione finisce male. La jam session di una star del country diventa un incubo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tis4u04xgNTsie9H7VAotYnvP1G.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Famiglia",
+      "overview": "Un cantante trova l'ispirazione per un ritorno micidiale. Una recita scolastica che nessun genitore poteva immaginare. Una serata indimenticabile con due sorelle molto unite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qjr7HxqQTtKO296T3iTHBMncfZk.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Amore",
+      "overview": "Una storia d'amore francese prende una piega inaspettata. L'ultimo desiderio di una donna spiazza il marito. Un volo di routine si trasforma da turbolento a terrificante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zcWDtG3qYMn7ngXfP02XL5v42ZF.jpg",
+      "runtime": 17
+    },
+    {
+      "episode_number": 5,
+      "title": "Comunicazione",
+      "overview": "Un atterraggio di emergenza si trasforma in un disastro comunicativo. Un videogioco rivoluzionario torna con spirito di vendetta. Una comanda di caffè non lascia scampo a nessuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/onauwDHZeSZvK9Ev3FFNjSwVj2.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 6,
+      "title": "Salute",
+      "overview": "Un commento offensivo sconvolge un evento lavorativo. Un uomo prova una nuova palestra per ingrossare i muscoli... e non solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gZoNKEwvF4Twp9g1cajrjeYNej9.jpg",
+      "runtime": 17
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "CATTIVI IMPULSI",
+      "overview": "Un farmaco miracoloso fa impazzire un uomo. Un genitore rimasto solo entra in un'improbabile confraternita. Una serata perfetta naufraga per via di qualcosa che aleggia nell'aria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uz6cmmqrUbzhlaaZsKRu7fDcASd.jpg",
+      "runtime": 18
+    },
+    {
+      "episode_number": 2,
+      "title": "CATTIVE PROSPETTIVE",
+      "overview": "Uno scambio di corpi mette in difficoltà un padre. Il proprietario di una piantagione fraintende i segnali. Un'odissea in aeroporto è raccontata da due punti di vista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ivhvc1Z5D7sgP2k5SHSAOeuwz5f.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "CATTIVE NOTIZIE",
+      "overview": "Un comico punta tutto su un'idea commerciale vincente. Il ritorno a casa di un cane militare non porta solo lacrime. Una visita in una clinica per la fertilità degenera nel caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aMwJwmk4AYqdkL2YPnsqL3evwJk.jpg",
+      "runtime": 18
+    },
+    {
+      "episode_number": 4,
+      "title": "CATTIVE INFLUENZE",
+      "overview": "Una coordinatrice dell'intimità entra in azione. Un malinteso mortale stravolge un crimine. Una studentessa all'estero torna a casa con alcuni souvenir inaspettati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f4g7dFbwTrCh28vTrvV2Z3GRSV7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "CATTIVI AMANTI",
+      "overview": "Il viaggio in paradiso di una credente non è quello per cui aveva pregato. Un adolescente è colto in flagrante. Una coppia innocente prenota un passaggio in auto memorabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/plt6VZ7ElP8jDxR65rSo8vRtjHi.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "CATTIVE DECISIONI",
+      "overview": "Un viaggiatore sfortunato sceglie la fila sbagliata alla sicurezza aeroportuale. Un comico valuta il costo di un contratto cinematografico che potrebbe lanciare la sua carriera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bn74nBZMvG0IlyvVZsDjEYR8Q50.jpg",
+      "runtime": 18
+    }
+  ]
+}

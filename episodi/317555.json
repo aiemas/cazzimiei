@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il successo",
+      "overview": "Attraverso le testimonianze di amici e familiari, tra cui la sorella La Toya, si ripercorre l'infanzia tormentata di Michael Jackson fino al successo di \"Thriller\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uHfhpmiRI0vyua11wgp6Gh6B6uN.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "La battaglia",
+      "overview": "La caduta di Michael Jackson: dopo l'accordo per le denuce, un documentario riaccende le polemiche fino alla denuncia del dodicenne Arvizo e all'arresto della star.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iwTgQaXCycYlSshx9Y5h6yWo4Xb.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "La resurrezione",
+      "overview": "2009: Michael Jackson tra solitudine e dipendenze pianifica un grande ritorno sulle scene. La morte improvvisa, nel giugno di quell'anno, lo impedirà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AupkY8rmlxf4RX1WzJe3XFjyCiH.jpg",
+      "runtime": 59
+    }
+  ]
+}

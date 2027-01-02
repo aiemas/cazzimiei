@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "La vita che i coniugi Christopher e Susan Edwards hanno accuratamente pianificato negli ultimi 15 anni inizia a crollare dopo una sola, semplice telefonata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zgwrHAri9eNzKW2PSzoL11XW22X.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "L'indagine sul duplice omicidio di Mansfield prosegue: gli investigatori cercano di incrinare il fronte compatto degli Edwards, mentre emerge un segreto del passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m9zwixYTY1k49tsOSWVnYpuR68g.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "I detective cercano di trovare le connessioni tra le tragedie del passato di Christopher e la sua presente volontà di sacrificare ogni cosa per sua moglie Susan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/caVBkxsAILEZAakAPJ9kAZDGSnb.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Mentre il processo ha inizio, Susan e Christopher affrontano la minaccia per loro più grave: la possibilità di rimanere separati per tutto il resto delle loro vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrynM1rE8D4rcpt0hmRjgFhXnnf.jpg",
+      "runtime": 47
+    }
+  ]
+}

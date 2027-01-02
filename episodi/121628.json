@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Come dormire meglio",
+      "overview": "Dormire troppo o troppo poco? Evitare caffeina o esercizio? Esplora i più grossi miti sul sonno e scopri una facile tecnica di rilassamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lZIx1G6VzWzi4oUqIlAkciV1aL8.jpg",
+      "runtime": 17
+    },
+    {
+      "episode_number": 2,
+      "title": "Mettere il telefono a dormire",
+      "overview": "La tecnologia non si ferma mai e ci impedisce di dormire: per questo siamo sempre all'erta! Crea rapporti più sani con i dispositivi e prova una tecnica di rilassamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rN9I9kYlsp7d9sj58gjaxvsT6P0.jpg",
+      "runtime": 15
+    },
+    {
+      "episode_number": 3,
+      "title": "Lo strano mondo dei sogni",
+      "overview": "Secondo gli esperti possiamo controllare i sogni... e anche gli incubi! Esplora i legami tra la meditazione e i sogni lucidi. E quindi rilassati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cpTHZlgK8EWtVsvufUI1K58KdDE.jpg",
+      "runtime": 17
+    },
+    {
+      "episode_number": 4,
+      "title": "Eliminare lo stress",
+      "overview": "Ti agiti a causa di pensieri stressanti che ti rovinano il sonno? Spezza il ciclo e rilassati con una visualizzazione calmante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pnADlvDM38I5hAD3j6zcz5MKvdC.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 5,
+      "title": "Informazioni sui sonniferi",
+      "overview": "I sonniferi sembrano la soluzione ideale e veloce per dormire beatamente... ma funzionano a lungo termine? Spegni l'interruttore naturalmente con un rilassamento guidato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z1lBjx5Pob9wBQGUPJU9O37M3p1.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 6,
+      "title": "Vincere l'insonnia",
+      "overview": "Stanchezza e irritabilità? Scopri le cause dell'insonnia, trasforma il modo in cui reagisci allo stress e infine riposati con questa visualizzazione rilassante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m8jJIThGL6eebEl5k8Kmxt7EJ1g.jpg",
+      "runtime": 20
+    },
+    {
+      "episode_number": 7,
+      "title": "Il ritmo del sonno perfetto",
+      "overview": "Il sonno perfetto non è uguale per tutti, quindi trova il tuo ritmo personale. Addormentati con un rilassamento guidato basato sull'annotazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lABtk5iKUFlL36o4PjnmoXcwtF0.jpg",
+      "runtime": 20
+    }
+  ]
+}

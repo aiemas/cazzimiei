@@ -1,0 +1,656 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Sempre e per sempre",
+      "overview": "Klaus Mikaelson, l'originale ibrido vampiro/lupo mannaro, ritorna nel magico crogiolo di culture che è il Quartiere Francese di New Orleans, una città che ha contribuito a costruire secoli fa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iGBU4N04Vva5XehAQiFHtWHBLQq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "L'arma segreta",
+      "overview": "Rebekah arriva a New Orleans su insistenza del fratello Elijah, ma, temendo che Klaus stia tramando qualcosa di losco, chiede aiuto a una riluttante Sophie. Marcel, a sua volta, chiede aiuto a Davina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zsFfApYRZE0FoVohuBwTT9D9ITJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Maschio o femmina",
+      "overview": "Tradimento al ballo in maschera? Klaus e Rebekah si uniscono per tentare di smantellare l'impero di Marcel dall'interno, nonostante le preoccupazioni di Elijah. Chiedono aiuto a Sophie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1PYF4I4YFIJFPTM3RLMp5iMWNft.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La ragazza di New Orleans",
+      "overview": "Determinata, Rebekah è decisa a scoprire la verità su uno strano incontro avvenuto di recente con Elijah. Davina convince Marcel a lasciarla partecipare a un festival annuale di musica di strada.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnWAccctSB64lhAKXUmD86uftbP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il rito del raccolto",
+      "overview": "Infuriato per i recenti eventi riguardanti la sicurezza del suo bambino non ancora nato, Klaus esige risposte da Sophie, credendo che lei sia coinvolta. Sophie rivela a Klaus e Rebekah un inquietante segreto del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/76Zz59oH3WZegce0PJK045mP6N0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il frutto avvelenato",
+      "overview": "Quando Klaus scopre che la vita di Hayley è in pericolo, fa di tutto per proteggere lei e il loro bambino non ancora nato. Cami si rivolge a Padre Kieran per avere un consiglio quando ha difficoltà a superare i tragici eventi del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mFbuwPVLs2icbvcAMyidWvbhtka.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il potere del sangue",
+      "overview": "Quando qualcuno del passato di Hayley fa una rivelazione sconvolgente, lei inizia a preoccuparsi per sé stessa e per il bambino. Tra le crescenti tensioni tra loro, Klaus ed Elijah si rivolgono a Sabine per chiedere aiuto a ritrovare Hayley, scomparsa nel nulla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6cBZpV9jkJCzFy4EsAcCvNHTMZj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "L'alleanza",
+      "overview": "Nella guerra tra Klaus e Marcel, Rebekah si schiera contro suo fratello Klaus. L'attrazione tra Elijah e Hayley si intensifica. Klaus accusa i suoi fratelli di sfiducia e tradimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vzBQFpwW60ApNUCH0AG6fkcFOTe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il nuovo re",
+      "overview": "Klaus cerca di adattarsi ai suoi nuovi doveri di re della città. Offre a Marcel un compromesso e ricuce i rapporti con i suoi fratelli. Davina si sente tradita da Marcel. Finalmente trova un alleato, Cami.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/41eLaF0TmTqp1hTZc4j0tyStXHi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Le Casket Girls",
+      "overview": "Mentre il Quartiere Francese si prepara per la celebrazione annuale del Casket Girls Festival, Cami soffre mentre Davina tenta di liberarla dal controllo mentale di Klaus. Elijah e Marcel formano un'improbabile alleanza mentre Klaus mette in atto il suo piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/QUmUYLmgOZ40jYT2ReZdwxshBt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "La consacrazione",
+      "overview": "Quando Davina si ammala gravemente e le ripercussioni iniziano presto a colpire l'intero Quartiere Francese, Marcel, Klaus, Elijah e Rebekah si affrettano a scoprire cosa sta succedendo. Sophie si avvicina agli altri con alcune informazioni sorprendenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eV9dxAZLXnhlj44Zu6yYy4QdEsd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Papà Tunde",
+      "overview": "Marcel, ancora arrabbiato, si rifiuta di aiutare Klaus quando viene fatta una macabra scoperta. Rebekah è in allerta quando scopre i resti di un sacrificio al molo e si rende conto che è opera di un pericoloso stregone del loro passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u9lsoCen2xEcnaBw2iJ2u4w5XUD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "La mezzaluna",
+      "overview": "Padre Kieran si trova in grossi guai. Una persona che Marcel e Rebekah conoscevano un tempo minaccia di svelare segreti che hanno tenuto sepolti per quasi un secolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nOhbbyl9mGOcvPiroXYolOsxAV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Viaggio all'inferno",
+      "overview": "Il passato di Rebekah torna a perseguitarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sEecHs60ixAFk7FzZU6QhmVscmL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Le Grand Guignol",
+      "overview": "In una serie di flashback ambientati nel 1919, Klaus si confida con Cami e rivela i dettagli del devastante segreto che Rebekah e Marcel cercavano di nascondergli. Elijah stringe un'improbabile alleanza con Monique e le chiede aiuto per localizzare Sabin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cBBt0YlzRy0GsJw4nBbhPOoOo4t.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Addio a Storyville",
+      "overview": "Poiché i vampiri originali erano intrappolati nel cimitero, Klaus coglie ogni occasione per punire sua sorella con il paletto sterminatore degli Originali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dj8iLErDdGBVjpqlLeUEmjlqXOU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "La luna su Bourbon Street",
+      "overview": "Elijah prende il controllo del quartiere e riceve un'offerta sorprendente, e sanno come organizzare una festa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fxJTMEQZ8AXBZOyLA93JUhRMNqb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "La festa delle streghe",
+      "overview": "Genevieve chiede a Elijah di permettere alla sua congrega di celebrare pubblicamente una festa tradizionale, in cui i membri della comunità offrono doni alle streghe in cambio di benedizioni. Monique e Genevieve non sono d'accordo con gli antenati",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2oJy2vORmpFFqseoq1rPRa2svRs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "L'attentato",
+      "overview": "Desiderosa di aiutare Kieran, Camille insiste su un trattamento non convenzionale, ma le sue buone intenzioni portano Kieran a un episodio violento. Dopo che Klaus ed Elijah non sono d'accordo sul modo migliore per gestire i Lupi della Mezzaluna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/li0Zq8aMIj4XqNgJFBngayO1Thy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "La scatola",
+      "overview": "Hayley si trova ad affrontare un nemico sorprendente quando lei e il suo bambino non ancora nato si trovano in pericolo durante una veglia funebre celebrativa in onore di un membro caduto della comunità. Per salvare Hayley, Klaus ed Elijah chiedono aiuto a Genevieve.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cs5HWzUvqcFlIwtCw31W1vk1JQv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "La battaglia di New Orleans",
+      "overview": "Klaus ed Elijah mettono in atto un piano per raccogliere le pietre sacre necessarie a Genevieve per cambiare per sempre il destino di Hayley e della comunità dei lupi mannari. Rendendosi conto che il piano di Klaus porterà allo sterminio di tutto il Quartetto francese",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dhd2EAoIMFHRPGsFcNW7DRlxNsM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "La madre",
+      "overview": "Mentre si avvicina la data presunta del parto, Klaus ed Elijah si mettono alla ricerca di Hayley, mentre Hayley è determinata a fare tutto il necessario per tenere il suo bambino non ancora nato al sicuro e lontano dalle streghe. Francesca ha un incontro con Oliver e Jackson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tFnjxlHovm0dkJksHdB2PfA3qHM.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Rinascita",
+      "overview": "Hayley ha difficoltà a gestire i suoi poteri. Marcel si schiera dalla parte di Klaus e si vendica dei lupi. Esther è impegnata a tramare i propri piani. Tutti vogliono il controllo della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3LhcZUVe3lFdPAR0UI6m8RCcuxu.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Vivi e vegeti",
+      "overview": "Il segreto di Davina viene svelato; Elijah fa un suggerimento a Klaus; Esther va avanti con il suo piano; Hayley incontra il suo branco",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dliSxIFf0seLqzD4m5lFAaEQR3o.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Ad ognuno il proprio figlio",
+      "overview": "Quando Klaus ed Elijah ricevono un enigmatico invito a cena dalla madre Esther, si ritrovano a prepararsi al peggio. Esther rivela un segreto sconvolgente sull'infanzia di Klaus e svela il suo piano definitivo per i suoi figli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kDm9sC5ph5dz2zcSkDrOXv0a8pM.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Vivi e lascia morire",
+      "overview": "Davina porta Mikael in una baita per curarlo dai morsi di lupo. Klaus li cerca. Elijah, Marcel e Hayley tentano di salvare alcuni cuccioli di lupo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xtO9ir0UjCAkoTNmccFzMeO8Nij.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "La porta rossa",
+      "overview": "Per dimostrare a Elia che il suo piano è quello migliore per lui, Esther lo costringe a rivivere un momento lontano in cui amava una giovane donna di nome Tatia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6HvsRv4ORvAiIWkkjQBr8AhYkJI.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Il ritorno del padre",
+      "overview": "Cami si allea con Marcel e Gia dopo aver iniziato a sospettare del suo tutor accademico Vincent. Infine, con una svolta inaspettata, Klaus si ritrova faccia a faccia con un visitatore del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vIE00PUzsaXhWaU8gfXvY5WWBid.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "L'orchidea marelok",
+      "overview": "Alla ricerca di tutto ciò che Esther ama. Klaus e Hayley cercano un antidoto per Elijah nella palude, aiutati da Marcel e Josh. Kaleb porta Davina in un vecchio locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n8vUEPyDjvenb1odDVWJ0fkTh3d.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Fratelli per sempre",
+      "overview": "Rebekah è in fuga con la piccola Hope.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g9PSo84oNhXItn7G1ih7PtygVo3.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Vecchi rancori",
+      "overview": "Rebekah convince Klaus ed Elijah a prendere parte a una tradizione di famiglia fin dall'infanzia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eECXjxOimBCQ2HHHf8QlHfrq7jF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "L'inizio della fine",
+      "overview": "Finn lancia un incantesimo sul complesso, intrappolando lupi e vampiri. Klaus porta Cami al rifugio, poi affronta Kol riguardo a dove si trova Rebekah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6aqxqIK0xiU7Rgu9UgWI9aKesX3.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "L'esercito dei dannati",
+      "overview": "Finn cattura gli spiriti di suo fratello, mentre i vampiri restano intrappolati e la loro fame cresce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lEWpXGnymp3vhXQ5WQTmEYNqhqY.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 12,
+      "title": "Il segreto",
+      "overview": "Rebekah si interessa a una ragazza. Hayley fatica a dire la verità ed è sorpresa da qualcosa che Jackson ammette. Klaus scopre qualcosa e va a confrontarsi con Hayley. Vincent mette gli occhi su Marcel per ottenere risposte su cosa Klaus stia facendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Hx6FaW0x3TgzotJW0MLXRgxv6h.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Patto con il diavolo",
+      "overview": "Vincent si allea con una figura del suo passato. Kaleb è costretto a prendere una difficile decisione di vita o di morte, ed Elijah si ritrova a combattere la sua battaglia più importante. Hayley e Jackson diventano pedine nel pericoloso piano di Vincent.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/73bXYbO6wGjYVz2Il5fNz7H7x9h.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Lo sposalizio",
+      "overview": "Hayley si prepara per il fidanzamento con Jackson. Kol, che nasconde un segreto a Davina, chiede aiuto a Rebekah. Elijah cerca di capire cosa stia tramando Klaus. Infine, Freya rianima Finn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qUJW66ENjib1oSd3HZhj8RSEVZv.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Il dubbio",
+      "overview": "Quando un pericoloso incontro con una congrega di streghe vendicative costringe Rebekah ad allearsi con Marcel, scoprono presto che il corpo che Rebekah sta attualmente abitando ha un passato turbolento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o0xIQ3omHtPPicTEqbXYds7RmaX.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Salva la mia anima",
+      "overview": "Sospettoso di dove risiedano le sue vere lealtà, Klaus invita Freya al complesso per ottenere maggiori informazioni sul suo passato con Dahlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d6ae1utwWRhuSPXEMPVw3Wueqws.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Dentro la mente di Eva",
+      "overview": "Klaus deve mettere da parte la sua diffidenza nei confronti di Freya per salvare la vita di Rebekah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yaAV3MQLqsncKEVNxP33zX7Tg1p.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Padre e figlio",
+      "overview": "Mentre cerca un modo per sconfiggere Dahlia, Klaus si trova ad affrontare un'altra minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/70wzKCnqOE64qaZaKlJckrOxkuS.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "L'ultimatum",
+      "overview": "Preparando il terreno per uno scontro sanguinoso, Dahlia dà a Klaus e Hayley una scadenza per consegnare la piccola Hope. Elijah cerca di convincere Klaus che devono lavorare insieme nella loro lotta contro Dahlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xbxmoqOtTk7rDTGiU0lbmZiCj54.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 20,
+      "title": "La verità di Dahlia",
+      "overview": "Quando Dahlia escogita un modo intelligente per attirare l'attenzione di Klaus, rivela alcuni dettagli sorprendenti sulla piccola Hope e gli fa una proposta allettante da considerare. Altrove, mentre Elijah e Freya si trovano con opinioni opposte",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xRnvZk7io7ZgxWBrm3yi7cPPBVs.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Occhio per occhio",
+      "overview": "Dopo aver scoperto di essere stato tradito dai suoi stessi fratelli, Klaus si allea con un improbabile alleato e si lancia in una guerra senza esclusione di colpi, assetato di vendetta. Mentre si diffonde la notizia che Klaus è a piede libero, Elijah, Rebekah e Freya vanno avanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nhASFa1FlE5ZC98xDwxdSvVQEXX.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 22,
+      "title": "Cenere alla cenere",
+      "overview": "Con il tempo che stringe, il piano definitivo di Klaus per proteggere la piccola Hope a tutti i costi continua a prendere forma. Mentre le tensioni tra i fratelli raggiungono il culmine, Camille rivela un'informazione vitale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qHLtvhm9MjGdE9JvMNcZOssMvFT.jpg",
+      "runtime": 41
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Per il prossimo millennio",
+      "overview": "La famiglia di Klaus non ha ancora perdonato le sue azioni. Un vecchio amico di Klaus decide di presentarsi e mostrargli il Caos. Mentre Elijah cerca di dare la caccia ai lupi mannari per proteggere Hayley, lasciando Freya a fare da tata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/edUS5PWgQ2c4HKj4IUeXZUpcwh3.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Minaccia imminente",
+      "overview": "Elijah e Jackson sono preoccupati per la sicurezza di Hayley. Davina offre a Hayley la possibilità di porre fine alla maledizione in cambio di un trattamento dalle conseguenze disastrose. Camille sospetta il coinvolgimento di Lucien nei recenti omicidi. Klaus chiede aiuto a Freya.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ur5kEaO3PQZQqzftQUOLb4ydzIS.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Ci vediamo all'Inferno o a New Orleans",
+      "overview": "Klaus cerca vendetta per il rapimento della sua bambina, Hope, da parte di Hayley e Jackson, contro i quali sembra esserci anche Elijah. Nel frattempo Davina cerca di guidare la sua congrega e chiede aiuto a Freya per riportare indietro Kol. Hope viene rapita,",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Xn7th3JU6Oz3uBYyDrG70UmGZ3.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Il lato selvaggio",
+      "overview": "Per scoprire cosa stia realmente combinando il suo vecchio conoscente Tristan a New Orleans, Elijah prende in considerazione l'idea di partecipare a un gala organizzato da un misterioso gruppo di antichi vampiri conosciuti come The Strix.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ws0ViLKPhzdFXbtzgaMk85ILE6E.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "La lettera di Axeman",
+      "overview": "Hayley e Jackson si prendono cura di Davina dopo che si è fatta dei nemici, mentre Elijah chiede aiuto a Marcel per occuparsi di Triston, Cami e Vincent tengono d'occhio Lucien quando le cose vanno male; Klaus si riunisce con il suo vecchio amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wwmUtQLddiguEhTTrvXnwVrCFx.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 6,
+      "title": "Un meraviglioso errore",
+      "overview": "Freya scopre che Rebecca è in pericolo e corre in suo soccorso. Hayley scopre di essere perseguitata e interroga lo stalker con l'aiuto di Marcel. Klaus cerca di scoprire le vere intenzioni di Aurora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dVpDKj1elytN9NlqRP5CNHyRmoG.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "Il rapimento",
+      "overview": "Klaus ed Elijah organizzano un incontro per il Ringraziamento nella speranza di negoziare una tregua; Vincent e Marcel si rendono conto che Davina potrebbe essere nei guai; Cami incontra una nuova minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z5ii8DWKvhTewlb51NAuZT2LL6M.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "L'altra ragazza di New Orleans",
+      "overview": "Klaus parte alla ricerca di Cami dopo essere stato rapito da Aurora. Freya, Elijah e Hayley si spingono a misure estreme con Tristan per ottenere un'informazione preziosa. Marcel si trova di fronte a una decisione difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sARt9XuFojtU3FWYcs410IErDvy.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Il salvatore",
+      "overview": "Quando una pericolosa afflizione minaccia di smascherare uno dei suoi fratelli, Freya cerca un modo per invertire la maledizione paralizzante, anche se si ritrova nel mirino dell'ultimo piano degli Strix. Altrove, Klaus tiene d'occhio la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nSTFSEbXFkbVkVZbAffWAvwH3GE.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Un fantasma lungo il Mississippi",
+      "overview": "Klaus dichiara guerra ai suoi nemici. Hayley e Jack diventano pedine di Tristan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bdfe4aOBpjwWPoC2IiPPDfIeesT.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "Nel regno dei morti",
+      "overview": "Elijah scopre che Aya potrebbe essere a conoscenza di un'arma sfuggente in grado di eliminare definitivamente i Vampiri Originali. Davina riceve un'offerta allettante che la avvicina alla riunione con Kol.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zPmbuX6g9DePKD3ziYu0nqBhOel.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "La caduta degli angeli",
+      "overview": "Klaus si ritrova in una situazione di stallo con un avversario improbabile quando un'arma in grado di distruggere i Mikaelson cade nelle mani sbagliate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3y5zxE91nwCTmUF35TMdOX4hLfj.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 13,
+      "title": "Sepolta viva",
+      "overview": "Aurora usa Freya come esca per attirare i fratelli Mikaelson in una trappola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9GnNsJ2IgUJkk6mWrqsBpGQUwiI.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 14,
+      "title": "L'alleanza",
+      "overview": "L'arrivo inaspettato di Stefan Salvatore potrebbe essere la chiave per aiutare Freya a salvare Klaus ed Elijah da una trappola magica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/482TD0Za6zoV18J9egx1OHS5yz3.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Un vecchio amico",
+      "overview": "Quando Klaus viene a sapere dell'arrivo di Cortez per vendicarsi contro di lui, Klaus si ritrova ad affrontare questa nuova minaccia. Nel frattempo, mentre Cortez inizia a minacciare la vita di residenti innocenti, Vincent non ha altra scelta che aiutare i vendicativi",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z1RAsATKSPgLg7y1HMp420tUvSx.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Da solo con tutti",
+      "overview": "Freya cerca di mediare nel disaccordo tra Kol e Finn. Nel frattempo, è in corso un'asta per il proiettile di quercia bianca. Altrove, Klaus e Hayley cercano rifugio presso il suo ex branco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uaBfLHMUohppKaRRTKbXKmaeohl.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 17,
+      "title": "Dietro l'orizzonte nero",
+      "overview": "Quando Freya viene rapita, i fratelli Mikaelson collaborano per salvarla. Nel frattempo, Hayley e Klaus cercano di smascherare il piano di Lucien.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9gu8jrM8XYSpWKWypUENgry8ZxP.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 18,
+      "title": "La forza misteriosa",
+      "overview": "Mentre la città celebra il suo festival jazz annuale, un'improbabile squadra di nemici dei Mikaelson si unisce per prendere Klaus in ostaggio. Elijah e Freya, in prima linea per liberare il fratello, si scontrano con una forza potentissima, mai vista prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yTAH5fHUGuSVfWJc6JD8sJN2kgs.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 19,
+      "title": "Morire d'amore",
+      "overview": "Tutti si uniscono nel tentativo di salvare la vita di Cami.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/10MDOl5XeQ59CDGqE8bB9CaZ2MZ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 20,
+      "title": "In cerca di vendetta",
+      "overview": "Freya ed Elijah ricorrono a misure estreme per eliminare Lucien una volta per tutte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hO5MnwvbeTiVJo3HhKwxFDRVGiZ.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 21,
+      "title": "Il nuovo re",
+      "overview": "Dopo aver ricevuto nuove visioni dell'imminente profezia, Freya scopre che la sua famiglia è in rotta di collisione con un nuovo pericoloso nemico. Nel frattempo, con l'aiuto del detective Kinney, Vincent e Kol viaggiano nel mondo ancestrale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/icXDZcBiCvxPApZk5TMttst058M.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 22,
+      "title": "La profezia",
+      "overview": "Dopo mesi passati a sventare minacce pericolose e attacchi mortali, i fratelli Mikaelson si ritrovano finalmente faccia a faccia con l'unica persona che potrebbe portare alla loro definitiva rovina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dUkqhwHLVQTG9TrvWauBfZLZ7BG.jpg",
+      "runtime": 41
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "La minaccia",
+      "overview": "Nel quinto anniversario della sconfitta dei Mikaelson, Marcel è re della città e dà il benvenuto ai vampiri senza sire a New Orleans, solo per scoprire che rappresentano una minaccia inaspettata al suo regno, il che lo porta a chiedere consiglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e0pwSYdYfE9If8Sy2GOmcMxk1ra.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Nessuna pietà",
+      "overview": "Dopo essere stati curati e risvegliati, i fratelli Mikaelson si uniscono a Hayley nel tentativo di liberare Klaus dalla prigionia, anche se ciò significa dover affrontare Marcel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bBg9NV23ZkcXXXMf2mFxB3VdIKB.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Il conflitto",
+      "overview": "Dopo cinque lunghi anni di separazione, Klaus cerca di riallacciare i rapporti con sua figlia Hope. Elijah interviene per mediare un conflitto tra Hayley e Freya, al fine di trovare la soluzione migliore per proteggere la famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Libd1K1jcr6a2VQdCJj5kF0Gtp.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "I guardiani della casa",
+      "overview": "Mentre Klaus rimane indietro con Hope, Elijah e un riluttante Vincent si uniscono alla caccia, il che li mette su una pericolosa rotta di collisione con una nuova e inaspettata minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eKJcrYj3moPv9dv8ZqgmijGIF13.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Ti sento bussare",
+      "overview": "Dopo essere stati marchiati dalla magia oscura di The Hollow, Klaus e Marcel iniziano a manifestare i sintomi di una presenza malevola. Nel frattempo, Hayley ed Elijah si dirigono a parlare con Mary.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ez3WrI3OaSmyfkDcfZkRMdvHXhX.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Gli alleati del Vuoto",
+      "overview": "Quando si scopre che The Hollow ha assoldato un misterioso servitore per eseguire i suoi ordini, Klaus ed Elijah organizzano una festa sfarzosa per attirare allo scoperto la nuova minaccia e svelarne l'identità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6D7jLGTEH3fXmjFMWn0wdE7XqVb.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "L'ultimo servo",
+      "overview": "Quando si scopre che l'ultimo servitore di The Hollow è a piede libero, Freya lancia un incantesimo di protezione sul complesso, costringendolo",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6mCtcSpTc63CPPusddoZMRg6H5w.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "La verità sul Vuoto",
+      "overview": "Vecchie ferite si riaprono quando Elijah e Marcel sono costretti a un'alleanza precaria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hAmQveTPGMYiwGhzANquAFQ8Uvt.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Il sacrificio",
+      "overview": "Quando The Hollow invia un messaggio terrificante a Vincent, lui deve unire le forze con Hayley e Freya per intraprendere una missione disperata e fermare The Hollow una volta per tutte, anche se ciò richiederà un sacrificio straziante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xmFgVkz60gUtJZLDoxtcdalWbav.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Dietro la porta rossa",
+      "overview": "Rebekah e Kol tornano a casa per stare al fianco della loro famiglia contro l'Hollow. Freya recluta Hayley per un viaggio pericoloso. Marcel guida una caccia all'Hollow. Kol riflette su quanto sarebbe disposto a fare pur di rivedere Davina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sYpcsQ4KrtXMK9JC6JFa96qSEFv.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Uno spirito che non sarà piegato",
+      "overview": "Quando si scopre che The Hollow sta usando un totem magico per alimentare il suo potere, Freya chiede aiuto a Rebekah e Klaus per localizzarlo e distruggerlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrXaRxPDU1qrRWS0rJQUZoX155b.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Bambina Voodoo",
+      "overview": "Quando The Hollow prende di mira il più vulnerabile dei Mikaelson, Klaus è costretto a fare affidamento su Vincent, il quale crede di poter usare la magia oscura di The Hollow per sconfiggere definitivamente il loro nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6vD2hVHdxZKxayjktLM1vhhaKjM.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 13,
+      "title": "La festa di tutti i peccatori",
+      "overview": "I Mikaelson si ritrovano senza via d'uscita di fronte all'entità onnipotente e immortale conosciuta come The Hollow. Con la vita di Hope in pericolo, Vincent propone un ultimo, disperato piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zlgm80YwDFZB9nDf9NVbj24Jp9f.jpg",
+      "runtime": 42
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Ritorno a New Orleans",
+      "overview": "Desiderosa di rivedere suo padre Klaus dopo sette anni, Hope ricorre a misure drastiche per riportarlo a New Orleans.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dUQFzqL6RhTgD0o2MJey5R9o744.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Presagi di sventura",
+      "overview": "Quando una misteriosa scomparsa riporta Klaus a New Orleans, Hope non vede l'ora di rivedere suo padre. Tuttavia, quando la magia oscura che li aveva tenuti separati inizia a manifestarsi in modi pericolosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jibPRUCrb6sF9aNe5hDGiNJsmZo.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Non guardarti indietro",
+      "overview": "Subito dopo che Marcel gli ha cancellato la memoria, Elijah si risveglia in mezzo al nulla e senza la minima idea di chi sia. Incapace di controllare i suoi istinti da vampiro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v3oFlFXutaXubYKYoot0g2w8zAU.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Ultimatum",
+      "overview": "Frustrato dalla mancanza di progressi nella ricerca di Hayley, Klaus alza la posta prendendo ostaggi da ciascuna delle tre fazioni soprannaturali di New Orleans. Freya va a Mystic Falls per controllare Hope, che è stata rimandata indietro",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/62WctgGfZQHwBgVqh3O5oW9flXl.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Le colpe di Klaus",
+      "overview": "Un misterioso indizio inviato a Klaus lo avvicina di un passo al ritrovamento di Hayley. Antoinette si confida con Elijah dopo che il suo passato torna a perseguitarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qKSDMB3vUR6kVBWSMFdp6BpTFUU.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "La fuga di Hope",
+      "overview": "Hope intraprende una pericolosa missione per porre fine al caos che ha creato, e Klaus si rivolge a Caroline per chiedere aiuto quando scopre il piano di Hope. Inoltre, Vincent e Freya si scontrano per Declan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eQb0xu3B35UASHuhmjWYLiMdLFJ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "L'ultima profezia",
+      "overview": "Ivy rivela a Klaus alcune notizie sconvolgenti sulla magia oscura che lo ha tenuto lontano dalla sua famiglia. Elijah si rivolge ad alcuni alleati inaspettati per salvare la vita di Antoinette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pgWOAqSAjEEMnVfw5MIlP1ovrZQ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "La gentilezza degli sconosciuti",
+      "overview": "Mentre a New Orleans infuriano questioni urgenti, i fratelli Mikaelson si ritrovano costretti a mettere da parte le loro divergenze e a collaborare per sfuggire a una \"chambre de chasse\" (camera di caccia).",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gS99YbEpn6yvYSxcVNB4UhGE5u8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Non ci resta molto tempo per amare",
+      "overview": "Vincent, Marcel e Josh si impegnano a ripulire la città, quando una rivolta di vampiri puristi porta le fazioni soprannaturali a uno scontro mortale. Hope deve affrontare le conseguenze del suo tentativo di riunire la sua famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t3CZyq68STwxqim6o3xwX42KETp.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Il destino di Ivy",
+      "overview": "Klaus aiuta Hope ad affrontare il suo dolore in un modo non convenzionale. Una figura del passato di Elijah ritorna in cerca di aiuto. Altrove, Marcel affronta i vagabondi notturni, mentre Vincent deve fare i conti con le conseguenze di una decisione fatale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/psueBmG3r0MMa1TGY5dXx9YL1s3.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "La trasformazione",
+      "overview": "Klaus si rivolge a Davina per ottenere aiuto e saperne di più su una misteriosa malattia che affligge Hope. Il giorno del loro matrimonio, Freya e Keelin prendono una decisione difficile riguardo al loro futuro insieme, mentre Elijah è costretto ad affrontare un ricordo del passato legato a Hayley.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hlS3qkjt5evlmnFGpZBnQ9uQFuC.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Racconto di due lupi",
+      "overview": "Con Hope che affronta una malattia pericolosa per la vita e che peggiora rapidamente, Klaus si reca a Mystic Falls per chiedere aiuto a Caroline. Incaricato di tenere occupata Hope a Mystic Falls, Elijah arriva a una conclusione straziante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a8SZjTpo7peoy0bJH5xTvnZ6N0N.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "La promessa",
+      "overview": "Deciso a salvare la vita di Hope, il piano di Klaus cambierà per sempre la vita della famiglia Mikaelson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jWuQBupM4JPXpnPsBYGnWjHdoNl.jpg",
+      "runtime": 42
+    }
+  ]
+}

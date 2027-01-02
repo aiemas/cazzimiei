@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Sorveglianza",
+      "overview": "Ti sei mai sentito controllato? Sospetto plausibile. Latif esplora come la sorveglianza pervade le nostre vite con metodi a volte simpatici, ma molto spesso inquietanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5qRAMWfn3hMPKD5ZGZV2A93cFLx.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Cacca",
+      "overview": "Certamente puzzano, sporcano e sono disgustosi. Gli escrementi sono però più complessi di quanto sembri, nascondendo tanti segreti, problemi e possibili soluzioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1CkAmMMUhoSnMxtal4c69vfz2Dp.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Polvere",
+      "overview": "Un granello di polvere sembra insignificante, ma se sono tanti possono fare di tutto: produrre ossigeno, frenare gli uragani e anche rendere fertile la foresta pluviale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/10ZJedS3rDQlZxyfaP6sstOhMku.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 4,
+      "title": "Cifre",
+      "overview": "Latif esplora una legge della probabilità numerica che si applica alla musica classica, ai social media odierni, alle evasioni fiscali e forse a tutto l'universo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Z13P5ueuTxSYErGxYAfe2L7IN4.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Nuvole",
+      "overview": "Come funziona il cloud per la memorizzazione dei dati? La risposta risiede in un naufragio e in un tubo da giardino a prova di squalo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3QQKbwl1XOgJe5FumEfoKQhJttW.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Armi nucleari",
+      "overview": "Forse si tratta della peggior invenzione dell'uomo, ma le bombe atomiche ci hanno insegnato cose su noi stessi e sul mondo che non avremmo potuto imparare in altro modo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2buUg32WuM7Zp7NYRlaY7KRNMUk.jpg",
+      "runtime": 39
+    }
+  ]
+}

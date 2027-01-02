@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Gli assassinii",
+      "overview": "La vera storia della coppia di assassini ribattezzati \"Ken e Barbie\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uXNOCcvoOhepZ0afiv0EeZO0zOQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Le registrazioni",
+      "overview": "Karla Homolka rivela che il suo amante Bernardo registrò i suoi reati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q2Poa95Ct2QPu1zMwYblfyvnyvN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "L'accordo",
+      "overview": "I procuratori stringono un accordo controverso con Karla Homolka. Tuttavia, scopriranno presto che c'è un tassello di puzzle mancante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ml4ZWaCKA0MNmR1vz5RRH1zwZT.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Il processo",
+      "overview": "Paul Bernardo viene dichiarato colpevole e condannato all'ergastolo per l'uccisione delle studentesse. Al contrario, Homolka sconterà solo 12 anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a89p4ZRL0WDVi6VOw0p6a6vQLtq.jpg",
+      "runtime": 42
+    }
+  ]
+}

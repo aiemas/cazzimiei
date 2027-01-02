@@ -1,0 +1,383 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "I concorrenti single arrivano sull'isola, dove conoscono i potenziali amici, amanti e nemici con cui trascorreranno i successivi otto giorni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r6Qqt9TQf135LKIpjnfE17CXGJT.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Gli uomini fanno a gara per aggiudicarsi un appuntamento con brunch. Le coppie partono per la prima notte in Paradiso e ognuno svela all'altro la sua età e professione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yQldU5Xu5vaMTt2P5UOI42QtCjM.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Se-hoon prende da parte Ji-yeon per una chiacchierata prima della seconda selezione di coppia. Un annuncio a sorpresa sconvolge i single.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fzd38ua1rO6buwszeme88zQwtRq.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Una sorprendente notte in Paradiso cambia le carte in tavola per Si-hun. Le azioni di Jin-taek confondono le idee a So-yeon, che ha una discussione schietta con Se-hoon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1RwUXSecSp2R1FvhI0KnkP0Cgqn.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Se-hoon reagisce ai consigli e alla confessione di So-yeon. Sull'isola ci sono nuovi arrivi che scombinano i giochi provocando guai in Paradiso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hIk95s7tdLUZE3j50JCk6RrnCSn.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Gli uomini si affrontano cercando di mettersi fuori gioco a vicenda. Le donne a turno parlano con Hyun-seung. Se-hoon non sa se seguire il cuore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xZ0ZMkCV1vL9JxSnCvZUZ319YXC.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Ji-yeon e Se-hoon chiariscono le incomprensioni. So-yeon e Jin-taek si avvicinano. I single gareggiano a coppie in un'ultima gara per conquistare il Paradiso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qU0F9P1fZ7bmqy54ZpJfzi0PdCJ.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Nella giornata conclusiva i single scelgono la persona con cui vogliono lasciare l'Inferno. Quante saranno le coppie che partiranno tenendosi per mano?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4PhEFYjroZbMpYmLFLYexmeetsv.jpg",
+      "runtime": 66
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nuovi uomini e donne single arrivano all'Inferno, suscitano una prima impressione e trovano occasioni per conoscersi a vicenda e ambientarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6fJREmnWrT9PAbpdzd0S8I1F8Kf.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Le donne si divertono giocando: la vincitrice potrà uscire per un brunch con due uomini a scelta. Il primo giro di abbinamenti prende una piega sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jaXb7JPBM7PoadBHfC2T8cG0Knt.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Le coppie finalmente scoprono le rispettive età e occupazioni. Sull'isola Inferno le single deluse riflettono sui fatti della giornata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8dLYto3ONShuZHDnsmedvlpNnEK.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Un nuovo e carismatico concorrente colpisce Shin Seul-ki. Per la seconda selezione di coppia, c'è chi segue il proprio cuore e chi fa scelte diverse.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y5C0TWmeMjNroAq4sHzKrbh5Dfl.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "A Paradiso una coppia si diverte in un parco a tema mentre un'altra trova sorprendenti punti in comune. Una terza coppia sviluppa una romantica alchimia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9JFkzlLOcZIz4KtvQrwztz8UqKm.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Jo Yoong-jae e Choi Seo-eun si incontrano dopo aver trascorso una notte separati. Choi Jong-woo esprime i suoi veri sentimenti. Nuovi arrivi scuotono la dinamica del gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dshUxAgBLzAFNbMcqkN5OtcdHRf.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "I nuovi arrivati scelgono con chi uscire. La crescente popolarità di Kim Jin-young offre una chance a Jong-woo. Le ragazze lottano per uno dei tre biglietti per Paradiso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9H0K9hS7IVUmwfX4e4tn5lOcmTF.jpg",
+      "runtime": 82
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Dopo aver parlato apertamente con i compagni, Lee So-e arriva a una ponderata comprensione di se stessa mentre Seul-ki si sente ancora più confusa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aGd7Ba70Wc3V2IUa3lZjRaxQ4sU.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Dopo una sfida intensa, tre dei ragazzi ottengono un biglietto per Paradiso. Jin-young cerca di riallacciare i rapporti con Seul-ki, che si domanda che cosa lui provi davvero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wCgoyZL3S0XK5WuSmyaChRkOVjq.jpg",
+      "runtime": 82
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Mentre il loro soggiorno a Inferno sta per concludersi, i single decidono con chi vorrebbero lasciare l'isola. Potrebbe essere l'inizio di nuovi amori?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5JBim79uNPBuZR7ZK3PU7Nr9yiW.jpg",
+      "runtime": 75
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Tre uomini e tre donne in cerca d'amore arrivano all'isola sperando di partire subito per Paradiso, ma un colpo di scena coglie tutti di sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNXiLt2JPssdGZAnOqCz0jc5xuI.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Entrano in gioco nuovi single che cambiano le dinamiche. Una coppia parte per Paradiso: riusciranno a tenere saldo il loro legame nonostante gli scherzi del destino?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4fiGnv7nZLo3pM8hlIdtq7T17Iq.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Dopo uno snervante match di coppia, un viaggio a Paradiso riesce a risvegliare nuovi interessi, in particolare per due concorrenti che hanno occhi solo l'uno per l'altra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lOdOd8LE1tO2JbMmhLtIb4qDtbE.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Gli inferni si moltiplicano... Le nuove tentazioni metteranno alla prova legami all'apparenza solidi? Sale la tensione dopo una conversazione a cuore aperto tra i single.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vsxOYeJUBATjxAnMMPr2Hkiuqxx.jpg",
+      "runtime": 90
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Una nuova concorrente sexy arriva all'isola sconvolgendo anche i più stoici. Ha-jeong non riesce a venire a patti con la sconvolgente ammissione di Gwan-hee della notte precedente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vkCoZLb5dZMg4JIipVV2qLBbC8P.jpg",
+      "runtime": 83
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Le donne si sfidano in un gioco per poter andare a Paradiso con l'uomo scelto da loro. Lee Jin-seok si trova coinvolto in un triangolo amoroso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nAdsqgeLxsvfZwzA1v8kfpvKNZY.jpg",
+      "runtime": 88
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Gwan-hee riceve varie confessioni e deve valutare le sue opzioni. Choi Min-woo si confida pian piano. Gli uomini rimasti si sfidano in una corsa per un appuntamento a Paradiso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v0cidlOY69qGFs0ycUEA34LaatV.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Mentre tre coppie si godono Paradiso, due donne mettono in dubbio l'interesse di Gwan-hee. In seguito, la conquista di un appuntamento è determinata da una sfida.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hpIMTgKcX3X04UUTmFLHm0uI4YW.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Una concorrente turbata dal risultato del \"derby di Lee Gwan-hee\" ha un crollo emotivo prima dell'appuntamento. Yu Si-eun e Min-woo cercano di recuperare il tempo perduto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jzJse5nR43CjRxDpd69aB3o4pa7.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "L'atteggiamento di Gyu-ri cambia dopo una sorprendente rivelazione. All'appuntamento a lungo atteso, Yoon Ha-bin non apre bocca. Gwan-hee non riesce a decidersi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/66FCa289744qCxqcTliV5amYc0I.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Mentre incombono le giornate finali, i concorrenti affrontano emozioni travolgenti. Chi si metterà insieme e lascerà l'isola in coppia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rYcAHTUAJ1OszQxcFL4ndXzn0yo.jpg",
+      "runtime": 85
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Un gruppo di single sexy arriva a Inferno in cerca dell'amore. Dopo soli 10 minuti due coppie vanno già a Paradiso: come ha fatto l'atmosfera a scaldarsi così in fretta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kclEpcpbAHs0nusVXezuEZfAec9.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Per una single è amore a prima vista, ma il suo cuore è scosso da un uomo dal fascino imprevedibile. Nel frattempo iniziano a formarsi nuovi legami.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cAof1HQh1MiI2C0hd7pm5CSDnZG.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Le coppie tornano da Paradiso suscitando tensioni tra coloro che hanno già instaurato legami. Più tardi le donne competono per un appuntamento esclusivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h0HHf0ISDx9iIPIRS7b9bItupQr.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Il falò genera un turbinio di confessioni e provocazioni, soprattutto per due single. Dopo il caos c'è una sorpresa in serbo per le donne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9yZuqet0OJ8sDpLUgYlP2zuqNod.jpg",
+      "runtime": 89
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Le donne fanno speed date faccia a faccia dando a un nuovo uomo la possibilità di diventare un concorrente. A Inferno gli uomini incontrano un'attraente nuova arrivata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wiENFLTPLSFbRSM3XWHtn1XpC6n.jpg",
+      "runtime": 84
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Lee Si-an si confronta con sentimenti contrastanti sentendosi divisa tra più uomini. L'arrivo di una nuova donna complica le dinamiche del gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xX1EKdv9319rISRdX0Z63xk4TDf.jpg",
+      "runtime": 100
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Tre coppie vanno a Paradiso, dove rafforzano i legami e scoprono segreti. Intanto Si-an è in preda all'indecisione e prova sentimenti incerti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kQZQQxtBMuvN1e9gihrSHwXeFUk.jpg",
+      "runtime": 81
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Gli uomini si sfidano in un incontro di wrestling per andare a Paradiso. Ma prima alcuni single colgono l'occasione per chiarire la loro posizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nDNnaRwxauodF3CVRbnhDBo397W.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Scelte impreviste portano tre coppie a Paradiso, dove un improvviso doppio appuntamento sconvolge i sentimenti di una single, mentre un comportamento freddo delude un'altra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ux77GfVz8FlHJslGaaMQ0LClVXp.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Le emozioni cambiano dopo il ritorno delle coppie da Paradiso: quando un gioco in acqua fa partire di nuovo tre donne, si scatena un intenso e acceso dibattito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2o0mBQ5yw1Ombjjei1zmRJi6QRc.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Mentre un single prova a essere schietto per non essere scelto per andare per l'ultima volta a Paradiso, Si-an è sempre più incerta sui propri sentimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yB7HNDL3G1rjVDbNLtOX4T0lOFh.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "Sono gli ultimi giorni a Inferno e i single fanno gli ultimi tentativi di consolidare le storie d'amore. Chi se ne andrà in coppia e chi resterà solo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dL1JiTp9MxxhWKDhXf3hC0gcIVV.jpg",
+      "runtime": 78
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "I nuovi single in cerca dell'amore arrivano all'Inferno e trovano una scorciatoia per il Paradiso. Alcune coppie volano via e altre restano... ma un colpo di scena le attende.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eaEyYVqV5fZPR5rdG6B7iLNpL2u.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "I single rimasti a terra sviluppano un'intesa immediata a tavola. Quando le coppie tornano dal Paradiso, una partita di dodgeball rimescola le carte e si formano nuovi legami.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5zIw8CBrTV5PTaC3UA0IRgbP8jl.jpg",
+      "runtime": 87
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Mentre nascono nuove intese inizia la missione photoshoot. Le donne possono scegliere fino a due partner, formando coppie audaci. Chi si aggiudicherà il premio?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i7Lkk4J0PPozXRjWbUt6bf5K2mH.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Una doppia scelta complicata crea tensione tra i single. Più tardi alcune confessioni attorno al fuoco inviano segnali contrastanti, confondendo ulteriormente le carte in tavola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1lzjnVoyqWYUa3DJjNyI9TAC1M4.jpg",
+      "runtime": 83
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Per diversi single le cose si fanno serie. Due nuovi arrivi affrontano una sequenza di appuntamenti veloci, scegliendo ognuno due persone per la loro fuga in Paradiso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/46SVILgZjDS2wifeOlUyAS6B9ZV.jpg",
+      "runtime": 94
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Gli uomini affrontano una sfida fatta di grinta e forza per un meritato appuntamento a cena. Ci sono solo due posti: chi ce la farà?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jgANRSaAuljfMYTgcVs45MtJCRv.jpg",
+      "runtime": 91
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "I flirt si scatenano con i single che fanno le loro mosse per consolidare le relazioni. Poi un gioco di equilibrio e resistenza mette alla prova tutti, e in particolare una coppia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8kW1JaZmnDW7uSHDbYi2rufVUo8.jpg",
+      "runtime": 81
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "È il momento di una fuga in Paradiso e la scelta audace di Choi Mina Sue spiazza tutti. Riuscirà a restare salda nei suoi propositi malgrado un cuore in continuo subbuglio?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ci6BSh5xJ6uHuNJJtTkXOVz6Mj6.jpg",
+      "runtime": 99
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Mentre le coppie rientrano dal Paradiso, una single si scontra con un'avversaria per una relazione rubata. Più tardi una sfida in acqua premia tre donne con un nuovo appuntamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9NueWixpzpg3eLYpy2PX8bZLipI.jpg",
+      "runtime": 98
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Mentre il Paradiso rafforza le relazioni, a Inferno nasce un nuovo triangolo. Poi una sfida maschile a braccio di ferro assegna l'ultimo biglietto per il Paradiso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rH6eSCFZ2R3Xmd9J5fh475eaq1c.jpg",
+      "runtime": 96
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Ora che tutti sono rientrati a Inferno, i single parlano onestamente e confermano le relazioni. Mentre si avvicina il momento di decidere, si confessano attorno a un ultimo falò.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iptIj8ZsH32MQk2Vr5K2rmFD6Hm.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "A Inferno il tempo è agli sgoccioli, con uno scontro di ultime chance, scelte sempre più chiare e tanti sentimenti. Chi se ne andrà dall'isola in coppia e chi da solo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pUroMIkGdThqdI9czAdmDhTR6f8.jpg",
+      "runtime": 54
+    }
+  ]
+}

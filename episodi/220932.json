@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Quando il marito Max non torna a casa dopo essere uscito di prigione, Zenzi Mwale si mette alla sua ricerca finendo in una rete criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5O80FUkR8q0igcJMHvvDWCLtFLC.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Zenzi imbocca un vicolo cieco dopo l'altro durante la ricerca di Max. Enrico minaccia di lasciarla in mezzo a una strada, mentre Raymond le propone un lavoro rischioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oZVQ4DrybgaiiB5znk1d3Q9RsF7.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La polizia inizia a interrogare Zenzi quando si verifica un'altra morte sospetta. Lufuno cerca di saperne di più sulla vita della donna per il suo libro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cBJKHqqnMjv4VZIc8c3KZDKzQH5.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Zenzi passa una notte straziante. La verità sul crimine di Max e sulla morte di Esulu inizia a emergere. Temendo per l'incolumità di Zenzi, Lufuno chiama Naledi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fs5NsTIC5THeiYIC6fuOyczfUwb.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Dopo aver lasciato la città, Zenzi scopre nuove rivelazioni e incontra pericolosi ostacoli. La polizia amplia le indagini, mentre il silenzio di Joseph preoccupa Raymond.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bgE2bbSYN5QC8AiZ6OFjuh7cL0W.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "In cerca della verità, Zenzi affronta la persona che ha distrutto la sua famiglia. Ma una resa dei conti nel locale di Blessing potrebbe spingerla sull'orlo del baratro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eF3Vlb2sNrx4mzqtY5ZGGLzmIdG.jpg",
+      "runtime": 52
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Tappezzeria",
+      "overview": "La nuova realtà di Zenzi porta con sé nemici e alleanze mentre la vita in prigione si rivela più dura del previsto. La detective Lyners inizia a scavare più a fondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Y8BWWErWCwxIo7j8fF0YoHdEhA.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Cosa non faresti per amore",
+      "overview": "Spinto dalla rabbia per l'omicidio, il detective Morkel intraprende una missione di vendetta mentre Zenzi si presenta ferita a casa della sorella.",
+      "thumbnail": null,
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Ritorno a casa",
+      "overview": "La fuga perfetta di Zenzi incontra un ostacolo quando le minacce di TK si spostano sulla sicurezza della sorella. Ma la sua protezione basterà quando il passato torna a bussare?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yMneuA5ocrnwxq0UGQoEgtpX1VW.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Resa dei conti",
+      "overview": "Il detective Morkel disobbedisce agli ordini mentre cerca la verità. Quando le forze dell'ordine la raggiungono, Zenzi si ritrova in bilico tra inferno e incarcerazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/koQnNHaDbOC2IS8drgOLiWGQ5Fq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Lupi",
+      "overview": "Zenzi si separa dalla sorella Naledi, ma arriva da Lufuno quando il suo destino è ormai segnato. Nel frattempo, si forma un'improbabile alleanza.",
+      "thumbnail": null,
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Collisione",
+      "overview": "Il mosaico prende forma mentre poliziotti, fuorilegge e criminali si ritrovano tutti all'evento di Andrew Harting. Riuscirà Zenzi ad avere finalmente la sua vendetta?",
+      "thumbnail": null,
+      "runtime": 41
+    }
+  ]
+}

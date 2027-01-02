@@ -1,0 +1,69 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'inizio dell'esperimento",
+      "overview": "Quattro coppie affrontano la crisi vivendo 14 giorni con un altro partner.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vFTSAqmFHDOOIt7vkN0K5FAW2Y.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 2,
+      "title": "Dubbi e crisi",
+      "overview": "Un evento inaspettato stravolgerà le nuove convivenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sCBfaPSBvMwW3z501iTh8SJX3KN.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 3,
+      "title": "La svolta",
+      "overview": "Per le quattro coppie è tempo di cambiamenti cruciali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mN65hK2WF3Cy6nmPVs6UzuVM3vO.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 4,
+      "title": "La scelta definitiva",
+      "overview": "I protagonisti decidono se riunirsi o cominciare una nuova vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Xsd0Df6uUxsUu4tYelQQhNCFOj.jpg",
+      "runtime": 57
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "L'inizio dell'esperimento",
+      "overview": "4 coppie affrontano la crisi vivendo 14 giorni con un altro partner.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7owr0TJqYHYlldOe2HniLqoGd6h.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 2,
+      "title": "Dubbi e crisi",
+      "overview": "Mentre le nuove coppie convivono, un evento inaspettato cambia tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3WFJqD9sgMhGXx2vV2IANh1iWjJ.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 3,
+      "title": "Primi bilanci",
+      "overview": "È tempo di vacanze. Come reagiranno i protagonisti ai video dei partner?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e8opCZhs0GAa7PIuLwWx5QbfUwd.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 4,
+      "title": "Confronti incrociati",
+      "overview": "A un passo dalla scelta, si maturano nuove importanti consapevolezze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ju9wQVqeK8K3bUtQHNTPhDIdtpU.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 5,
+      "title": "La scelta finale",
+      "overview": "I partner si riuniscono: confermeranno l’amore o si divideranno le strade?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/favFbeuAczVBs7gMtl96Rxpd5MM.jpg",
+      "runtime": 80
+    }
+  ]
+}

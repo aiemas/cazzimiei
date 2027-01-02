@@ -1,0 +1,776 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "New York",
+      "overview": "Tu vo' fa l'americano? Impara dove mangiare italiano in USA! I ristoranti Marco Polo, Ferdinando's e Manducati's sono i primi tre esplorati da Francesco Panella alla ricerca di una Little Big Italy a New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dVahRoka3Nktl5JXAjZlaKxqZoi.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Manhattan",
+      "overview": "Francesco Panella è a Manhattan, cuore pulsante di New York, per scoprire insieme agli expat quali sono i posti dove mangiare italiano \"very good\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hgRi4JFNKyVv3XIP2dIb24MKVId.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 3,
+      "title": "Parigi",
+      "overview": "Francesco è a Parigi, alla ricerca di una cucina italiana che faccia esclamare \"oh la la, c'est fantastique!\". La troverà?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nftexNwOSpEKIZKfzSxqLEXVas8.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 4,
+      "title": "Boston",
+      "overview": "Con Francesco Panella andiamo a Boston, alla ricerca di una Little Big Italy: un'oasi di sapori italiani nel cuore degli USA. La troveremo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xx3a2B7rUKl1fCfOXEwCY1zCiJy.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 5,
+      "title": "San Francisco",
+      "overview": "Francesco Panella, noto ristoratore romano, in questa puntata ci porta alla ricerca del real Italian food a San Francisco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aaz23acqulyrvk5zEvkm3WqEj3r.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 6,
+      "title": "Londra",
+      "overview": "Francesco Panella, noto ristoratore romano, ambasciatore di sapori mediterranei, viaggia per le città del mondo in cui vivono grandi comunità di espatriati italiani",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/82GIV4g8iq6DQIjpnd0h56qFvR6.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 7,
+      "title": "Siviglia",
+      "overview": "Francesco Panella ci porta a Siviglia dove, tra profumi e sapori spagnoli, cercherà un ristorante dove gustare del vero cibo italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qTJkT41n9GujQUjnyzUUuFjvT7s.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 8,
+      "title": "Berlino",
+      "overview": "Andiamo a Berlino! Ok, niente Mondiali ma Francesco Panella ci porta nella capitale tedesca ad assaggiare il cibo italiano in salsa wurstel. Come sarà?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTQ5LVquyau0ItreytYNMF53GRV.jpg",
+      "runtime": 67
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Santiago del Cile: I Ristoranti",
+      "overview": "Francesco Panella ci porta in Cile alla ricerca degli expat di origine italiana che portano i sapori d'Italia nel mondo: ma come cucinano?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fmuoeCDTme87WidG55AVTXfOWY1.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 2,
+      "title": "Santiago del Cile: Le Pizzerie",
+      "overview": "Santiago ha ancora molto da farci assaggiare e Francesco Panella ha deciso di restare per fare un giro nel mondo della pizza sudamericana!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xOgFFZqG2B7h31MQvkuyMvPHxbS.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 3,
+      "title": "Buenos Aires: Le Osterie",
+      "overview": "Musica, colori, sapori e... un sacco di piatti italiani da assaggiare nei locali degli expat del Belpaese. Francesco Panella non poteva non raccogliere la sfida!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5XBUTOwU8miSgp7cmFlvWz4U2un.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 4,
+      "title": "Buenos Aires: I Ristoranti",
+      "overview": "Musica, colori, sapori e... un sacco di piatti italiani da assaggiare nei locali degli expat del Belpaese. Francesco Panella non poteva non raccogliere la sfida!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A6HmoAHg3ytAAmhpUy231TCkWKi.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 5,
+      "title": "Lima",
+      "overview": "Lima è il cuore, l'anima ma anche... lo stomaco del Perù! Tappa obbligata per i buongustai di tutti il mondo, anche qui gli expat italiani hanno portato la cucina tricolore. Francesco Panella parte per scoprirla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p7iuqLbxkA0gozHAoBMwGiFZfCt.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 6,
+      "title": "Miami",
+      "overview": "Welcome to Miami, bienvenido a Miami! Francesco Panella è in Florida alla ricerca di expat italiani e di sapori del belpaese in salsa USA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1mWjoZuPEQv7vrYWKScVAwmL0N5.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 7,
+      "title": "New Orleans",
+      "overview": "Francesco Panella ci porta a New Orleans ad assaggiare i piatti italiani dal sapore... piccante?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rQmWP2qzXctPkegVDo7A5lrNZjy.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 8,
+      "title": "Filadelfia",
+      "overview": "Oggi siamo a Filadelfia, sempre Francesco Panella, per assaggiare qualche piatto italiano made in USA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gsb2yYtprc6a7mgBzbgVfpKpT5k.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 9,
+      "title": "Chicago",
+      "overview": "Sweet home, Chicago! Francesco Panella ci porta nella città di Al Capone alla ricerca dei sapori italiani nei ristoranti specializzati in made in Italy!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vwSIvCssCzJsehtxbPqmzRfW2Tq.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 10,
+      "title": "Toronto",
+      "overview": "Nella coloratissima e multiculturale Toronto, Francesco Panella insegue i sapori italiani rivisitati in chiave canadese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/roCKMzo1E2kB3QJs4E8bYgzXJ00.jpg",
+      "runtime": 69
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Hollywood",
+      "overview": "Francesco Panella si trova a Hollywood, Los Angeles, California: il suo american dream è trovare il miglior ristorante italiano in città, aiutato da un gruppo di expat.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mWj9k1xUgV1ZFxK6jVAhFmrCqDA.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "New Jersey",
+      "overview": "Siamo alle porte della Grande Mela con Francesco Panella, che, tra pendolari e expat, è alla ricerca di un vero ristorante made in Italy. Lo troverà? Scoprilo!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pMLdkojPK6DSKHuk3AaijPU7Kt.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "Las Vegas",
+      "overview": "Francesco Panella è nella pazza Las Vegas alla ricerca di un ristorante italiano degno di un finto Elvis!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7sRSta7MpEefmJ8YLr1sDqveeYu.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "Queens",
+      "overview": "Francesco Panella è nel Queens, storico quartiere multietnico di New York, alla ricerca come sempre di un ristorante italiano davvero made in Italy. Cosa scoverà questa volta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pdM3hY2oLeEHz1K4OAOf0CuEMjx.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "San Diego",
+      "overview": "Francesco Panella approda a San Diego, città dal clima perfetto e meta di moltissimi turisti. A un passo dal confine con il Messico, la cultura americana si mischia a quella latina, dando vita ad un ritmo fatto di relax e animo vacanziero. Francesco Panella però non riposa, ed è alla ricerca di un buon ristorante italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1yNp0WW4vbvzo7hKxTPBiHRC8of.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Le pizzerie di New York",
+      "overview": "Francesco Panella è a New York alla ricerca di una pizzeria 100% Italian style. Riuscirà a trovarla?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zGLuYAsqrNSSnqrNdcPw8NmWLvC.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Panama",
+      "overview": "Francesco Panella è a Panama, ed è affamato, ma cerca solo e soltanto un autentico sapore italiano. Riuscirà a trovare la sua Little Big Italy?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z1T3p9RTwtJQZCMlDKxxtg9THP3.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 8,
+      "title": "Cartagena",
+      "overview": "Cartagena: la perla del caribe colombiano; città di straordinaria bellezza, ricca di profumi, sapori e contaminazioni. Come se la cavano i ristoratori italiani locali? Lo scoprirà Francesco Panella in missione alla ricerca di una piccola Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/30RDGMWNsdNW7FslMpW7IzxOnN5.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 9,
+      "title": "Santo Domingo",
+      "overview": "Francesco Panella è sulle tracce di Cristoforo Colombo, a Santo Domingo. In questo paradiso tropicale riuscirà a trovare un ristorante italiano che lo faccia sentire a casa? Ecco la sfida di Little Big Italy!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mcCty197cu8f3lHziLqL8SK9Ryd.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 10,
+      "title": "Le trattorie di Miami",
+      "overview": "Francesco Panella sbarca a Miami dove business, divertimento, street art e movida sono all’ordine del giorno. Miami è un concentrato di mode stravaganti e punto di incontro tra cucine di tutto il mondo. Francesco Panella è tornato con una nuova missione, cercare una vera trattoria italiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gKfbHzjLbwcTJa7t1MRqNkevCLX.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 11,
+      "title": "Dallas",
+      "overview": "Francesco Panella si trova a Dallas, nel cuore del Texas, la città più moderna del vecchio West!  Sta per incontrare tre expats italiani, che lo condurranno alla scoperta della vera cucina italiana a Dallas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kkB637do4SCBuudxbWt4n69vqol.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 12,
+      "title": "Los Angeles",
+      "overview": "Francesco Panella si trova a Los Angeles, West Coast, la città degli angeli! Sta per incontrare tre expat italiani, che lo condurranno alla scoperta della vera cucina italiana a Los Angeles.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xe7TfPFggpLoDZg8dXaVepxsyWX.jpg",
+      "runtime": null
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Madrid",
+      "overview": "Nella vivace Madrid Francesco Panella cerca l’autentico gusto italiano che conquisti il suo cuore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lDytFmf7fzfQ9gSvnliCA0pjc3H.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 2,
+      "title": "Stoccolma",
+      "overview": "Accompagnato da Giovanna, Stefano e Fosco, Francesco Panella scopre i migliori ristoranti italiani di Stoccolma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pHGbHQG60XENmeg1BVEoh8nnHFc.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 3,
+      "title": "Tenerife",
+      "overview": "Francesco Panella cavalca l’onda e sbarca a Tenerife in cerca di vera italianità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xyYSnJRaCb03Ah8GMAnq9AipE4B.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 4,
+      "title": "Lisbona",
+      "overview": "Francesco Panella è a Lisbona in cerca del suo porto sicuro: il miglior ristorante italiano della capitale portoghese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/un4bjl35NatHJ8gXh3i69ZHKTDE.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 5,
+      "title": "Amsterdam",
+      "overview": "Atterrato nella moderna Amsterdam, Francesco Panella guidato da Rita, Giuseppe e Delia, scopre gli antichi sapori della cucina italiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6JzKzh1xLXY9Wn4SJtfiEpTXO4f.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 6,
+      "title": "Monaco di Baviera",
+      "overview": "Condotto da Anna, Alberto e Carlo, Francesco Panella scopre gli autentici sapori italiani nella calorosa Monaco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tTwaQI8bI22QPsRsGD3xPPwnmuY.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 7,
+      "title": "Le pizzerie di Madrid",
+      "overview": "Francesco Panella torna nella soleggiata Madrid per scegliere la miglior pizzeria della capitale spagnola, accompagnato da 3 expat.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/888MB04qT3W8Q7IcGmfwRcr1Lvd.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 8,
+      "title": "Praga",
+      "overview": "Nella “città d’oro”: Praga, Francesco Panella è sulle tracce dell’autentico gusto italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mlLfY23hIumojvtmCThSGJD92Vq.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 9,
+      "title": "Bruxelles",
+      "overview": "Francesco Panella, guidato da Danila, Caterina e Carlo, cerca i genuini sapori italiani nel cuore d’Europa: Bruxelles.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hcOMDo5OvyzgLJ6uf9732g7HQAu.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 10,
+      "title": "Marsiglia",
+      "overview": "Francesco Panella, guidato da Federica, Alioscia e Patrizia, cerca i sapori italiani nella Napoli francese, Marsiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ixvZ8Y1ZmXJI5pMZ7EwKSwgl6xD.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 11,
+      "title": "Zurigo",
+      "overview": "Immerso nell’atmosfera di Zurigo Francesco Panella sceglie il miglior ristorante italiano della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e1mjClcMsmWos6Nz7yvGAfPiHf5.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 12,
+      "title": "Bruxelles: Cucina Regionale",
+      "overview": "Francesco Panella ritorna a Bruxelles per assaporare la migliore cucina regionale italiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vTGoSWBBAJJAl2wiVt34CEa9dL.jpg",
+      "runtime": 78
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "New York: cucina regionale",
+      "overview": "Francesco è in cerca del miglior ristorante italiano regionale di New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rf4zjOKNEUL64wksabUyaQFl0ed.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 2,
+      "title": "Porto Rico",
+      "overview": "Sulle coste di Porto Rico Francesco Panella ritrova i sapori dell'Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/woQSY7DaoeJgV1Ou70K9clGvKGy.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 3,
+      "title": "Istanbul",
+      "overview": "Francesco elegge il miglior ristorante italiano dell’esotica Istanbul.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e2AMPDO7D43yavPHd1jSoMcoxB5.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 4,
+      "title": "Washington",
+      "overview": "Francesco è nella capitale americana alla ricerca del vero gusto italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9gG0Y6wUPA4LCGly2WfAu0gRciD.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 5,
+      "title": "Seattle",
+      "overview": "Tra i grattacieli di Seattle Francesco cerca l’autentico gusto italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rPiVVDYUq9JiEPwVXkZFCBp1xFL.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 6,
+      "title": "Brooklyn",
+      "overview": "Nella caotica Brooklyn Francesco è alla scoperta della vera italianità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cLkOGgfnPbrSPhlC6wCq2tj00lJ.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 7,
+      "title": "Dublino",
+      "overview": "Francesco porta il sole nell’uggiosa Dublino, in cerca del sapore italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xwqgWCS8apDariZfH90cxzATG10.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 8,
+      "title": "Phoenix",
+      "overview": "Riuscirà Francesco a trovare l’autenticità italiana nel deserto dell’Arizona?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tdCuMKYUDfslrejs9ctnoQDKVqd.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 9,
+      "title": "Tel Aviv",
+      "overview": "Immerso nell'atmosfera di Tel Aviv, Francesco cerca il vero gusto italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/urq3Wma0CdwV03ql6V1oKHlOXeh.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 10,
+      "title": "Manhattan",
+      "overview": "Nell’iconica Manhattan Francesco vuole trovare i genuini sapori d’Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aorhKHAgaBJTcDBBxstSGLrj6Cm.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 11,
+      "title": "Nashville",
+      "overview": "Per le vie della city of music Francesco scopre l'autentico gusto italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/arhJKnfDUiwXBBt5WIHiaTQctgg.jpg",
+      "runtime": null
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Marrakech Medina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/blkUThT8vhWkNPfSACNBj4aCfYv.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 2,
+      "title": "Vienna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gVuPoYMhPpnR4l7AqhMKtqmeX4N.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 3,
+      "title": "Dublino contea",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/spa8T7hf6PKGMyZW4ECn3m90rSo.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 4,
+      "title": "Budapest",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4TPLImbzSlvBO4hw1DuHbmo4erU.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 5,
+      "title": "Marrakech Città Nuova",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/K756pfnusaKLCCsDW7Ep6Ped6E.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 6,
+      "title": "Dubai",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qPmLw2DORS0ZbIN7uXUH3H9RilO.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 7,
+      "title": "Kuala Lampur",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dqKg1UMaXGQKMfk1hBI4irJxjIl.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 8,
+      "title": "Bangkok ristoranti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4vai25MgcC3THJPtmv25IZFXABM.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 9,
+      "title": "Phuket",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jo1Ux6Z5jcetRFETM0mTRbo5jjI.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 10,
+      "title": "Ho Chi Minh City",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q0U2woT3ud0qbJJtxFAFoT4msz0.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 11,
+      "title": "Bangkok trattorie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hK6qYIWvjcSXySib5XjU4U51391.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 12,
+      "title": "Valencia",
+      "overview": "Francesco Panella e' a Valencia, trovera' il vero gusto italiano in Spagna ?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nHlruThCirdrtnOb7bKQSursbAw.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 13,
+      "title": "Varsavia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/glwzfV5j4jioq6dO92JhDJuizzO.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 14,
+      "title": "Amburgo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dUpuh0GAPEcjKwc3ogCHG6owc2U.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 15,
+      "title": "Ibiza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Rk41UViXdEaOKDeEaK3Gn7H3OM.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 16,
+      "title": "Copenaghen",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c57Kl5gILDCncUmRWNu8cFyi69I.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 17,
+      "title": "Lione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zMRjTc9xsqaZesH6AkBS9fcrxUy.jpg",
+      "runtime": 75
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Bali costa",
+      "overview": "Francesco Panella si trova sulle coste dell’isola di Bali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2UxFCcLGaiTWp8Eu1qZPsg8sR5W.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 2,
+      "title": "Singapore Ristoranti",
+      "overview": "Per le vie di Singapore, Francesco ricerca l’autentico gusto italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rpolCAoe8VAxk4B2XYYHuHSmuxm.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 3,
+      "title": "Hanoi",
+      "overview": "Francesco testa la cucina italiana ad Hanoi, capitale del Vietnam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pnvvWQgXimwgfWcFfkfmyrkg48p.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 4,
+      "title": "Hong Kong",
+      "overview": "Francesco Panella è in cerca di ristoranti italiani autentici a Hong Kong.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AbhlRX2SsBdhx6yy6BKsJplwhOs.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 5,
+      "title": "Bali Entroterra",
+      "overview": "Francesco scopre i ristoranti italiani nell’entroterra di Bali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yDRfrw9Q3WxY6shHeoggoIZ2VUA.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 6,
+      "title": "Singapore Trattorie",
+      "overview": "Francesco Panella torna a Singapore per premiare la miglior trattoria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hCELaYMcxJWmLDbJqBkYR65IOgw.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 7,
+      "title": "Helsinki",
+      "overview": "Ad Helsinki, Francesco è alla ricerca del calore del cibo italiano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zfV6zzeJgkUn7918laEHfYyzD7i.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 8,
+      "title": "Rotterdam",
+      "overview": "Francesco a Rotterdam per eleggere il miglior ristorante della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Hvrz9IztgmoqzIH0c2QPYD7xtw.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 9,
+      "title": "Liverpool",
+      "overview": "Francesco è a Liverpool per cercare il ristorante italiano più genuino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9UIHmlCRNXPPL0sZ8sjX8uH9XhS.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 10,
+      "title": "Sofia",
+      "overview": "Sofia accoglie Francesco Panella, in cerca dei veri sapori d’Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/41c1drBELICoeV56vkZ9WKVy0K2.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 11,
+      "title": "Tallinn",
+      "overview": "Nella fiabesca Tallinn, Francesco cerca la vera cucina italiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Q3tboks2EnCUxlEVOLN6i5p9q8.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 12,
+      "title": "Atene",
+      "overview": "Francesco si immerge nella culla della civiltà. Troverà l’Italia ad Atene?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cLQhxu6fdJNbPVyi9XuDnqtcDoT.jpg",
+      "runtime": 74
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Rio de Janeiro",
+      "overview": "A Rio de Janeiro, Francesco Panella trova l’Italia nel cuore del Brasile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sPvvpTjBxG7mqpEFxy1ScVLiB5V.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 2,
+      "title": "San Paolo",
+      "overview": "San Paolo, la città con più italiani al mondo. Chi vincerà la sfida?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mNJ9uFn8ckW68aDJWTFtZCuuTjp.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 3,
+      "title": "Città del Messico",
+      "overview": "A caccia del miglior ristorante italiano tra i sapori forti della capitale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uio3p5U87Ebg9Md5nphE6ujeDC.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 4,
+      "title": "Playa del Carmen",
+      "overview": "Nel cuore della riviera Maya per scoprire l'autentica cucina italiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hoWffUj3TWtj045F2oZJ6tFuCdy.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 5,
+      "title": "Guadalajara",
+      "overview": "Tra mariachi e tequila si scopre l'Italia che non smette di sorprendere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4OzV18513yOn40ikS4c0HPI6uhl.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 6,
+      "title": "Rio de Janeiro 2",
+      "overview": "Francesco Panella torna a Rio de Janeiro per cercare i migliori ristoranti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sFJogAO0c04iVwK1i2RnyXSn2Us.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 7,
+      "title": "Palma Di Maiorca",
+      "overview": "Francesco Panella vola a Palma di Maiorca per scoprire quale ristorante italiano fa risplendere la nostra cucina sotto il sole delle Baleari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Lnd8xBZCjbDrEvgp4d2EHIcHly.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 8,
+      "title": "Bordeaux",
+      "overview": "Francesco Panella fa tappa a Bordeaux per scoprire quale ristorante italiano riesce a brindare con più gusto all’autenticità tricolore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jCLya8ldsiiA91Z2zK5B2ZF9IYq.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 9,
+      "title": "Edimburgo",
+      "overview": "Francesco Panella a Edinburgo alla ricerca del ristorante italiano che sappia farsi sentire più forte di ogni melodia scozzese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zARFKcWQIYtPhksaYP3eTZNRza3.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 10,
+      "title": "Casablanca",
+      "overview": "Avvolto dal profumo di spezie, Francesco Panella arriva a Casablanca per scoprire dove si nasconde l'autentica cucina italiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1H6iBiuSOsp9Lu3wN7blmpFSF16.jpg",
+      "runtime": 74
+    }
+  ],
+  "9": [
+    {
+      "episode_number": 1,
+      "title": "Bratislava",
+      "overview": "Francesco Panella è alla ricerca dei migliori ristoranti di cucina italiana. In questa puntata approda a Bratislava, dove a sfidarsi sono Alessandro, Mirco e Carmen. Chi si aggiudicherà il titolo di miglior ristorante Little Big Italy di Bratislava?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2f9UqOEQ3OCW2Tr5qdNzctUlvc8.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 2,
+      "title": "Colonia",
+      "overview": "Francesco Panella approda a Colonia. Quale ristorante scelto dai tre expat lo conquisterà e si aggiudicherà il titolo di migliore ristorante Little Big Italy?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xWgLcZGCiIPJpKWCDIVa9Mx7w4V.jpg",
+      "runtime": 77
+    },
+    {
+      "episode_number": 3,
+      "title": "Bucharest",
+      "overview": "Quale ristornate conquisterà Francesco Panella e si aggiudicherà il titolo di miglior ristorante Little Big Italy di Bucarest?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4QprvEVrj7goyi7J6UJEMg76jig.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 4,
+      "title": "Malaga",
+      "overview": "La meravigliosa Malaga è la città protagonista di questa puntata di Little Big Italy. Gli expat soddisferanno le aspettative di Francesco Panella?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9YkJyEj6vCXzao9CXwZ9tHr1mOx.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 5,
+      "title": "Anversa",
+      "overview": "Francesco Panella approda ad Anversa alla ricerca di ristoranti italiani brillanti come gemme rare nel cuore delle Fiandre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYVcG5dXPZ6gBkCJK4PqqT8SFKo.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 6,
+      "title": "Glasgow",
+      "overview": "Francesco Panella approda in Scozia. Quale ristorante si aggiudicherà il titolo di miglior ristorante Little Big Italy a Glasgow?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/itq6aSJ1FouELMTLpQdo9G6FfnV.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 7,
+      "title": "Malta",
+      "overview": "Francesco Panella approda non molto lontano dalla sua amata Italia. A Malta è tutto pronto, è il momento di eleggere il vincitore di questa puntata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AsQ1OmHxIHAifh2YrzSskSxUMLZ.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 8,
+      "title": "Osaka",
+      "overview": "Francesco Panella è alla ricerca del miglior ristorante Little Big Italy di Osaka. Chi lo conquisterà e si aggiudicherà la vittoria?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/es3Yp3xTAaADqkr5vBsnkD1XLhO.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 9,
+      "title": "Tokyo 100",
+      "overview": "Per questa centesima puntata di Little Big Italy, Francesco Panella approda a Tokio dove proverà tre ristoranti di tre expat.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1R2wBqZDk01tRgNHqru9K9DwXqH.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 10,
+      "title": "Tokyo parte 2",
+      "overview": "Francesco Panella approda a Tokio, qui tre expat vogliono dimostrare che il loro ristorante è il miglior ristorante regionale della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6m23WlUSZgLH9mRdeaWiiSwUTmT.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 11,
+      "title": "Manila",
+      "overview": "Francesco Panella approda a Manila, qui tre expat vogliono dimostrare che il loro ristorante è il miglior ristorante Little Big Italy della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n96o3y8yXv553PCFa1SZ4KLHNtj.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 12,
+      "title": "Taipei",
+      "overview": "Francesco Panella approda a Taipei, qui tre expat vogliono dimostrare che il loro ristorante è il miglior ristorante Little Big Italy della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w87X5F1ZxVd2wcYhb5W5UAotNBD.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 13,
+      "title": "Seoul",
+      "overview": "Francesco Panella approda a Seoul, qui tre expat vogliono dimostrare che il loro ristorante è il miglior ristorante Little Big Italy della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vRiEv1LObcl7dSugMzKO7hkKOay.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 14,
+      "title": "Formentera",
+      "overview": "Francesco Panella scopre i migliori ristoranti italiani all'estero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7evn3cGHe9OxQqhBreLUEwEKDMr.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 15,
+      "title": "Barcelona, ristoranti regionali",
+      "overview": "Francesco Panella arriva a Barcellona. Tre expat vogliono dimostrare che il loro ristorante è il miglior ristorante Little Big Italy della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qun3yrL0svTeFInZiOx3Ssrvmip.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 16,
+      "title": "Strasburgo",
+      "overview": "Francesco Panella approda a Strasburgo. Tre expat vogliono dimostrare che il loro ristorante è il miglior ristorante di Little Big Italy della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fECLqboRvI2xDqQliV44c7N8YfE.jpg",
+      "runtime": null
+    }
+  ]
+}

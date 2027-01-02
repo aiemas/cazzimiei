@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un cane fortunato",
+      "overview": "Una contessa lascia al suo pastore tedesco un fondo fiduciario che finisce nelle mani di Maurizio Mian, un amico del figlio defunto… e il cane finisce sotto i riflettori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qrnoHNmsWzVXJsYotXP6ZgMRXqe.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Il cane di casa",
+      "overview": "Mentre Gunther si gode i piatti di uno chef privato, Maurizio acquista la villa di Madonna e la dota di videocamere. Poi assume alcuni modelli per un esperimento audace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5VamgGmYhK2YqF5ARs54DclKnTo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Un cane in cui credere",
+      "overview": "Lo stile di vita degli abitanti della villa attira lamentele e l'entourage si trasferisce in Italia, dove Maurizio inizia a sperimentare con accoppiamenti geneticamente perfetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lfdY5Np7HGUkUDWpgBxAyNwZQY8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "L'erede del cane",
+      "overview": "Maurizio rivela finalmente la verità su Gunther. Nel frattempo, l'eredità del cane finisce in mani pericolose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eqeEUaYWv60dde9ujbVsijHbDa5.jpg",
+      "runtime": 41
+    }
+  ]
+}

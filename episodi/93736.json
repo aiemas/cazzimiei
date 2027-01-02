@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'ascesa di Nobunaga",
+      "overview": "Considerato un pazzo incapace di comandare, Nobunaga sale al potere a capo del clan Oda, contrastato dai familiari che vorrebbero occupare il suo posto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ADq3wB7dceew5rvhnkwMPDjH6c.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "La conquista del potere",
+      "overview": "Nobunaga suscita l'ira dei signori della guerra per aver conquistato gran parte del Giappone centrale e iniziato un'aspra guerra con il formidabile daimyo Takeda Shingen.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qMG0GzGMzDVIaPpbBmMtcmR43r1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Re Demone",
+      "overview": "Al crescere delle ambizioni di Nobunaga, alcuni generali contestano il suo comando, portando a un tradimento che cambierà per sempre il panorama politico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jd74y5VtHZib7NwV5uovqLJpZvd.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Controllo completo",
+      "overview": "Toyotomi Hideyoshi sale al potere come sovrano de facto del Giappone, ma Date Masamune, un giovane daimyo del nord, ignora le sue missive.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4uCe2PqH16uhZiFrQRGqd8D2Ijg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Catastrofe",
+      "overview": "Dopo aver unificato il paese, Hideyoshi vuole conquistare la Cina. Problemi logistici e la forte opposizione della Corea si riveleranno un caro prezzo da pagare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/we1e1Q5OnLQlNl3v18WRRAR3SNd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "La nascita di una dinastia",
+      "overview": "Sul punto di morte Hideyoshi nomina cinque reggenti che governeranno fino alla maggiore età del figlio, ma l'ambizioso Tokugawa Ieyasu dichiara guerra a chi lo contrasta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1A0zSUMbnVoYeN8WwrFhciexaka.jpg",
+      "runtime": 44
+    }
+  ]
+}

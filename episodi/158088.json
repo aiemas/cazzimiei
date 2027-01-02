@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un gruppo di amici",
+      "overview": "Filmati inquietanti mostrano come questi giovani criminali si sono radicalizzati fino a entrare in un movimento terroristico e illustrano i preparativi degli attentati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jckgLCm2i95Y4IRpz37jNttrjrg.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "È successo qualcosa a La Rambla",
+      "overview": "Le commoventi testimonianze di sopravvissuti, parenti delle vittime e soccorritori narrano lo svolgimento degli eventi durante quella tragica giornata a La Rambla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i4gO3QaSNs28M0UvfLItnECYcVY.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Due ore dopo",
+      "overview": "Gli agenti di polizia raccontano la caccia all'autista del furgone e l'attentato a Cambrils. Gli intervistati ricordano le proteste pacifiche dopo gli attacchi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kkEcyFQfO9D3AMSXjGvF89urzlN.jpg",
+      "runtime": 52
+    }
+  ]
+}

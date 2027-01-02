@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Dune",
+      "overview": "La casata Atreides si trasferisce dal pianeta Caladan per prendere possesso del pianeta Arrakis, ma in tal modo cade in una trappola ordita dall'imperatore stesso e dagli Harkonnen, i nemici giurati degli Atreides.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uoUS9PGgyGktDrDEnwbl9eM1LIq.jpg",
+      "runtime": 95
+    },
+    {
+      "episode_number": 2,
+      "title": "Muad'Dib",
+      "overview": "Nella seconda parte vediamo il protagonista Paul Atreides nei panni di Muad'dib, accolto assieme alla madre Lady Jessica dal misterioso e affascinante popolo dei Fremen, comandati da Stilgar, un forte e saggio guerriero che addestrerà il protagonista alla difficile e spietata vita del deserto. Nelle profonde caverne scopriamo assieme a Paul i segreti dei Fremen e del loro sogno planetario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nLNM3KWrqtnBPEkmHs0gLUtXlqW.jpg",
+      "runtime": 95
+    },
+    {
+      "episode_number": 3,
+      "title": "Il profeta",
+      "overview": "La terza parte è incentrata sulla bellicosa riconquista di Dune-Arrakis attraverso il jihād comandata da Paul Muad'dib, il quale, grazie alla pericolosa Spezia, ha nel frattempo sviluppato i suoi poteri latenti, diventando il Kwisatz Haderach, l'essere supremo, vertice di un programma genetico segreto della Sorellanza delle Bene Gesserit.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fXrzta3rUKtmiIYj9DtJC9tvvQ2.jpg",
+      "runtime": 95
+    }
+  ]
+}

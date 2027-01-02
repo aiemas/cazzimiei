@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1: Suona tutto così strano",
+      "overview": "A causa di una malattia improvvisa Cece perde l'udito. Il suo nuovo e potente apparecchio acustico la ispira a creare un suo alter ego, una supereroina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3vhlc40fw1ZNoLkiFifBJSYDoI5.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2: Cercasi compagna di avventure",
+      "overview": "Cece trova una vera amica nella vivace e spumeggiante Martha, ma un incidente in buona fede rischia di rompere il loro splendido legame per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rcKpZjb9vaO0c73ormXe3yavtgX.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3: Io sono Supersorda",
+      "overview": "L'amicizia di Cece e Martha non è l'unica cosa che abbia bisogno di essere \"riparata\": il signor Potts, il maestro di ginnastica, ha accidentalmente rotto l'Orecchio Fonico di Cece.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mfCknAZ5wNJtvFtg3xwFEIWkeib.jpg",
+      "runtime": 27
+    }
+  ]
+}

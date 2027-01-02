@@ -1,0 +1,973 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "...E una nuova occasione",
+      "overview": "Max è una ragazza che ha sempre lavorato e presto fa amicizia con Caroline una ragazza ricca che si ritrova improvvisamente bisognosa di lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m1r8BiwANhurcRb9EC7frjziEai.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "...E un ragazzo da mollare",
+      "overview": "La mancanza di limiti di Caroline mette a rischio la sua relazione con Max.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tHAPivTghSSyxWQzV1Vh66V6U9r.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "...E la maglietta di seconda mano",
+      "overview": "Caroline impara a fare acquisti nei negozietti per persone non ricche ma deve lottare per conquistare una t-shirt.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2tVjagdLGM8E7P88nQyqEOalmqK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "...E i problemi dei ricchi",
+      "overview": "Caroline e Max decidono di irrompere nel vecchio appartamento per prendere alcune cose di Caroline. Nel frattempo Han cerca di invogliare i clienti installando un karaoke.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Kj8ObDNocToYmhKHKUeb94xfjG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "...E la festa anni '90",
+      "overview": "Dopo aver scoperto che può fare dei soldi affittando il suo cavallo per delle cavalcate, Caroline decide di organizzare un party per aiutare Max con i suoi debiti universitari. Nel frattempo Han cerca di fare conoscenza con nuove ragazze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jtk8Pww2dDHT2vbvd2ZixKvd4GF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "...E il letto a scomparsa",
+      "overview": "Caroline cerca di montare da sola il suo nuovo letto. Intanto il rapporto tra Max e Johnny diventa strano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vrGQF6qds8rte3U17X6K97v1W8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "...E i dolci insulti",
+      "overview": "Un coffee shop non vuole vendere i dolcetti di Max perchè non sono abbastanza 'carini' da vedersi, Caroline decide di iscriversi con Max a un corso di decorazione gestito da due italiani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7k4uPibui917EKdg6VOkPZWI47a.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "...E la sindrome di accaparramento",
+      "overview": "Max e Caroline si trovano in una situazione un po' complicata quando accettano un lavoro occasionale. Intanto Max cerca di combattere i suoi sentimenti per Johnny quando scopre che lui le ha tenuto nascosto un segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eZqd9j7f5ce9PmkLMOaIS2iB7Mv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "...E il fondo per le piccole spese",
+      "overview": "Max e Caroline rimangono sorprese quando la ragazza di Johnny le ingaggia per fare dei dolci per la sua mostra d'arte, dove verranno mostrati anche i lavori di Johnny.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tY3uPIxDJP9FjjjKoDNzxhgkGuL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "...E il magico mondo di Babbo Natale",
+      "overview": "Max e Caroline si fanno assumere a Santaland, un posto dedicato completamente a Babbo Natale, per racimolare un po' di soldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ZXnbQlzwcMSE06XEx5N2bPfjx8.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "...E la cruda realtà",
+      "overview": "Caroline e Max cercano di procurare un lavoro a Chestnut così che possa superare l'inverno. Peach cerca di entrare a far parte di un reality show.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vV6YzQSthfhktlsvTFEMmI0JGGq.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "...E la vendita a sorpresa",
+      "overview": "Caroline decide di vendere alcuni dei suoi gioielli in modo da poter sostituire il forno di Max.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AcTPMHgLDxkkxyn7uYmw1skqTCv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "...E l'ingrediente a sorpresa",
+      "overview": "Caroline scopre per caso l'ingrediente segreto che Max usa per fare i suoi dolcetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aOwcYXMxPomCbP0ZmuT3PqMxTA4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "...E la vicina del piano di sopra",
+      "overview": "Max e Caroline cercano di fare amicizia con l'inquilina del piano di sopra che Caroline è convinta si tratti di una squillo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qn8ax09uBYsupWCwulVJPM3SBHx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "...E il punto cieco",
+      "overview": "Sophie mette alla prova Max e Caroline per vedere se sono abbastanza in gamba per lavorare nella sua ditta di pulizie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oUD0yp1KJhsNFzewoKat1Fn845t.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "...E i cuori infranti",
+      "overview": "Max e Caroline si trovano a trascorrere il giorno di San Valentino in ospedale dove la bellezza di Sophie fa andare fuori di testa Earl.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nV1svjKULVAmSIeN2vVIVflYsVh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "...E le tradizioni",
+      "overview": "Max e Caroline devono far finta che le loro cupcakes siano conformi alla religione della festa alla quale stanno lavorand, un bar mitxvah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2712ForvsWnblxk1g5NcuwYkmjD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "...E le storie di una notte",
+      "overview": "Max incontra un vecchio fidanzato quando accompagna Caroline a trovare suo padre in prigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bcl6zPVfxUpV1tDuwe0nWgpf7ym.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "...E la vacanza di primavera",
+      "overview": "Max e Caroline si ritrovano a stare in un bell'appartamento di Manhattan dopo che accettano di fare da dogsitter a un cane mentre i suoi proprietari sono in vacanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cN3RXT8GbPBjDRAnGhA2AExC7Rl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "...E il denaro drogato",
+      "overview": "Le ragazze prendono parte a un esperimento farmaceutico nel tentativo di racimolare soldi per il padre di Caroline.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j36NEZDiILXL5Rw0z33X8iTI7Sh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "...E la guerra delle borse",
+      "overview": "Caroline spedisce i documenti per le tasse di Earl e scopre che Max non ha mai pagato le tasse, così cerca di darle una mano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yNOnjv47TW8IGetrTehnr116MA3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "...E la crema di burro",
+      "overview": "Il lavoro di Max come babysitter potrebbe trovarsi a rischio se i dolcetti preparati per l'amica di Peach non saranno perfetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h6bi2H2JtNZr6I0Kn900VdW60og.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 23,
+      "title": "...E i nuovi orizzonti (1ª parte)",
+      "overview": "Caroline e Max usano l'invito che hanno ricevuto per un gran gala al Metropolitan Museum of Arta di Manhattan, per ottenere l'approvazione di Martha Stewart  riguardo il loro progetto di aprire una pasticceria di cupcakes.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2uQJZons8gQ30ojHJS5vp07RjBQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "...E i nuovi orizzonti (2ª parte)",
+      "overview": "Caroline e Max usano l'invito che hanno ricevuto per un gran gala al Metropolitan Museum of Arta di Manhattan, per ottenere l'approvazione di Martha Stewart  riguardo il loro progetto di aprire una pasticceria di cupcakes.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5eylOmywaaiI5OFkGEFY19Sgm0L.jpg",
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "...E il bottino nascosto",
+      "overview": "Max e Caroline si recano in prigione per visitare il padre di quest'ultima, Martin Channing, che incoraggia Caroline a riscattare un particolare oggetto dall'asta dei beni di famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c0uyhw0ydS39MAEplLqAsTxRdJK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "...E la collana di perle",
+      "overview": "Max e Caroline cercano di avere fede in Martha Stewart, che ha dimostrato di apprezzare i loro dolci, e sperano che la business woman le chiami per fare affari con loro. Nel frattempo, Caroline perde un portafortuna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sAUC6TvmFWnePIcWV9fgz0sh8G2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "...E la rapina in casa",
+      "overview": "Il locale viene rapinato e Max e Caroline mostrano un lato nascosto della loro personalità. Intanto tutta la gang è sorpresa da un nuovo atteggiamento di Han.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vtglbo4rC0HmEOtXEVS4CITsgGr.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "...E la guerra dei cupcake",
+      "overview": "Max e Caroline cercano di portare il loro business più in alto e per farlo si iscrivono alle audizioni per la gara del Cupcakes Wars.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/llMrPWaEJrYRgFQUMQ9aSQwRWME.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "...E la carta preapprovata",
+      "overview": "Caroline e Max sono in disaccordo su come usare la loro nuova carta di credito. Intanto il figlio di Earl, arriva in città per una visita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nniONjU2wvr7sHx65NeIFfxuuMx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "...E le caramelle da uno sconosciuto",
+      "overview": "Max e Caroline si prendono una serata libera per bere e distrarsi. Adocchiato Andy, il bel gestore del negozio di caramelle all'altro lato della strada, le due decidono di presentarsi. Fra Andy e Caroline è amore a prima vista, ma purtroppo lei si sente male e gli vomita addosso tutta la cena, sentendosi troppo imbarazzata per riuscire ad accettare la sua corte. Ma le figuracce non finiscono qui...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w3e4SGQO6ird2tpTqDwAUUYgbOw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "...E le tentazioni della città",
+      "overview": "Max e Caroline decidono di costruire un riparo per il loro cavallo Chestnut, per questo chiedono aiuto ad alcuni ragazzi della comunità hamish. Andy chiede un appuntamento a Caroline, ma realizzando che si tratta della raffinata ragazza dei quartieri alti ha un vero blocco sessuale....",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h9lXK1bSsOZS22MnofVfCtdezlZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "...E l'uovo speciale",
+      "overview": "La guru dello stile Martha Stewart recensisce i cupcake di Max nella sua rivista, definendoli \"imperdibili\" . Sull'onda dell'entusiasmo, Max e Caroline decidono di procurarsi i soldi per affittare l'ex mensa dei poveri . Per racimolare la somma sufficiente, Max offre i suoi ovuli a una clinica specializzata, ma viene scartata alla rigida selezione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lESrjirBp6KEDKrk4CcoTIhRmup.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "...E il nuovo capo",
+      "overview": "Max e Caroline assumono un aiuto in previsione dell'apertura del loro negozio di dolci, ma Max pero', ha dei seri problemi con il suo nuovo ruolo di dirigente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nrAL4wLyyfxaiubGdySar1m9F3m.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "...E la grande inaugurazione",
+      "overview": "Max e Caroline stanno organizzando l'apertura della loro pasticceria e Max invita i suoi ex per fare sfoggio del suo successo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7youp0uhSjYZkERgddzWM8lBhrQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "...E il socio occulto",
+      "overview": "Max è preoccupata per Sophie che è molto depressa per essere stata raggirata dall'appaltatore incaricato di costruire la casa dei suoi sogni, così le propone di diventare socia della pasticceria. Purtroppo le due ragazze hanno una visione completamente diversa su come condurre gli affari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6fL7OMsIDRyyOwFD66Ug3jR5uel.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "...E le feste da sballo",
+      "overview": "Max e Caroline sono alle strette, devono trovare i soldi per pagare l'affitto e decidono di accettare tra i loro clienti dei loschi figuri che sono pronti a pagare un buon prezzo per i loro dolci.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qvV1TaFkvjUqVKDRJ7ouDFjmIMe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "...E il week-end con gli orsi",
+      "overview": "Una rilassante vacanza per due può diventare piuttosto imbarazzante con l’aggiunta di un terzo incomodo, se si tratta di Max, Caroline e Andy che trascorrono un fine settimana insieme in una capanna nel bosco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/724eIEUoa89z8mYJdZiSLM7O1FP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "...E la notte in bianco",
+      "overview": "Il lavoro al negozio di cupcake procede a gonfie vele e, anzi, la cosa potrebbe sfuggire di mano a causa di un ordine enorme dei dolcetti squisiti preparati dalle ragazze. la banda al completo intende aiutare Max e Caroline a cuocere per tutta la notte cupcake prenotati per un evento, al fine di adempiere a un ordine gigante che farebbe impazzire anche i pasticceri più collaudati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kq2xGDstG9Z3kK3laKfI27FZ4tD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "...E la truffa psichica",
+      "overview": "Dopo aver scoperto che Candy Andy ha chiuso il suo negozio dopo la rottura con Caroline, la ragazza fa visita a una cartomante con poteri psichici per una lettura sulla sua vita sentimentale futura. Le due irresistibili ragazze sono coinvolte con il mistico attraverso una cartomante sensitiva che non avrà buone nuove. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/40kpUEYJGyAe6Fs8HMuR738JMn4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "...E il jet privato",
+      "overview": "Caroline e Max incontrano il rapper 2 Chainz su  un aereo privato in volo per accompagnare le ragazze ad assistere alla premiazione musicale dei Grammy Awards, dando vita ad una serie di situazioni da non perdere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jvGUTn2Zhjenrz3XWSL43rlNGNt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "...E l'anca rotta",
+      "overview": "Max e Caroline fanno di tutto per cacciare un artista di strada che si esibisce proprio davanti all'ingresso della loro pasticceria, ma la pagheranno cara.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qulC4HS3uOuyZWsY7H74VUFCZ3w.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "...E i segni del cielo",
+      "overview": "Max e Caroline sono costrette a richiedere un aiuto finanziario alla ricca, ma indisponente zia di Caroline per salvare la loro pasticceria, sull'orlo del fallimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7tlKXKNqqLFf6UZs0wc7IQz7MFv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "...E l'impiego temporaneo",
+      "overview": "Il negozio di Max e Caroline ha chiuso i battenti, così le due ragazze, per arrotondare, accettano un impiego temporaneo in un ufficio. Caroline si butta anima e corpo nel nuovo lavoro, ottenendo in breve tempo una promozione. ovviamente, per la ruggente Max sarà una strada tutta in salita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tXLk0FMGW9db6xk8tsAk65Wj5PJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "...E il grande buco",
+      "overview": "Han licenzia Caroline dopo che la signorina si è permessa di insultare la cena da lui preparata, mentre Max prova a rattoppare il loro rapporto. Oleg chiede alla giovane ex collega del diner se ha voglia di effettuare alcune riparazioni nel suo appartamento.  Non l’avesse mai fatto! ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k0EWfW3znb7CO5h4jao8zkIMB86.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "...E un vuoto da riempire",
+      "overview": "Vedremo Caroline piuttosto in panico dopo aver trascorso una notte con il suo ex fidanzato. Il motivo della frustrazione di Caroline è causato dallo sviluppo inaspettato di una forte eruzione cutanea e la ragazza non sa cosa pensare, anche perché Max la informa che lei non e' l'unica donna che lui frequenta. In attesa dei risultati delle analisi, l'ansia cresce...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ehVplqyqy6cDP6eTaopKQHxs27S.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "...E il lavoro da comparse",
+      "overview": "Max e Caroline sono invitate a comparire in un popolare show televisivo girando una scena nel diner di Han, ma quando Caroline cattura l’occhio del regista, lui le offre un ruolo di maggiore importanza.  Caroline verrà stregata dalla luce rossa ipnotica della telecamera: uno show tv ospiterà le due ragazze all’interno di una trasmissione in cui il regista noterà il volto telegenico di Caroline tanto da proporle un ruolo di prim’ordine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mOZyQEyWdZQFbufwBq5RaKcH05s.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "...E la foto rivelatrice",
+      "overview": "Sandra Rosenthal sta scrivendo un libro di menzogne su Martin Channing, suo ex datore di lavoro e, a suo dire, anche ex amante. A far notizia sarà soprattutto l'insinuazione delle ridotte dimensioni del pene dell'uomo. Martin avverte Caroline e Max che la donna pubblicizzerà il libro in un importante show televisivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7xYrCb2r1sdmbK8qBQMgQPj0FoQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "...E la finestra di opportunità",
+      "overview": "Nel finale di stagione di 2 Groke Girls, per partecipare ad un seminario per imprenditori, Caroline e Max accettano di ripulire una stanza dimenticata nel retro del Dinner. Dopo una violenta litigata e grazie ad una scossa elettrica, le ragazze scoprono di aver aperto una reale \"finestra di opportunità\", che potrebbe rilanciare il loro business dei cupcake. Come?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hbvmGPEAeIdmco7fUXhqmyfwVVG.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "...E l'inaugurazione discreta",
+      "overview": "Max e Caroline aprono la loro nuova attività, cercando di non essere troppo entusiaste, visto il precedente fallimento. Il primo cliente è una rockstar, che arrivando ubriaco e stordito dalle droghe, muore soffocato da un cupcake di Max. La notizia dilaga, e le ragazze fanno affari d'oro grazie ai fans del defunto, che arrivano in massa e mettono fiori e candele davanti alla loro finestra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aAQ2RC4ShC5CMyueozqJE6RCQbJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "...E lo schiaffo a pagamento",
+      "overview": "Caroline indossa gli stessi pantaloni da due anni, e ormai le si stanno strappando. Incapace di comprare qualcosa di economico, chiede di essere finanziata agli utenti di un sito Internet che investono sui progetti più assurdi. Se qualcuno donerà 500 dollari, lei in cambio si farà schiaffeggiare! Intanto Max si diverte con il suo nuovo smartphone a prendere in giro il povero Han.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AtgWxhPO6t602M7s1uxhz0Bz2ez.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "...E l'amica reincarnata",
+      "overview": "Un micio miagola disperato di notte fuori dalla porta di Max e Caroline. Max lo vuole tenere a tutti i costi mentre Caroline è dell'idea di liberarsene. Cercano qualcuno a cui affidare quella che si scopre essere una gatta, ma non trovando nessuno disposto a prenderla o che giudicano all'altezza di averne cura, la abbandonano in un appartamento di una zona residenziale. Proprio allora si fa viva la padrona della gatta. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xOhUJWuZVM3Yquk8ocWXPxHei6c.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "...E la macchina per il cappuccino",
+      "overview": "Per la loro nuova attività, Max e Caroline ricevono da Oleg una macchina per il caffè professionale, che il cuoco regala loro in cambio di un favore: scoprire se Sophie vuole tornare insieme a lui. Max e Caroline si fanno assumere da Starbucks per un paio d'ore, giusto il tempo di capire come far funzionare la nuova macchina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4SYkSiDJMxgAf9zHGpV5qsmk6lV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "...E due cose in una",
+      "overview": "I Cronut sembrano aver soppiantato i cupcake nel gusto dei consumatori, cosi' l'attività di Max e Caroline rischia di fallire. D'altronde fanno molta tendenza in quanto uniscono due gusti in un unico prodotto. Le nostre amiche cercano di rilanciare la loro attività, anche con il trucchetto di offrire ai clienti qualche cronut preso di contrabbando prima di offrirgli i loro cupcake. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m2Tj1WiYPzltoN8xTVcoEh5B2lh.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "...E le lenzuola nuove",
+      "overview": "Caroline si sente incredibilmente in colpa perché ha usato i soldi della cassa comune del negozio per comprare delle extension per capelli. Sentendosi in colpa, Caroline regala a Max delle lenzuola nuove buttando via quelle vecchie. Max non gradisce il regalo, perche' e' molto affezionata a quelle lenzuola, soprattutto alla sua federa che aveva per lei la stessa funzione che la coperta ha per Linus.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cFgSnnntaKFwoVgoyjTdTvBzDlU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "...E la visita a sorpresa",
+      "overview": "La madre di Han (la guest star Karen Maruyama) arriva dalla Corea per far visita al figlio, lui le invia la foto di una stripper, spacciandola per la sua fidanzata, per rassicurarla sul fatto che, li' in America, sia felice. Han è costretto a chiedere l'aiuto di Max e Caroline per trovare June, la giovane prostituta, affinchè si finga la sua fantomatica fidanzata e convincerla a recitare la parte della sua ragazza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gKWvDuZGF3JdNy0oV2q6CsjuZVH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "...E il solito bidone",
+      "overview": "Caroline viene invitata a cena da un ragazzo conosciuto per caso in un nuovo locale molto alla moda. Essendo in ritardo, Sophie sospetta subito che si tratti di un bidone. Caroline è demoralizzata e Max, per consolarla, decide di accompagnarla al locale. Il servizio lascia molto a desiderare e Max prende in pugno la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sogihAVxLMQLKASgCC5nlvCtRpp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "...E la scuola di pasticceria",
+      "overview": "Alzando il materasso di Max, Caroline scopre le sue fantasie inconfessate: delle riviste porno e un depliant su una scuola di pasticceria. Vinto l'imbarazzo, Max si lascia convincere a tentare di entrare nella scuola di Nicolas (interpretato dalla guest star Gilles Marini), chef francese esperto di dolci, che le chiede di preparare una crostata per l'indomani. Il risultato e' ottimo, ma Max finge di non curarsene, cosi' lo chef rifiuta la sua domanda d'ammissione alla Manhattan School of Pastry. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hgxcphdomFLjymRvSvPgCdTKI9l.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "...E la festa a sorpresa",
+      "overview": "Max inizia a frequentare un corso di pasticceria e Caroline lavora nell'ufficio della scuola per pagarle la retta. Gli amici della tavola calda fanno vari regali a Max per festeggiare l'evento, scatenando la gelosia di Caroline.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tzz1GASFMPRBK2bQoQI0cKUUK9n.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "...E la vita dopo la morte",
+      "overview": "Caroline legge sul giornale che Antonia, la tata che l'ha allevata per dieci anni al posto di sua madre, è morta. Distrutta, si reca con Max a Philadelphia per il funerale, convinta che la famiglia, nonostante non l'abbia mai conosciuta di persona, sappia tutto di lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dvycq9jlws9OWP6sIZv972ocln3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "...E il bacio alla francese",
+      "overview": "Chef Nicolas ha iniziato a flirtare con Caroline, scrivendole messaggi di continuo e proponendole un'uscita dopo cena. Caroline è felice, ma non vuole sbilanciarsi troppo al primo appuntamento, così' chiede a Max di accompagnarla. Alla serata è presente anche Deke, compagno di classe di Max alla scuola di pasticceria. I buoni propositi di Caroline si sciolgono come neve al sole sotto i baci ardenti del francese, e il giorno dopo la ragazza comincia già a fantasticare su un loro possibile futuro insieme. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h2yVNIgtzt0N5nr3KqU71jt7cjd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "...E la pagnotta bagnata",
+      "overview": "Nonostante Max abbia sempre dichiarato che lei e Deke sono come due fratelli, durante una lezione alla scuola di pasticceria l'involontario contatto tra loro le provoca un certo effetto. Caroline la invita a confidarsi subito con Deke, anche perché è insidiato da Judy loro compagna di corso. Max però non riesce ad esprimere i suoi sentimenti e anzi lo invita a non lasciarsi scappare l'occasione di andare a letto con Judy. L'allarme antincendio che scatta a scuola proprio il giorno dei test diventa rivelatore di diverse situazioni. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jdQjMH2SMISEO0LczIM3DEnTOpy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "...E il rischio della felicità",
+      "overview": "Un'auto dai finestrini oscurati, parcheggiata davanti alla finestra di Max e Caroline, spaventa i clienti. Caroline chiede al proprietario di spostarla; sembra che non ci siano problemi, ma poi da uno dei finestrini le viene lanciato un cupcake che la colpisce alle spalle. Da quel momento, Caroline si convince che il ragazzo dell'auto voglia ucciderla. Intanto Max accetta di uscire con Deke. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tMYIBFLzeOLrDZbClhl4tBPporA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "...E la glassa sulla torta",
+      "overview": "Max confessa a Caroline di essersi innamorata di Deke e resta male perché l'amica accoglie con freddezza la notizia. Caroline le spiega che non ha avuto abbastanza tempo per conoscerlo e lancia l'idea di un party nel cassonetto-monolocale dove abita Deke. Durante il party Caroline nota le marche di vino offerte dal padrone del cassonetto e cattura alcune frasi che la fanno insospettire. Deke nasconde un segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vTNhLuflPIh45ENU5VuvhPbzf6J.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "...E il nuovo bancomat",
+      "overview": "Max, scoperto che Deke è milionario, decide di lasciarlo: essendo sempre vissuta in povertà, è' convinta che i loro mondi siano inconciliabili, come le streghe con i puffi. Improvvisamente, vede solo il suo denaro, e a nulla valgono i tentativi di Deke di farle capire che in lui, c'è ben altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bzNpYCmNIndt0UTdhJJjJOeDAHH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "...E la videochiamata",
+      "overview": "Lo chef Nicolas invita a cena a casa sua Caroline, e per essere trasparente fino in fondo, organizza una videochiamata dalla Francia per farla parlare con sua moglie. Questa la autorizza ad andare a letto con suo marito. Caroline anche se attratta da Nicolas vuole far fede al principio in base al quale è meglio evitare di avere relazioni con uomini sposati. Perciò si presenta a casa sua accompagnata da Deke e Max, prima solo per un drink...che poi diventa una cena completa, poi due passi di tango...Caroline riuscirà a mantenere il suo impegno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7qO7K7FDj3OfAIEqEIidDcLgVDf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "...E il quasi divorzio",
+      "overview": "Nicolas continua a corteggiare Caroline, che non manca di provocarlo sottolineando il fatto, che finché sarà sposato, non vorrà avere niente a che fare con lui. Inaspettatamente, lo chef le annuncia che lascerà la moglie, e Caroline, presa in contropiede, va nel panico: ammette di aver fantasticato su di una loro storia insieme, ma non ha mai desiderato veramente che mandasse a monte il suo matrimonio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fRrLYUzvdqJxzNhSdYH5154Swpp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "...E il bacio irlandese",
+      "overview": "È la Festa di San Patrizio, patrono d'Irlanda. Max e Caroline festeggiano in un locale pieno di gente ubriaca. È  una cosa che diverte Max, ma rattrista Caroline, a cui mancano i Bellini bevuti in compagnia delle amiche all'Hotel Plaza, quando era ancora ricca. Stanca dei continui baci portafortuna di Blarney Bill, la simpatica mascotte del locale, Caroline porta Max al Plaza, per mostrarle il \"vero\" divertimento: la monotonia del posto le dimostrerà che la sua vita è più ricca ora di quanto fosse prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7oHfQViw7Clr7nntUvXQO5DS1mZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "...E la pasticceria da comprare",
+      "overview": "La scuola di pasticceria chiude a causa della relazione tra Caroline e lo chef Nicolas. Deke però ha un'idea : proporre ai suoi genitori di acquistarla. Con l'occasione gli presenterà Max. Si presentano a cena accompagnati anche da Caroline. Stare a diretto contatto con gente dei quartieri alti mette Max a disagio e in grande agitazione...ma basta che i suoi affetti vengano sfiorati per farle tirare fuori le unghie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qLFmjizjnQfK8nn8OTvz0c0SCLy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "...E la torta nuziale",
+      "overview": "Max e Caroline conoscono Claire (guest star Lindsay Lohan), una ragazza molto volubile che deve sposarsi di lì a pochi giorni e che commissiona loro la torta nuziale. Max non è abituata a fare quel genere di dolci e la recente rottura con Deke le fa storcere la bocca di fronte ai matrimoni, ma deve accettare perchè, a quanto risulta dai calcoli di Caroline, le due hanno contratto un debito con lo Stato di oltre mille dollari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kMiuISyqKR0dBhQbjBc0n8tyAcm.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 22,
+      "title": "...E il rinnovo del contratto",
+      "overview": "Il contratto d'affitto è scaduto e dato che Max e Caroline sono in subaffitto si mettono alla ricerca del vero affittuario. Si chiama Lester e vive in una casa di riposo. Lo convincono ad andare a casa per rinnovare il contratto. Una volta firmato, però, Lester non se ne vuole più andare ... o meglio se ne andrà solo in cambio di un favore sessuale. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wFb5q8Af6ETTr0UibWPhjpXVNvY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "...E i soldi facili",
+      "overview": "Sophie ha conosciuto l'uomo dei suoi sogni: Nicky, un allibratore che raccoglie scommesse alle corse dei cavalli. Caroline, che un tempo frequentava gli ippodromi, incoraggiata da una prima grossa vincita, cade vittima del gioco e in breve si ritrova a dovere a Nicky 3000 dollari. Cerca una dritta sicura da Eddie, un fantino amico di Han, ma il cavallo da lui segnalato perde la corsa. Impossibilitata a saldare il debito, Caroline sembra costretta a cedere Chestnut, il suo adorato purosangue. Sarà Earl, ex giocatore, a vincere i 3000 dollari per lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bCRqdn74bRDncVwGgeoZPd0BrmZ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 24,
+      "title": "...E l'ultimo esame",
+      "overview": "In questo finale della terza stagione: Caroline scopre che a Max manca un solo esame per conseguire il diploma che al tempo non ha dato per colpa di sua madre. Max si lascia convincere a rimettersi sui libri e torna nella scuola della sua città natale per dare l'esame mancante. Caroline la spinge anche a invitare sua madre alla consegna dei diplomi, convinta che non sia cattiva come Max la dipinge sempre. Purtroppo dovrà ricredersi... Alla fine, Max ringrazia Caroline per aver creduto in lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4YRVSgUxsAtrmfMsTM7v9ZD0IQV.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "...e il problema dei reality",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4xv58lk8m8TvVKwoAOOdVAJxruR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "...e l'amante senza nome",
+      "overview": "Max è imbarazzata quando scopre che il suo ragazzo del martedì sera è un DJ in una catena di alimentari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9xQm38fl572At5saJdNuUxvpCph.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "...e l'infanzia incompresa",
+      "overview": "Quando Caroline perde accidentalmente il costoso pesce di Han mentre pulisce la vasca, Max considera di vendere un regalo sentimentale che ha appena ricevuto da sua madre per pagarne uno nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p8MU73XEsqz7xatYtsDr2EgqQ5i.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "...e le consegne a domicilio",
+      "overview": "Caroline prende una bicicletta abbandonata per avviare un servizio di consegna per la loro attività di cupcake, ma scopre che Max non ha mai imparato ad andarci.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hGHvYtY870AHL6MCqw2VNdmIwlv.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "...e il nuovo marchio",
+      "overview": "La partnership di Max e Caroline - e l'amicizia - è quasi distrutta quando Caroline trascina Max a un seminario per aiutare a marchiare la loro attività di cupcake.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/anWoflnfqbWvBQ0mg7It3CDhWhd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "...e l'appartamento per modelle",
+      "overview": "Quando Max e Caroline mettono in affitto il loro appartamento su AirBnb, sostenendo che offre un'autentica \"esperienza di Williamsburg\", un gruppo di top model decide che sarebbe un posto divertente per un weekend tra ragazze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7jdqFvtghNeVZj45w9EBMzHsxu5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "...e il prestito per Natale",
+      "overview": "Max e Caroline ottengono un prestito bancario per poter produrre in massa le loro magliette di cupcake da vendere nelle boutique di lusso. Inoltre, la banda della tavola calda si mette in posa nel fienile di Chestnut come parte di un concorso di decorazione delle feste a cui Sophie ha partecipato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l0sZmLl3oyoBPVbw5fkEFb51ZOb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "...e il lavoro divertente",
+      "overview": "Max e Caroline scelgono una fabbrica per produrre le loro magliette di cupcake, ma diventano sospettosi delle condizioni di lavoro lì a causa degli impiegati troppo entusiasti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bonOZhvmG1ZRC4oerA9oYVtaGzc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "...e l'automobile dei sogni",
+      "overview": "Caroline è scioccata quando riceve una Lamborghini per il suo compleanno, che suo padre ha ordinato per lei quattro anni fa. Nel frattempo, Oleg ha qualcosa di grosso in programma per Sophie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hEZjvYWSRVaXP5NK1JG4ShugX4u.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "...e la crisi del trasloco",
+      "overview": "Max, Caroline, Earl e Han aiutano Oleg a trasferirsi nell'appartamento di Sophie fino a quando lei non inizia a rifiutare tutte le sue cose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tPgcB6n2JTrwlPhAaodVFIP2KXH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "...e gli anelli dimenticati",
+      "overview": "Max e Caroline vengono arrestati per essersi introdotti nell'appartamento di un ragazzo carino per recuperare gli anelli che Caroline ha lasciato dopo aver passato la notte",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/302xND8fK0hSB0rpEwXxPu9h5Ft.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "...e il furto delle magliette",
+      "overview": "Max e Caroline entrano in una battaglia legale con due adolescenti della scuola di preparazione che hanno staccato le loro magliette di cupcake e le stanno vendendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hFy1EKRpcdUPM2g3SZAuwdsJihV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "...e la grande sporcizia",
+      "overview": "Max e Caroline scoprono che uno dei loro clienti della tavola calda è in realtà un fotografo di successo che ha mantenuto un segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lqCrGCOkakN9yRGKEFLDlscGeUX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "...e le prigioniere dei cupcake",
+      "overview": "La festa di matrimonio di Sophie è interrotta da una situazione di ostaggio e l'attività di cupcake di Max e Caroline riceve un'attenzione indesiderata quando un inquilino viene arrestato mentre indossa la maglietta della loro azienda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rcw0yu6jMoudl20tAYApQRkUVkq.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "...e il gatto grasso",
+      "overview": "Un bell'uomo d'affari restituisce il gatto scomparso di Max e Caroline, Nancy, che torna a casa con una grande sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ps9KbhYUgHA4hRLhKQw6FD3Yfu4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "...e il saldo sotto zero",
+      "overview": "Max e Caroline tentano di portare soldi extra per aiutare a pagare il loro prestito bancario prendendo un secondo lavoro come pasticcere e hostess in un ristorante chic.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y5pkB4CknD1kr5buibix8zI3n42.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "...e il flirt proibito",
+      "overview": "Max insegue Nashit, un bel nuovo cameriere al The High, nonostante la regola di Joe \"no hook-up\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xwFdCicPLQdTYVBJr0jE0IYwQ2M.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "...e il test del buon gusto",
+      "overview": "Quando Sophie porta Max e Caroline a fare shopping per i vestiti delle loro damigelle, le ragazze arruolano l'aiuto della banda della tavola calda per nascondere i più brutti, nella speranza di evitare la completa e totale umiliazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fpgbcXFgWt6gItIxOiG9UsquuMy.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "...e lo stile irlandese",
+      "overview": "Max e Caroline cercano di far entrare Nash nel business dei modelli nel tentativo di portare soldi extra agendo come suoi manager. Inoltre, Sophie e Oleg tentano di rimanere celibi per 30 giorni prima del loro matrimonio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ctzBrswsAxF1O3daH4JoDtwaBuP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "...e il servizio fotografico",
+      "overview": "Il tentativo di Max e Caroline di far entrare Nash nel mondo della moda si ferma bruscamente quando sua madre arriva dall'Irlanda per recuperare suo figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dDfOGv4Pwxl5H3ZJC1yXgwcrmYC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "...e le aspettative deluse",
+      "overview": "Max e Caroline aiutano a lanciare la nuova filiale di The High all'aeroporto JFK, e Sophie scopre che Oleg potrebbe avere un secondo fine per volerla sposare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9W4c4rNd6aZcuk9RPYYy7HJ9Qbd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "...e il proprio fallimento",
+      "overview": "Max e Caroline hanno il compito di recuperare l'abito da sposa di Sophie dalla dogana e trasportarlo in sicurezza in chiesa in tempo per il suo grande matrimonio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cfiGCbpFGuPC9lHUHxqoTsCbVgN.jpg",
+      "runtime": 22
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "...e la palla da demolizione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mkTjfZk4jTNSz2spXGxDZ7Z4I5R.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "...e i succhi stimolanti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fAEtHRszksylMGANarBOKpHuw8H.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "...e il \"sembra un bebè\"",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pZ3NWGhKDDD3gM38Q1tZ8RusHaM.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "...e le cose dette e non dette",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ihan5Yg1jjOCc4RkRQ1AEzoyiPS.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "...e lo spirito di squadra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vqVHmgk7q4J4KnMi5ePpk2UF7sT.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "...e l'irregolarità delle parti basse",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iMJ1yLbxAQlVz7AcS6Of7EgpNoH.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "...e il debutto in società",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eAGdj4EgAqjf6dSd48wHhFo7pBI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "...e l'ossessione del basket",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tbKYZEfSIHKNS9HH4EzipX7JHR0.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "...e il problema del sax",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zY5weOZ29t2bKwvgkMu1QivJmYt.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "...e la mancanza di nuovi amici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fsKNsurPBhTyIOUnhkSHrbuIVHj.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "...e le ragazze immagine",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aHpyk81g6FIyEVv5X9qVbl24cVh.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "...e lo show dei racconta-storie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rJa9K9U3J2Kr85tYRBvQR6yD8uL.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "...e il bagaglio smarrito",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/asT1eZBzt8AhX7XEXgte0NwDv8a.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "...e \"puoi scommetterci le chiappe\"",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lHGYGcaUfEPzDT6mWxoleCWsSPT.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "...e la grande fuga",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wCmPLlFftzeoUmw2Yn0OKoD8oBn.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "...e il party bus",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7JpkSFoAHbAWlCu0G2tmpBeqQTS.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "...e le luci della rivolta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oZtdbuVrtB8ebWsunpPC2bO6YAL.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "...e la via d'uscita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bD6ZmUIMzQA2q2htFTsznTNCGZC.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "...e l'appartamento \"killer\"",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w83RGKr2ldYdHB7rwfm0eh9MiLF.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "...e la collaborazione finita male",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f5jjB5Pn4qAk0MIdTT5YtKOpHKV.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "...e i trenta centimetri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oQS48ni1um93imWApbTdQ36Tc9Z.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 22,
+      "title": "...e la grande scommessa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4jDv21PwWWiG2q2VH0LQZHkZqFv.jpg",
+      "runtime": 21
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "...e le due inaugurazioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pX8xBWQEl1cZQ3R7d0mjnZdRtWk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "...e il film anni '80",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dlVwpxv7I7GDsgkteiSalCCVcdS.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "...e il dramma della madrina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dDjYBoH5LMGERYhVaXRh8ScUCOo.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "...e l'esperienza al college",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xYoqKVRhzzttj5s9pYaIL7Pjck6.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "...e la cubana in gita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vI8GKGkyca2HMExUVaCa0R9D1N0.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "...e la bambola Sophie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s86Zf9gNo0MCnBYYooPzd1Q5HAF.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "...e il francobollo con anatra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kwbxS7hywzrucbJ27GQSzMix0bd.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "...e la serata face time",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mu2gHlBjeXWpuAURvZxsbGF4HgE.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "...e i ricchi giramondo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/snZaxNL4mwI2ftLojG9nBmoKnFo.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "...e il dito di una donna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7smV2n38SbXt2igdfzN1mqCbVm3.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "...e il battello che ci passa in mezzo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aeI8h5f3Rka7hoD4YwAjlJII7C.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "...e la morta che stalkera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eWQddZ0c6H4nWNajNnytqG9t09l.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "...e le ristrutturazioni urgenti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fJXOjPb8xnzoljOHmT4x0jSpDQP.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "...e il senso della tartaruga",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ks0B2g4bh0hN4s7qsLmucDcAHhY.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "...e il momento della provocazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lb8Kpk7zA8ezUa5TWgyRAjzNuo2.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "...e la Jessica Shmessica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xNlSGG8iQYkeDWpBKa1xv3Vw5GY.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "...e quel pomeriggio di un giorno da padri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qjWI9pGqKpgaricuVSCE7hdQT1I.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "...e il bambino segreto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1TrKoz5viaSES6UIiK5vSk1s1Y4.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "...e il bowling",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qgILB2Uo43Pwv4bhdcIKMZOzW0p.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "...e la conferenza stampa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8sIzF2dFE97DGPIHrojCThpCPjm.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "...e 2 ragazze squattrinate",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cHoCpV0xRBdeCZlOtotLoHa05ID.jpg",
+      "runtime": 21
+    }
+  ]
+}

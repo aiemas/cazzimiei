@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Constanze Mozart fa visita all'anziano compositore Antonio Salieri, che gli racconta la sua storia. Nel 1781, Wolfgang Amadeus Mozart arriva a Vienna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qJHhtJcnOnRaKqa3js20si3qigd.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Salieri continua la sua confessione a Constanze. Nel 1782, i Mozart hanno un bambino e Amadeus compone una messa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6roYvAKJigs42zFNUFqZecWb1so.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il conflitto tra Mozart e Salieri si inasprisce mentre la salute del compositore vacilla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yJiIgS68EiVvKnuvbqho4LOcVAS.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Nel 1788, Amadeus debutta con il \"Don Giovanni\", ispirato dalla morte del padre. Nel frattempo, Salieri si muove per decretare definitivamente il destino di Mozart.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oodkqKEyCTtQ2RVe8NcKneNnvMn.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Constanze si rifiuta di accettare il ruolo di Salieri nella morte di Mozart. Anni dopo, riflette sugli ultimi giorni di Mozart.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3y3ANTatyRIZKJi0V5l4qCSbTxQ.jpg",
+      "runtime": 43
+    }
+  ]
+}

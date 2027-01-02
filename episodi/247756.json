@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il Mostro di Firenze torna a colpire nel 1982 uccidendo un'altra giovane coppia. La polizia si concentra su un omicidio del 1968, anch'esso avvenuto in auto di notte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zlRp2b2KAU3X76orAFIbbfTYNe2.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre la polizia cerca indizi, un sospettato si nasconde quando viene alla luce la vera natura di una turbolenta relazione del passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fZAXRaamlSPLk3pYnZcGO3rit3i.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il Mostro continua a terrorizzare le coppie. Un'uscita inquietante spinge i sospetti verso un altro uomo, in possesso di oggetti allarmanti e senza alibi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uKRL82n8DKXKvti8luuqt9wOV2w.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La polizia riporta l'unico testimone oculare sulla scena del primo omicidio. Nel 1958, le convenzioni sociali costringono qualcuno a un'unione infelice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1JL6F8qGIT6qoPFk4MrQfzmDLnx.jpg",
+      "runtime": 68
+    }
+  ]
+}

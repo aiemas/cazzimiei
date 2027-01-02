@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'impensabile",
+      "overview": "Quando un duplice omicidio scuote una tranquilla cittadina svedese, il detective John promette alle famiglie in lutto che troverà l'assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wJbqHjS8JBVipWYDYl4PwFlRG2s.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Guardare sotto ogni pietra",
+      "overview": "Mentre le settimane diventano anni senza risposta e la sua vita privata cade lentamente a pezzi, un disperato John chiede aiuto a un improbabile alleato per risolvere il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1L1L7cHMofJnAFXtcaNSEPFxxtv.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 3,
+      "title": "L'albero genealogico",
+      "overview": "Le indagini di John e Per sono ostacolate dalle loro personalità in conflitto. Una giornalista indiscreta aumenta ulteriormente il livello di tensione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQAzwSVRAvb0cU7sIVQSx3y3C1t.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Una persona sola",
+      "overview": "Quando tutti sono ormai allo stremo delle forze, una rivelazione proveniente da una fonte inaspettata porta a una svolta nel caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9IWxvnEZvQwLKQS1L0kufBExA3C.jpg",
+      "runtime": 43
+    }
+  ]
+}

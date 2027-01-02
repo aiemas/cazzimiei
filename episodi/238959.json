@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il famoso \"superchirurgo\" Paolo Macchiarini è un pioniere della medicina rigenerativa. All'apice del successo incontra la giornalista Benita Alexander.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/BYQ7NI6kvhgXNAwIigTBKEfnym.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Le storie di Paolo crescono in grandezza, ma Benita non gli chiede spiegazioni. Un passo falso scioccante durante una conferenza fa scattare i sospetti dei colleghi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oG55eAClPLRBSfGksZV8iLdUEoL.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La portata delle bugie di Paolo a livello personale e professionale è infine rivelata. Riceverà la punizione che si merita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hM5YjtrprWaNrDtLEaZJmRukFHD.jpg",
+      "runtime": 48
+    }
+  ]
+}

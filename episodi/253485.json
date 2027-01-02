@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Una vita da re",
+      "overview": "Nell'agosto del 2018 la polizia trova un torso umano in una valigia. Il caso presto conduce a César Román, un eccentrico imprenditore noto come il \"re del cachopo\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4AyVQldGmgmgW89tps9oxI8qO2.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Il discorso del re",
+      "overview": "Mentre i testimoni confermano che Heydi era cambiata dopo aver incontrato César, lui racconta la propria versione dell'ultima notte della donna. I dettagli della sua fuga emergono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hsf2MDfaDwUflXGJTBE0qsptQQq.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Il re spodestato",
+      "overview": "Dopo due anni e mezzo ha inizio il processo. César si rappresenta da solo in tribunale, pronto a mettere in luce le lacune dell'indagine e a dimostrare la propria innocenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aryqwKbPuqbtr9Komm7WX1jA1es.jpg",
+      "runtime": 46
+    }
+  ]
+}

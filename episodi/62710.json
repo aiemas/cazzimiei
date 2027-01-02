@@ -1,0 +1,712 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Chi è Jane Doe",
+      "overview": "A Times Square viene ritrovato un borsone al cui interno c'è una donna, nuda, coperta di tatuaggi e totalmente priva di memoria. Unico indizio: un nome tatuato sulla schiena...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/62C0OKw0TM0NmnM4PINL7n0IgpW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Taylor Shaw",
+      "overview": "Un tatuaggio porta la squadra sulle tracce di un pilota dell'Air Force con un passato difficile. Nel frattempo Jane ha un inquietante ricordo ricorrente e Weller crede di conoscere l'identità di Jane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9yLGK5rZ9tuDq0WVtUx6MCvnvVt.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "La ragazza smarrita",
+      "overview": "Jane scopre di avere lo stesso tatuaggio di un Navy Seal arrestato recentemente per un furto di gioielli. Nel frattempo, un uomo del passato di Jane si fa vivo mentre Weller e Mayfair sono indecisi sul ruolo che Jane dovrà avere nella squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1qmrETyhIar6G02N756LTp4r4ab.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Oppure no",
+      "overview": "Patterson, risolve un tatuaggio con l’aiuto del suo ragazzo David, grande esperto di enigmistica. Gli indizi conducono la squadra al Centro per il Controllo delle Malattie, dove scoprono un complotto che potrebbe avere conseguenze catastrofiche. Nel frattempo, Jane e Weller si avvicinano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/acLGSz6u0gK5Jr6xcfIqrR52wGN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Il passato",
+      "overview": "La CIA e l’FBI sono ai ferri corti dopo che una situazione con ostaggi va male. Nel frattempo, Carter si scontra con Mayfair quando le rivela di essere scettico sulla lealtà di Jane che intanto incontra la famiglia di Weller.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yfcvlOOtIuRO0N3fRJAFGdsYKHb.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Ci annebbia la vista",
+      "overview": "Un assassinio conduce la squadra a una pericolosa applicazione che permette ai criminali di tenere traccia dei veicoli governativi, il creatore dell’app decide di collaborare con la squadra. Jane e Weller cercano di mantenere il loro rapporto a livello professionale. Zapata si trova di fronte ad una questione etica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vFLMq3eKVCdyvqHrohl4ASvkTNO.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Non fidarti di nessuno",
+      "overview": "Uno dei tatuaggi di Jane porta la squadra in una città del Michigan dove si ritrova faccia a faccia con un pericoloso criminale che può rivelare i segreti di Mayfair. Nel frattempo, Patterson rompe le regole per decifrare un tatuaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/awJrjA29YUFaSnonZxXacWoR1Lw.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Sospetta di tutti",
+      "overview": "Patterson trova un tatuaggio in cui era previsto l’omicidio di un poliziotto e la squadra prova a prevenire nuovi attacchi. Mayfair rivela i segreti del suo passato a Weller, per testare il loro rapporto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ejWNe5EKxBAkJhehz9IEUf2idhk.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Solleva la tenda",
+      "overview": "Jane e Weller devono andare sotto copertura per proteggere alcune informazioni letali. Nel frattempo, David cerca di riconciliarsi con Patterson; Carter e Mayfair non sono d'accordo su come affrontare una minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/huvaMNi4REpcq5dRdqv6PWzCBLN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "E rivela il burattinaio",
+      "overview": "Il team scopre che alcune spie dormienti russe sono state attivate e la squadra deve precipitarsi per evirare nuovi omicidi. Più tardi Jane è rapita da Carter ma è salvata da Oscar, un uomo del suo passato che le fa delle rivelazioni scioccanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yRBAn7ydYORDxa1vkkGhZRK53Da.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 11,
+      "title": "In caso di emergenza",
+      "overview": "Un tatuaggio conduce la squadra a una scioccante scoperta sul Mar Nero. Nel frattempo, Jane è titubante a fidarsi Oscar mentre deve metabolizzare le rivelazioni circa i suoi tatuaggi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e2g8colAWmKsN83kn6Xzly0tIb8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Segui queste istruzioni",
+      "overview": "Un veterano spara contro dei soldati all'ingressso di una base militare e le indagini portano la squadra a scoprire un terribile complotto che coinvolge uno scienziato. Nel frattempo, le azioni del veterano evocano a Jane alcuni ricordi legati al suo addestramento militare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/53DsiPQCaAYD63r4g9XUjl3aV5P.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Resta dove sei",
+      "overview": "Mentre un ispettore indaga all’interno dell’FBI, la squadra è chiamata a scoprire l’identità di una talpa interna. Nel frattempo le indagini di Fischer rischiano di esporre i segreti del team e in particolare quelli di Jane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjDwJivJbZ4aJT362hajAT6OMbu.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Trova una linea sicura",
+      "overview": "Una soffiata anonima porta la squadra a indagare su un uomo detenuto ingiustamente nel braccio della morte, Zapata deve andare sotto copertura nel tentativo di risolvere il caso prima dell’esecuzione. Jane prende in considerazione l’idea di lasciare l'FBI.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ubv0i5NgNAqwbV1fC6YH32Li5Oj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Per contattare il tuo responsabile",
+      "overview": "Un dipinto rubato da una galleria d'arte corrisponde a uno dei tatuaggi di Jane. In poco tempo, la squadra si rende conto che Jane è il vero bersaglio, e lei scappa per proteggerli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8KCa2FEbCLF7ACgntFeVOPkZhQu.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Troverai l'occorrente",
+      "overview": "Un carico di armi chimiche viene rubato e la squadra deve correre conto il tempo per fermare un complotto terroristico. Un ricordo imbarazzante di Weller ossessiona Jane mentre si lega con Oscar. Patterson riceve una telefonata da qualcuno del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wmL1827kROKJ64SNurWiwllRJiQ.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 17,
+      "title": "Nell'ultimo posto dove guarderesti",
+      "overview": "Patterson scopre un messaggio nascosto nel cruciverba del New York Times e inizia una sorta di caccia al tesoro per decodificare un altro tatuaggio ma finisce per mettersi in pericolo. Oscar, infine, racconta a Jane alcune cose del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mzRrU9slA51BXLVavpbeZCsVh19.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Per avviare la sequenza",
+      "overview": "Dotcom Rich si rende conto che non potrà mai sopravvivere in carcere, così decide di dare all'FBI la possibilità di catturare Shohid Ahtar, che finanzia molte organizzazioni terroristiche. Nel frattempo, Jane si trova di fronte ad una decisione difficile quando un ordine di Oscar può mettere in pericolo Weller.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fdfr9L31U53q1MORSyppkQIdWIm.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "Concentrati sul tempo",
+      "overview": "Durante le indagini su uno dei tatuaggi di Jane la squadra è coinvolta in una sparatoria all’interno di un campus universitario, e il team è costretto a fermare le indagini per catturare il colpevole. Nel frattempo Mayfair incontra qualcuno del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7HeuWyBxU2bRq8Dtmu0Akc2ZRef.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Poi prendi la prima strada a Ovest",
+      "overview": "Il team protegge una giovane ragazza connessa a uno dei tatuaggi di Jane e con dei legami con un’organizzazione terroristica. Nel frattempo, Jane e Weller si avvicinano di nuovo; Borden e Patterson stringono amicizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8iLTVCcqcOV4cm2whS4aiLqV9C7.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Verso il nuovo nascondiglio",
+      "overview": "Alcuni hacker criminali s’infiltrano nell'edificio dell'FBI, fingendo un’esercitazione e mettendo l’intero palazzo in isolamento. I membri della squadra cercano di catturare gli hacker mentre l’isolamento mette alla luce i problemi interpersonali del gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bcexU20y6h0fXwIw1rjw0AM0Ofr.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 22,
+      "title": "L'ordine sarà rivelato",
+      "overview": "Quando si scopre che un bambino abbandonato ha un tatuaggio uguale a Jane la squadra si impegna per identificare il bambino con la speranza di salvarne altri. Jane ha un duro confronto con Oscar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j14mjbw253VdoPFh2i1SXpsv0qm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Ad archiviazione avvenuta",
+      "overview": "Weller va alla ricerca della verità. Jane si rivolge a un ex sospetto per essere aiutata. Nel frattempo la squadra deve lottare per provare ad aiutare un amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yTYazr8EtYaFYe6BG1LzRuWVEBS.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Niente di più pericoloso",
+      "overview": "Quando dopo tre mesi, Jane sfugge alla CIA, Weller e la squadra la riportano all’FBI, qui l'agente del NSA, Nas rivela che Jane e Oscar erano membri della Sandstorm il gruppo guidato da Shepherd e propone di usare Jane come infiltrata per vendicare Mayfair.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/CblfYpLWqI17ThycyaEdf9PXHn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Incitano alla paura",
+      "overview": "La squadra deve impedire a un agente corrotto della DEA di vendere Missili Stinger a un cartello della droga. Weller cerca di tenere la squadra unita dopo la frattura con Jane e l’arrivo, poco gradito, di Nas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2q4ucr7iAYw4gUKiVkQQtWhesst.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Il loro vecchio nome non è…",
+      "overview": "Weller e la squadra devono impedire che una serie di bombe esplodano a New York, Jane deve dimostrare la sua lealtà a Sandstorm uccidendo un uomo, quando la ragazza fallisce il test, il fratello Ramon corre in suo aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9WSf1BKbp0vyndPxPEJgKsQR0lh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "L'FBI",
+      "overview": "Dopo aver decifrato un tatuaggio di Jane, la squadra si nasconde in un galà organizzato da un Museo per catturare un assassino che si rivela un ex agente della CIA. Mentre Nas e Weller provano a migliorare la loro intesa, Jane comincia a vedere alcuni aspetti positivi della sua vecchia organizzazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/96T3ekDVtopcBWOxUYHNd6gVkRX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Difende la Costituzione",
+      "overview": "Un importante politico rischia di essere ucciso durante una manifestazione, la squadra lavora con l’US Marshal Allie Knight per catturare uno dei leader della mafia irlandese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/frYmLOzJynbiIOwoe4484d086qp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "L'esercito di Shepherd",
+      "overview": "Weller e Naz si recano in Bulgaria alla ricerca di Douglas Winter, nel frattempo Jane e Roman tentano di rubare un microchip per conto di Sandstorm. Reade e Zapata si occupano di una questione urgente dopo che Reade rischia di essere tra i sospettati dell’omicidio di una persona legata al suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lk0FmbBteOVigH5oTKNlqcjOnSY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Difende solo se stesso",
+      "overview": "Il sistema informatico dell’FBI viene violato da Rich Dotcom che cerca di attirare l’attenzione poiché ha bisogno dell'aiuto della squadra per una questione cruciale. Nel frattempo, Roman viene a sapere che Jane è rimasta fedele all’FBI.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wZVba5X0wN0iniO7KGADd3xKGUd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Quando i soldati attaccano, noi combattiamo",
+      "overview": "Jane e Weller scompaiono mentre lavorano sotto copertura, il team interroga due criminali che erano con loro per avere informazioni decisive. Nel frattempo, Weitz ritorna e cerca di vendicarsi della squadra minacciando la carriera di Nas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/llLNWU3e2Weakt9egTdzFCyvoiC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Proteggeremo la vostra libertà",
+      "overview": "Jane invia segretamente un SOS al suo team dell’FBI quando viene a sapere che un attacco di Sandstorm è imminente. Shepherd rivela l’esistenza di una talpa all’interno della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iIJDhqFREFr3YCuIrsRZvKoB6gM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Nor I, Nigel AKA Leg in Iron",
+      "overview": "Patterson è catturata dalla talpa e torturata da Shepherd per avere le informazioni che le servono. Roman soffre di una nuova amnesia. Pellington mette Nas fuori dall'FBI per aver ordinato il fallito attacco contro Sandstorm.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bCTU1IrKYmW7BBhMGkvw5DHpQgM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Droll Autumn, Unmutual Lord",
+      "overview": "Il team lavora con la CIA per fermare un attacco terroristico dopo che un accordo con il leader terrorista Anton Stepulov è saltato. Una psichiatra, dopo averlo valuto, sostiene che Roman manca di empatia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iu9qfUYyKsGQsexu5YJAEhSFAp0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Devil Never Even Lived",
+      "overview": "Un tatuaggio di Jane si riferisce a Roman e coinvolge una banda di motociclisti con una cattiva reputazione, ma la squadra deve decidere se si fida di Roman al punto tale da mandarlo in missione sul campo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q86hqqrbORWm7XePNhU2vYmVqMV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Name Not One Man",
+      "overview": "La vera identità di Shepherd è scoperta dalla squadra, così come il suo legame di lunga data con Weller, che potrebbe, senza saperlo, fare il doppio gioco. Reade si avvicina all'ex fidanzata di Freddy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/266xpxxqhsUEU6wtH7DSqM8Cgbj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Borrow or Rob",
+      "overview": "Il team di Weller seguendo le indicazioni di uno dei tatuaggi è costretto a infiltrarsi in una potente società segreta con l’aiuto di Rich Dotcom. Nel frattempo Nas e Jane cercano di innescare i ricordi di Roman portandolo nelle varie località dove Shepherd ha abitato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBNoRcrtVcqcLdlWSBLizoFYlXT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Draw O Caesar, Erase a Coward",
+      "overview": "Dopo che Rich Dotcom ha decifrato uno dei tatuaggi, la squadra si mette sulle tracce di un gruppo dedito al contrabbando di organi umani, ma le piste da seguire sono molteplici per cui il team si divide con accoppiamenti inusuali Weller e Roman; Jane e Zapata; Patterson e Reade.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g72OqysWMff43j4X0RDb8qrBvcD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Evil Did I Dwell, Lewd Did I Live",
+      "overview": "Weller e Jane si trovano faccia a faccia con la persona che Nas ha infiltrato all’interno di Sandstorm e scoprono che si tratta di un loro vecchio nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qZ6NNf72yodZAcdO8faMkUGJhcl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Solos",
+      "overview": "Jane e Oliver si trovano in una situazione pericolosa che finisce per far venire alla luce i rispettivi segreti, per cui i due non sanno se possono fidarsi l’uno dell’altro. Nel frattempo, Weller e il resto della squadra fanno tutto il possibile per salvarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Ylazj2nWuSdoMDgj6Z7YfpYqQs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Senile Lines",
+      "overview": "Un tatuaggio porta la squadra a indagare sulla morte misteriosa di una ragazza ospite di una casa di accoglienza. Nel frattempo, la squadra deve difendersi quando viene messa sotto inchiesta da un vecchio rivale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5IiZs8KU7ieQTkUbjpNreEbeNtc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Regard a Mere Mad Rager",
+      "overview": "Patterson riesce a congelare i conti di Sandstorm prima che Shepherd possa acquistare i materiali nucleari. Nel frattempo, la squadra di Weller segue un altro tatuaggio e si imbatte in due hacker che hanno messo all’asta dei dati sensibili per la sicurezza nazionale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8mlMcLHWjElw2DoqzLuCk2EooHQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "In Words, Drown I",
+      "overview": "Zapata va sotto copertura in carcere per avvicinare Devon, una ragazza che ha forti legami con Sandstorm. Quando le due riescono a evadere e il piano va male, Weller e la squadra devono affrettarsi per aiutare Zapata la cui copertura potrebbe essere saltata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ZyxHPwVyETfWDT2MH1qCKvo3AC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Mom",
+      "overview": "La sede della squadra è attaccata da Shepherd e i suoi uomini, Roman si riunisce a Sandstorm, Weller apprende qualcosa in più sul suo ruolo e sulla Fase Due del gruppo terroristico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qSiADjAqIBRc5ELDZejNFclwUyg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Lepers Repel",
+      "overview": "Mentre l'FBI deve confrontarsi con una tragedia, Weller è al centro di un evento sorprendente. Jane si trova di fronte ad un futuro incerto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mqKrQjzOAxa2H7sH4QWB2Op5Aui.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Di nuovo al lavoro",
+      "overview": "Il team dell'FBI è si unisce nuovamente dopo 18 mesi in seguito ad una nuova crisi. Waller scopre che Jane ha nuovi e misteriosi tatuaggi bioluminescenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cBl8F5Ih1zRyRlhjuBYlkd2EzXy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Un mucchio di trappole del nemico",
+      "overview": "La squadra si adegua allea nuove dinamiche interne e cerca di decifrare i nuovi tatuaggi, nel frattempo deve affrontare una pericolosa potenza straniera che sta tentando di dirottare un satellite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e9PiDXfmTrJkJT4V9RJ6Sg6t0JW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Caccia ai topi",
+      "overview": "Jane e Weller danno la caccia a un gruppo di pericolosi hacker informatici, Patterson e Rich Dotcom devono unirsi per nascondere un segreto legato al loro passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4k6pPnNqUeU3xoMueqcPnQJm4iv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "L'FBI",
+      "overview": "Mentre la squadra insegue un attentatore che sta terrorizzando Manhattan, Jane scopre uno sconvolgente segreto della sua gioventù.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tDrkkeolufLdH6VDWgBu6iWwHrM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Questa profonda eredità",
+      "overview": "Mentre Jane decide di mettersi sulle tracce della figlia che Zapata la costrinse ad abbondare, la squadra deve prevenire una crisi internazionale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4tPSmx8o99a4vcJc1eeHDtK6b4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Sospetto adorante",
+      "overview": "La squadra va sotto copertura su un set cinematografico per indagare sulla connessione tra Keith Rhodes, un famoso attore, e un noto boss della criminalità organizzata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ulAm6ucLm99J8Lqf7gQdBqu2KB6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Risolvi il mio attuale problema",
+      "overview": "Gli indizi lasciati da Roman indirizzano la squadra sulle tracce di una dottoressa pronta a rilasciare un virus per arricchirsi vendendo la cura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9FJNuKVkaHpVKoja4XICzuB53ut.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Cittadini sotto copertura",
+      "overview": "La squadra lavora insieme per abbattere un nemico, Jane e Weller affrontano un segreto che minaccia di dividerli, Roman incontra il padre di Blake, Hank Crawford.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i61TSbERGK1cKDwiha5XcJRFQa5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Proteggeremo la vostra libertà",
+      "overview": "Il team deve recuperare alcune testate nucleari che sono state rubate da Lana. Roman è messo alla prova dal braccio destro di Crawford.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gxCyiS0fUeWhmv6dzXV0rS9ZOiY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Equilibrio di forza",
+      "overview": "Uno dei tatuaggi di Jane è legato ad un’inchiesta giornalistica di Meg, la ragazza di Reade per smascherare un terrorista che usa i rifugiati per i suoi attacchi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3H577vh8VXcQ0WtNe2myRs9boEB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "I Maghi della tecnologia",
+      "overview": "La squadra deve affrettarsi per fermare una compravendita di armi, nel frattempo Jane e Weller devono collaborare con un uomo legato al passato di Jane per trovare una persona scomparsa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eToudSxieEVVCd97SUGS1DpuwEG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Due amici leggendari",
+      "overview": "Weller e il suo ex partner dell'FBI si riuniscono per portare a termine, sotto copertura, una missione molto pericolosa. Zapata interroga Eleanor Hirst per avere informazioni su Crawford.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kOIv0V3GabM8Q9WooNJ3VjK68nh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Colpo di avvertimento",
+      "overview": "Nas chiede alla sua vecchia squadra di aiutarla a rintracciare un virus informatico che è stato recentemente rubato alla NSA. Roman e Blake vanno in Brasile per mandare a monte una partita di poker con una posta in gioco molto importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ijPEzdn3Wno5nE9gNJwpNrCuWT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Eterno",
+      "overview": "Patterson indaga sulle morti di alcuni marines, apparentemente non collegate tra di loro ma legate ad uno dei tatuaggi di Jane. Le indagini portano ad una rivelazione inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gARLEMxUEXSI6GFLDqJVk26iEU1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Deduzioni",
+      "overview": "La squadra deve decidere se fidarsi o meno di un prigioniero che li avverte dell’esistenza di un pericoloso complotto. Zapata è intrappolata tra l'FBI e la CIA. Roman e Crawford si scontrano su come gestire una situazione esplosiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ejqgM9NDEtly8qnPQxhCHpRYIv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Abile imbroglione",
+      "overview": "Qualcuno della CIA minaccia di distruggere la squadra. Il posto di Rich nell'FBI è messo in discussione. Roman e Crawford trascorrono una giornata insieme in circostanze anomale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ve3WCqwVyxFDrB2FwJea2ztPclw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Mamma è la parola",
+      "overview": "La squadra dell'FBI e Avery partecipano a un gala organizzato dal loro obiettivo Hank Crawford nella speranza di arrestarlo. Roman si lega sempre di più ai Crawford.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/61OFEw3CYmLdZAGJPKcJAyovuLy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Notte clamorosa",
+      "overview": "La vita di ogni membro della squadra è minacciata, ognuno di loro è il bersaglio di un gruppo di killer comandati da Roman, le cui alleanze vengono messe alla prova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sEkAqgrhfePAs75INopxINKcG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "La Galassia delle menti",
+      "overview": "La squadra deve collaborare con un teorico della cospirazione per impedire che un’arma letale finisca nelle mani di Crawford. Nel frattempo, Roman cerca di far funzionare la sua relazione con Blake mentre porta avanti le sue missioni segrete.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ZbXeddyP4gtowHalHRT8bGZImM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Lascia perdere",
+      "overview": "Dopo aver ricevuto notizie scioccanti sul padre di Avery, Jane e Weller devono dare la caccia a un criminale inafferrabile. Nel frattempo, il padre di Patterson aiuta la squadra nel laboratorio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ujsCqMSJLVcdJhWiouvLvvqitHy.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Defezione",
+      "overview": "Quando viene a conoscenza dell’esistenza di un’alleanza pericolosa, Jane è costretta a chiedere aiuto a qualcuno del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ktvXHX10JsR15pht89BBw36jZQc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "In Memoria",
+      "overview": "Il team dell'FBI decifra il video di Roman, e capisce che si trova a Città del Capo. Zapata lascia l'FBI e rompe con Reade.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b1nbYvYBT4V9vouFZUlA62WR2vt.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Sleale da morire",
+      "overview": "Dopo una missione a Tokyo, la squadra apprende la dura realtà su Jane, che nel frattempo deve escogitare un modo per finanziare la sua operazione segreta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kCnA6kOWhEnmgkbaufrtAmc5bAK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "La mappa",
+      "overview": "Rich deve chiedere aiuto alla ex per decodificare una mappa in ufficio. Più tardi, l'esito offre a Jane l'opportunità di ottenere informazioni vitali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qlm2kuHrFZXuRLUvM3EkI4F8EPu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "L'affair Quantico",
+      "overview": "Tentando di sventare una minaccia alla metropolitana, Patterson cela un conflitto personale con una recluta. Kurt nutre sempre più sospetti sul comportamento di Jane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/BWAnGOpKLKGDlxV1yLIqhxpNJa.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Sottovuoto",
+      "overview": "Per colpa di un tatuaggio gli uffici dell'FBI finiscono in isolamento. L'ultima missione di Zapata diventa molto personale quando Jane chiede aiuto all'esterno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q6fFldpAlCiwHjPy0mTglMNrL6M.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Reazione a catena",
+      "overview": "Rich e Kurt entrano sotto copertura in un gruppo ambientalista militante per sventare un attacco mentre Zapata ha bisogno di Reade per ottenere la fiducia del suo capo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f5O24FJiGH7vz5WTEwEmqt04xIe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Candidati corrotti",
+      "overview": "In seguito all'omicidio di un deputato, la squadra tenta di svelare i legami del delitto con il direttore Weitz, mentre Jane organizza una fuga con Kurt alle calcagna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eOGqGdnCsYeQvS4VqwGsC7VPEXJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Caso: sole, luna e verità",
+      "overview": "In pericolo di morte, Jane e Kurt devono compiere un colpo azzardato. Rich e Patterson indagano su una pista promettente, mentre Reade e Weitz trovano un indizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h25INYFcgwFWWFoTNS4PuToClMm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Minacce e tradimenti",
+      "overview": "La salute di Jane peggiora mentre mette in moto il suo grandioso piano. Intanto Reade e Weitz si preparano ad hackerare un accordo d'affari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bo2IGfIVdUCMkIakDZcb6tYUIhx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Scava nella tua mente",
+      "overview": "Per salvare Jane, la squadra corre un grosso rischio mettendola in guerra con se stessa. In seguito Reade torna al quartier generale con una spiacevole sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kMXA03mfAdbSY8MPq1hCtfEy1o8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "La grande rivelazione",
+      "overview": "La verità sulla malattia di Jane viene alla luce e guida la squadra verso una possibile cura, mentre Reade deve affrontare la realtà riguardo a Zapata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ekdB7xq8EsRCZ0w5rDnLcmPASV2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Tatuata a morte",
+      "overview": "La salute di Jane peggiora e la squadra deve rintracciare l'omicida di un famoso scrittore di gialli utilizzando un manoscritto basato sulla vita di ognuno di loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aicwfhVy0cfrFEmNz1iDbCaA42X.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Il libro dei segreti",
+      "overview": "Rich e Patterson devono compiere un viaggio per cercare di curare Jane e trovare qualcosa che potrebbe non esistere affatto. Zapata deve improvvisare nella sua missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/F98wt3iAwse8AcfHk8XZ7bghoB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Una metodica follia",
+      "overview": "Zapata e un complice scoprono il nuovo bersaglio della loro capa, ma la squadra lo viene a sapere e deve impedire che il piano sia realizzato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e6HyHapD5LhvfkSdTEr4z1NK3KV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Un'esplosione nel passato",
+      "overview": "Per individuare un criminale emulatore, la squadra studia un vecchio caso che porta a una decisione controversa. Patterson offre a Jane una chance di chiudere il cerchio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e33rGjxSZuU6Lb7iQroO3TjPtY0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Sensi di colpa",
+      "overview": "Jane apre una porta del passato, mentre la squadra deve fermare la vendita di un prodotto letale. In seguito Zapata riceve l'aiuto che gli serve da un alleato segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vmxj5vru9j3rhMQruOooPI2Tjbu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Un vecchio amico",
+      "overview": "Jane chiede aiuto psicologico a una persona ostile. La squadra deve catturare un sicario che prende di mira i dirigenti legati alla capa di Zapata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ukvRUXZnT25rYAhP9qmx3T21MDL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Notte dell'ultimo respiro",
+      "overview": "Un tirapiedi tiene in ostaggio Jane e minaccia di seppellirla per sempre, mentre Zapata cerca un modo per mettere alle strette la sua capa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6UbkDVFr3jPkQOVlEAK6k1MVUEY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Ohana",
+      "overview": "Le riserve di cibo della città sono a rischio e il padre di Patterson interviene. Zapata incontra una vecchia nemica. Jane e Kurt smascherano una figura incappucciata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rR0VkU0ZI5jib4i8NlZY0zG8QIW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Tre topolini cechi",
+      "overview": "Un letale progetto segreto finisce in mani ignote mentre Kurt fa visita a qualcuno dal suo passato. Patterson e Rich devono confrontarsi con un'ex alleata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3zMQwex0RGgYAr6xxtSKT4XDsI2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "L’informatico assassino",
+      "overview": "Un carcerato offre informazioni alla squadra su un possibile attentato. Intanto un'agente è coinvolta in una situazione senza via d'uscita che condiziona tutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o05TkjaqN6QDiYJigVyLlvCT4RH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Blackout",
+      "overview": "Quando Reade sospetta delle tensioni crescenti tra Kurt e Weitz, la squadra finalmente scopre il piano finale che rischia di mettere in ginocchio l'intero paese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/okMLf0Mc3uIh1IS46UakBfz3sWz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Spirito di squadra",
+      "overview": "La squadra parte per l'Islanda per bloccare il piano finale, ma deve affrontare l'opposizione del quartier generale per colpa di lotte intestine e giochi di potere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8LT06LADFEZCAp3l8xqHpMdUyMP.jpg",
+      "runtime": 43
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Incontri e addii",
+      "overview": "Jane cerca di raccogliere i pezzi dopo l'esplosivo finale in Islanda. Riceve uno strano messaggio da un alleato sconosciuto che le consente di organizzare una missione di salvataggio per liberare Rich Dotcom da un sito nero della CIA ... ma avrà bisogno dell'aiuto del suo vecchio rivale Sho Akhtar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7etxLLWfzRyhJiy94Y1mUz1KSQ0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Chiamata all'azione",
+      "overview": "Jane e il team si rivolgono al padre di Patterson nella speranza di ottenere l'accesso a una conferenza di alto livello in Finlandia, dove sperano di portare Matthew Weitz dalla loro parte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dyGYpFeKgyJEKFayckWgXc9LCLB.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "L'unione fa la forza",
+      "overview": "Quando un'operazione va male, la squadra deve affrontare un mostro proverbiale nella loro casa prima che possa abbatterli uno per uno. Nel frattempo, il regista Weitz è costretto a una partita tesa di scacchi psicologici mentre Madeline Burke tenta di valutare la sua lealtà e di sradicare una potenziale talpa all'FBI.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pkOT1930yKwQtIXTvgPAcn9MFQd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Ricordi",
+      "overview": "Per impedire a un gruppo terroristico di procurarsi un'arma chimica mortale, la squadra deve ricordare i dettagli chiave dei loro primi giorni all'FBI. Nel frattempo, Weller si preoccupa dopo aver ricevuto notizie spaventose sulla salute di sua figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uDhF0dNgdDD7HtUzHsqVIFoe3Db.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Giochi di mente",
+      "overview": "Quando Jane viene colpita e Weller viene rapito, la squadra deve combattere per salvare entrambe le loro vite mantenendo la segretezza della loro base nascosta. Nel frattempo, Weller è perseguitato da alcuni fantasmi oscuri del passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8DebULzo0VWoFSVYl3MvmGaleoY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Caccia al tesoro",
+      "overview": "Quando Ice Cream, il fixer islandese, torna per riscuotere il suo debito, la squadra è costretta a una corsa alla vita o alla morte intorno al mondo per risolvere una serie di enigmi e recuperare i famigerati dipinti di Gardner rubati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lwKd4gswGweCanpvW9kM0wt39DL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il prezzo da pagare",
+      "overview": "Nel tentativo di impedire a Madeline di spedire due aerei pieni di ZIP negli Stati Uniti, la squadra si divide in una missione sotto copertura ad alto rischio dove intercettano il figlio di Madeline. Nel frattempo, Madeline interroga un vecchio alleato per ottenere informazioni su Kurt e la squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iORuvJ2H7d7egzYGSKdAZRScjF8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il cerchio si stringe",
+      "overview": "La squadra si affretta a superare Madeline e Ivy mentre si avvicinano alla posizione del bunker, ma qualcuno all'interno sta fornendo informazioni a Madeline. Mentre il suo piano prende forma, la squadra potrebbe essere costretta a prendere misure disperate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xQWAnSbNUPQaec14pyGojrvVffE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Scacco alla regina",
+      "overview": "Con i membri sopravvissuti della squadra catturati e tenuti sotto la custodia dell'FBI, Madeline e Ivy sono nelle fasi finali del loro piano, ma alcuni improbabili alleati escono dalla falegnameria, cercando di fermarla prima che sia troppo tardi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ml8uOb9STuP1ZgLr1ejp3mS0SJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Hacker contro hacker",
+      "overview": "Mentre Ivy corre per recuperare la devastante scorta di bombe ZIP, i restanti membri del team devono fare affidamento sull'aiuto di una spina nel fianco, il genio instabile Kathy Gustofson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/21PuAMCzIsZhfvY7055IbLDTPKE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Lunne Ennui",
+      "overview": "Spegni la mente, rilassati e galleggia a valle ... non sta morendo ... non sta morendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dJ8pjCmUVSEOR6ilEABSKbi16KT.jpg",
+      "runtime": 43
+    }
+  ]
+}

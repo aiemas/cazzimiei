@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Cappello bianco, cappello nero",
+      "overview": "Nelle ore successive alle esplosioni gli investigatori esaminano attentamente le prove. Una foto e pochi secondi di filmato portano a una svolta e a una scelta tormentata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yaApwA0RMDO1mx3aJVRxJOIvd7d.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 2,
+      "title": "Il sogno americano",
+      "overview": "Le foto dei fratelli sono rese pubbliche e ne consegue una violenta serie di eventi. Nel frattempo, indizi dal loro passato rivelano una storia complicata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uVYLooKXFV1GLEJVJwyymZjo5mH.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Non puoi far parlare un cadavere",
+      "overview": "Dzhokhar Tsarnaev si trova ad affrontare un intenso scontro. Mentre gli agenti analizzano le domande e i sospetti rimasti, in città emerge lo slogan \"Forti come Boston\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pPQr2XtwIy2OWBKjh8ggffHJMaN.jpg",
+      "runtime": 62
+    }
+  ]
+}

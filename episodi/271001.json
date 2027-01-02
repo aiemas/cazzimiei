@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pecore nere",
+      "overview": "Alla morte di un'astronauta, il marito si lancia in una missione disperata per rianimarla usando una tecnologia sperimentale, ma finisce per scoprire il suo segreto più profondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2VsIUeVJTxomCrNRFezUbeDJfuj.jpg",
+      "runtime": 81
+    },
+    {
+      "episode_number": 2,
+      "title": "Paradiso distopico",
+      "overview": "Un'amministratrice delegata visionaria sfiora il confine tra lussuria e legalità quando crea robot sessuali realistici. Ma la Thailandia è pronta per una rivoluzione erotica?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rnaa9ZukDRG7s28EsBrNiY6xN16.jpg",
+      "runtime": 78
+    },
+    {
+      "episode_number": 3,
+      "title": "Buddismo digitale",
+      "overview": "Quando un popolare servizio di IA mercifica il modo in cui le persone acquisiscono meriti, un monaco lo sfida con la propria guida spirituale di massa... finché tutto va a rotoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/olosyQPzUG7RMY6kjdezR5L77vY.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 4,
+      "title": "La ragazza calamaro",
+      "overview": "In una Bangkok allagata da una pioggia incessante, una ragazzina partecipa a un concorso canoro per lasciare la sua baraccopoli e comprare i vaccini contro una malattia mortale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bUIxsstxaa6lHAWBYVcZgh4X4AF.jpg",
+      "runtime": 69
+    }
+  ]
+}

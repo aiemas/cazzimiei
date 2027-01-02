@@ -1,0 +1,372 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Divenire: Parte 1",
+      "overview": "Una nuova alba sorge su Arcadia, mentre due troll si affrontano in una battaglia epica, con gravi conseguenze per l'umanità intera e per un ragazzo in particolare...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m5T0T6PAxlzwCpJrphrEjpMnqPj.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Divenire: Parte 2",
+      "overview": "Jim ha appena scoperto il potere dell'amuleto, ma non fa neanche in tempo a riprendersi che le sue guide lo informano del compito fondamentale che gli è stato affidato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y2flS53afUz8Sjr0K0wfDH0uZTa.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Perché sei tu, Cacciatore di troll?",
+      "overview": "Jim e Toby vanno al Mercato dei troll di Heartstone, dove Jim inizia l'addestramento. L'arrivo del primo umano Cacciatore di troll, però, provoca non pochi risentimenti",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hfQrhLSjpBSMeJdlsi8Whl8UTkS.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Conosci il tuo nemico",
+      "overview": "Jim segue un corso intensivo di storia dei troll. Intanto, nel mondo umano lo attendono grossi guai e un bullo. Questo è il momento migliore per la sua prima missione!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wygpMg8so7HMjgrxtIZLiJ0Jfls.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Waka Chaka!",
+      "overview": "Durante una gita scolastica al museo, Jim cerca di avvicinarsi a Claire. Poi scopre che la signora Nomura, la curatrice del museo, nasconde un segreto sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iqKxG2mPYxBNyIPUPX7gnQwvot4.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Vincere, perdere o Draal",
+      "overview": "Jim si prepara a una rivincita contro Draal, che si considera il vero erede dell'amuleto. Sorprendentemente, però, la loro ostilità si trasforma presto in un'alleanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fMHMYzxNXhsSRGmCEQaZoF4njCt.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Per catturare un mutante",
+      "overview": "Grazie a un antico strumento per cacciare i troll, Jim e Toby cercano di smascherare i mutanti che vivono nel loro mondo. Claire fa a Jim un'offerta molto interessante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sPBpdsy7Oz3aCjOj2yXlRb79Ds7.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Tutto quella notte",
+      "overview": "Draal si sistema nel suo nuovo alloggio. Jim si offre volontario come babysitter per poter scoprire se Enrique, il fratello di Claire, è un mutante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tVUNujnRrx7csNVXASKiWAdGLum.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "Tristi sedici anni",
+      "overview": "Il sedicesimo compleanno di Jim è pieno di sorprese, tra cui l'arrivo di una nuova, spaventosa specie di troll immune agli effetti della luce solare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mK7VqDwg2L47eaScft8aspG5TTD.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Giovane Atlante",
+      "overview": "Per aiutarlo a controllare l'ansia che gli provoca Claire, Draal dà a Jim un totem magico. L'oggetto rende il ragazzo coraggioso e lo porta a una scoperta sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bVbpnoDnCa2IrsKEqcJrvT3uIOE.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "Ricetta per un disastro",
+      "overview": "Mentre Claire diventa sempre più sospettosa, la madre di Jim invita Strickler a una cena, ma la tensione è alle stelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k7RSQoO8lmQ29cgc3JCun7XjZfx.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "Pericolo imminente",
+      "overview": "Il ponte di Killahead è finito, ma la porta per le Terre oscure non vuole ancora aprirsi. Claire viene presa di mira e Jim è obbligato a dirle la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yQddESfd1vf12xeBa25ieg9BMOz.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 13,
+      "title": "La battaglia dei due ponti",
+      "overview": "Bular e Strickler ordinano a Jim di aprire il portale e far fuggire dalle Terre oscure Gunmar e il suo esercito Gumm Gumm, scatenando così due battaglie decisive.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qILM7TnkwLbc0qTkqfqHI9jM7Lt.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 14,
+      "title": "Il ritorno del Cacciatore di troll",
+      "overview": "Claire visita per la prima volta il Mercato dei troll di Heartstone e Jim si trova ad affrontare degli spettri. Intanto, Strickler risveglia un antico assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iQivM3MFSL0tfGj25DJS44wZZIr.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 15,
+      "title": "Gettare fango",
+      "overview": "Jim cerca un modo per uccidere Gunmar, permettendo così a Claire di riportare a casa il fratellino. Strickler, avido di potere, ritorna ad Arcadia con Angor Rot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJT8QLVeV1ttUEx7vvGVx921NAw.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 16,
+      "title": "La Fortezza di Gatto",
+      "overview": "I nostri eroi si lanciano nella pericolosa ricerca della prima Pietra triumbrica. Angor Rot crea una pozione che lega i destini di Strickler e Barbara.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ky7Kr62ChSbTwdviILQzJ8fzHu.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 17,
+      "title": "La giornata all’aperto di Blinky",
+      "overview": "Un Blinky quasi irriconoscibile scopre gli alti e bassi della condizione umana. Angor Rot assegna a Jim un destino peggiore della morte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jcthKyvdbtlDViDKZJ8utmCz4wO.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 18,
+      "title": "Il re distrutto",
+      "overview": "I nostri eroi si avventurano in paludi sconosciute, alla ricerca della seconda Pietra triumbrica. Claire invita Jim al Ballo di primavera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c0fdcdLXaePlWqUemgwN3uGFLwt.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 19,
+      "title": "Teste vuote",
+      "overview": "Per permettere a Jim di partecipare alle elezioni per il Re di primavera, Toby e Claire lo sostituiscono in una missione, imparando così a usare nuove armi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hzQlFHIjoMm2eE84WeaB7LWAXYS.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "Dov'è la mia mente?",
+      "overview": "Un'orda di folletti arriva al liceo Arcadia Oaks, facendo impazzire gli studenti. Angor Rot fa a Jim una proposta sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kQIAKv5WiHYjX37q756hzl1BplN.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 21,
+      "title": "L'anima della festa",
+      "overview": "Il mutante che finge di essere il fratello di Claire organizza una festa per i troll di Arcadia. Jim e Toby cercano un modo per ottenere l'anello di Strickler.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tM1U7pC0X9oTLDP7WoQySOdGJxm.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 22,
+      "title": "Questione di tempo",
+      "overview": "Con un Kairosect, Jim prova a fermare il tempo per prendere l'anello di Strickler, salvare sua madre e trovare la seconda Pietra triumbrica. Ogni secondo è prezioso!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gQSPuiJWbEw2P67HDkep3LhPxPJ.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 23,
+      "title": "Bracci destri",
+      "overview": "Una regina dei troll, arrivata da lontano per riportare a casa AAARGH!!!, rivela lo sconvolgente segreto di quest'ultimo. Strickler chiede la protezione di Jim.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eejOnpnuvy2bMJGPXQii5pO03zO.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 24,
+      "title": "Affrontare Angor",
+      "overview": "Per mantenere in vita Barbara, Jim a malincuore si allea con Strickler. Gnomo Chompsky torna dalle Terre oscure con notizie importanti a proposito di Enrique.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gFL7LQUNKp2CUKQ1l4sYMY0SHcg.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 25,
+      "title": "Una notte da ricordare",
+      "overview": "Jim si affretta per cercare di rompere il pericoloso incantesimo che lega Barbara a Strickler. Angor Rot aggredisce Toby e Claire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zKCcS5VmkXURPrFjfWKXmWMLBy9.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 26,
+      "title": "Qualcosa di sinistro sta per accadere",
+      "overview": "L'invasione da parte di Angor Rot è ormai inevitabile e i nostri eroi si preparano per una battaglia memorabile. Jim trova l'ultima Pietra triumbrica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fbVmBWi1nvuCV17K9ILsNp6b7Tk.jpg",
+      "runtime": 24
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Fuga dalle Terre oscure",
+      "overview": "Mentre Jim è intrappolato nelle Terre oscure alla ricerca di Enrique, i suoi amici provano a farlo tornare indietro, ma il Tribunale dei Troll ha altri progetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v1k8X9Asyd1V3iNG7cKrvPb596B.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Frantumateschi",
+      "overview": "Claire recluta Non Enrique per una missione segreta, mentre il bullo Steve combina guai a scuola. Nelle Terre oscure, Jim conosce il \"Frantumateschi\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zm9MjBe2JaMU7mB8VmnfSPo9HoW.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Grande comandante",
+      "overview": "Nelle Terre oscure Jim riceve aiuto da un'avversaria che conosce molto bene. Ad Arcadia il nuovo apparecchio dentale di Toby intercetta qualcosa di importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qQsQc5hzrPiPPw3tVFlVuvqHRME.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "KanjigAAARRRGGHH!!!",
+      "overview": "Nelle Terre oscure, Gunmar si prepara a distruggere Jim. Intanto Blinky e la banda fanno un accordo con l'Ordine di Giano per riportare in vita un vecchio amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ieY3vP1e2vijYvKrMdWU9FBpmar.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Ritorno a casa",
+      "overview": "La speranza rinasce da una fonte improbabile, quando Gunmar scopre che gli amici di Jim sono arrivati nelle Terre oscure con l'obiettivo di riportarlo a casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oPe1FZfgIQ2L2aQQT4mKGriZfnA.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Missione Goblin di sangue",
+      "overview": "Jim e i suoi amici lasciano le Terre oscure e cercano di riabituarsi alla vita ad Arcadia, mentre affrontano le conseguenze delle loro pericolose azioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ohP73kPVTvtN5RmGTPNX2kdTMb.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Un eroe dalle mille facce",
+      "overview": "Jim è esausto e si trova ad affrontare numerosi problemi, con l'amuleto fuori uso e Claire che lo invita a conoscere i suoi genitori a un barbecue di famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1nhI89L56JC8OgkRNST5bCXci9o.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Basta aggiungere acqua",
+      "overview": "Jim e i suoi amici si mettono sulle tracce di una melmosa creatura arrivata ad Arcadia. Intanto, a scuola ricevono il compito di fare da genitori a due sacchi di farina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pu28q7oQsKNiqZxLJEyx0nJNTUN.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "Gli Ammazzamostri",
+      "overview": "In un illuminante flashback Otto e Dictatious cercano di farsi ascoltare da Gunmar, mentre uno Steve sempre più paranoico trova un improbabile alleato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jwF8mr29ZQ472G0zzFD0k7udb8i.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Il club degli spericolati",
+      "overview": "Il Señor Uhl condanna Jim e i suoi amici al carcere, mentre la regina Usurna raccoglie le prove di un complotto. Draal affronta di persona Gunmar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ie6opyTMvgL3SouMyT9YipwhaA.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Il processo",
+      "overview": "Mentre affronta le gravi accuse del Tribunale, Jim ha la possibilità di scoprire come sarebbe stata la sua vita se non avesse mai trovato l'amuleto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x8osSyIsSUoPtbmqEklwV2uv6Pq.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "La sentenza",
+      "overview": "Jim è sotto processo per aver liberato Gunmar, mentre i suoi amici provano a scagionarlo. Se condannato, verrà mandato nell'Abisso, un oscuro regno senza ritorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rAuQyCRwbgg71nP9vk7Ywo4HjNM.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Più forti insieme",
+      "overview": "Un'enorme perdita porta un messaggio dall'oltretomba, mentre Gunmar si avvicina al Mercato dei Troll di Heartstone. Riusciranno i nostri amici a trovare una soluzione?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kArL6SlXh2xtG5YVQnQySjyy3rh.jpg",
+      "runtime": 24
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La ronda notturna dei troll",
+      "overview": "Mentre i troll si nascondono ad Arcadia, AAARGH!!! parte in incognito per vedere cosa sta combinando Gunmar. Un possibile rivale scatena la gelosia di Jim.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uwQGQnhuWBrLdoTTPKXbScdJL20.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Il più ricercato di Arcadia",
+      "overview": "Toby finisce sotto tiro quando un troll scompare e la città dà un giro di vite contro la criminalità. Una voce antica non vuole essere messa a tacere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sDw71Fawts2ajif608ZYPh3vMBB.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Pessimo caffè",
+      "overview": "Qualcosa bolle in pentola a scuola, dove gli insegnanti sono più agitati del solito. La malattia di Claire provoca inquietanti effetti collaterali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8LbYSzQBhMk6a3Djisgh0O1aaCM.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Così sto uscendo con una strega",
+      "overview": "Toby e Darci chiedono a Jim e a Claire di uscire per un doppio appuntamento. Gunmar torna dai suoi viaggi, sapendo ciò che serve per dar vita alla Notte eterna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/663P8fqrJ8LyOVTvI0YeWTCYte2.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "L'esorcismo di Claire Nuñez",
+      "overview": "Mentre Gunmar parte alla ricerca del Bastone di Avalon, Jim e Toby si dirigono nel Regno dell'Ombra per recuperare lo spirito di Claire e riportarlo nel suo corpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2tkRUcJRAFZcKzzpT70XQ2MJHpo.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Guida genitoriale",
+      "overview": "L'ossessione per l'arte fa venire un'illuminazione a Barbara, che poi chiede a Jim di dirle la verità. Dictatious rivela i piani di Gunmar per resuscitare Angor Rot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aRKdotipCEEk4msVRKZ1VxpVIRd.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Il giuramento",
+      "overview": "È in gioco il destino di due mondi. Così la squadra cerca di mettere le mani sulla Tomba di Merlino e sul Bastone di Avalon prima che lo faccia Gunmar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e7BXH7KeAalXAm4Hipc0ZGiL87j.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Per la gloria di Merlino",
+      "overview": "Un alleato che ha dormito a lungo mostra a Jim e ai suoi amici cosa è successo alla Battaglia di Killahead. Gunmar risveglia Morgana, e Angor Rot prepara la vendetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wHIKhYycBhpqQmYhBX44xIE9r5t.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "In buone mani",
+      "overview": "Il Señor Uhl interrompe un'importante missione dando a Jim uno strano ultimatum: aiutare due nuovi studenti o ripetere l'anno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6PQgx9EReVj99VAI52ynCj2tHxk.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Una casa divisa",
+      "overview": "Merlino vuole andare in guerra, ma tocca a Jim prendere una decisione. Blinky e AAARGH!!! cercano degli alleati. Gunmar sfrutta Barbara per avere ciò che desidera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7nVyrm48txxCcz6JGNzSiDXSC7l.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "Cacciatori di Jim",
+      "overview": "Jim si è trasformato e ripete l'addestramento da Cacciatore di troll, ma non riesce ad accettare la nuova realtà. Gunmar e Morgana radunano le truppe per un attacco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Kl8SzlUmKVuoZy3hXlt24UbW5q.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "Il cavaliere eterno: Parte 1",
+      "overview": "La Notte eterna getta Arcadia nell'ombra, provocando il tanto atteso scontro tra Gunmar e il nuovo Cacciatore di troll.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o9Cn4EDjzdsABckj0dWUN8pSiSD.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 13,
+      "title": "Il cavaliere eterno: Parte 2",
+      "overview": "Nell'oscurità scoppia una battaglia epica durante la quale Jim e i suoi amici affrontano Morgana. Ma senza l'aiuto di Merlino, come faranno a fermarla?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3cVUtbuqtCQ21w2hRNm3CAMVfSP.jpg",
+      "runtime": 24
+    }
+  ]
+}

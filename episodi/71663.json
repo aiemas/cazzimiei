@@ -1,0 +1,416 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La resurrezione",
+      "overview": "Quando le due figlie si scontrano con una gang violenta, il preside Jefferson Pierce della Garfield High decide di fare ricorso ai suoi superpoteri abbandonati da tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zJTAERUTt97rzVVFzqvt1qAvF2n.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "LaWanda: Il Libro della Speranza",
+      "overview": "Si accende lo scontro tra Jefferson e Lala, dopo che un'ex studentessa chiede aiuto per salvare sua figlia dalla banda. Anissa è stupita dalla sua nuova forza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hyK67Sr1Z9F2vRLyhnZeuzmkpRY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "LaWanda: Il Libro della Sepoltura",
+      "overview": "Mentre il reverendo Holt spinge i cittadini a scendere in strada e protestare, Jefferson e Gambi cercano di proteggere i manifestanti dalla rabbia degli One Hundred.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6HZmOCmpG6WTVLOsLB1fRUqWBWz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Gesù Nero",
+      "overview": "Mentre Jefferson cerca di scovare il responsabile di una nuova e terribile droga, Lady Eve dà un ultimatum a Tobias, e Anissa fa uso dei suoi poteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qWSZxZUczOHiL7a3Fc4XMT60BhT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "E poi il Diavolo portò la Peste: Il Libro della Green Light",
+      "overview": "Una tuta potenziata regala a Jefferson nuovi poteri, ma lo segna nel corpo. Anissa indaga sull'articolo che il nonno stava scrivendo prima di morire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w41yqEqNxjdlYYDHofG024cWVm9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Tre sette: Il libro di Thunder",
+      "overview": "Il tentativo di Jefferson di eliminare Tobias porta alla resa dei conti. Anissa si unisce a una protesta presso un monumento. Jennifer è alle prese con i dubbi su Khalil.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uY0u9Uasn7lFDTNe3NEeAA6WgSa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Equinozio: Il libro del destino",
+      "overview": "Mentre la polizia indaga sull'irruzione nel laboratorio, Lynn e Jefferson discutono del futuro di Anissa. Gambi si allea con Lady Eve per mandare un messaggio a Tobias.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yqvDSDgpYN05zkk8N1IVc8mK3QN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Rivelazione",
+      "overview": "Ignorando le suppliche di Gambi, Jefferson e Anissa s'impegnano per ripulire il nome di Black Lightning. Lynn e Jennifer fanno ognuna una scoperta sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/52GkO29vzCCAzhzK5I6q4g94zdK.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Il libro delle piccole bugie nere",
+      "overview": "Jennifer ha difficoltà ad adattarsi alla nuova situazione. Jefferson e Anissa trovano un legame tra la ricerca di Alvin e la Green Light. Henderson fa di testa sua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bbZlpEifxs03pw3T9YVVFXjDn8e.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "I peccati el padre: Il libro della redenzione",
+      "overview": "Anissa visita un laboratorio segreto legato ad alcune sparizioni di 30 anni prima, mentre un altro bambino di Freeland viene rapito. Gambi affronta una terribile prova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7NTEYqbjY27b3lHoybvuMraB3X7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Gesù nero: Il libro della crocifissione",
+      "overview": "Quando un complotto porta Jefferson dietro le sbarre, Anissa e Gambi creano un piano per distrarre l'ASA, mentre Henderson scopre gli affari sporchi dei suoi colleghi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pr2dsQkeP46KTpoI9L57scNZwdx.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 12,
+      "title": "La Resurrezione e la Vita: Il libro del dolore",
+      "overview": "Tobias riceve l'ordine di catturare Black Lightning vivo ed escogita un piano per farlo uscire allo scoperto. Khalil torna a Freeland profondamente cambiato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yoUEwxG9lXeITRhdsCFJTaztGq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "L’ombra della morte: Il libro della Guerra",
+      "overview": "Lo scontro alla Garfield sconvolge i Pierce. Ma, con Proctor e Tobias sul piede di guerra, rimane poco tempo per rinserrare i ranghi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dbcNCme0IceCesEOe8UAXNX0Axi.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il libro delle conseguenze: Capitolo uno: L'ascesa dei Green Light dipendenti",
+      "overview": "Il posto di lavoro di Jefferson alla Garfield è a rischio. Lynn cerca di aiutare i bambini nelle capsule e i poteri di Jennifer si manifestano in modi nuovi e spaventosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8rb8OcA85mBR1YmZoUIC1SWwcIi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il libro delle conseguenze: Capitolo due: La malinconia del Gesù nero",
+      "overview": "Un'adolescente scappa dalla sua capsula e provoca il caos a Freeland. I Pierce aiutano Issa a comprendere i propri poteri. Anissa s'innamora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yUUo00yvwAzmvi40RVyKnFWhtw5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il libro delle conseguenze: Capitolo tre: Il preside Lowry",
+      "overview": "Mentre Jefferson si adegua al nuovo ruolo, Tobias mette sotto pressione Khalil. Anissa giura di salvare una clinica della chiesa e Jennifer incontra una sconosciuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fAHHGEEWT7rIUe4QImg6K94F1Wx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il libro delle conseguenze: Capitolo quattro: Il mostro traslucido",
+      "overview": "Henderson cerca di tenere Tobias in custodia. Stanca delle regole del padre, Anissa si trasferisce. Gambi scopre un complotto per attaccare la clinica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mGNFasOWHXTZr4CwZW5c1mONITe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il libro del sangue: Capitolo primo: Requiem",
+      "overview": "Una notizia devastante sconvolge i Pierce. Anissa scopre uno strano fenomeno in clinica. Lynn e la dottoressa Jace fanno una proposta per salvare i ragazzi nelle capsule.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oGtcSnSJj8UsltPcsE4DAR0C9oV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il libro del sangue: Capitolo secondo: I Perdi",
+      "overview": "Mentre Lynn è angosciata per l'incidente nel laboratorio, Anissa continua a fare sconcertanti scoperte a South Freeland. Khalil non accetta un ordine di Tobias.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9rp1fcofPP7cK7XoGy3Q9FFeU18.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il libro del sangue: Capitolo terzo: I Sange",
+      "overview": "In cerca del bambino scomparso, Black Lightning segue la traccia argentata fino alla proprietà di Looker. Jennifer aiuta Khalil per la questione di Tobias.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xrJnNtyPFw63d8Pnfw4OJaUIBxc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il libro della ribellione: Capitolo primo: Esodo",
+      "overview": "Una mossa pericolosa di Khalil costringe Jennifer a usare i suoi poteri in pubblico. Intanto Tobias e i Pierce si lanciano alla loro ricerca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/feoVfARczn2F8To9k9V1ra8oNjR.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Il libro della ribellione: Capitolo secondo: Il dono",
+      "overview": "Mentre Jennifer si occupa di Khalil, che è rimasto ferito, i Pierce e Cutter controllano l'area circostante. Tobias fa un'offerta a un giovane genio della tecnologia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/72NucmnWck0HN1I47h7bpP9r03N.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il libro della ribellione: Capitolo terzo: Angeli Neri",
+      "overview": "Lynn si unisce alle ricerche e rivolge a Jennifer un appello commovente. Tobias scatena Todd contro il firewall della valigetta. Jefferson sigla un accordo con Henderson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4aaqoZUtBOkgeHzPo7Mj3ZzXjr8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il libro dei Segreti: Capitolo primo: Figliol prodigo",
+      "overview": "In base alle informazioni di Khalil, Jefferson prepara un nuovo piano per sconfiggere Tobias. Jennifer chiede aiuto a sua madre. Todd fa evadere la dottoressa Jace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdogBeZBstxXNSEnT6PGtGdnHUL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il libro dei segreti: Capitolo secondo: Giusto e Ingiusto",
+      "overview": "Mentre Jennifer affronta un turbinio di emozioni, Lynn si accorge di essere pedinata e Anissa si espone per aiutare una donna legata agli One Hundred.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/euXfgyhC4gmaj5ETtpzpiYhMkIv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il libro dei segreti: Capitolo terzo: Pilastro di fuoco",
+      "overview": "Lynn lavora su due dei ragazzi nelle capsule in una stanza sicura. Nel frattempo, Jennifer trama vendetta e Jefferson riceve alcune notizie interessanti. Infine, Anissa fa una scoperta scioccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/og1SOI1ksc4VN4SFF7RC6uWy1Ub.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Il libro dei segreti: Capitolo quarto: Peccato originale",
+      "overview": "Jefferson affronta l'arrivo improvviso di Lala. Anissa segue una pista su Grace e Odell fa pressioni su Lynn per trasformare i ragazzi nelle capsule in armi da guerra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mAw5scAiClVIIOBvklqyMl0N0Qc.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Il libro dell'Apocalisse: Capitolo primo: L'Alfa",
+      "overview": "Jefferson stabilisce per la famiglia nuove regole che avviliscono Jennifer. Per pubblicizzare il suo esercito Tobias scatena un meta lanciafuoco su Freeland.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gBR2Oikb1Rqndw9MdYr492ve4YN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Il libro dell'Apocalisse: Capitolo secondo: Omega",
+      "overview": "Tobias semina il caos in città mentre cerca la fonte di energia di Black Lightning. Jennifer tenta di riscattarsi dopo una missione andata male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A4wrD8nSEM5EdoVnlGvcR6gAlzH.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Il libro dell'occupazione: Capitolo primo: La nascita di Blackbird",
+      "overview": "Ora che Black Lightning è rinchiuso in un laboratorio, l'ASA rafforza il controllo su Freeland. Anissa e Gambi cercano di far uscire i meta dalla città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o4bTD7eWqDc5pyD5Ahq4ONbaUSG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il libro dell'occupazione: Capitolo secondo: Maryam Tasbih",
+      "overview": "Lynn lotta per salvare la vita della meta Maryam. Anissa si scontra con i Perdi sull'ondata di rifugiati in arrivo. Odell utilizza una nuova arma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cErDo4av1CABvtfuEh2Li7tkv3I.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il libro dell'occupazione: Capitolo terzo: Agente Odell e il sogno impossibile",
+      "overview": "Lynn indaga su un virus letale che sta devastando il campo dei meta. Odell ingaggia Jefferson e Jennifer per missioni separate contro i Markoviani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Inew7sCOoA6i3vl44tXp2uF7oQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il libro dell'occupazione: Capitolo quarto: L'uroboro di Lynn",
+      "overview": "Alla ricerca disperata di una cura per il virus, Lynn testa una forma alterata di Green Light. Jefferson si adatta alla realtà della legge marziale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t7VSktItX8kh82YJ8xpe6YhUtky.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il libro dell'occupazione: Capitolo quinto: Requiem per Tavon",
+      "overview": "Spronata da suo padre, Anissa intraprende una rischiosa missione. Lynn trova un paziente che potrebbe sbloccare il gene meta. Henderson mette in moto un piano segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k8GFPU8fbTVVt6PkwhUPXt0VkUA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il libro della resistenza: Capitolo primo: Bussare alla porta del paradiso",
+      "overview": "Dopo l'imboscata, Anissa è impegnata in una lotta per la sopravvivenza. Jennifer irrompe nell'appartamento di Brandon per scoprire cosa sta facendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hDbOg5udWlZMcW2sVw3fCcplsIE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il libro della resistenza: Capitolo secondo: L'opera di Henderson",
+      "overview": "La resistenza intensifica la lotta contro l'ASA. Gambi e Lynn scoprono la verità su Khalil. Anissa chiede un favore a suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3oMEeVOOle8dvsQ1A5LEQrVp4o9.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Il libro della resistenza: Capitolo terzo: La battaglia di Franklin Terrace",
+      "overview": "Quando l'ASA tenta di cacciare via di casa un'insegnante, Jefferson prende posizione. Anissa e Gambi cercano di inviare un messaggio al mondo esterno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/poLMDwlgeZjiARgSDizYuz3nkhD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il libro della resistenza: Capitolo quarto: Crisi sulla Terra",
+      "overview": "Jennifer non sa a chi essere fedele e un'incredibile tempesta la trasporta in dimensioni parallele. Odell cerca di strumentalizzare i meta al campo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/874bjNRZM1OyJUGujQdJ8lFTrI7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il libro della Markovia: Capitolo primo: Le scelte giuste",
+      "overview": "Jennifer ritorna con un nuovo obiettivo. TC irrompe nel nascondiglio di Gambi. Il comportamento imprevedibile di Lynn preoccupa la sua famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i5c9UjmfSiqjhGp7MpwBAeqYtUN.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "Il libro della Markovia: Capitolo secondo: La dipendenza di Lynn",
+      "overview": "Lynn fa squadra con un agente corrotto dell'ASA per infiltrarsi nella Prigione. Jefferson e Anissa intercettano il convoglio di Odell. Jennifer affronta Khalil.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g3VwaYdpcHnBG3m6lLYUGTDtUKG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il libro della Markovia: Capitolo terzo: Senza madre",
+      "overview": "La dottoressa Jace cerca di persuadere Lynn a cedere la cura stabilizzante, Jefferson e Anissa riuniscono una squadra di soccorso e TC entra nel cervello di Khalil.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zcoSDOt1uzTBooHo2oN0SXa8Jpq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il libro della Markovia: Capitolo quarto: Missione di salvataggio",
+      "overview": "La squadra si addestra per la missione e la tensione aumenta. Un nuovo comandante markoviano esercita il suo controllo mentale su Lynn. Khalil pensa alla prossima mossa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5rIJKZtgSOvijkV4zRdJh5Q212o.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Il libro della guerra: Capitolo primo: Ritorno a casa",
+      "overview": "Mentre i Pierce ricominciano da zero, i Perdi sono sotto attacco, Khalil inizia ad andare in blocco e Gambi scopre l'identità del primo meta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dGTasMYuYIrkGNGisFqWPpczWIq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Il libro della guerra: Capitolo secondo: La libertà non è gratuita",
+      "overview": "Con l'aiuto del siero di Lynn, Gravedigger si organizza per invadere Freeland. Anissa e Grace preparano una serata speciale. Jennifer intraprende una missione solitaria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7GWooWR3bt5M7xon2iTjy61HRaK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Il libro della guerra: Capitolo terzo: Liberazione",
+      "overview": "L'ASA tenta di coprire le proprie tracce mentre i Pierce e i loro alleati si schierano contro Gravedigger in una resa dei conti che cambierà Freeland per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8FujZn8fDafieuESx1jeZWMZX57.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Il libro della ricostruzione: Capitolo primo: Danno collaterale",
+      "overview": "Un anno dopo il conflitto contro la Markovia, Jefferson discute con la famiglia se e come continuare a lottare per Freeland. Tobias emerge sotto nuove spoglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hfZct5mRfebQtNSccLv42JTSywK.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Il libro della ricostruzione: Capitolo secondo: Perdite inaccettabili",
+      "overview": "Mentre la guerra tra gli One Hundred e i Kobra Cartel divampa, tre Pierce giungono in volo sulla scena di una sparatoria. Anissa fa amicizia con un collega di lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lbvKfh8QbCcOWWjwofbqKwezRCS.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Il libro della ricostruzione: Capitolo terzo: Malgrado la mia rabbia...",
+      "overview": "Jefferson scopre che Lala gestisce un club di lotta, Jen cerca di smentire un reportage fuorviante e Gambi riesce a mettere le mani su una potente arma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3QFNO8Lbn9toNYnhpPQacd3xZj8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il libro della ricostruzione: Capitolo quarto: Una luce nell'oscurità",
+      "overview": "L'hobby segreto di Jefferson provoca altri problemi a casa. Anissa si gode un nuovo inizio. Durante l'importante discorso del sindaco si scatena il caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Fu1NlLORmunj3fDvFSOE38hpP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il libro della rovina: Capitolo primo: Raccogliere i pezzi",
+      "overview": "Jefferson va nella ionosfera nella speranza di salvare Jen, mentre Gambi e TC preparano un condensatore di particelle. Il capo Lopez accusa Lightning di omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jMz3X8EsuzQWz6q9Kn27shU4CIL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il libro della rovina: Capitolo secondo: La nave di Teseo",
+      "overview": "Mentre la famiglia affronta le conseguenze dell'incidente di Jen, Tobias fa un annuncio a sorpresa e Destiny si scontra con Lala in un duello epico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tJeQSHBSrjv7uG5RQgVhHXev1gR.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Painkiller",
+      "overview": "Durante la luna di miele Anissa si ritrova faccia a faccia con Khalil, che fa fatica a controllare Painkiller. Grace è rapita da una banda di criptocriminali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ybod4jCGlF0UmtsJ7DEOiV3ZtuA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il libro della rovina: Capitolo terzo: Le cose vanno male",
+      "overview": "Jefferson è indagato per appropriazione indebita dall'FBI, \"JJ\" stringe un'amicizia durante il primo giorno di scuola e Lynn scopre il potere segreto di Val.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2i8SlcmmRyRwW1n4jL8dYeISTNn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il libro della rovina: Capitolo quarto: Sofferenza",
+      "overview": "Un livestream provoca altri problemi a Lightning. Jefferson fa di tutto per rintracciare Ishmael, il cacciatore di meta. Lynn riceve una spiacevole sorpresa sul lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sZE4ernkJpXN62Q3KIlNBIcdvov.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il libro della riunificazione: Capitolo primo: Rivelazioni",
+      "overview": "Gambi cerca di capire perché i Pierce hanno perso i poteri, un vecchio amico di Lynn corre ad aiutarla e Anissa scopre la verità sulla clinica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rv5DM4QafGPxOyGXMgIKjQBUapj.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "Il libro della riunificazione: Capitolo secondo: Tentativi ed errori",
+      "overview": "Khalil è alla ricerca di una pericolosa meta che ha messo Jefferson e Lynn nei guai con la giustizia. Nel frattempo TC organizza un appuntamento tra Jen e Uriah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fU7Ypx9HYIvDV9qLOjMW7ogE5dS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il libro della resurrezione: Capitolo primo: Crocevia",
+      "overview": "Mentre Anissa trama un attacco a Monovista, Jen vuole vendicarsi di Red e Jefferson si prepara ad affrontare Tobias, con o senza poteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/96qT7jWBLIKF5l8adIWUGUnEf0i.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il libro della resurrezione: Capitolo secondo: Chiusura",
+      "overview": "Nell'episodio finale della serie non mancano rese dei conti e rivelazioni mentre i Pierce cercano di recuperare i loro poteri e porre fine al regno del terrore di Tobias.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uXTe4wwdaZSlCZRe8u7CM2Dl88S.jpg",
+      "runtime": 43
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Carol, Olga, Sara, Alma e Leo lasciano Madrid alla volta di Cadice, dove la situazione si fa bollente quando decidono di portare a termine la prima sfida della settimana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wgoHNbxPHrDHTNleCt3BYboEh8N.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Il gruppo è alle prese con una nuova sfida dalle conseguenze allucinogene, che genera caos e qualche piccolo incidente. David sorprende Olga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qvohd0qbKm91nsPz8sB3YrHciU3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il terzo giorno le amiche sfidano la legge, fanno un giro in barca a vela e incontrano un'interessante vicina famosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yhewKWaKyekSN7OdYBtUWRPYSXa.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Impegnato a risolvere questioni in sospeso, il gruppo parte alla ricerca di una vecchia amica. Alma e Sara esplorano nuovi orizzonti del loro rapporto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bnSGw0RHxO3M5p7pnnNDyVTG0rH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Costrette a dire la verità per una giornata intera, le amiche provano a essere oneste. Carol affronta una crisi domestica e programma una gita a sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AaesKpQlhmdNtvKHzMifrBEDyOp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Durante l'ultimo giorno di vacanza prima di tornare a Madrid, le amiche trovano il modo perfetto per ricordare il tempo trascorso insieme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Au7EfuuuIgZX14tPFJRLW1tuUU1.jpg",
+      "runtime": 45
+    }
+  ]
+}

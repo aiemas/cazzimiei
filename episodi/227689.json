@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il sacrificio",
+      "overview": "Helgoland, 2037. Solo 513 persone possono sopravvivere sull'isola, che è isolata dal mondo esterno a causa di un virus mortale che ha distrutto la popolazione della terraferma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n5psgLiUeWalDZRmbBsy4BJ1tps.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Il conte",
+      "overview": "Linus confessa a Marek di essersi offerto volontario per la prossima missione sulla terraferma. Marek cerca disperatamente di fermarlo, ma senza successo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sTqGOAlanbSoPqWOzU3fZeFscXr.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Isolamento",
+      "overview": "L'agitazione si diffonde tra gli isolani. La possibile infezione di Heinz è fonte di preoccupazione e Beatrice ha difficoltà a calmarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hxQGkn1LVz7WImYS5EtUwXUbt91.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Il colloquio",
+      "overview": "Beatrice discute del futuro dei giovani ribelli dell'isola. Linus, ancora in quarantena, chiede al padre di trovare un antidoto affinché la sua morte non sia vana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tgSkduclPn3GzW5DDtvqrTmPrk5.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Un posto sull'isola",
+      "overview": "Dopo la prima prova di selezione, Kaisolochukwu incontra Daniela, un'altra candidata al posto vacante sull'isola. Le condizioni di Linus continuano a peggiorare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1zLjwZKHZ0olNpuxuxm6E2M7cLU.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Assalto al supermercato",
+      "overview": "Beatrice convoca un'assemblea generale di tutti gli isolani per accusare Ewelike di aver sabotato il mulino a vento e ucciso Judith.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2DWSwUP7lfAlg5aoLyxxwZalgJx.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 7,
+      "title": "Presa di potere",
+      "overview": "Beatrice convince il poliziotto Aron a formare una milizia isolana per garantire l'approvvigionamento di merci e la protezione dell'isola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yZsrYuYAQSw4lxngF0aBSh1QAJC.jpg",
+      "runtime": 49
+    }
+  ]
+}

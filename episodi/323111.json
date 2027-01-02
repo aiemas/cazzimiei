@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Neverland Ranch, 2003. Un documentario esplosivo scatena una tempesta mediatica che travolge Michael Jackson e il suo entourage, schiacciati da pressioni e gravi accuse.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gxvL0cBzwkkwFfJe2Iq8CDhW1hr.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Il processo si apre nel 2005. Mentre stampa, manifestanti e fan assediano il tribunale, il carisma di Jackson e l'abilità della sua difesa mettono in dubbio la giuria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5SBxEjoWiaYBNNnrttSABPamJQF.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Nonostante le pesanti accuse di alcuni ex dipendenti di Neverland, i testimoni chiave finiscono per ribaltare il processo a favore di Jackson, ma la vicenda lascia ferite profonde.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Xk0tPIQwaes7jbv2uT9gPuhUk1.jpg",
+      "runtime": 55
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Adam Lawrence raggiunge subito i vertici dell'MI6 in seguito all'avvelenamento del suo capo, ma un incontro a sorpresa lo costringe a mettere in discussione l'intera carriera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nOYJZ6ecKBBEr56LJctJplvWf7F.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La sua famiglia è in pericolo, così Adam cerca di tagliare i ponti con una risorsa segreta, mentre Maddy e Kara stringono alleanze altrettanto nascoste.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h1QMgmOfccWVpPusorC74TSMAOD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Per evitare l'accusa di alto tradimento, Adam e Maddy vanno alla ricerca di Kara. Ma le conversazioni ascoltate per caso alimentano forti dubbi su chi sia davvero affidabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A3os4mPj5U1qTaH6OUtLQ7nUF4w.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Adam si allontana da Londra insieme ai figli quando l'MI6 revoca la sua autorizzazione. Ben presto il suo nascondiglio è scoperto, con drammatiche conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mmK8nfDYN43mry65DHgpJiL0068.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Mentre un improbabile team lavora per scoprire la verità, emergono nuovi scioccanti segreti che mettono a rischio vite umane e il destino del governo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wF7Gidv3rombUDAMztsp283f4z9.jpg",
+      "runtime": 42
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Meet Olivia Lake",
+      "overview": "Olivia Lake, autrice di libri per bambini, stringe amicizia con un aspirante artista e con un imbroglione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yMmWcf4EdB3UA5c3JO1Psa8CHUs.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Moving Forward, Not Back",
+      "overview": "Spiazzato dagli sviluppi della sua relazione con Olivia, Eric è pronto a confessarle le sue reali intenzioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kkndUrGrLoaA895HXwdsqp1aed5.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Zebra-Itis",
+      "overview": "La sorella di Eric, Petra, indaga sulla maledetta notte di Capodanno in cui è scomparsa Olivia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rX4SYZv36VrxDYqIx9JP0ZFUwKL.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Ilsa From Finland",
+      "overview": "Il puzzle di misteri si arricchisce di nuovi colpi di scena e la posizione di Joel vacilla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kjWiuod9Im6RDPoF7E4mVC91VaS.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "The Reckoning",
+      "overview": "Eric scopre di essere perseguitato da nuove accuse, ma anche Joel è accerchiato dagli indizi contro di lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3OAUbztl4pg9ijRzkl3aTJu5Z2T.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 6,
+      "title": "Fact and Fiction",
+      "overview": "Petra dovrà muoversi su un terreno pericoloso per scoprire finalmente la verità sulla scomparsa di Olivia Lake.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mQOt9Ebpo9ooM9UNILuTbZVHkuo.jpg",
+      "runtime": 52
+    }
+  ]
+}

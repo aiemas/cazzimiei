@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Esilio",
+      "overview": "Furiosa perché la sorella Simone non risponde alle sue chiamate, Devon si dirige verso un'isola per cercarla e finisce nelle grinfie della sua dispotica capa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bPr5BMjv47QAajaK0kOCUPwxArq.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Artigli",
+      "overview": "Spiazzata da Michaela, Devon fa una scelta coraggiosa pur di restare nell'orbita di Simone. Alcuni segreti emergono, mettendo a repentaglio il legame tra Simone e Michaela.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/apmGlRMWQDYWBZRRjIqSa3UnFQ1.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Mostro",
+      "overview": "Devon scopre nuovi dettagli sul particolare magnetismo di Michaela. Mentre Ethan non risulta raggiungibile, Simone si ritrova a seguire le tracce di Peter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iDswNoOsBXqY2lFXYYCNTBpLFCw.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Persefone",
+      "overview": "Devon deve fare i conti con il caos che ha lasciato a Buffalo. Simone deve decidere del proprio futuro. Michaela indaga sul telefono di Peter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cK82NuOtTjf18uDhP0Ev5hqnSWf.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Il canto delle sirene",
+      "overview": "Con l'inizio del gala, il conflitto tra Michaela e Simone raggiunge il culmine. Peter arriva a una conclusione. Devon valuta le sue opzioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zzLRs2UAXaitsRAqyRxNfpPj3cC.jpg",
+      "runtime": 64
+    }
+  ]
+}

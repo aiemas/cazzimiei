@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Durante il briefing mattutino del capo della Squadra Omicidi di Copenhagen, un detective riporta uno strano caso: un sottomarino 'artigianale' è scomparso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qfJXEwHwNxCQwbLARAm7K0smQ0e.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Moller è costantemente incalzato dai giornalisti che vogliono sapere notizie sul caso della giornalista svedese scomparsa, mentre le teorie complottistiche aumentano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pBSlkUDePQqEkJQ0M79qkXF9ejz.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Jens Moller e i suoi aspettano risposte dalla scientifica, per capire se esistono prove certe che la giornalista svedese sia morta, e che quindi è stato commesso un delitto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y5YJbfzpHNxUmlSaGjmkpaBdCp4.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "A Moller arrivano in aiuto, per la ricerca della giornalista, alcuni cani addestrati a individuare un corpo a più di venti metri di profondità sotto il mare. Ma ancora niente...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5NIpZYG2bs5FmBAVyK2AQPkWpP1.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "La dinamica del caso inizia a definirsi, ma il procuratore capo Buch-Jepsen ricorda a Moller che per procedere con le accuse servono prove più' definitive.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/slodIFGX2ynFHlmKzUWS0bVkpmP.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Moller è ancora frenato dalla mancanza di prove veramente solide: il procuratore capo sottolinea di nuovo come allo stato attuale l'accusato potrebbe essere lasciato libero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l6DE5XfWFAo8tPodQJOCzRDf3KN.jpg",
+      "runtime": 45
+    }
+  ]
+}

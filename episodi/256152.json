@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La banda della Comasina",
+      "overview": "Renato Vallanzasca organizza rapine e sequestri facendo perdere la testa alle ragazzine di mezza Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fMAgSNgutzPl5TIDj8GS78E48ii.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Il clan dei marsigliesi",
+      "overview": "Negli anni settanta, la banda delle tre B domina Francia e Italia con traffici e sequestri.",
+      "thumbnail": null,
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "La banda dell'arancia meccanica",
+      "overview": "Capitanati da Agostino Panetta, la sua banda ha inquietato le notti dei tranquilli quartieri residenziali di Roma in piena contestazione studentesca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ccuXlnoB3lxzk0oODkt4ib9IXJN.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "La banda di Via Padova",
+      "overview": "Tra le pagine più cupe della recente storia di Milano si annovera anche il periodo di attività di quella che passò alla storia come la banda di via Padova: un gruppo di malviventi assai eterogeneo, composto da pluripregiudicati e incensurati, delinquenti e personalità insospettabili. Tra il 1998 e il 1999 la banda seminò il panico attorno alla via da cui prese il nome, colpendo tabaccherie, gioiellerie e negozi a suon di rapine culminate ciascuna con la morte di un commerciante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pogg6GXdfdISQ1rIDP357PMniGE.jpg",
+      "runtime": 45
+    }
+  ]
+}

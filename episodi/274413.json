@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Come siamo arrivati fin qui?",
+      "overview": "Prima del tanto anticipato scontro sul ring, Paul e Tyson riflettono sul percorso reciproco nella boxe e parlano in modo schietto di cosa c'è in ballo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fuzBFqtntTXba8oUUw0XtsrMgaz.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Affinare la tecnica",
+      "overview": "Un problema di salute mette Tyson alle corde, rimandando l'incontro e l'allenamento. Un imperterrito Paul sfrutta il tempo extra per ottenere un vantaggio decisivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rtn3oq7Aw6kjxO4lCpnWRyluMu7.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 3,
+      "title": "È ora di salire sul ring",
+      "overview": "La sfida si avvicina e Tyson cerca di raggiungere la forma migliore alla fine del periodo di allenamento, mentre Paul mette a punto la sua strategia difensiva per l'incontro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mVC2Eil24s20978KfUQ8Jq9QLvM.jpg",
+      "runtime": 33
+    }
+  ]
+}

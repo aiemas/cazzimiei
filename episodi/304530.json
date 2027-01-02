@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Apocalisse D'Oh",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q06CSHYvvpEuwzl3fk2RVTsNtde.jpg",
+      "runtime": 5
+    },
+    {
+      "episode_number": 2,
+      "title": "Picco glicemico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6VfMGh0mu9ohIHcs57qHNAOcQfG.jpg",
+      "runtime": 3
+    },
+    {
+      "episode_number": 3,
+      "title": "Multidiozia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fC0OMucSS70e80F4NWfBQ3WTDJR.jpg",
+      "runtime": 2
+    },
+    {
+      "episode_number": 4,
+      "title": "Abnorme Homer",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bytwliEdGUddg3MRs40ll05ZhdR.jpg",
+      "runtime": 2
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iU9NPwv8iWoooQRiWTm4x3fxqMl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ih1Zcl9ao6Dtork60DbSBaYWBjV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uQlal6OfdvnLdHsfmbLv2pp5dkZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zU8CkZvbaWojyYajvhCWYEgnHZn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8qemrK95kepYUGlmCuUgbxqLZQi.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lK6rpjx5sRdH1mqA149nTiTuGuY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/spUWZSduy7iydkg201k51iHEGF8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b3bivBpjikmJgGNuhCzW5bsed7X.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Fratelli di sangue",
+      "overview": "Un detective in pensione ricorda uno straziante caso di omicidio in cui la sorella della vittima nascose fatti importanti sul crimine, portando a un altro assassinio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/27gQfTj8cLVTuWBIekSO2KBEisL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "L'assassino di Riverside",
+      "overview": "Un serial killer di Riverside County lancia una provocazione all'ispettore capo della polizia e la sua squadra analizza ogni minimo indizio per incastrare il colpevole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tueT4pOFamXMAZi3FY6DNJiOmkr.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Nessuno è al sicuro",
+      "overview": "I timori di una testimone complicano la vita a una detective d'Indianapolis che necessita della testimonianza per chiudere un caso di omicidio che sembra un'esecuzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/us6e0QwHQFt52Fsqzv7fyi6Jivz.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Senza rimorso",
+      "overview": "L'agente speciale Jeff Rinek si è occupato di alcuni tra i casi peggiori dell'FBI, ma nessuno l'ha tormentato quanto il rapimento di un bimbo di 7 mesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aQygThQoRsvJHeDV8m0ScXspMxH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Non c'è rosa senza spine",
+      "overview": "Quando un uomo affidabile sparisce, la scomparsa di un fucile solleva dubbi sulla fidanzata, che sembra attratta dall'investigatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rkDZPmXxxJo6Rqs1j6uih2fzifI.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Agnelli al macello",
+      "overview": "Quando un investigatore della Florida affronta il caso di stupro e omicidio di una ragazza, scopre il pessimo lavoro degli inquirenti e, infine, il vero killer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iyNQgaMSVcGxaEq06YIvJ3noj3G.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "Il manipolatore",
+      "overview": "Il detective incaricato della scomparsa di una donna in seguito rinvenuta decapitata scopre un collegamento tra la giovane e il leader di una specie di setta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o96EtUaG7xkCq0poiv0BkdHooW1.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Angel Doe",
+      "overview": "Un detective di Houston scoppia in lacrime raccontando il suo caso più terribile: l'identificazione di una ragazzina brutalmente uccisa e la scoperta del suo killer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nJ0oDg0JQ38Pps8GkI5B3WnoRGr.jpg",
+      "runtime": 42
+    }
+  ]
+}

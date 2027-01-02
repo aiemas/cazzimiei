@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Cantare e ballare",
+      "overview": "Phil, art director di MQ, cerca di godersi una vacanza alle Hawaii con la sua ragazza, ma le chiamate di Ian Grimm si fanno sempre più insistenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/klJyQJD0AOfCGrf8i8QHR2sNKZ1.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 2,
+      "title": "Pull List",
+      "overview": "Quando il negozio di fumetti di una donna afroamericana riceve una sola copia dell'ultimo numero di MQ, cinque fan sfegatati litigano per stabilire chi sarà ad aggiudicarselo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9F0LpqUSGIIsTKLiEb6wMOJUeCz.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "Fuga",
+      "overview": "Una giovane violoncellista si unisce a un'orchestra itinerante che suona musiche di videogiochi, scoprendo cosa succede quando il lavoro dei sogni diventa un incubo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sEecoD5ZwbMEWp1NcM02OqFsiVX.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 4,
+      "title": "L'ultimo raid",
+      "overview": "Cinque amici del liceo appartenenti da sempre alla stessa gilda di MQ scoprono un glitch che potrebbe compromettere il gioco... o la loro amicizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/weUASBf7EKwDu3fVGdSa5X5mjyi.jpg",
+      "runtime": 28
+    }
+  ]
+}

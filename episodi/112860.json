@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Olli Schulz e Fynn Kliemann comprano la casa galleggiante del cantante Gunter Gabriel per farne uno spazio per musicisti, ma si scontrano con la complessità del progetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dGsZTSOWKmvxCKLMTFYk0FpEzRf.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Con l'arrivo del capo cantiere Max Luth la squadra si amplia. Problemi complessi fanno riflettere Olli e Fynn, che valutano se valga la pena proseguire i lavori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iygomdKVVVByD1gHaqeHhPb6v3A.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Una serie di problemi legati al progetto e le personalità contrastanti di Olli e Fynn creano conflittualità tra i due. Un produttore musicale fornisce il suo parere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zAhtSYyJ63XQc2KXROiQbG0Cpko.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Mentre la casa galleggiante prende forma, la squadra lavora all'allestimento degli interni e cerca il luogo ideale dove ormeggiarla completati i lavori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/84fVLyaEFOPOP3WmBZtbg0FmdCV.jpg",
+      "runtime": 44
+    }
+  ]
+}

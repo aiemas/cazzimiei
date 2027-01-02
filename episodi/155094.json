@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "atto I: VISIONE",
+      "overview": "Il geniale e ambizioso produttore Kanye West stupisce musicisti hip hop a Chicago e si trasferisce a New York, ma fatica a ottenere un contratto come rapper.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hrBxsemlAPQjEx4P0qJtHe58qSE.jpg",
+      "runtime": 89
+    },
+    {
+      "episode_number": 2,
+      "title": "atto II: OBIETTIVO",
+      "overview": "Kanye cerca di farsi rispettare dalla casa discografica. Quando un incidente e una mascella rotta mettono tutto in gioco, lui trasforma il dolore in un disco di platino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/blWyYcIBICgSQgG7BZwYxRTI51y.jpg",
+      "runtime": 93
+    },
+    {
+      "episode_number": 3,
+      "title": "atto III: RISVEGLIO",
+      "overview": "Il documentario potrebbe chiudersi con il trionfo ai Grammy di \"The College Dropout\", poi però vita, morte e fama entrano in gioco e due strade si incrociano di nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iYGsrV3KRxTAjKYD2LI0aYdvli6.jpg",
+      "runtime": 97
+    }
+  ]
+}

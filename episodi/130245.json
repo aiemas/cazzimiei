@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La gioia della famiglia",
+      "overview": "Marie incontra una famiglia che vuole riorganizzare un vivaio di successo... e magari trovare il tempo e lo spazio per rinsaldare il proprio legame.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ao1hUy1cdmVbsad5VZMINixpwTf.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "La gioia dell'equilibrio",
+      "overview": "Vita privata e carriera si scontrano nel caotico ufficio della titolare di un bar. Diffondiamo la gioia riordinando oggetti di valore sentimentale e ripiegando indumenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ssmDXexIqTFHMbgdxpBxsebtGSL.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "La gioia di lasciare andare",
+      "overview": "Dopo un trasferimento e un cambio di carriera, una madre single decide di fare ordine e lasciarsi il passato alle spalle. Marie riorganizza per la prima volta una chiesa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pP7GjGDn2mXSEpAibo4NmhHB0CQ.jpg",
+      "runtime": 41
+    }
+  ]
+}

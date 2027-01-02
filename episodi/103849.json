@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il lago nero",
+      "overview": "Anna, ancora tormentata dalla tragedia che l'ha costretta a fuggire, raggiunge con i figli l'inquietante hotel di famiglia, dove l'accoglienza è tutt'altro che cordiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rMFz1rAd3rQPWUOdeQrN86Nrt2C.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Il giorno successivo",
+      "overview": "Un segreto viene a galla, mentre Thomas affronta il buio alla ricerca di Anna. Daria ha un assaggio della vita familiare di Micki e Mauro indaga sui misteri di Curon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3vGctbz1XEarmt6UNkK8V2oicV8.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "L'assassino",
+      "overview": "Una storia d'amore riemerge dal passato, mentre i ragazzi si imbattono in alcuni segreti e affrontano Thomas. Lukas scopre di non poter fuggire da se stesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3YPz2oOtXA7ShlEXyN8wEke3eKU.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "I padri",
+      "overview": "Un sospetto è arrestato, ma alcune domande rimangono in sospeso. Thomas sceglie la trasparenza, mentre un padre fa ritorno, due amiche litigano e i timidi si scatenano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9XXl6gfq0zOYfK9eZwCUjsPHq6W.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "La maledizione",
+      "overview": "Due famiglie raccolgono i cocci, mentre l'ombra del dubbio resta e un predatore tormenta Micki. Ma qualche volta le storie finiscono bene anche in un luogo così funesto?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jA4hsMetco92S1sSRkhMfrY9H77.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "I lupi",
+      "overview": "Un senso di inquietudine imperversa su Curon, mentre i gemelli escogitano una trappola e Klara avverte Albert. Micki e Giulio si preparano al peggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9SOWGnG04PW41cBg4OcgFYRk3se.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Il labirinto",
+      "overview": "I Raina e gli Asper uniscono le forze, ma l'astio non è scomparso. Si perderanno in un labirinto e nelle loro emozioni, o riusciranno a distinguere il vero dal falso?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4TBgyhzD4C39kWSBvLjmV4tilPg.jpg",
+      "runtime": 49
+    }
+  ]
+}

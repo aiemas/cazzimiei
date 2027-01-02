@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Al top",
+      "overview": "Tyra e i giudici riflettono sulla visione iniziale e sulle ambizioni di \"ANTM\". Il reality diventa un fenomeno culturale, ma dietro le quinte cresce la tensione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/88jRMYPG4Hkm7xjkpHcb5XiJgV1.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Ancora in corsa",
+      "overview": "Dopo un episodio turbolento a Milano, \"ANTM\" esplode e punta a uno show ancora più spettacolare. Momenti famigerati suscitano polemiche e il pubblico ne chiede sempre di più.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rYq5VaNVELSs3AF9v8ThAJFboJw.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Tifo per te",
+      "overview": "Con il calo degli ascolti, il reality subisce cambiamenti drastici. Tyra, i giudici e le modelle si confrontano con il futuro quando l'era di \"ANTM\" volge al termine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q430dsPolpHsO3fEeCj4pQcwydK.jpg",
+      "runtime": 54
+    }
+  ]
+}

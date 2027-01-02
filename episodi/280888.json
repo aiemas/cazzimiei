@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte I",
+      "overview": "Le famiglie di Verónica e Marta piangono la loro scomparsa. Mentre la polizia abbandona le ricerche, Isabel riesce a mettere alle strette l'uomo che le ha viste l'ultima volta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b0BUIntk9nTZ8FVwL8LNPUuEdf6.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte II",
+      "overview": "Isabel affronta le conseguenze della sua ultima scoperta e decide che circostanze disperate richiedono un'alleanza rischiosa con Rafael.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aJRFHdCzeYN5DNjflmF5miThqxX.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte III",
+      "overview": "Antonio fa una rivelazione sconvolgente sulla fatidica notte. Mentre Rafael e la polizia si avvicinano alla verità, la ricerca di Isabel giunge al termine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6TgXC0mkMv0hLlXRIVbQX9CwJzp.jpg",
+      "runtime": 54
+    }
+  ]
+}

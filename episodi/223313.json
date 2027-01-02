@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/miNNU7NqOAei7GeyqsCz6yMUANt.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t3Hm7rcyg2E8OsofGoM96105fhJ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nm4CpQ2QncBFBPDJq3v4gkXQeF6.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gZ8NebtIVho5T4iMSqiXPVKvu8e.jpg",
+      "runtime": 39
+    }
+  ]
+}

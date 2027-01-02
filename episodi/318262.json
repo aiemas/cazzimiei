@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nel 2020 una patologa di Glasgow conosce un guardiacaccia delle Highland scozzesi. Si fidanza con quello che sembra l'uomo perfetto, ma poi una confessione stravolge tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6hRXZpsjVOI6tfoQhByuwBWSDLy.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Le azioni di Caroline offrono alla polizia una nuova pista in un caso irrisolto. Intanto lei conduce una doppia vita con i McKellar, sperando che Sandy continui a fidarsi di lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pGAfyAxBiPMe4kyEox0uqaYyHsH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Divisa tra fare la cosa giusta e proteggere l'uomo da cui non riesce a staccarsi, Caroline perde il controllo mentre cerca disperatamente di non salire sul banco dei testimoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r2jjf28PZ1m7C9u2aILR8EgTpXR.jpg",
+      "runtime": 56
+    }
+  ]
+}

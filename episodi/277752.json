@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Casa Milà - La Pedrera",
+      "overview": "Un magnate è rapito e bruciato sul balcone di un edificio iconico di Barcellona e un poliziotto caduto in disgrazia deve tornare in azione per lavorare al caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gYMxDXkrAm3PkvTl70OeBw0HtQz.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Palazzo Güell",
+      "overview": "Un'altra figura pubblica scompare in circostanze inquietanti e Milo e Rebecca temono il peggio. Nel frattempo un giornalista è ansioso di pubblicare lo scoop.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kd6D78GRdwujVfunkMRDNki3pEN.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Cripta della Colonia Güell",
+      "overview": "Mauricio riceve una misteriosa telefonata mentre la polizia identifica il primo sospettato. Singla cerca di dissuadere Rebeca dal lavorare con Milo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AqN1QPSXEgjgUe8KCZkPYGn8uTf.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Parco Güell",
+      "overview": "Un altro corpo bruciato al Parc GüellI conferma i sospetti di Milo e Rebeca. La pressione cresce e i video di Mauricio finiscono sotto la lente degli investigatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iEpkMaDfSAMPyBSR8ZiVieYx44e.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Padiglioni Güell",
+      "overview": "Milo è in difficoltà quando il caso prende una piega scioccante e tragica. L'assassino chiede di incontrare di nuovo Mauricio, ma prima deve seminare i poliziotti sulle sue tracce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qTsMUREQqsAFJZWiD6QAW8TLs2e.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "La Sagrada Familia",
+      "overview": "Mentre la visita del Papa si avvicina, il telefono di Mauricio rivela la sua fonte. Milo e Rebeca cercano di impedire che una tragedia colpisca la Sagrada Família.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9ZxfPFZh34zbMA5HkLi9Arhy7jW.jpg",
+      "runtime": 53
+    }
+  ]
+}

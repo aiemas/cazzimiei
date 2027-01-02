@@ -1,0 +1,67 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La fine",
+      "overview": "\"C'è qualcuno fuori. / Cosa? / È nel giardino... ho molta paura.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yJGQLwcrPuoZ1kOoyhDBlpTVWKR.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 2,
+      "title": "L'inizio",
+      "overview": "\"Quale giorno? / Il giorno in cui hai rovinato la tua vita, Mark.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/imGtTDG76XsSoSTNYtrtecUjvs6.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 3,
+      "title": "Pedro, il vicino di casa",
+      "overview": "\"Per farla breve, mi ha chiesto di prendere una borsa da casa sua. / Chi lo chiede?\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fUzPBopwDBG4BIgPlBRY7i4L5fr.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 4,
+      "title": "È tutto nella tua testa",
+      "overview": "\"Suonerà strano, ma le mie braccia si stanno allungando, diventano sempre più lunghe.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rERNynExkXStcgA8PqP0SaZkRKm.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 5,
+      "title": "Io, me stesso e Darlene",
+      "overview": "\"Io le ho sparato. E sto chiamando per costituirmi. Quindi se volete mandare qualcuno qui, aspetterò.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wKCLxemHKDiTR6F28nl2j8HjzW4.jpg",
+      "runtime": 15
+    },
+    {
+      "episode_number": 6,
+      "title": "È stato l'Universo",
+      "overview": "\"L'ultima volta che ti ho visto, hai detto che mi amavi sin dalla scuola media e che sapevi che l'avresti fatto per sempre.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4vw09OUaczQerulB1dnQCtGAML4.jpg",
+      "runtime": 17
+    },
+    {
+      "episode_number": 7,
+      "title": "Mamma",
+      "overview": "\"... ed entrerai in contatto con qualcuno nel futuro. / O nel passato, speriamo nel passato.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qMuVdc5u21PSomCzHAacxnsogG9.jpg",
+      "runtime": 20
+    },
+    {
+      "episode_number": 8,
+      "title": "C'è uno scienziato a bordo?",
+      "overview": "\"Comandante. Il nostro volo, questo volo, è su tutti i notiziari. Dicono che ci siamo schiantati sopra Phoenix.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mJAOkYUYUamCWzczpc7WCtoYSOU.jpg",
+      "runtime": 17
+    },
+    {
+      "episode_number": 9,
+      "title": "La ragazza dell'anno bisestile",
+      "overview": "\"Per favore metti i problemi con tuo padre da parte, ok? Il destino del mondo dipende da questo.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AlxCXPB6SKBpNKMJvvb2FVSJLjA.jpg",
+      "runtime": 21
+    }
+  ]
+}

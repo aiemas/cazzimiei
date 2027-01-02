@@ -1,0 +1,169 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un mondo a pezzi",
+      "overview": "Dopo una collisione con il Paradox Prism, Sonic finisce in un mondo parallelo chiamato New Yoke City, la cui atmosfera cupa sembra stranamente familiare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uKEVjCiGsrBF1aOENUzW4knfSLv.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Una strana città",
+      "overview": "Un'interruzione di corrente consente a due ribelli di entrare nel laboratorio dove il Consiglio del Caos sta studiando lo strano legame tra la sua fonte di energia e Sonic.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fIwvsMYU3bwWYJwqu1C3K4fFplD.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Fuga da New Yoke",
+      "overview": "I ribelli combattono contro il Consiglio del Caos per ottenere il Frammento del Prisma, poi Sonic fa una scoperta sorprendente sugli eventi che hanno mandato in pezzi il suo mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AkWMoTyEAKsrcnzAvWBnQEPe5EY.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "La giungla ostile",
+      "overview": "In una dimensione chiamata Bosco-Labirinto, Sonic incontra alter ego dei suoi amici che vivono sugli alberi e lo avvertono di un mostro che abita nella giungla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/za21XjNoORXdCydJ3fjZ0mBPbW8.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Grande Verde",
+      "overview": "Per ritrovare la strada verso la giusta dimensione, Sonic deve affrontare la creatura della giungla che è in guerra contro i suoi amici e catturare il frammento del prisma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cnIxaELYobEJrmaMI4hrHUXsD6f.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Una brutta situazione",
+      "overview": "Rientrato a New Yoke, Sonic prova disperatamente a convincere Nine a unirsi alla Resistenza, ma lui pensa solo a trovarsi una nuova casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9jkQKujUHTnv5VKI9iFiv71pOmw.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Nuove conoscenze",
+      "overview": "Nella località tropicale di Nessunposto, Sonic incontra una banda di pirati amichevoli e il loro misterioso capitano che adora far festa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/psVWNu8O4B2Sp1p1PUB7tVAkOGY.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 8,
+      "title": "Che bella squadra!",
+      "overview": "La squadra di Sonic vuole raggiungere il frammento, ma si accorge fin da subito che anche qualcun altro lo sta cercando. L'unico modo per vincere: andare veloce!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cL2bBXUMU9L40p55hXbhoVgypG2.jpg",
+      "runtime": 26
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Evitare il Vuoto",
+      "overview": "Shadow tende un'imboscata a Sonic nel vuoto del Prisma-verso per accusare il suo rivale della distruzione di Green Hill... e prendere in mano la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6HOncffcJsiReTFQiym2u2kCqbu.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 2,
+      "title": "La battaglia nel Bosco-Labirinto",
+      "overview": "Mentre il Consiglio del Caos cerca il Frammento del Bosco Labirinto, Sonic si rende conto che c'è solo un modo per impedire ai robot di distruggere la foresta: una battaglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ipXGknR41gSR1qBcv1MqXVpQlwd.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Il secondo vento",
+      "overview": "Per salvare la ciurma del capitano Il Terribile e riconquistare il Frammento, Sonic deve agire in fretta. Per fortuna può contare sull'aiuto di un'alleata inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iKNMq0GsOMwykQum4TA0OganYft.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 4,
+      "title": "Senza via d'uscita",
+      "overview": "Quando la ciurma del capitano Il Terribile mette in dubbio la lealtà di Sonic, gli amici diventano nemici. Poi scoppia una battaglia in alto mare per aggiudicarsi il Frammento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bgmIJcknNpp0f62yJCH5JyORkdQ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Metodi folli",
+      "overview": "Il Consiglio del Caos torna a New Yoke City più potente che mai, costringendo i ribelli a uscire dall'ombra e a combattere alle porte del loro territorio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a0iLRnBEY2j6wuqunPjHCJHuC09.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 6,
+      "title": "Doppio guaio",
+      "overview": "Sonic trova pane per i suoi denti in Chaos Sonic, una versione robotica di se stesso progettata per non fallire mai. Il Consiglio del Caos decide di espandere il proprio impero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2UlDSrV2I9L0PxVHXRXVg3f2F39.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Giro di vite",
+      "overview": "La chiave per ricostruire il Paradox Prism si trova in una delle Prisma-dimensioni. Ma Nine e Sonic riusciranno a trovare un portale per trasportare i Frammenti in modo sicuro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i0K6hT0VVXCMk2Zml22mpiCc4Ch.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Probabilità a sfavore",
+      "overview": "Mentre Nine ricostruisce il Paradox Prism, Shadow e Sonic combattono contro il Consiglio per guadagnare tempo, ma c'è una grande sorpresa che non avevano previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s6dIBpp9FW0EgtTGzgkgtdXZEIT.jpg",
+      "runtime": 24
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Notizie tetre",
+      "overview": "Con il Paradox Prism tra le mani, Nine inizia a trasformare il Tetro nel suo paradiso personale, a meno che Sonic e Shadow non lo convincano a cambiare idea.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ULhzUBK55IElHQgHGIoOBkrCX.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 2,
+      "title": "Cupola dolce cupola",
+      "overview": "Per ricevere aiuto nella lotta contro Nine e i suoi servitori alati, Sonic si reca a New Yoke e stringe un'alleanza con persone completamente inaspettate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1EhKzk6pQgUWS58zAqbJca5qokb.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Nessuna via di fuga",
+      "overview": "Sonic corre nel Nessunposto per salvare i pirati prima che il mondo crolli, ma Nine ha ancora bisogno dell'energia di Sonic per alimentare il Paradox Prism.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gEr7tsYVPILpda3vgImVANXVHTz.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Le nove vite di Nine",
+      "overview": "Sonic deve imparare a cedere il comando se vuole sconfiggere Nine sul campo di battaglia. Il primo passo? Lasciare che la squadra assuma il controllo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Url3VaBUyAtzkSqX824kAL0KpK.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Casa amara casa",
+      "overview": "Per sconfiggere il più grande robot sul campo di battaglia e avvicinarsi a Nine, Sonic deve agire in fretta... e accettare l'aiuto degli amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lGaPgMDOxtgQIyJxs5Z1XJAaAic.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Il diavolo è nelle code",
+      "overview": "Sonic scopre una nuova abilità che potrebbe essere la chiave per sconfiggere Nine. Ma l'esercito illimitato di quest'ultimo ha un solo scopo: prendere l'energia del riccio blu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8lLk1crHDPFN9BC8mX1JhcUzjl6.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 7,
+      "title": "Da capo",
+      "overview": "La realtà cesserà di esistere a meno che un eroe altruista non compia un enorme sacrificio. Ma sarà sufficiente a riparare i danni causati da Nine all'universo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2bmu47ZRWqz1IyyjeUZxEnHFypq.jpg",
+      "runtime": 26
+    }
+  ]
+}

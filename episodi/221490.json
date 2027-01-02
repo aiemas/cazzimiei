@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La ricostruzione",
+      "overview": "Dopo che alcuni giocatori chiave lasciano il club, Carlo Ancelotti avvia un nuovo corso e l’attaccante Karim Benzema sale alla ribalta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8xJgzCJoKedTVne4sVv3y4RpwDh.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Il ritorno",
+      "overview": "Il club mira a battere il Paris Saint-Germain. Il centrocampista Luka Modrić riflette sul suo percorso per diventare un campione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zV0afO8FRLXaCvT4vXzekAhUqxW.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Fino alla fine",
+      "overview": "La pressione aumenta e l’emozione si fa sentire contro il Manchester City. In seguito, il club compie un ultimo sforzo per conquistare il trofeo finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kEP4ua695fa7Qugjt8wAI3kKXgv.jpg",
+      "runtime": 60
+    }
+  ]
+}

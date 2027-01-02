@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Vedere a colori",
+      "overview": "Un mandrillo sfoggia i suoi colori mentre uccelli e farfalle offrono spettacoli straordinari. Un gambero mantide ha in serbo un colpo potente e due rane rosse combattono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wXaSkqguDAv7Ri9lJn7jHLsKqRS.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Nascondersi nei colori",
+      "overview": "Alcuni si nascondono, altri ostentano e altri ancora ingannano. Questi maestri del travestimento si trasformano per sfuggire ai predatori o assicurarsi il prossimo pasto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pRYCsBnFAIlRwFL8zsO1FNJnoVK.jpg",
+      "runtime": 49
+    }
+  ]
+}

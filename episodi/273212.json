@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Jamie Oliver",
+      "overview": "Jamie Oliver cucinava in TV e sembrava tutt'altro che uno chef tradizionale. Ispirare le nuove generazioni con una cucina gioiosa e salutare è diventata la sua vera passione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vdL19H3Yk8V14gjjVk9LWh9FC7B.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "José Andrés",
+      "overview": "José Andrés è uno chef massimalista che ha rivoluzionato la tradizione gastronomica spagnola negli Stati Uniti trasformando il suo amore per il cibo nel capolavoro di una vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s1cy9AsaUGkNj4jRFRVDAAtq0em.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Thomas Keller",
+      "overview": "Primo chef statunitense a ottenere tre stelle Michelin e l'unico a esserci riuscito due volte, Thomas Keller ripensa alla sua eredità e influenza innegabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ewddYIiUS0ucvDkVA0k9LT062lP.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Alice Waters",
+      "overview": "Alice Waters ha creato dal nulla il movimento \"farm to table\" da Chez Panisse, ispirando intere generazioni a sposare i sapori del cibo locale e biologico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ufUAICyU2tdiSoBNp3XFz6waJcA.jpg",
+      "runtime": 44
+    }
+  ]
+}

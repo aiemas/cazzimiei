@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Una visita a sorpresa e un ombrello rubato danno vita ad una serie di eventi che intrecciano inaspettatamente le vite degli Schlegels, dei Wilcoxes e dei Basts.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d9s103WmmZhxsyXOUqNfaq4ZoUx.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La decisione della Signora Wilcox in merito a Howards End coglie di sorpresa la sua famiglia. Le sorelle Schlegel decidono di accogliere la causa del marito di Jacky Bast.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ifsRoj777f5keQwUGJacCbzSSC2.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Margaret riceve una proposta inaspettata da Henry. Le tre famiglie si incontrano ad un matrimonio dove viene rivelato il passato di Henry.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/husnNkLzBk0WT0n5BQvqelZ9ah2.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Margaret accetta il passato di Henry. Helen parte improvvisamente per l'Europa. Margaret e Tibby chiedono a Henry di risolvere i problemi a Howards End.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hCsSDxD3HXcyl5sCs6M2GdRtz8Y.jpg",
+      "runtime": 59
+    }
+  ]
+}

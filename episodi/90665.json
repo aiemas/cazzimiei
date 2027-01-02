@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'eletto",
+      "overview": "Lo zar Nicola II sale al trono nel 1894 rifiutando le idee moderne a favore di un regime autocratico puro. La tragedia segna il giorno della sua incoronazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d1e3O9pGF6sEzp1GgQrlY8xSkxR.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Il bambino",
+      "overview": "La guerra disastrosa della Russia contro il Giappone scatena disordini civili. Mentre al principe Alessio viene diagnosticata l'emofilia, Rasputin entra in scena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tp6cJvvEFMNW3JvHJfiFlHhyBMR.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Anarchia",
+      "overview": "L'influenza di Rasputin cresce. Mentre i Romanov vivono chiusi nell'opulenza, le forze dello zar soffocano con la violenza le proteste della popolazione affamata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iG1yPlKgH93QUxFktxmPde6oQYM.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Guerra",
+      "overview": "La Prima guerra mondiale porta Nicola al fronte. Intanto in Russia l'indignazione cresce per il numero elevato di morti e gli intrighi politici di Alexandra e Rasputin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4WboXM05IJgDIb5wQCkmG0ThWTb.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Rivoluzione",
+      "overview": "Rasputin è stato eliminato, ma la politica bellica e interna di Nicola restano catastrofiche. La mancanza di cibo spinge la popolazione dai disordini alla rivoluzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4K10PDvis4dYVY3XdFEd6bAM65E.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "La casa per uso speciale",
+      "overview": "Lo zar abdica e scoppia la guerra civile. Intanto le forze promonarchiche si avvicinano alla casa dove i Romanov sono prigionieri, ma il destino della famiglia è segnato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2m9RrMBQNe8kG9ZRTu9TOGRKo8t.jpg",
+      "runtime": 45
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il 26 aprile 1999 un unico proiettile sconvolge i familiari, i colleghi e i fan di Jill Dando, mentre la polizia cerca disperatamente sospetti o prove inconfutabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4ptCEA5qJD4UB9OEXdLwP0f5PlM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre l'attenzione dei media alimenta i giudizi e le ipotesi nel pubblico, i detective seguono una serie di indizi e piste con esiti frustranti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lpM1gcWohpGrLY96HQ8xBtgSYNC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Dopo oltre un anno dalla morte di Dando, la polizia finalmente arresta una persona sospetta. Ha così inizio una lunga battaglia e un dibattito che continua ancora oggi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3imCqegqLcsbIWtyeLx1GSI69kn.jpg",
+      "runtime": 51
+    }
+  ]
+}

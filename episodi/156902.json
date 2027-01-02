@@ -1,0 +1,67 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nero",
+      "overview": "Introduzione al Caleidoscopio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v6g0TtG1TkERtnP0g3M1KTSNgQ8.jpg",
+      "runtime": 1
+    },
+    {
+      "episode_number": 2,
+      "title": "Giallo",
+      "overview": "Leo raggruppa una squadra per rubare miliardi di dollari da un caveau impenetrabile a New York. Il primo passo è recuperare il capitale iniziale nel distretto dei diamanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vbMndFzdFi7uZb21d9IF9ymcbVx.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Verde",
+      "overview": "Una diagnosi preoccupante porta Leo a evadere con l'aiuto di un compagno di cella e a pianificare la sua vendetta, non prima però di un incontro carico di emozioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bvBdt3tIiAMPC8PAoMyroNxx7py.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Blu",
+      "overview": "La banda mette in moto un piano intricato mentre giungono notizie di un uragano in avvicinamento in città. Un paranoico Roger affronta una minaccia. L'FBI riceve una soffiata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Aw7mA5jduvXqZs4bGp0DeuEt2GR.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Arancione",
+      "overview": "La banda incontra alcuni ostacoli la settimana prima del colpo mentre l'FBI è sulle tracce di Ava e Bob si ritrova ferito. L'agente Nazan coglie un'opportunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uWh1JmnG5lXO1sKVgAI5057fYSQ.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "Viola",
+      "overview": "In un flashback il padre di famiglia Leo prova a voltare pagina, ma non è facile cambiare abitudini quando c'è un colpo allettante e un collega molto convincente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wb0Os1ELxulYYsQqykpeFBpXTSd.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Rosso",
+      "overview": "La tensione sale alle stelle quando la banda si riunisce dopo il colpo e si chiede cosa sia andato storto… e di chi fidarsi. L'agente dell'FBI Nazan fa una scoperta scioccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u6sSbUgdJBOvrVu4ohugmckVrpV.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 8,
+      "title": "Rosa",
+      "overview": "In clandestinità dopo il colpo, la banda affronta nuove difficoltà. Roger trama con un partner improbabile. I federali seguono una pista in Carolina del Sud.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gx3fowcghPl8KacOVFF1QTXPa8M.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 9,
+      "title": "Bianco",
+      "overview": "Una mente criminale e la sua banda elaborano un piano intricato per entrare in un caveau, ma sono costretti a cambiare tutto quando le cose non vanno come previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/guwke4sAM5vjk5NGwFex53JdjqF.jpg",
+      "runtime": 47
+    }
+  ]
+}

@@ -1,0 +1,732 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Non puoi sfuggire all'orso!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4dMzmlOl5Odn0BREAXI4cFR86dH.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 2,
+      "title": "Tradimenti e nostalgie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3WFA7eoEfMwaRMV8kYWnft64LhB.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "Concorrenza sleale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aIu9ELBhyyvYCecu7esAiBXlgWM.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 4,
+      "title": "Sorpresa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7hCmeBR1g95Pers0po3A03rGTS.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Cataclismi e sedativi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9xkOIBuWdQZ9vbgN9DaC0AgkarC.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 6,
+      "title": "Addestramento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z6guv1T3J8VR9LquOreIMzw6aRE.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 7,
+      "title": "Mercato in crescita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/439QzpAPECwC2oNV2WgJzGrn3PH.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "Caccia al topo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wcKE7aQB2qCuy2Dha8AxnLo6yAF.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Rischi del mestiere",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vxRMqF3CQaFpIr0ZGS4m3Q3tVfL.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 10,
+      "title": "Chi è senza peccato...",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rQywxfkOAga4oiqHCyamrtBgO0G.jpg",
+      "runtime": 30
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "È ora di cambiare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fdYlYIt46nxr1qYNz5QjkYR0EJc.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 2,
+      "title": "Il paradiso dell'erba",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l3uAsv1YrCTuZF4K7utIf9vSThS.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 3,
+      "title": "Compiti a casa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qMLykEoPsTuGXsG8g0jldeRimLx.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "L'installazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eCTKU6xuYXA3C6jtwke9IpqjVar.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 5,
+      "title": "I vicini della signora Botwin",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eJvcyECX7VAFyt12kmg7ExpsFPQ.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 6,
+      "title": "Operazione \"Giusta causa\"",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cR21daLwOQFyEWfeIPxIoaHXfSX.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "Trovate le dita del piede",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/peeRPsDM86R3QvhgtniQYtoOfv1.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "Drug Free Zone",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zM6tSbkVeIYHw461WHRP47w93j6.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Festa di compleanno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9xiwF63k1bCIOXbIw8qPp3QrkkZ.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 10,
+      "title": "Una cenetta in famiglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rR4gyzQkIwHsi7ShrN77kPAYMZb.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 11,
+      "title": "Come i pomodori!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fK5Hcn7H2yOg1u3Y56dggqBtBGw.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 12,
+      "title": "Destinazione Pittsburgh",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Lj35tLmQ5MZMYGIQMGjjuAldyf.jpg",
+      "runtime": 26
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Nuotando sul dorso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2jzHDOxL2YmiS9I10bNJmd2Z6x6.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 2,
+      "title": "Maledetta piscina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7sPxqNJnvUsFwQ5n6Lkzoxumve0.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 3,
+      "title": "Il ballo del pacchetto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5BLENhtvvtvXeoR9dqICHHPoV4e.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 4,
+      "title": "Colpo di mano",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r9anCGzxSX1suqLOT9J8S8727gM.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 5,
+      "title": "Bentornato Bill",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xCRVc7x94xytwVgKRoFigqvYiSz.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Salvate il toporagno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2I9mEmK9Zy4Ak9r6rgYvUxb58Sk.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Libertà",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fQlztSudjCdtNJqArrwJLGwfR68.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 8,
+      "title": "Le due signore Scottson",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x1l2cUxzOAyT823hOEbOvjUXk7x.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 9,
+      "title": "La nuova Majestic",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4EMJO7MdHdvQok3vLlTwwf5DFB.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 10,
+      "title": "Ha chiamato Roy!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x7xpOqUZcwZgmb6xq76FNY5A3rq.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "Aguatecture",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6jo28ljDjURLbjdKKPLjvcHlwfr.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 12,
+      "title": "Il periodo oscuro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6tCYWEyDBXvPjFqYzgFOOhuyTUd.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 13,
+      "title": "Risiko!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uWI91TAFB9TIBVehPJH2TgKY3on.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 14,
+      "title": "Sotto protezione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/PearsOUBwy18uf6PudNTeqqAHD.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 15,
+      "title": "Majestic inferno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b5w8ZPIpdpR0y8wqU3FNdLgCfa8.jpg",
+      "runtime": 26
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Nuova frontiera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4q6ME7N63a8TdrGM9tcMeA2Qorq.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 2,
+      "title": "Messico!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w6fJ9UuSwefYuU6tLBiiyZYWQid.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 3,
+      "title": "...bla, bla, bla",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AoFT7WX1V0Q5gxlyX5l12GDqvSx.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 4,
+      "title": "Shevah",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/voqlA7XdHH7oeIV00fn0mpHzBo6.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 5,
+      "title": "Nessun uomo è un budino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a1zUnHCjj4Ts2Al7KekyFwEp7fz.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 6,
+      "title": "Tesori di famiglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8kGeCiVbfvXjRvogjIm5HKcAJvS.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Si può fare!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Nvy9WotQM7sPqkkLxFReUPJoPO.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 8,
+      "title": "Io sono il tavolo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jf0xb2qLQFgjFwW16EQY4Jv2mh4.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 9,
+      "title": "Piccole barchette",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ntLQwaPAdUVboQaec0KCTRr2ewY.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 10,
+      "title": "Fantasmi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oE3HZcDf639BAQJ3AhIQj3aYI5u.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 11,
+      "title": "Testa di formaggio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1yFF5bg86sUBItErRJetkqWRD9D.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 12,
+      "title": "L'informatore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pgwiDwMjzb766BLoc4OsEPTiiX.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "Buon compleanno Silas!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cuJTPrEn83upRfYIFDYOhpi1FRO.jpg",
+      "runtime": 29
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Incinta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ZxAWorrovrXjPt8CMxwWMaIN4n.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 2,
+      "title": "I macete in alto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9jiOf8O1zslO5hxTPaaiYjhEpVW.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Su-Su-Suscio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9JyBOQSmKWHweKqPwh1wuSo3VJN.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 4,
+      "title": "La sfera magica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zDUTESKRhrpUGPfY8zPZ49ddVPE.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 5,
+      "title": "Ricominciare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/suvdJGVyPgVwL1zHqXd9jTWjaNV.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 6,
+      "title": "Una proposta modesta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/42jotP5nrLfYuZpkoujrelMwPrG.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "Alla fine del marciapiede",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kXlUD8sJeIQR56wbT1X14xWduPC.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 8,
+      "title": "Un clacson particolare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sNg5J6ZfwybWrHUNkH59VCfAWjj.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 9,
+      "title": "Succhia e sputa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vLi5L6PTPkjECGgqzQ3Bu8oesiZ.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 10,
+      "title": "Cane pazzo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hgG4pJRpuScUWsmtq0Q2tyeAopA.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 11,
+      "title": "Paperi e tigri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a8UeSyNmnIfKmYeP5g3z5Uy83hE.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 12,
+      "title": "Collante",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zaVkhImJfXkHmfc1ALG8vnHUfbu.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "Tutto su mia madre",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v67m30IZAOZLbGleUUXcWowr2q1.jpg",
+      "runtime": 29
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Un colpo in testa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1vq8j3SHJzSVsUEGNtqAgf4EywP.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "In fuga",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t3VUr7H2CpV1t4xlbyjsgA4suiJ.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 3,
+      "title": "Yippity Sippity",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hOz3aHcy1Nbaa8hQIgq9zkAOfPc.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Beatitudine",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7NpdrWpKo3sBs24ERp2A8RtCCPi.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 5,
+      "title": "Boomerang",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cB9C0HtO0jfFU7LWM029FhW6ycH.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 6,
+      "title": "Scambio alla pari",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qJik7DPR2ga9nYbCzWzAFeP6CZp.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 7,
+      "title": "Trottole e girandole",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cyVRzDTpZzViNBkEP8jwzIloyZ9.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "Teneri cuccioli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mHz6IaOUT9QJ9BUiGaVVEaHuN8X.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 9,
+      "title": "La mia Mosca",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cvGWTh6F74XntE8NLZjisluG80t.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 10,
+      "title": "Di nuovo Dearborn",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1LjVKlErDbE7ZUtNg80hXaQjtKR.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 11,
+      "title": "Forza, Viking!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zJyjsWHC3VUfbExULxefujW9Lyv.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 12,
+      "title": "Fran Tarkenton",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vk0v9Y0nxMIqfzCsVkDYkOJpOhM.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 13,
+      "title": "L'amore teorico non muore mai",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xLZiBNsdNvyx0JJB9Q8dVUvDGej.jpg",
+      "runtime": 28
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Bagagli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3RrWvDlo9rj2riimx7TMHJgLX05.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 2,
+      "title": "Lo scambio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j9IoduSrcQy9VCvwuXWXdKLGn2u.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 3,
+      "title": "Semi libertà",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/skFq8Y4Vr0m4VP7y0cfjMW5QdDC.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 4,
+      "title": "Vecchie abitudini",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rdm3x3hkHEgW7kalIWbQXDQD6xh.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 5,
+      "title": "L'udienza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4mSrTPV9QHdKL6YEmXXI0QEkSpK.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 6,
+      "title": "Proprietà di un oggetto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wODIIYcxtzVioZbaG0LNoKvwYHe.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "Sfumature di grigio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8mtPjrvWNEm4CQoN108UQ7i7oOm.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "Sintetici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q3nNYa6B1wIeo55fKz5w8FCwCND.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 9,
+      "title": "Gatti! Gatti! Gatti!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p8gxXAyAHZA643sbzL8jPKXVIFD.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 10,
+      "title": "Sovraccarico di sistema",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w1qLLxoPDvvq0ZEs98n19bCUp6D.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 11,
+      "title": "Une mère que j'aimerais baiser",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6La4zrvg78jyotDKzGY6rkUrbdG.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "Razionalizzazione dello spazio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kTywhZGcQA0bSFwv4iZ3PM9BSMq.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "Farsela/Non farsela",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xcc3L4T4KVKHZIFRU472WFmOIPp.jpg",
+      "runtime": 28
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Casinisti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jPiZbhlMT0HPmziTYLD0usQRq30.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Un raggio di sole",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Rh8A973MqWtiPtlmJxQml8Pqd4.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 3,
+      "title": "Vendetta tremenda vendetta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dyuVAFs9Qqyvx3FG7ej3zbHT62z.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 4,
+      "title": "Nessuno mi può giudicare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yBvxRyKnmP10bZWN4tMjqvE9M0r.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 5,
+      "title": "Denti e artigli insanguinati",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/YsQRESCgZ3JDctEEN7DFKDjkvq.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 6,
+      "title": "Allosaurus frantuma il castello",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4jLjQVC3MgvhxOgZ5UjiRrPgExK.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "Muovetevi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dVy3dJYd3kIEvUvDK607rdIkfZ9.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 8,
+      "title": "A otto kilometri da yetzer hara",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5WqI4OVjl4DDyN7LOj5Unu3AHPy.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 9,
+      "title": "Alberelli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aeGYnRIH48OI2skXcHKmB5ODHIt.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 10,
+      "title": "Una buona idea",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kCsYE8uIwFwp53TNGD85obQwhd6.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 11,
+      "title": "Se Dio non vuole il ruscello non straripa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t3IfUveyJf9boNkPpkLqS456LgZ.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 12,
+      "title": "È ora - I parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/24IdxqGariwu3XhcWc1hRc7OCy3.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 13,
+      "title": "È ora - II parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lXA5tUHMkjKc1d8WKHv0kX2ORNh.jpg",
+      "runtime": 30
+    }
+  ]
+}

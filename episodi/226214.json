@@ -1,0 +1,3240 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Anna e Beppe",
+      "overview": "Quale agente troverà la casa ideale per Anna, Beppe e la loro famiglia ?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z0sbGqL5bVqXKvDkCEKXYqs3QvC.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Damiano e Valentina",
+      "overview": "Chi tra Ida, Mariana e Gianluca sorprenderà Damiano e Valentina con il nido d’amore perfetto?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gGAdeju9ZQ7KngIATLZ9G8omaww.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Carolina e Marco",
+      "overview": "Quale agente riuscirà a conquistare Marco e Carolina, realizzando il sogno della sauna di quest'ultima?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rc5sKBTPTnrddlM1tq7RIP4P0fi.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Ornella e Luca",
+      "overview": "Quale agente riuscirà ad accontentare Ornella e Luca nella loro ricerca di un attico?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/52rkwNCZUVH8240LexVIAgbavJo.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Maria e Vittoria",
+      "overview": "Chi tra Ida, Mariana e Gianluca soddisferà le richieste di Maria e di sua madre Vittoria?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1pLyWb661RZgnD7A3Xp5e4D5s8f.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Irina e Stefano",
+      "overview": "Irina e Stefano si affidano alla professionalità di Ida, Mariana e Gianluca per trovare una casa di 400 mq.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vKSTYmAPHkxSyWj5jyMdh5Aexne.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Chiara e Andrea",
+      "overview": "Chi tra gli agenti immobiliare riuscirà a conquistare Chiara e Andrea, soddisfando le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6RcmDSPA6s2wP6wlMLWTjcQiMtc.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Grazia e Paolo",
+      "overview": "Grazia e Paolo cercano una villetta con giardino. Quale agente riuscirà ad accontentarli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVTUMXLS5X9qTi0Ra3SU99fVmgW.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Michael e William",
+      "overview": "Riusciranno i nostri agenti ad esaudire tutte le richieste di Michael e William?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wNDg70Sh4NyV9PaPXkUinFTNP0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Sonia e Valerio",
+      "overview": "Chi tra Ida, Mariana e Gianluca riuscirà a conquistare Sonia e Valerio con la casa ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yJuUxcnruZjJrb7eVhfzBv0ABHx.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Paolo e Viviana",
+      "overview": "Paolo e Viviana si affidano alla professionalità di Ida, Mariana, Gianluca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jUCSRiGVz1MtHY4GnaHK9vMBHCk.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Alessandro e Gianmarco",
+      "overview": "Chi tra Ida, Mariana e Gianluca riuscirà a centrare i punti fondamentali per Alessandro e Gianmarco?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9eKdwOlrxT6wBynLS9LpM25eO4r.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "Riccardo",
+      "overview": "Chi tra gli agenti Ida, Mariana e Gianluca conquisterà Riccardo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mj0AkSl2titk2XJrJTy1wZe9u5C.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "Rosalucia e Stefano",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la casa giusta per Stefano?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iadTzUU0aYfr405BP3C93Z1iOtQ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "Smeralda, Francesco e Veronica",
+      "overview": "Riusciranno i nostri agenti ad esaudire tutte le richieste dei fratelli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jotGmeVorHnWbRDj3Kto6aesMqM.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "Mariya e Paolo",
+      "overview": "Mariya e Paolo si affidano alla professionalità di Ida, Mariana e Gianluca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wlHXH2pLtwyn5L8KGCapvmzxNTH.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "Elisa e Andrea",
+      "overview": "Elisa accompagnata dal fratello Andrea, si affida ai tre agenti per trovare la casa ideale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Igdbmoo0yYPq3NgMN4lp6fwdmf.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "Carolina e Micaela",
+      "overview": "Chi tra Ida, Mariana e Gianluca riuscirà a trovare la casa giusta per Carolina?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f7pRK7ZzP2qJwLIeR8KbTqLhLo4.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 19,
+      "title": "Cristian e Mattia",
+      "overview": "Chi tra Ida, Mariana e Gianluca riuscirà a conquistare Cristian e Mattia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3JeAyZlxI6i7gAPcV1kLAQ7p49.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 20,
+      "title": "Alberto e Valentina",
+      "overview": "Riusciranno i nostri agenti ad esaudire tutte le richieste della coppia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rViG0kvtIoLPL4ywLxeAZtEkFUM.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 21,
+      "title": "Rossana e Davide",
+      "overview": "Chi tra gli agenti riuscirà a soddisfare le esigenze dell'architetto Rossana e del compagno Davide?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eOVFHGCZeudJn1syfaxUUHzewDd.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 22,
+      "title": "Alessandra e Alessio",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare le loro esigenze?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1YkInShuwJxiOL3D16pmvTxBTVY.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 23,
+      "title": "Dafne e Andrea",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a convincere Dafne e suo papà?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4p8Vbi9cxlLfU0bT20OmZVdaVrU.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 24,
+      "title": "Michela e Daniele",
+      "overview": "Riusciranno i nostri agenti a soddisfare tutte le richieste di Michela?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/plWSSKZBVt4PYXNRD4y2mMZYnZs.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 25,
+      "title": "Jessica e Pierpaolo",
+      "overview": "Riusciranno i nostri agenti a trovare la loro casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vOzVb03T9aEHBdVsEZSivZGWhPi.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 26,
+      "title": "Anna e Serena",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare l'immobile ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ajxF49iQmrLD2BmgSWFymjCyW8o.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 27,
+      "title": "Giuditta e Vito",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cCyzIS4xvSrLmLCwO9AXuZ6LXpz.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 28,
+      "title": "Roberta e Gianluca",
+      "overview": "Riusciranno i nostri agenti a trovare la loro casa dei sogni di Roberta e Gianluca?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uqkqJbHzXtW8nTftYIsNMlISpnO.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 29,
+      "title": "Silvia e Francesco",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare le loro esigenze?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5cNRqW40el769wQ13AhpdUiCGzI.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 30,
+      "title": "Maria Lucia e Salvatore",
+      "overview": "Chi tra Nadia, Blasco e Corrado conquisterà gli acquirenti con la casa ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mcDhEZaoL6W8VsZPjSXWffqo46e.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 31,
+      "title": "Edoardo e Gabriele",
+      "overview": "Riusciranno gli agenti a soddisfare tutte le richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aRmMWEhHE2Ar6uzS5HGTXSfJbkA.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 32,
+      "title": "Denise e Davide",
+      "overview": "Riusciranno i nostri agenti a conquistare Denise e nonno Davide?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tWyyZoFNpWD0MP08SGq6bYb4ouC.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 33,
+      "title": "Rossella",
+      "overview": "Chi tra i nostri agenti riuscirà a realizzare il desiderio di Rossella?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4ASYVjDx6r94I1CTHePhNRH0607.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 34,
+      "title": "Silvana e Giovanni",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3Zhc1x6uQ6K72tbhYQRDy1xmbX.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 35,
+      "title": "Irene e Andrea",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovare la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lrz2mNKO7bQjgUsaVrKcvfZpKoQ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 36,
+      "title": "Viviana e Patrizia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Viviana e sua mamma?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gGau1wkffFhPToWUNCZs3hbcSQ9.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 37,
+      "title": "Anastasia e Francesco",
+      "overview": "Riusciranno i nostri agenti a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9YnJaGEucBF0no6MdfdqQFBdZoO.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 38,
+      "title": "Monica e Fabio",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4hnz0xCWsBeEyEe21T3es9dD1pU.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 39,
+      "title": "Irene e Piergiorgio",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjA8rwvjGI1syuXoa1N0L4DRNQ1.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 40,
+      "title": "Erika e Cristina",
+      "overview": "Riusciranno gli agenti a soddisfare tutte le richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hY7sGWNCKySGv3gGitZXwkRM42Z.jpg",
+      "runtime": 45
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Francesca e Gianfranco",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le richieste di Francesca e Gianfranco?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b2pz4Qs9XyBummX1TcoJNX4Cyqr.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Clara e Vincenzo",
+      "overview": "Riusciranno i nostri agenti a conquistare i giovani sposi Clara e Vincenzo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rwYtmINnF9liLw8AAJEbLAictu4.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Francesca e Federica",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le esigenze di Francesca e Federica?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g0LBMVNBfkbA0QU0ymMftEaSMgG.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Agnese e Claudia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Agnese e Claudia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cna15G5YnTep2GFBwLxrJQpV9R4.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Roberto e Matteo",
+      "overview": "Riusciranno i nostri agenti a trovar loro una casa con un’anima?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/29f02b9S8J4xIQ36IIYI73srm8P.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Giovanna e Alessandro",
+      "overview": "Chi tra i nostri agenti riuscirà a conquistare Giovanna e Alessandro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/94CqgD5U8RTypUmnUqJVw4Ohazw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Emilia e Massimo",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a realizzare il sogno della loro vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nVicJzdl6pGErVxOFefqTWb6aep.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "Ariana e Livio",
+      "overview": "Chi tra i nostri agenti riuscirà a soddisfare Ariana e Livio?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j5Eg9oZjZwrfxo2Vqv0svusGdzU.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 9,
+      "title": "Laura e Andrea",
+      "overview": "Riusciranno i nostri agenti a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mb0Mz9kctq2vMOTBq0dWG98Pp8S.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 10,
+      "title": "Luca e Prisca",
+      "overview": "Riusciranno i nostri agenti a conquistare la coppia di amici?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vgvZch15WoSRVODVmQligfRSiN2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Fikirini, Kilian e Katrin",
+      "overview": "Riusciranno i nostri agenti a trovare la casa perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A99YNKxTpyKhIIynUB5QVS7T2eW.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 12,
+      "title": "Caterina e Alessandro",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7jfeY50Cin4NGnaiMk4eflaud7D.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 13,
+      "title": "Fabrizio e Sofia",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/klg7gWMqr3x9EdGDZep6H8vzz2N.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "Paola",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4WjQ28bQTTZlQ8yDt1ToaRzGWuT.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 15,
+      "title": "Roberta e Andrea",
+      "overview": "Riusciranno i nostri agenti a conquistare la famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/exQ3LlyJfuOjaMqyF4XgSy8aoWr.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 16,
+      "title": "Marco e Patrizia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a conquistare i coniugi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Arh2XD7MfsFj1c6XTMgQ69TmAg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 17,
+      "title": "Andrea e Stefania",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oiHkAb2xJebx9FjbX4UzxgISQn5.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 18,
+      "title": "Rossella e Giusy",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la soluzione perfetta per Rossella?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/taywThmObBQnYHZbGAkF73Xgta8.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 19,
+      "title": "Gennaro e Antonella",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4TVXTea1fXO7uTtPrRpoROjtDRF.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 20,
+      "title": "Irene e Matteo",
+      "overview": "Riusciranno i nostri agenti a convincere i giovani sposi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nwbukf8SbINavT9902Q0Qxhn9Sy.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 21,
+      "title": "Manuela e Francesco",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqcd8lk6iW1o2dIzRTDitAg2lHV.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 22,
+      "title": "Alice e Alessandro",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nDzPRkf7FxaIJ98u0CEoD2R6aqN.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 23,
+      "title": "Mauro, Giuliana e Sergio",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8OUnXDRGo1U1ps9dg5kmvEhKUUG.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 24,
+      "title": "Mauriziano",
+      "overview": "Riusciranno i nostri agenti a regalargli il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2zfAdya6flfBbIKSbj2rTyzm22B.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 25,
+      "title": "Giulia e Ilaria",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a trovare la casa perfetta per Giulia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aypMVItChEsNAae565WPt3juj7d.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 26,
+      "title": "Tiziana e Francesco",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k0aguvwXaHKcnG7mbIN8P1No515.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 27,
+      "title": "Giulia e Chiara",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qTB3CZoi1ziP9qCoG4dKV4lUsE.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 28,
+      "title": "Dalia e Valerio",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la casa perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rTvCSfqDbqmLDp015Jr0GilJpzl.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 29,
+      "title": "Guido, Alessandra e Carola",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a realizzare i loro desideri?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8H23bo1C5amU4sbYCJI4RAWGekx.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 30,
+      "title": "Antonella e Bartolomeo",
+      "overview": "Riusciranno i nostri agenti a trovare la loro casa ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6hfoVdSJIYwTBtPslYRGrVhMxoE.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 31,
+      "title": "Silvia e Sarah",
+      "overview": "Chi tra i nostri agenti riuscirà a convincere le due amiche?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c5qhagc25NMgMibwIaLUWf1ejug.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 32,
+      "title": "Accursia e Noemi",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/skqEdhhsmrzcHU4n0Uq1vvlBjRg.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 33,
+      "title": "Sara",
+      "overview": "Riusciranno i nostri agenti a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kz9zbVPRHNSGOoPcACkdraHWJlz.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 34,
+      "title": "Luca e Naomi",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a conquistarli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hrV4GFiW3cqlxktPgW0aBaF4QiM.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 35,
+      "title": "Giampaolo e Giordana",
+      "overview": "Riusciranno i nostri agenti a trovare la soluzione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tYNyTSVdQau0KbH4cl5R5pVybYG.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 36,
+      "title": "Silvia e Gianfrancesco",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l03Cx9GLlw4Pggy3nThHDkozozP.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 37,
+      "title": "Myriam e Mayla",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a trovare la casa dei loro desideri?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/de4TgK6AkokUjhc44aRBilxRABo.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 38,
+      "title": "Daniele e Livia",
+      "overview": "Riusciranno i nostri agenti a trovare l'immobile ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ZMQ5xNgMrRwX6C4czr8ENjPexM.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 39,
+      "title": "Gabriele e Isabella",
+      "overview": "Chi tra i nostri agenti riuscirà a conquistare Gabriele e Isabella?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dA1GQv1Fusy6ImbFhAz13kVeE2p.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 40,
+      "title": "Francesco e Daniela",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a convincerli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s5NVVkKbvACMOsQY5OJ1nMG20Uy.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 41,
+      "title": "Christian e Giulia",
+      "overview": "Chi tra i nostri agenti riuscirà a regalar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kcr2ypQ4l4TLncXeCJCKX4ngMwl.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 42,
+      "title": "Silvana e Valentina",
+      "overview": "Riusciranno i nostri agenti a conquistare mamma e figlia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qMsboheQ8Jdl0I7YoMNef3UWKlB.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 43,
+      "title": "Francesca e Alessandro",
+      "overview": "Riusciranno i nostri agenti a trovare la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v39fp1ZgZLVFiCYLdLfLry05fz9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 44,
+      "title": "Andrea, Mavie e Marco",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nd8iiCEzBiCFQ4sfdgfLiBk7J1f.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 45,
+      "title": "Manuela e Maurizio",
+      "overview": "Chi tra i nostri agenti riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pCBM7mi8qZ7tFdKZ2inoZxjhP0N.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 46,
+      "title": "Ludovica e Norberto",
+      "overview": "Riusciranno i nostri agenti a trovare la casa dei sogni di Ludovica?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eS6nzVHXsq4gtbK393U2OZRBJdm.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 47,
+      "title": "Christian e Serena",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5JMUgXI26qsjOJ2FuQQxUzXcQQ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 48,
+      "title": "Ludovica e Lucia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Ludovica e sua mamma?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4RMWYTLAyV3z1bZbenPQvM56fdd.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 49,
+      "title": "Eleonora e Francesco",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oVkprzYOCIdomWCJSxGdSlfXHD.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 50,
+      "title": "Esteban e Michele",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e5RgcsVYRHDwPUs618eZXgAxbdF.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 51,
+      "title": "Barbara e Francesco",
+      "overview": "Chi tra i nostri agenti riuscirà a conquistare la famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wZy1gsJ6R2UQD7fe37nHx6qrch7.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 52,
+      "title": "Roberta e Nicolò",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovare loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9uT424PERMmAxR5wJoEohBVzK7d.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 53,
+      "title": "Alessandra e Karin",
+      "overview": "Riusciranno i nostri agenti a trovare ad Alessandra la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1RCir7hrMJdf57fnhLGAGr86imR.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 54,
+      "title": "Isabella",
+      "overview": "Chi tra i nostri agenti riuscirà a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mO8tn8PETWN6y58pv7EY6Vin5LP.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 55,
+      "title": "Tamara e Giuseppe",
+      "overview": "Riusciranno i nostri agenti a conquistare Tamara e Giuseppe?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uqloUKSLQe1Ixs64TWnYx4KRINL.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 56,
+      "title": "Bruno e Anna",
+      "overview": "Riusciranno i nostri agenti a soddisfare le numerose richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7uHGlj5avjHzxeNqMMDuWkxs81x.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 57,
+      "title": "Patrizia e Valerio",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Patrizia e Valerio?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/OjvrEBrlXMrC40CltEOgZbFHxr.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 58,
+      "title": "Luca",
+      "overview": "Riusciranno i nostri agenti a trovare la casa perfetta per Luca?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5WBTsD9DyhA4s0zrYw5x4R5Ki9E.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 59,
+      "title": "Silvia e Diletta",
+      "overview": "Riusciranno i nostri agenti a trovare la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hcdCygExPZ1BgIpbIiMneLBgqNR.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 60,
+      "title": "Alessandro e Ilaria",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a regalare alla famiglia la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h8amK3bipZYWlGWWQCj1frY1kEo.jpg",
+      "runtime": 50
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Giannina, Tommaso e Jacopo",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a conquistare la famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9TkAC1bSye3OWxkN8O8lbdi4qpw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Niccolò e Matteo",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aVLJHC0NuTATICWVznuHoBARDDU.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Marta e Serena",
+      "overview": "Riusciranno i nostri agenti a conquistare Marta e Serena?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qpn7WAhy55MKQwche2JCdNUMUEy.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Giovanna, Gianni e Cecilia",
+      "overview": "Chi tra i nostri agenti riuscirà a regalar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9lRHoFL2RkRTzFGFfmkfOXA4yl.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Elena e Paolo",
+      "overview": "Chi tra Ida, Nadia e Mariana riuscirà a regalare loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gCvGXN0rzoDMMWlxvBhYYGwxT3c.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Rhona ed Elisabeth",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a conquistare Rhona e sua mamma?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4vWzgsAwlhexD4GZjOti4h0Ranp.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 7,
+      "title": "Arianna e Valentina",
+      "overview": "Riusciranno i nostri agenti a conquistare le due amiche?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zqIynAA0eibzA4GUjIulFOTr3bg.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 8,
+      "title": "Manuel e Sofia",
+      "overview": "Riusciranno i nostri agenti a conquistare Manuel e Sofia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/abhbUZZVzFe6GEbe0ajWrl9ZBsN.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 9,
+      "title": "Alessandra e Chiara",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a convincere Alessandra e Chiara?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kQPUdWhsscgmGcmlPbsP9cSjMCN.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 10,
+      "title": "Enza, Diletta e Marco",
+      "overview": "Chi tra i nostri agenti riuscirà a conquistare la famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qfF2zI305HZ5AcXZ5ZtoA8Ono3x.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 11,
+      "title": "Tiziana e Cesare",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la casa giusta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tsNEBLRcFQEArpJhjsTIu4HqlLy.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 12,
+      "title": "Ruggiero e Stefania",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2bPRuqcapG0oO5wGLSdGgFaW4Qb.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 13,
+      "title": "Wilma e Lorenzo",
+      "overview": "Riusciranno i nostri agenti a conquistare Wilma e Lorenzo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5JwyScOunwf0FhFReuYAl2HmrGu.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 14,
+      "title": "Gianfranco e Ludovica",
+      "overview": "Riusciranno i nostri agenti a trovare la soluzione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f0zn13j4m6s1ttjlU2fQSpJ60bt.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 15,
+      "title": "Augusto e Claudia",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sI29CVvdw0FqWpCISu981AXpcwj.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "Eleonora e Beatrice",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/45gf9hP6ceySQuItsMGdiIweddl.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 17,
+      "title": "Sarah e Roberta",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare le numerose richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wmhPdMSYZKwi4V0TonrqWzOhMTZ.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 18,
+      "title": "Francisco",
+      "overview": "Chi tra i nostri agenti riuscirà a convincere Francisco?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oDiFRRd4hrMunbPRZrXqCLGPoDp.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 19,
+      "title": "Martina e Francesco",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/heKHmI7oniXYb4Yn1t1fvazqmfX.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 20,
+      "title": "Alessandra ed Enrico",
+      "overview": "Riusciranno i nostri agenti a trovare la casa perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/csrSqmSnYWJRWHVvURoSQNbTeRh.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 21,
+      "title": "Emanuela e Massimiliano",
+      "overview": "Riusciranno i nostri agenti a trovare la casa perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wHEXj7s01btygoggUrhoFWBplRB.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 22,
+      "title": "Alessandra e Virginia",
+      "overview": "Chi tra Gianluca, Ida e Mariana riuscirà a trovare il nido perfetto per Alessandra?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m2r2bWusGxNYk8o6j51GNzJbpBg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 23,
+      "title": "Paolo e Marta",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a convincere padre e figlia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eO5DkqxdxvwNZfQAyAWSEdqOT2c.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 24,
+      "title": "Carlo e Alice",
+      "overview": "Riusciranno i nostri agenti a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2s4fYANgr16FUaAoAnhUHBIeGHd.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 25,
+      "title": "Simone e Angela",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uiHPASJNoQlJTDXI6OAWWkNbuGW.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 26,
+      "title": "Teresa, Giovanni e Filomena",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la casa giusta per Filomena?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fZGZ01VV3ScsDTmx8w2lIckjSAN.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 27,
+      "title": "Sara e Flavio",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fBuAhD8d0aJnDPWv14ixjlJjYso.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 28,
+      "title": "Alessandro, Corrado e Ludovica",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a conquistare la famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cE4RnCvXWODQxPLGIRV95GMibdK.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 29,
+      "title": "Irene e Dunia",
+      "overview": "Riusciranno i nostri agenti a convincere Irene e Dunia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Xz69dEFGAj5jFxXJBJKCAglBuD.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 30,
+      "title": "Cecilia e Bruno",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere padre e figlia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4TLJMc6TPBBro9oJzJgPS6MbpQI.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 31,
+      "title": "Barbara e Chiara",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wIYy9c84TzcyXlS7ClXcrAWYR08.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 32,
+      "title": "Michele e Caterina",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dvswEcqbUTgFLYmGdk4bmkK3AuW.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 33,
+      "title": "Camilla e Marco",
+      "overview": "Chi tra i nostri agenti riuscirà a trovar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jNGzwEPcEqU1HOSZ8DGMORxoAVu.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 34,
+      "title": "Alessandro e Giorgia",
+      "overview": "Riusciranno i nostri agenti a conquistare Alessandro e Giorgia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5w7pNhJp9Rh5hfVVxqSGywQCjFl.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 35,
+      "title": "Giulia",
+      "overview": "Riusciranno i nostri agenti a regalarle il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9RZPQlpPcWca7U44DO3mgsg8r00.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 36,
+      "title": "Valentina e Pietro",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5KlYg8A1Bm4O7Luw1ZY7pDvKYcG.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 37,
+      "title": "Roberto e Francesco",
+      "overview": "Riusciranno i nostri agenti a trovare ai due fratelli la loro prima casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kcRgSpcqTgBBGgpVUaI7FSHbrhG.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 38,
+      "title": "Silvia e Alessandro",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tdavzQDdRSWOFlMXj3wdqj0pij4.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 39,
+      "title": "Antonietta e Alessia",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a conquistare Antonietta e Alessia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/140PYYbNQsoQ9iSpRw0PMo3R6CR.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 40,
+      "title": "Alessandro e Barbara",
+      "overview": "Riusciranno i nostri agenti a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oo01NErvV4SY6nGXzGNxnQprLKq.jpg",
+      "runtime": 48
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Luigi e Giulia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lpvzoVt5dCx9WDyRWmdQ6r1JrFj.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Alisia e Matteo",
+      "overview": "Riusciranno i nostri agenti a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jEPpsMfJB3VHv5ktlYew4Watbzw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Rossella ed Elisabetta",
+      "overview": "Chi tra Edoardo, Gianluca e Mariana riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bzhGXZlAHuvaUOYsd6UFIQdkXqB.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Serena",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a convincere Serena e sua mamma?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vMJjDwpV7FutEc8AujY9D6TCmXM.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Alessandro",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la casa perfetta per Alessandro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7NnF8Y28dkyVrd7b2XTAXKiQ36f.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Arianna e Lorenzo",
+      "overview": "Riusciranno i nostri agenti a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5KktFCznYoCv7L6irN3weaIeSIu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Davina",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ylT7e20uldQHcoRpuptwJvcaTbh.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 8,
+      "title": "Mariano e Rosalia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ooCpT5BZePN4XZN8VyQGJUhuRgo.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 9,
+      "title": "Anna e Ginevra",
+      "overview": "Chi tra i nostri agenti riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9WOGKRCby0vWfxYcel4PdeN3kMZ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 10,
+      "title": "Danilo e Annagrazia",
+      "overview": "Chi tra Blasco, Gianluca e Corrado riuscirà a regalar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7s2TeYIugDOcmkvOL47MSv0gVUt.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Maria Giovanna e Luisella",
+      "overview": "Chi tra Blasco, Gianluca e Corrado riuscirà a regalar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yg7HKjrE7500hfhUZHR8Fm9QxSM.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 12,
+      "title": "Eva e Maria Paola",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Eva e sua mamma?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vq6ou8a8p1UtC1xVq7SEAIPzYmb.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 13,
+      "title": "Francesca, Martina e Nicole",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a conquistare la famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s13mn08ElI82U7oekwMjZ4wl33T.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 14,
+      "title": "Alessia e Giulia",
+      "overview": "Riusciranno i nostri agenti a conquistare le due sorelle?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u9yETQONpIgl26SoCj3lq0LVZZq.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 15,
+      "title": "Stefano e Laura",
+      "overview": "Riusciranno i nostri agenti a trovare la casa perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lAaDJJoNpLL6M6O8lGHzNnhxGLI.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 16,
+      "title": "Jacopo e Gaia",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/77cLkTZ5fhHnr0OCm2j28Wy9Dqs.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 17,
+      "title": "Enrico e Federica",
+      "overview": "Chi tra Ida, Corrado e Mariana riuscirà a regalarle la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z3HqOl69Xrl31jfbxAyT8PlzWDM.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 18,
+      "title": "Perla e Gabriele",
+      "overview": "Riusciranno i nostri agenti a conquistare Perla e Gabriele?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6V8ZUSvya4KwXO33WYL5boUT9LC.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 19,
+      "title": "Luca e Anna",
+      "overview": "Chi tra Nadia, Blasco e Gianluca riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w6cATZ8ew0gbGF6RPqAuIrRUetK.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 20,
+      "title": "Simona e Ginevra",
+      "overview": "Riusciranno i nostri agenti a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjLFL5UOqDYoAclcu5ILccI811Z.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 21,
+      "title": "Rosalba e Fabio",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k82et8o0kZ4qK3UVreCviMkdbse.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 22,
+      "title": "Ivan e Cosimo",
+      "overview": "Chi tra Ida, Blasco e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/egYf5Iip364sc0m7jw4gpj6CR6g.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 23,
+      "title": "Giorgia ed Emanuele",
+      "overview": "Riusciranno i nostri agenti a trovare la loro prima casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aPIY0fwIhimAxXniKUEnWRVRVyE.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 24,
+      "title": "Stefano e Silvia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jp8H593Xf98lNNFmlgUFqd0xx56.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 25,
+      "title": "Dora e Dario",
+      "overview": "Chi tra Blasco, Nadia e Gianluca riuscirà a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zg0R86lVQZbztEyLClbpITKm7Jj.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 26,
+      "title": "Maria e Aristide",
+      "overview": "Riusciranno i nostri agenti a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/99HTpnQ8W6ilxLomp1XN9v99eS0.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 27,
+      "title": "Giovanni e Diletta",
+      "overview": "Riusciranno i nostri agenti a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nrf2eY5T9LTUxOppe0f8Jn9OYrM.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 28,
+      "title": "Valentina e Paola",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovare a Valentina la sua prima casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dxg7toEbWcqzeIQQVvAw4x5CWsu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 29,
+      "title": "Luisa e Paolo",
+      "overview": "Chi tra Blasco, Ida e Corrado riuscirà a realizzare il loro sogno in riva al mare?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mh2mgzvsrzlPg04hfXuLfdndmbg.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 30,
+      "title": "Nadia e Silvia",
+      "overview": "Riusciranno i nostri agenti a regalarle il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqoM6u2JK8HtrmPsICW11nHmN0v.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 31,
+      "title": "Giulio",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zG7rbY9D72RgtzdvDHDLCURxeWd.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 32,
+      "title": "Leopoldo",
+      "overview": "Riusciranno i nostri agenti a trovare la prima casa di Leopoldo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tekeCxkg9VFw0znd08PRTU7uO15.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 33,
+      "title": "Michela",
+      "overview": "Riusciranno i nostri agenti a conquistare Michela?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xnFz2Xe1t9NJISBWI23V3sOEG5n.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 34,
+      "title": "Vincenza",
+      "overview": "Chi tra Ida, Blasco e Corrado riuscirà a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9NMAd0Pr6ze6TtzMPPmAjpCsAKI.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 35,
+      "title": "Stefano, Mara e Martina",
+      "overview": "Riusciranno i nostri agenti a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8MvVtheo9EcLQmFUWrAPWxYiycJ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 36,
+      "title": "Erika",
+      "overview": "Chi tra i nostri agenti riuscirà a realizzare il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ud0hDPUG8NrS1eIWNuvTYC1xg1F.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 37,
+      "title": "Danilo",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a soddisfarlo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z2BGxFu5OiIjXhao928BwxB121b.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 38,
+      "title": "Finlay, Barbara e Carolina",
+      "overview": "Chi tra Nadia, Corrado e Natalina riuscirà a conquistare la famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6U8iJ3w778vMMMYxoDiijPvq5ck.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 39,
+      "title": "Fabiola e Paolo",
+      "overview": "Riusciranno i nostri agenti milanesi a trovare la casa ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hDOjDDe0W3jW6qxxeiJNG6zQZQ6.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 40,
+      "title": "Livia e Tommaso",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a convincerli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fkmaqduXYUmeUa0mR1ifHEAF4vp.jpg",
+      "runtime": 48
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Andrea e Yi",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Andrea e Yi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBcoIIbLeZupIoBnv5lsJ7jjGtH.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Mariangela, Maurizio e Domitilla",
+      "overview": "Chi tra Blasco, Nadia e Corrado troverà la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/73vQXWoIkxZkyJudcllIHKXfQlf.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Luca ed Emanuela",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a conquistare Luca?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rgs5nbJBNzhHoEoaGwuUoUcul2r.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Martina e Luca",
+      "overview": "Riusciranno i nostri agenti a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mStn8AD6RuGJtRSnYAz24VX6ZQx.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Emanuela e Alessandra",
+      "overview": "Riusciranno i nostri agenti a conquistare le due sorelle?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xj9g9CnoWooVpzzLCUjoSAhiOG3.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Felice e Giacomo",
+      "overview": "Riusciranno i nostri agenti a conquistare Felice e Giacomo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dio9kLYFQgdnDTVBXRhFwXB3kdm.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Tania e David",
+      "overview": "Chi tra i nostri agenti riuscirà a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hUE4N7SW48DZDjmf3r3R1RBSyuT.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 8,
+      "title": "Manlio",
+      "overview": "Riusciranno i nostri agenti a regalargli il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iEgRQ4I2NFKUPHWPwW3F2whU8PD.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 9,
+      "title": "Emilia e Daniela",
+      "overview": "Chi tra gli agenti riuscirà a convincere le due amiche?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sn5K3QPyQ6jQEqfL8QUb4zzJLXB.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 10,
+      "title": "Enrica",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ru6mUyLwMb1Nbj9rFpmy3FxyTV9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 11,
+      "title": "Beatrice e Christian",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eluSjxTcItP79jTv8mPyCZOtq8D.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 12,
+      "title": "Serena e Giuseppe",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincerli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1UDdMsgybSNe4vbhzrpyP388cKD.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 13,
+      "title": "Giulia",
+      "overview": "Chi tra i nostri agenti riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bNkMkZLUL4yifhcuIkRQc7eul9F.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 14,
+      "title": "Simone e Piergiorgio",
+      "overview": "Chi tra Ida, Gianluca e Corrado riuscirà a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4SrPeQjHXOTfkqL3ZkMNNz54u41.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 15,
+      "title": "Giorgia e Francesco",
+      "overview": "Chi tra i nostri agenti sarà capace di conquistarli con la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o7ue9UXAdKMbx7CAGir9nCmX7we.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 16,
+      "title": "Sonia e Alessio",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a trovare la casa ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xSts3YQTVzD9GdqYk1AaOHSRpSE.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 17,
+      "title": "Gloria",
+      "overview": "Chi tra Ida, Yasemin e Mariana riuscirà a convincere Gloria?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x7KRWXG7pRQp7ViOdR075lZvLDs.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 18,
+      "title": "Rita e Claudio",
+      "overview": "Chi tra Blasco, Gianluca e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gkp8xIFEI7DHCDrcaMZF8frbJLS.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 19,
+      "title": "Francesca e Nino",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7uJq9fi4TXC5nZ5hGrS9ZjQTWjc.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 20,
+      "title": "Alessio",
+      "overview": "Riusciranno i nostri agenti a trovare la casa perfetta per lui?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z0OFOlkQ7WiNJzHcuK24ceZTiC1.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 21,
+      "title": "Ivan",
+      "overview": "Riusciranno i nostri agenti a conquistare Ivan?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r3FYDEzCokLRM5g6iV4YlCRdckz.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 22,
+      "title": "Francesca",
+      "overview": "Chi tra Ida, Lorenzo e Mariana riuscirà a convincere Francesca?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8UpCAh3vbgqFK7Gka4uJ1OQfmDd.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 23,
+      "title": "Flavia",
+      "overview": "Riusciranno i nostri agenti a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/om4EXaC2AkOP0CybaG6SVqIuXlE.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 24,
+      "title": "Alberto e Annalisa",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la casa ideale per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5gTt7EvNb8GazDyifl9KVDcbPQD.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 25,
+      "title": "Virginia e Mattia",
+      "overview": "Riusciranno i nostri agenti a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nzh8gbnlYDOxiOZQr5eSDLOGGBc.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 26,
+      "title": "Michele e Mariangela",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la casa perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dHuwBYPZdg2FLBDbkSeYbyZGZfL.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 27,
+      "title": "Camilla",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a regalarle il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fW2m2BmOIAZqyRgSxCQd2h6QAql.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 28,
+      "title": "Martina e Italo",
+      "overview": "Riusciranno i nostri agenti a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pNk4HOByZqbPBrKobjLSwr8rRZh.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 29,
+      "title": "Barbara e Massimo",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a conquistarli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z4gx67RdSKad30425SBAPeCAhhp.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 30,
+      "title": "Francesco",
+      "overview": "Chi tra i nostri agenti riuscirà a regalargli il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/noofQynzkuyFnUBsfCnLzntdseX.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 31,
+      "title": "Emanuele",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kDFtbr1mVzt78qGwrgopbxAVwr3.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 32,
+      "title": "Amanda e Michelangelo",
+      "overview": "Chi tra Ida, Edoardo e Mariana riuscirà a trovare la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aiWeXHknkCMw2mKUQDSF2QP9Pik.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 33,
+      "title": "Asia e Alessandro",
+      "overview": "Chi tra Ida, Gianluca e Mariana conquisterà Asia e Alessandro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7XplmHy5TwpLxUNRqo3wRULFFR6.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 34,
+      "title": "Fabrizio, Allegra e Tiziana",
+      "overview": "Chi tra i nostri agenti troverà la casa ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9r39DUlQXbeVetNlNfHmWQjSo4X.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 35,
+      "title": "Filippo e Chiara",
+      "overview": "I nostri agenti troveranno la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNYd9YIHYlXdviDnUM3oQjxwbVR.jpg",
+      "runtime": 48
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Antonio e Christian",
+      "overview": "Chi tra Ida, Gianluca e Mariana troverà la loro prima casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zl5zFatHUTvFcIz3r81SzrG1q6z.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Enrica",
+      "overview": "Riusciranno i nostri agenti a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xvB9IePNoer6iMmPjNILIBhUlIt.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Milena e Damiano",
+      "overview": "Chi tra i nostri agenti riuscirà a soddisfare tutte le richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h9GVQlyXfPnWOYY1eMGnJUvALmp.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Francesco e Giovanna",
+      "overview": "Chi tra Blasco, Nadia e Corrado troverà la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bcK0mqH8RZGovc4IdYH68lxF6zo.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Martina",
+      "overview": "Riusciranno i nostri agenti a regalarle il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q9BPcsOzAKeN3fCLNuKio9Ajtbp.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Monia ed Emilie",
+      "overview": "Chi tra Ida, Damiano e Mariana riuscirà a trovar loro la casa del cuore?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5qSVEXOJhfrbbZSHRBG5rTE0us2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Gabriella e Pasquale",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a conquistarli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ckgpqrQq4u2uJOndCqqCGmfFuf3.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 8,
+      "title": "Iside e Marco",
+      "overview": "Riusciranno i nostri agenti a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wYMpuVCDDRbGchpCnYJuCfMzM5g.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 9,
+      "title": "Sara e Flavio",
+      "overview": "Riusciranno i nostri agenti a trovare la combinazione adatta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jHZFimZyX1vY2L3t4AqyLqi4VGL.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 10,
+      "title": "Elisa e Rosario",
+      "overview": "Riusciranno i nostri agenti a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/30OGcrCUvGibWZ7dgHOukB86oDI.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 11,
+      "title": "Paola e Renato",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la soluzione ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r0MsRy38l4nxyZYdTVltchNpSZX.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 12,
+      "title": "Laura e Manuel",
+      "overview": "Chi tra Blasco, Nadia e Mariana troverà loro nuova casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4j9JZrX9p3cUaOiN3F7rn86fhwd.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 13,
+      "title": "Aurelia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a regalarle il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jcr81V7MVIBy6XfLo4k3mz9vWpz.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 14,
+      "title": "Alessandro e Giacomo",
+      "overview": "Riusciranno i nostri agenti a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wIcC7hUzaShYss4krICG2da3b0y.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 15,
+      "title": "Ferdinando",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a realizzare il sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5UrHF7Egxp9UKzuxjgIkEAb4BqB.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 16,
+      "title": "Paolo",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a conquistare Paolo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2weTBF1zLKqBuBqbymk335v8Gua.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 17,
+      "title": "Martina e Valerio",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q1DrPjogjWPGDVabiegNsIJAjiU.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 18,
+      "title": "Valentina",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1nzzqPb0Zq6WFnXKtiLxIlykwbn.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 19,
+      "title": "Valentina, Andrea, Eva e Cesare",
+      "overview": "Chi troverà la casa adatta alla famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8tI5NxvmcmM0WZVTYvbLGsVg5vX.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 20,
+      "title": "Annalisa e Manuel",
+      "overview": "Riusciranno i nostri agenti a trovare la casa dei loro sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m3bUZQL1Ofcb7T9FhPgSjsD5NBf.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 21,
+      "title": "Marco e Maria",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a convincere Marco e Maria?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sqcG6zVuON1vNyl4qaOchXUJ4k5.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 22,
+      "title": "Anna",
+      "overview": "Chi tra Ida, Lorenzo e Mariana riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/diSf1mX1AHeK2p5If2pP6c3IhPW.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 23,
+      "title": "Riccardo e Selvaggia",
+      "overview": "Chi tra i nostri agenti riuscirà a trovar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sDJWlR3JRTlHkcrBnq08TmrkDzn.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 24,
+      "title": "Fabiola",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare a Fabiola la sua prima casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ax1gJz9shUM9GlL51BLyEtd30Z4.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 25,
+      "title": "Mirko e Rita",
+      "overview": "Riusciranno i nostri agenti a conquistare Mirko e Rita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r86thcYqtai0MwOEjcgxbp7Blk2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 26,
+      "title": "Sergio e Graziella",
+      "overview": "Chi tra Nico, Moira e Matteo riuscirà a realizzare il sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3aTR4qjSdUpMeQGWJRE5CmIqCvn.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 27,
+      "title": "Simona e Giulio",
+      "overview": "Riusciranno i nostri agenti a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o67MqFfyX5CdSkeg73DQ7GFrY8z.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 28,
+      "title": "Timothy",
+      "overview": "Riusciranno i nostri agenti a regalargli il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zoAurNTXZ3mpklsusQ1uzKfXqAC.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 29,
+      "title": "Giorgia e Tommaso",
+      "overview": "Chi tra Nico, Moira e Matteo riuscirà a trovare la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yf6LfFUKQjAcJx2VNuTBlVwXMh1.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 30,
+      "title": "Francesca e Sofia",
+      "overview": "Riusciranno i nostri agenti a conquistare Francesca e Sofia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/PYoF5r4x8OeG20glufYjbeWoFg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 31,
+      "title": "Anna e Tomas",
+      "overview": "Chi tra Nico, Moira e Matteo riuscirà a convincere Anna e Tomas?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jfV4qu6M9h4F5H9U27JfcBglJHV.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 32,
+      "title": "Ghergana e Francesco",
+      "overview": "Chi tra i nostri agenti riuscirà a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2TzNtKV709sf8xFwRc7f7AnpGzw.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 33,
+      "title": "Simona",
+      "overview": "Riusciranno i nostri agenti a convincere Simona?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ovOXY2xMSFQZHUhyTsPGqbdJDcz.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 34,
+      "title": "Francesco",
+      "overview": "Chi tra i nostri agenti riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w5XWftNQP59e0ovxYBkawodner.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 35,
+      "title": "Lucrezia e Lavinia",
+      "overview": "Chi tra Nico, Moira e Matteo riuscirà a conquistare le due sorelle?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/smu6dJddvnDvdsEKEP588jwGOl3.jpg",
+      "runtime": 47
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Marinella",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a trovare la soluzione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6672TB9PYusMgMyZpTcdXwgYfsv.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Eleonora e Francesco",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dHitfiOSG3JvjJi7A29XAXcRI4O.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Alessia",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a trovarle la sua prima casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xZ48LaZMpMhYtjmBSpPYId3Vm8R.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Anita e Luigia",
+      "overview": "Chi tra Gianluca, Ida e Mariana riuscirà a conquistare le due amiche?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eZnIyjXJ4PixJw1n8h7BqlavFEZ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Lucia e Gianfranco",
+      "overview": "Riusciranno i nostri agenti a conquistare la famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gAbrsGzHkmZlsYGsrlw5VfpFJtQ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Valentina e Francesco",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgHdZPXYA0GKIhi592ISRDzxPZR.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Davide e Simone",
+      "overview": "Chi tra Lorenzo, Ida e Mariana riuscirà a trovare la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/im29AC3FT6As1XFrmsF25cMohJT.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 8,
+      "title": "Tina",
+      "overview": "Conosciamo Tina che, insieme ai figli Greta e Leonardo, cerca in zona Castelli Romani una casa di almeno 150 mq. Chi tra Blasco, Nadia e Corrado riuscirà a regalar loro la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cpfthRSevv80ehFyRKQmBMfWtTe.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 9,
+      "title": "Francesca e Linda",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a conquistare Francesca e Linda?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uDX0sMrpwbrbk6F9hhWnesSNf4X.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 10,
+      "title": "Andrea e Ilaria",
+      "overview": "Chi Gianluca, Ida e Mariana riuscirà a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6KgxpZj57kHASXdHAjxooMoGvoz.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Isidoro",
+      "overview": "Chi tra Ida, Gianluca e Mariana troverà la casa perfetta per Isidoro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u4glbUIely8rZZXUp8EmjiaLU1Z.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 12,
+      "title": "Federica e Fabrizio",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a conquistare la giovane coppia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdX4TcGBvPZDmr55EKH6FynYD82.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 13,
+      "title": "Elisa",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le richieste di Elisa e le sue figlie?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cIRtg8D1vk2foTv0fp4HGg3TTaj.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 14,
+      "title": "Giulia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Giulia e sua mamma?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/937SBgZR7llbEC7gXVyODt509m2.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 15,
+      "title": "Michela",
+      "overview": "Chi tra Blasco, Nadia e Corrado troverà la casa giusta per Michela?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/leJmytRbVrZ5qn3wgMJKXxh0CCC.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 16,
+      "title": "Giacomo e Maria",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare Giacomo e Maria?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n2HY1nQQ0x7JirTEqzvH0lP64gx.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 17,
+      "title": "Alessandro",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a convincere Alessandro e suo padre?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uL7H96R0ThIJ6Lp9ellfx8ko6NW.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 18,
+      "title": "Emanuela e Michele",
+      "overview": "Chi tra Nadia, Corrado e Blasco riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ph0Ijpc4AgYHuBuYaWN39Tl5icw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 19,
+      "title": "Francesco",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8kr591GsEiOnW4RNfDllVZhffm7.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 20,
+      "title": "Luca e Pina",
+      "overview": "Riusciranno Nadia, Blasco e Corrado a trovare la casa perfetta vista mare?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8MTp6qjZGyDu2MVG6hsFpWaMebd.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 21,
+      "title": "Arianna",
+      "overview": "Chi tra Ida, Mariana e Gianluca riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mt344v1voyM7YpeocJS9ai0cZEi.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 22,
+      "title": "Ludovica e Loretta",
+      "overview": "Riusciranno Blasco, Nadia e Corrado a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nTEw44nYnE2n2nLetHsNvJi9ZU4.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 23,
+      "title": "Michela",
+      "overview": "Riusciranno Mariana, Ida e Gianluca a conquistare Michela e Chiara?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8o8t8zAOmV76NGgUpA6djVBipNr.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 24,
+      "title": "Niccolò",
+      "overview": "Chi tra Ida, Gianluca e Mariana soddisferà le richieste di Niccolò?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wCBOPaq79q2IGaNrbzjgzScqXsw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 25,
+      "title": "Valentina Persia",
+      "overview": "Nadia, Corrado e Blasco troveranno la casa perfetta per Valentina Persia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/erTYanHPDHPu1amJpKkPLoXvhCL.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 26,
+      "title": "Letizia e Giovanni",
+      "overview": "Chi tra Nadia, Corrado e Blasco riuscirà a soddisfare le richieste di Letizia e Giovanni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/33TbFLklxRMPd4TinFfrTDVFlSg.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 27,
+      "title": "Annalisa ed Eliseo",
+      "overview": "Chi tra Corrado, Blasco e Nadia riuscirà a conquistare Annalisa ed Eliseo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yisyNjDFYiqqixC1ZMPuPBJF8kL.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 28,
+      "title": "Sebastiano",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le richieste di Sebastiano?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2xKdJEo0dkboWZWI8v73csM8Xmf.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 29,
+      "title": "Donato e Ilnaz",
+      "overview": "Chi tra Corrado, Blasco e Nadia riuscirà a soddisfare le richieste di Donato e Ilnaz?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sNylFU2vq8al813zwvtDvfOpBoA.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 30,
+      "title": "Mariadina",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovare la combinazione perfetta per Mariadina?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aVUkv8j17sJ5bd6yVdfv7eXS540.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 31,
+      "title": "Elvira",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Elvira?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h7frsP1PaZ5bwimLMhK4VEwhtf3.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 32,
+      "title": "Veronica e Alessandro",
+      "overview": "Chi tra Blasco, Corrado e Nicola riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/olpMFAZCq7jUorJUc4L9gB5Q4DX.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 33,
+      "title": "Riccardo e Alain",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8fhHvEpMffFDMMR2NsiGlTMxyae.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 34,
+      "title": "Nicolò e Alessandra",
+      "overview": "Chi tra Nadia, Blasco e Corrado troverà la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sbUdtMFmTOpZEwfZ6VTINRnjJOg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 35,
+      "title": "Domenico ed Elena",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ed3SvKrF7XVp5Rz4K7VlpDOqlCM.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 36,
+      "title": "Francesca",
+      "overview": "Chi tra Ida, Gianluca e Federica riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ZVBTDZuUVivA6n8gOCFRtOMNZN.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 37,
+      "title": "Francesco",
+      "overview": "Chi tra Mariana, Gianluca e Ida conquisterà Francesco e Maria Teresa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/FaVHcWiG5EFbrkbH9iZa4S91V7.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 38,
+      "title": "Francesca e Antonio",
+      "overview": "Chi tra Corrado, Nadia e Blasco riuscirà a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2oYqCjFVflhQceYhpYWtVH0Bl6F.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 39,
+      "title": "Franco",
+      "overview": "Chi tra Blasco, Nadia e Corrado riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ycDNBUCin9aPNcf39KX3OzOFK7t.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 40,
+      "title": "Roberto e Stefano",
+      "overview": "Chi tra Ida, Mariana e Nico riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4AAznOoRY2jGZfv5857AoEHzbRn.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 41,
+      "title": "Giorgio",
+      "overview": "Chi tra Moira, Corrado e Blasco riuscirà a convincere Giorgio?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kuEuxLVd04NKOFVbBrE9VCaeGan.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 42,
+      "title": "Gabriele e Silvia",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a conquistarli e soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vGCOT6Y8kNrSApHpw1vWLJrTupg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 43,
+      "title": "Valentina",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bnhqohbicIaALiX1DqJJUu5DJZ4.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 44,
+      "title": "Irene e Michelle",
+      "overview": "Chi tra Moira, Nico e Matteo riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dwDUo4qbogLoBacRcCtJPdqp0fI.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 45,
+      "title": "Valentina",
+      "overview": "Chi tra Nadia, Corrado e Blasco riuscirà a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8JEay1T3e65ksRCpfuFpzDYReJI.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 46,
+      "title": "Marina",
+      "overview": "Riusciranno Nadia, Corrado e Blasco a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qPdUrLbDUDIqw91ylR6RHl4TE1d.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 47,
+      "title": "Chiara e Matteo",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nPcEs5asKfWbc3PbdvMIHx3SXDf.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 48,
+      "title": "Silvia e Antonio",
+      "overview": "Chi tra Moira, Nico e Matteo riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ydoRnON1wgWaqY2ZSwSF8Qsrqm.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 49,
+      "title": "Alessandra",
+      "overview": "Chi tra Blasco, Corrado e Nadia riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hUvbnimWzQTCDWei1SJ9UyEVvII.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 50,
+      "title": "Katia",
+      "overview": "Chi tra Ida, Mariana e Yasemin riuscirà a trovare la casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ysXY55LX5Sd0ukclGJlCKCsowE6.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 51,
+      "title": "Sandro e Margherita",
+      "overview": "Chi tra Matteo, Nico e Moira riuscirà a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mb8IHWyGKdJvQsCIVvAZ6RommHT.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 52,
+      "title": "Livio",
+      "overview": "Chi tra Ida, Gianluca e Matteo riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i6o3RR0pnkJNEr81GjvsITlmhEU.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 53,
+      "title": "Margherita",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a regalarle il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s8tvL9bmm0HS8fgAn3ZR6hgARO4.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 54,
+      "title": "Giada e Antonio",
+      "overview": "Chi tra Gianluca, Mariana e Nadia riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pjj9cDBwJYYpWTybua8BK3RYIpE.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 55,
+      "title": "Roberto e Andrea",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5lKlQMv67sqKQhsFkE0IAmsjGNg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 56,
+      "title": "Stefania",
+      "overview": "Chi tra Corrado, Nadia e Blasco riuscirà a trovarle la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A85xv95sjXMsahCbURbqd41RDC6.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 57,
+      "title": "Cristina",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a convincere Cristina e sua sorella?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/duMUSTX2KhKLWpW6LMBzPIlyine.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 58,
+      "title": "Barbara",
+      "overview": "Chi tra Nico, Matteo e Moira riuscirà a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5jRBVvOFTcW5M4zX5A3woE9P3Gf.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 59,
+      "title": "Roberta",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k9UGkBrI5JeXMfG6EhIepKzkSWp.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 60,
+      "title": "Alessandro e Gianluca",
+      "overview": "Chi tra Corrado, Nadia e Blasco riuscirà a trovare la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9uebRzzokFC5j48TLvCBoVb5WuA.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 61,
+      "title": "Alessia",
+      "overview": "Chi tra Nico, Matteo e Moira riuscirà a trovare la soluzione migliore?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2n1aYKcTxKBmHrTU8OZnUR1BLiv.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 62,
+      "title": "Anna e Andreas",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a trovare la casa che li metta d’accordo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qHRkySwBYaO4PmGH8cgwAc7HNJU.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 63,
+      "title": "Kendra",
+      "overview": "Chi tra Corrado, Blasco e Nadia riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/alGvP77WtbACDUF4EkVExM2vhlu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 64,
+      "title": "Sergio e Katia",
+      "overview": "Chi tra Nadia, Blasco e Corrado riuscirà a trovare la casa dei loro sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xkha8rN8gcqy0bE2Zuo9zbC1IZv.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 65,
+      "title": "Matteo ed Eleonora",
+      "overview": "Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pLzxZxxDaxZTkcNOlSghvR2Mb0i.jpg",
+      "runtime": 50
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Marica",
+      "overview": "Oggi conosciamo Marica e le sue figlie che cercano un quadrilocale. Riusciranno Nadia, Corrado e Blasco a soddisfare le richieste di Marica?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mH7Xk3VrAndrFH0rvFQc9cQlxq9.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Raffaele",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Raffaele e la sorella Antonietta. Raffaele cerca un trilocale in zona Dergano con un budget di 550.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a trovare la combinazione perfetta per lui?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7PT8O84C9GrCjSBYNRwaFkSjsdM.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Rachele",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Lorella (47) e Rachele (19), mamma e figlia. Insieme cercano un bilocale di almeno 50mq con un budget di 350.000 euro. Chi tra Blasco, Nadia e Corrado riuscirà a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oxO2a7qqsf9SVfcVtuSmCk4RRGN.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Elettra e Andrea",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Elettra e Andrea, che cercano una soluzione nei pressi di Firenze con un budget di 620.000 euro. Chi tra Nico, Matteo e Moira riuscirà a trovar loro la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lQrkOIOVIqaLIpFV1QwwhYTFbLQ.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Giovanni",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giovanni e l'amico Danny. Giovanni cerca per sé e la fidanzata Paola un trilocale con un budget di massimo 650.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ujzpyG3llo3H1qwjt1WZRp01k4H.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Martina e Riccardo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Martina e Riccardo, coppia alla ricerca di una Cascina di 150mq nel Monferrato, con un budget di 340.000 euro. Chi tra Gianluca, Ida e Mariana riuscirà a trovare la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hMsFSyDPtCLHEhYotJEqgDFqB6.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Rosario e Monica",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Rosario, Monica e la figlia Camilla. Cercano insieme un trilocale di almeno 100mq con un budget di massimo 350.000 euro. Chi tra Corrado, Nadia e Blasco riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j15IgxHmOY64XILCbCbOb5KidDP.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "Salvatore e Marianna",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Salvatore e Marianna. Insieme cercano una casa tra i 100 e i 120mq, con un budget di 350.000 euro. Chi tra Nico, Matteo e Moira riuscirà a regalargli il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z7X0J7Xan9PD7tgb6FrC343uD2L.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 9,
+      "title": "Giulio e Angela",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulio e Angela. Insieme cercano un trilocale di 75mq con un budget di 400.000 euro. Chi tra Moira, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x2DAqfWMVNWdPmq6hbipYDXWHU4.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 10,
+      "title": "Domizio e Cristina",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Domizio, Cristina e le figlie Desirée e Amèlie. Cercano a Roma una villa di almeno 180mq, con un budget di 650.000 euro. Chi tra Nadia, Corrado e Blasco soddisferà al meglio le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yX6du0x3vNC5XXBsXZhOb1ud1Da.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 11,
+      "title": "Giulia e Andrea",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulia e Andrea. Insieme sono alla ricerca di un trilocale. Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jaOPMsuylxdOYWzDJPYOcqjQf4l.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 12,
+      "title": "Diego e Ilaria",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Diego e Ilaria. Insieme cercano a Pesaro un trilocale di almeno 100mq, con un budget di 320.000 euro. Chi tra Nadia, Corrado e Matteo troverà la soluzione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dmSSKPYkwrc691Af9GGz4xXmu5f.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 13,
+      "title": "Virginia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Virginia, accompagnata dall'amica Irene. Virginia cerca un trilocale dai 70mq in su con un budget di 350.000 euro. Chi tra Corrado, Blasco e Nadia riuscirà a trovare la casa giusta per Virginia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kJmSZbNzyMAW1cqrPDXo7eKIGWh.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 14,
+      "title": "Ester e Sofia",
+      "overview": "Oggi, in questa puntata speciale di Casa a Prima Vista, conosciamo Sofia e la mamma Ester. Tra le richieste uno chalet in Trentino con un budget di 600.000 euro. Chi tra gli agenti di Roma e quelli di Milano riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pUgtu17B1aVFXDPuSt2q22GNqQ4.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 15,
+      "title": "Beatrice",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Beatrice e la mamma Marzia. Tra le richieste un trilocale di 100mq con un budget di 750.000 euro. Chi tra Mariana, Gianluca e Damiano riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7VjG6FAo5GDQDfLPq6cDf4iqWUx.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 16,
+      "title": "Federico",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Federico, che cerca nel centro storico di Firenze una soluzione dai 90mq in su con un budget di 750.000 euro. Chi tra Moira, Nico e Matteo riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ynzVzKRHM2N7JRkHGT0YfxLPlcq.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 17,
+      "title": "Fabrizio ed Emanuele",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Fabrizio, Emanuele e Maria. La richiesta è di un bilocale luminoso con un budget di 300.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mUnxtG0Stiqx6Tab5L9p1qoEBEW.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 18,
+      "title": "Greta e Karol",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Laura, con i suoi figli Greta e Karol. La richiesta è di un casale con un budget di 650.000 euro. Chi tra Moira, Matteo e Nico riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yWNMuyJkrKXvvThWk0ovT6kvik0.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 19,
+      "title": "Giulia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulia e l'amica Eugenia. La richiesta è di una soluzione di massimo 140mq con un budget di 200.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fTBYCSsEopASUjSZgXgExRxt6rp.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 20,
+      "title": "Sonia e Gennaro",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Sonia e Gennaro, detto Rino. Insieme cercano un trilocale ampio con un budget di 470.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro esigenze?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x1ZqfuUvMwbEuA9Kbm1ZV3kdHoI.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 21,
+      "title": "Cristina",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Cristina e l'amica Lucilla. Cristina cerca una casa di almeno 70mq con un budget di massimo 550.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a conquistarle?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6fOPFnVeDAzQaKBXBkkzDgIJpAU.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 22,
+      "title": "Emanuela e Caterina",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Emanuela e Caterina, mamma e figlia. Insieme cercano un trilocale di circa 100mq con un budget di 550.000 euro. Chi tra Nadia, Corrado e Blasco riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xUd2iEWxIsWSdvvq92QN3KeD9mY.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 23,
+      "title": "Riccardo e Romina",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Riccardo e Romina, due cugini. La loro richiesta è di una casa di almeno 100mq con un budget di 900.000 euro. Chi tra Moira, Nico e Matteo riuscirà a trovare la casa dei loro sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tzCXdpNI8trS60SPSASVLfzeUle.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 24,
+      "title": "Francesca",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Francesca e Aurora, zia e nipote. Francesca cerca un trilocale di almeno 75mq con un budget di 330.000 euro. Chi tra Blasco, Corrado e Nadia riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g19wmQhmsO02vc2XQ5BO9DuzDYJ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 25,
+      "title": "Giuditta e Michelangelo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giuditta e Michelangelo. Cercano a Vigevano un trilocale dai 100mq in su, con un budget di 180.000 euro. Chi tra Ida, Gianluca e Moira riuscirà a trovare la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fTZPOQCy1JjrIYRb0QmBRgUpmfL.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 26,
+      "title": "Diego e Francesco",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Diego e Francesco. Tra le richieste, una soluzione dal 140mq in su, con un budget di 1.400.000 euro. Chi tra Ida, Gianluca e Mariana troverà la casa perfetta per le loro esigenze?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5LY0lofwT4j31V5AB8rwKxCyUnC.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 27,
+      "title": "Mirko e Benedetta",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Mirko e Benedetta. La loro richiesta è di un trilocale con un budget massimo di 360.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a trovare la loro casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1UHx1CNEk9hPdaYOMs4rwG8KScq.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 28,
+      "title": "Francesca e Federico",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Francesca, Federico e Alice. La richiesta è di una soluzione di 140mq, con un budget di 600.000 euro. Chi tra Nico, Moira e Matteo riuscirà a realizzare il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ZBMtSqa51wEJbnoG2L7Sv2z3bu.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 29,
+      "title": "Sofia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Sofia e la mamma Manuela. La richiesta è di un trilocale di 130mq con un budget di massimo 1.100.000 euro. Chi tra Nadia, Corrado e Blasco riuscirà a trovare la casa dei loro sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/duqqKGd61ZCthMAe44UuqOjQPwX.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 30,
+      "title": "Leonardo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Leonardo e la mamma Roberta. La richiesta è di un trilocale dagli 80-90mq in su con un budget di 720.000 euro. Chi tra Ida, Gianluca e Yasemin riuscirà a stupirli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gb7eTkcgqXymEJsvWdkD2Dl8g7.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 31,
+      "title": "Chiara e Marco",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Chiara e Marco, che cercano un quadrilocale di almeno 110mq con un budget di massimo 550.000 euro. Chi tra Nadia, Corrado e Blasco riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8iAc9GqR0YPgYDop4vY2Zj54ZW8.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 32,
+      "title": "Cristina",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Cristina e l'amico Francesco. La sua richiesta è di un trilocale luminoso con un budget di 400.000 euro. Chi tra Ida, Gianluca e Lorenzo riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnUbFgZNMLeKrjmCUqMDewa0gSH.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 33,
+      "title": "Sara",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Sara e Matteo, due grandi amici e colleghi. Sara cerca un bilocale o trilocale dai 50mq in su con un budget di 400.000 euro. Chi tra Nadia, Corrado e Blasco riuscirà a trovare la casa perfetta per lei?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/64QOzg6CHFXgDGzZklCNavM6R0t.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 34,
+      "title": "Alice",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Alice che, accompagnata dalla migliore amica Anna, cerca la prima casa di proprietà a Pesaro. Chi tra Nadia, Corrado e Nico riuscirà a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/noQrpFLCAesykrWe4nNlKVnfPF3.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 35,
+      "title": "Leonardo e Greta",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Leonardo e Greta. La richiesta è di un quadrilocale di almeno 120mq, con un budget di 350.000 euro. Chi tra Gianluca, Ida e Moira riuscirà a trovare la casa dei loro sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jG6YlX3O0xczc80FWYzUfxTas7Z.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 36,
+      "title": "Simonetta",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Simonetta, che cerca un bilocale di circa 60mq con budget di massimo 300.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a trovare la sua casa ideale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hLW74CKZnZNCvW8FzSuVcIhGmWO.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 37,
+      "title": "Aurora ed Eduardo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Aurora e Eduardo. Insieme cercano un trilocale di almeno 80mq con un budget di 400.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a trovare la loro casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gwXo5NcuefBMx0A6I4QbW5ODl18.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 38,
+      "title": "Giulia e Gaia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulia e Gaia. La loro richiesta è di un appartamento di 120mq con un budget 1.000.000 euro. Chi tra Ida, Yasemin e Lorenzo troverà la combinazione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1rsrw4aBQkaL6X49NgbVdYpBL0u.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 39,
+      "title": "Chiara",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Chiara e Beatrice. Chiara cerca un quadrilocale da 120mq in su con un budget di 450.000 euro. Chi tra Gianluca, Mariana e Edoardo riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2mkk9svRBctemBrhN3vVgBuw3Bl.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 40,
+      "title": "Flaminia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Flaminia e Alessandra. Flaminia cerca un bilocale di circa 60mq con un budget di massimo 270.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a trovare la sua prima casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qJdDYDjm0aRIGkWDgbBMCGYj9ec.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 41,
+      "title": "Oana ed Enrico",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Oana ed Enrico. Tra le richieste un trilocale di almeno 90mq con un budget di massimo 320.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oacbjp3TzpYfc4NnDIvQK9rQ5U2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 42,
+      "title": "Michael",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Michael e la mamma Laura. Michael cerca una casa di almeno 130mq con un budget di 500.000 euro. Chi tra Ida, Mariana e Gianluca riuscirà a trovargli la casa della vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k21haZyTOrzh4ZY8d8qdRi4XMLu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 43,
+      "title": "Martina e Alessio",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Martina e Alessio. Insieme cercano un trilocale di circa 100mq un budget di 320.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a trovare la loro prima vera casa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/skdakoCvZ3uNEEhBdfAtnzfnE8I.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 44,
+      "title": "Patrizia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Patrizia e la figlia Carolina. Patrizia cerca una soluzione di 250mq con un budget di 630.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/328ZH9cn2f4z79vQxqL0nXIEcaj.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 45,
+      "title": "Mariagrazia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Mariagrazia e il figlio Riccardo, che cercano una soluzione indipendente in Monza/Brianza con un budget di 430.000 euro. Chi tra Ida, Gianluca e Matteo riuscirà a convincere Riccardo e sua mamma?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mOGR6By6TOiHHUBFddbS83Yj7Am.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 46,
+      "title": "Elena",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Elena e Marialuisa, che cercano un-trilocale dagli 80mq in su, con un budget è di 450.000 euro. Chi tra Blasco, Corrado e Natalina riuscirà a trovar loro la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oSh2oP7NKaopW1DOv2OOPXj6RAh.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 47,
+      "title": "Elena e Federico",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Elena e Federico. La richiesta è di un trilocale dai 70mq in su, con un budget di 200.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a realizzare il loro sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kuswSsbjF1LZwEi9nbcb6boZPxj.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 48,
+      "title": "Francesca",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Francesca e Denise. Francesca cerca un trilocale con un budget di 600.000 euro. Chi tra Ida, Gianluca e Lorenzo riuscirà a conquistare Francesca?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7XyIg7eC7YzFNtykpaiGme4xlIv.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 49,
+      "title": "Carmen e Fabrizio",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Carmen e Fabrizio, che cercano una soluzione tra i 140 e i 180mq con un budget di 850.000 euro. Chi tra Blasco, Nadia e Corrado troverà la casa per il loro futuro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nC4CE3ZIjUDWkFH5BAeZgdpH8wr.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 50,
+      "title": "Roberto",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Roberto e la mamma Graziella. La sua richiesta è di un trilocale dai 90mq in su, con un budget di 230.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tgigd4Z6OlBDPo7jfiYgEN1amBY.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 51,
+      "title": "Clarissa",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Clarissa e Francesco. Clarissa cerca un trilocale con un budget di massimo 350.000 euro. Chi tra Nadia, Blasco e Giorgia riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xe5POIKf0kKcyXFGcQTrXWPuetL.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 52,
+      "title": "Camilla",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Camilla e l’amico Matteo. Camilla cerca un trilocale con un budget di 320.000 euro. Chi tra Gianluca, Mariana e Edoardo riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gNvKm8IeCjqdv1dtGLR40ly6I4U.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 53,
+      "title": "Luca",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Luca e l’amica Melissa. La richiesta di Luca è di una soluzione di 70mq con un budget di 300.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a regalargli il suo sogno?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gTHA3zqOdKKStfaZyVBr9qtYSzi.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 54,
+      "title": "Cristina",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Cristina e la migliore amica Valeria. Cristina cerca un bilocale dai 70mq in su con un budget di 200.000 euro. Chi tra Ida, Gianluca e Matteo riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uCR12MhkJKKMKOcjT5mDqeXgutJ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 55,
+      "title": "Federica e Orlando",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Federica e Orlando. Cercano insieme un bilocale di 70/80mq con un budget di massimo 300.000 euro. Chi tra Blasco, Corrado e Natalina troverà la casa che li metterà d'accordo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3KBES861OhH8UZERiz5scwyrMYZ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 56,
+      "title": "Angelo e Mara",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Angelo e Mara, che cercano un trilocale dai 100mq in su con un budget di massimo 750.000 euro. Chi tra Ida, Gianluca e Damiano riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d0KCCPYQKRHYe5XaowjpWIF72Qg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 57,
+      "title": "Vincenzo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Vincenzo e la cognata Alessia. La richiesta è di un trilocale di almeno 75mq con un budget di 450.000 euro. Chi tra Nadia, Corrado e Blasco riuscirà a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/89Aytm4otKMszRPTk6pRRtq4kfc.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 58,
+      "title": "Monica",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Monica e Angelica. La richiesta è di un trilocale di almeno 120mq con un budget di 500.000 euro. Chi tra Nadia, Corrado e Blasco riuscirà a trovare una casa che le rispecchi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4aM8zUDx3c3MlSRvCBW817bhYpH.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 59,
+      "title": "Lilli e Alberto",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Lilli e Alberto, insieme cercano un quadrilocale di almeno 200mq con un budget di 500.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u0aoUNsCJ0dbmRUYfNR8J7NMZvb.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 60,
+      "title": "Anna",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Anna e Martina. Anna cerca una soluzione dai 100mq in su con un budget di massimo 380.000 euro. Chi tra Blasco, Nadia e Corrado troverà la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jR4HgWOjEZmgT263M4pkrKTfyXR.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 61,
+      "title": "Federica",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Federica e Stella, mamma e figlia che cercano una soluzione più grande con un budget di 750.000 euro. Chi tra Ida, Gianluca e Lorenzo riuscirà a trovare la loro nuova casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bipVIc0yvWTqaI4Uy9LglYppFUp.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 62,
+      "title": "Fabio e Roberta",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Fabio e Roberta. Cercano un trilocale a Lecco e dintorni con un budget di 250.000 euro. Chi tra Ida, Gianluca e Mariana riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uCI68f58oKk8VgyFaChAOdrqZ84.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 63,
+      "title": "Flavio e Giorgia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Flavio e Giorgia che insieme cercano un trilocale di almeno 80mq con un budget di 300.000 euro. Chi tra Blasco, Nadia e Corrado riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/irOcgvy72PcBxxTHSomqKRQNKND.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 64,
+      "title": "Giulia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulia e la mamma Silvia. La richiesta è di un trilocale dai 70mq in su, con un budget di 420.000 euro. Chi tra Blasco, Nadia e Corrado riuscirà a trovare la combinazione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oXAmNXp2rvHqJqTTzaSN6O6mWaA.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 65,
+      "title": "Stefano e Paola",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Stefano, Paola e Carolina. Insieme cercano un quadrilocale di almeno 120mq con un budget di 750.000 euro. Chi tra Nadia, Corrado e Moira riuscirà a trovar loro la nuova casa dei sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pOhZh1i7yETPk2Kx0IPOSedDIdE.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 66,
+      "title": "Giulia e Daniele",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulia e Daniele. La richiesta è di un trilocale di almeno 85mq, con un budget di 450.000 euro. Chi tra Nadia, Corrado e Blasco troverà la soluzione perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sz3Rfj3utfWRhzDIGFBXXSq3Vrz.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 67,
+      "title": "Francesco",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Marco, Francesco e Andrea. Insieme cercano per Francesco un trilocale dagli 80mq in su, con un budget di 480.000 euro. Chi tra Nadia, Corrado e Matteo riuscirà a conquistarli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Zt7l2N6EknbElp4m9UPjm3c3TZ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 68,
+      "title": "Alessia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Alessia e Marco. La richiesta di Alessia è di una soluzione dai 90mq in su, con un budget di massimo 650.000 euro. Chi tra Blasco, Corrado e Nadia riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9YMZu9MKf03GmRdUGKjUM22SwA4.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 69,
+      "title": "Sofia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Sofia e il papà Gianmatteo. Sofia cerca una soluzione dai 60mq in su con un budget di 150.000 euro. Chi tra Moira, Matteo e Nico riuscirà a trovare la combinazione perfetta per lei?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBuum0ehbbmaj3rSsgLK9dkeS4X.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 70,
+      "title": "Manuela e Jerome",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Manuela e Jerome, alla ricerca di una soluzione di almeno 180mq con un budget di 850.000 euro. Chi tra Nico, Mariana e Moira troverà la soluzione su misura per la loro famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cKUsWIpXuAeKAPio1Zvn7nt5zqO.jpg",
+      "runtime": 50
+    }
+  ],
+  "9": [
+    {
+      "episode_number": 1,
+      "title": "Francesco e Maura",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Maura e Francesco. Insieme cercano un trilocale di almeno 100mq con un budget di 520.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xnZmDvExpseLX2eu2icbDx9MCMg.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Pierluigi Ed Egle",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Egle e Pierluigi. La loro richiesta è di un trilocale dagli 80mq in su, con un budget di 400.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qXigXnORCxCryzMYZazOiSRfcWr.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Famiglia Aurora",
+      "overview": "Oggi a Casa a Prima Vista conosciamo la famiglia Aurora. La richiesta è di una soluzione di almeno 180mq con un budget di 1.000.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fhS2Y27frn8lbwioSSG1KEEMmm9.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Nicola e Francesca",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Nicola e Francesca. La richiesta è di un quadrilocale di 100mq con un budget di massimo 600.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4fuLwC1aM8Avnx6tO7diyj1L6bo.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Ester e Bianca",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Ester e Bianca. Il trilocale dovrebbe avere due camere e uno spazio esterno. Il loro budget è di 350.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b6y2KR8d5WRhQfZXNaSIKPgGVla.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Roberta",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Roberta, Francesca Romana e Lorenzo. La richiesta è di una casa di 170mq con un budget di 450.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f1dUWVvgCG6bT4dmPRGI2S1xEOG.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Luisa",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Luisa che, accompagnata dalla nipote Sara, cerca un bilocale tra i 60 e gli 80mq con un budget di 260.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jIejsckgZQYritLgold8CuFywV1.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 8,
+      "title": "Elisa",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Elisa e la sorella Alessandra. Elisa cerca un trilocale dai 75mq in su con un budget massimo di 450.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xH15xzHvn1oXYBrurPMHQM39kZD.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 9,
+      "title": "Manuela",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Manuela e la nipote Benedetta. La richiesta è di una soluzione dai 70mq in su con un budget di 450.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k11enytR2XktrF2Dc2hAYW5tIKu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 10,
+      "title": "Rocco",
+      "overview": "Nadia, Blasco e Matteo sono alla ricerca di un trilocale con un budget di 400.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3I2QfhMujOllRcI3qE0zLLwbwxg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Ludovica",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Ludovica e Maria Sole, mamma e figlia alla ricerca di un bilocale di 60mq con un budget di 360.000 euro. Chi tra Ida, Mariana e Gianluca riuscirà a soddisfare le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bb8A03UYLZDtepKmbaAlz8DbhLG.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 12,
+      "title": "Valentina e Tiziano",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Valentina e il marito Tiziano. Insieme cercano un trilocale dagli 80mq in su, con un budget di 400.000 euro. Chi tra Nadia, Blasco e Corrado troverà la soluzione giusta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kxYuRbHX9KdmfEE8nJ9o8SIp3rb.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 13,
+      "title": "Ginevra e Filippo",
+      "overview": "Chi troverà la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/61BavqMB3Mhk6ykfHmhsV6UPwYl.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 14,
+      "title": "Roberta e Denis",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Roberta e Denis. Insieme cercano un trilocale di almeno 90mq, con un budget di massimo 600.000 euro. Chi tra Blasco, Nadia e Corrado riuscirà a trovare la casa in cui vivere insieme?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yzQvg9kpiHPcCITFcSBdK9xvVDY.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 15,
+      "title": "Samuli",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Samuli e Domenico. Samuli cerca un trilocale dai 60mq in su con un budget di 300.000 euro. Chi tra Blasco, Nadia e Corrado riuscirà a trovare la soluzione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z1WVPumUQL7gPHxxbVDm2VnuAUl.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 16,
+      "title": "Daniela",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Daniela e Flavia. Daniela cerca un trilocale dai 70mq in su con un budget di massimo 550.000 euro. Chi tra Nadia, Corrado e Blasco riuscirà a soddisfare tutte le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yfqihfCsn4nwAHz2QD8nCV35hAl.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 17,
+      "title": "Valeria",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Valeria e Isabella. Valeria cerca a Bardonecchia un trilocale di almeno 100mq, con un budget di 370.000 euro. Chi tra Ida, Mariana e Gianluca riuscirà a trovare la soluzione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uHf8CItnR4sNrkxD1y7ZISihbd8.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 18,
+      "title": "Luigi e Clara",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Luigi e Clara. La loro richiesta è di un trilocale di almeno 80mq, con un budget di 320.000 euro. Chi tra Moira, Nico e Matteo riuscirà a trovare la casa perfetta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l9Z1JWsrWV7cCDDzi08NGuf7pp7.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 19,
+      "title": "Costanza e Flaminia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Costanza e Flaminia, mamma e figlia. Flaminia cerca un bilocale di almeno 50mq con un budget di 420.000 euro. Chi tra Ida, Mariana e Gianluca riuscirà a trovare la soluzione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/42zaSTHYM8v6eDi1DZHTTP5sCxv.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 20,
+      "title": "Noemi e Simone",
+      "overview": "Noemi e Simone cercano un trilocale con un budget di 315.000 euro. Chi tra Mariana, Ida e Gianluca troverà la casa giusta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kOR23ltK2xJswM56SZfcuW4oa7o.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 21,
+      "title": "Benedetta e Ferdinando",
+      "overview": "Benedetta e Ferdinando cercano un trilocale con un budget di 300.000 euro. Chi tra Blasco, Corrado e Nadia riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wdosGmFXrFwc4Ob1r8K2JULFy0h.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 22,
+      "title": "Ornella e Fabio",
+      "overview": "Ornella e Fabio cercano un trilocale a Catania con un budget di 260.000 euro. Chi tra Ida, Mariana e Damiano riuscirà a trovare la casa adatta a loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pPDeWPApOEficisPKApS9PZWUQO.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 23,
+      "title": "Francesca",
+      "overview": "Francesca cerca una soluzione di almeno 100mq con un budget di 400.000 euro. Chi tra Nico, Matteo e Moira riuscirà a trovarle una casa tranquilla?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aUBn12mOip9AhlzappBvx8WBvhJ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 24,
+      "title": "Giorgia",
+      "overview": "Giorgia cerca un bilocale con un budget di massimo 3000.000 euro. Chi tra Matteo, Nadia e Blasco riuscirà a trovare una casa da favola?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uEbhWmUnVH83ZVstgPYW65GGkaR.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 25,
+      "title": "Piero e Letizia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Piero e Letizia. La richiesta è di una soluzione di almeno 100mq, con un budget di 500.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4ArIMhlcZ7PHg80o81U5yFlJ0q.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 26,
+      "title": "Patrizia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Patrizia e Licia. Patrizia cerca un quadrilocale di almeno 150mq con un budget di 300.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3gaQiB9XD3cDwCZww2RlV6g12p7.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 27,
+      "title": "Rachele, Paola e Francesco",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Rachele, Francesco e Paola. La richiesta di Rachele è di un bilocale sui 60mq con un budget di 325.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s3Ix65DgLqBkMJQlZKdYHuqH3c2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 28,
+      "title": "Giulia e Giulio",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulio e Giulia. Insieme cercano una soluzione di almeno 100mq con un budget di 360.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/59FkvPO6Hipg79PiGoy9Rwr4vHr.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 29,
+      "title": "Gaia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Gaia e Chiara. Gaia cerca un bilocale sui 60mq o un trilocale sugli 80mq con un budget di massimo 290.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m580xNHelVjkDPWJ9rqLj2aPpbw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 30,
+      "title": "Alice, Maria Vita e Martin",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Alice, Maria Vita e Martin, una famiglia alla ricerca di una soluzione di 120mq con un budget di 300.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/igIvDc2P1r4HRBklBjqAWhnkc35.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 31,
+      "title": "Massimo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Massimo e Vittoria. Massimo cerca a Catania una casa dai 100mq, con un budget di 200.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oDrfJjikTyGXZY8ahDyOEca0XtC.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 32,
+      "title": "Gaia e Flavio",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Gaia e Flavio. La richiesta è di un trilocale di almeno 70mq, con un budget di massimo 280.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xAJIOvb0f7SPiieDkONaXIJb6O9.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 33,
+      "title": "Maurizio",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Maurizio, alla ricerca di un bilocale luminoso di almeno 50mq con un budget è di massimo 320.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tlKBE3QnhHOGOPNDwCRJf8p7hM2.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 34,
+      "title": "Vincenzo e Consiglia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Vincenzo e Consiglia, insieme cercano una soluzione tra gli 80 e i 100mq con un budget di 530.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uUmijbjudlUi9sWKa0NHCWvLDEe.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 35,
+      "title": "Isabella ed Erik",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Isabella ed Erik. La richiesta è di un quadrilocale dai 110mq in su, con un budget di 650.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lUSZeoBz9z7hbWRjPff03ilWcFW.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 36,
+      "title": "Christian e Clarissa",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Clarissa e Christian. Insieme cercano una soluzione indipendente sui 200mq con un budget di 300.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n5dEr6LWhsLXJKPq85f2JVl34OR.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 37,
+      "title": "Angiola",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Angiola e le figlie Erika e Ilaria. La richiesta di Angiola è di un trilocale con un budget di 450.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v2PgmYEz240GgBiNHURSiB6Zb1l.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 38,
+      "title": "Stefano e Federica",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Stefano e Federica. La richiesta è di un trilocale di 80mq con un budget di 320.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2GyYbSZ1HYcOWgOA5ck35SAV98a.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 39,
+      "title": "Michael e Alessandro",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Michael e Alessandro. La richiesta è di un bilocale di 60mq con un budget di 400.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b5JkFiNQx2xNYeMhn3SPont0Rp9.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 40,
+      "title": "Elena",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Elena e il papà Giuseppe. La richiesta di Elena è di un trilocale di 80mq con un budget di 480.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5e7JYrgBp2q0OUiucChqPgJ5sdO.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 41,
+      "title": "Elisa e Matteo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Elisa e Matteo. La richiesta è di un trilocale dai 100mq in su, con un budget di 400.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aZJCwCYdF59YFKfwsKFRxgffX6z.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 42,
+      "title": "Claudia e Francesca",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Claudia e Francesca. La richiesta è di un bilocale di almeno 65mq, con un budget di 520.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1pxGNxH0AMVGOChL0QyRZca3e6B.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 43,
+      "title": "Beatrice e Roberto",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Roberto e Beatrice. La richiesta è di un casolare toscano d 180mq con un budget di 450.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ujtmtRWpaD3DA4mX7lOcfJxoyLP.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 44,
+      "title": "Francesca e Luigi",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Francesca e Luigi. La loro richiesta è di un trilocale con un budget di massimo 400.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pmYw8WTwjDkjTQd3b57U0lpZZEN.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 45,
+      "title": "Laura ed Eleonardo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Laura e Edoardo. Cercano insieme una soluzione di almeno 60mq con un budget di 300.000 euro. Chi tra Blasco, Nadia e Corrado riuscirà a trovare la casa che li farà innamorare?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bWgOrg5DZbI4aaDfQZMb6PadGv9.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 46,
+      "title": "Carlotta e Loris",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Carlotta e Loris. La loro richiesta è di un trilocale dagli 80mq in su, con un budget di 320.000 euro. Chi tra Mariana, Edoardo e Nico riuscirà a metterli d'accordo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gKiwrQArBrgI8esGRPaBhukYQJ2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 47,
+      "title": "Alice e Andrea",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Alice e Andrea. Insieme cercano a Bardonecchia una soluzione di minimo 110mq, con un budget di 460.000 euro. Chi tra Gianluca, Ida e Mariana troverà una casa che li renda felici?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3b03LO2KA2DTlNSotAjd3Q9k20M.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 48,
+      "title": "Denise",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Denise e Andrea. Denise cerca un trilocale di almeno 90mq con un budget di massimo 400.000 euro. Chi tra Matteo, Nico e Moira riuscirà a trovare la soluzione in grado di stupirli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zfZqBEiw4A5PxsjTEPPGvnfr3Am.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 49,
+      "title": "Simona",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Simona. Cerca una soluzione di almeno 70mq con un budget di massimo 500.000 euro. Chi tra Nadia, Corrado e Blasco troverà la soluzione giusta per lei?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3SPMXCij8WVzHf4lzCUSdTcPqmk.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 50,
+      "title": "Massimo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Massimo e Sandro. Massimo cerca un trilocale dagli 80mq in su con un budget di 550.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a trovare la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9NtNsJv6AIEzcRhzomC1ieodrbm.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 51,
+      "title": "Eugenio e Maria Antonietta",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Eugenio e Maria Antonietta. La richiesta è di un trilocale di almeno 75mq, con un budget di 450.000 euro. Chi tra Ida, Mariana e Lorenzo troverà la casa giusta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rDuFfAG3C99SMrEtx7ZhiZhVU0N.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 52,
+      "title": "Virginia e Luca",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Virginia e Luca. La loro richiesta è di un trilocale dagli 80mq in su con un budget di massimo 400.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a trovare \"la location\" perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nF0Ui6qUxRBdZSFTWWHrUdnyGVu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 53,
+      "title": "Giulia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulia e Chiara. Giulia cerca una soluzione indipendente dai 130mq in su con un budget di 450.000 euro. Chi tra Nico, Matteo e Moira riuscirà a trovare la soluzione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u2YH3fkIFljUvqL6CDyIwCchnzs.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 54,
+      "title": "Elena e Alex",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Elena e Alex. La richiesta è di un trilocale con un budget di 400.000 euro. Chi tra Ida, Mariana e Gianluca riuscirà a trovare la casa per il loro futuro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yaTTYJlMLPUCQj5s6P1AlfNwuqM.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 55,
+      "title": "Susanna",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Susanna e Stefania. Susanna cerca un bilocale di minimo 50mq con un budget di massimo 300.000 euro. Chi tra Ida, Nico e Damiano riuscirà a trovare la casa perfetta per lei?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tRanUyUOvqFdDIcFoRHmNQyoPt9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 56,
+      "title": "Luca",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Luca e Paola. La richiesta di Luca è di una soluzione di 50mq con un budget di 430.000 euro. Chi tra Ida, Mariana e Yasemin riuscirà a soddisfare le sue esigenze?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/UWbn1rLDLhg3wKrxuj63gdV9gV.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 57,
+      "title": "Francesca e Marco",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Francesca e Marco. La richiesta è di un trilocale di almeno 70mq con un budget di 200.000 euro. Chi tra Matteo, Nico e Moira riuscirà a trovare la loro casa del cuore?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zkTTf3yqo9GiA0bepQ7ONSgSbXB.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 58,
+      "title": "Lavinia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Lavinia e Francesca. Lavinia cerca un trilocale dai 90 mq con un budget di 460.000 euro. Chi tra Blasco, Nadia e Corrado riuscirà a trovarle la casa perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Enp1n16jX9iiK9kxXe2WwLRFMp.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 59,
+      "title": "Diego e Isabella",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Diego e Isabella alla ricerca di un loft o una dimora storica dai 240mq in su con un budget di 1.600.000 euro. Chi tra Mariana, Ida e Gianluca riuscirà a trovare la casa giusta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/93JxLyq4ULatjwOlWoqi5AekSLC.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 60,
+      "title": "Francesco e Floriana",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Francesco e Floriana. La richiesta è di un trilocale tra i 100 e i 120mq, con un budget di 400.000 euro. Chi tra Nadia, Blasco e Corrado riuscirà a soddisfare tutte le loro richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wrNpIIfLkCpJHiNpnI3Jpaqf8Cm.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 61,
+      "title": "Tania e Alessandro",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Tania e Alessandro. Insieme cercano una soluzione di circa 120mq con un budget di 250.000 euro. Chi tra Ida, Moira e Lorenzo sarà in grado di conquistarli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjqyed3aNNsyciwfY2wOh22N2M6.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 62,
+      "title": "Sofia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Sofia e Cinzia. La richiesta è di una soluzione indipendente di circa 90mq con un budget di 350.000 euro. Chi tra Nico, Matteo e Moira riuscirà a trovare la soluzione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/agkDBdlr9I2V2WbmBOlzTslgmt7.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 63,
+      "title": "Antonio e Valentina",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Antonio, Valentina e Amma Gaia, alla ricerca di una soluzione di 140mq con un budget di 400.000 euro. Chi tra Yasemin, Matteo e Nadia troverà la soluzione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Bc9Klqq5LJbZtSW6MuxElu9Vz.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 64,
+      "title": "Massimo e Lucreazia",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Massimo e Lucrezia. Insieme cercano un trilocale di circa 100mq con un budget di 450.000 euro. Chi tra Ida, Mariana e Gianluca riuscirà a realizzare i loro sogni?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ibE01mPkBiV39iO9YFLQOhyFqvc.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 65,
+      "title": "Camilla",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Camilla e Carola. Camilla cerca un bilocale di 50mq con un budget di 350.000 euro. Chi tra Mariana, Ida e Gianluca le troverà il suo \"piccolo angolo di paradiso\"?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yGxochIaoTlykldDWJQvwpfbTb2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 66,
+      "title": "Tania",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Tania e Massimo. Tania cerca un bilocale di almeno 55mq con un budget di 300.000 euro. Chi tra Mariana, Edoardo e Nico riuscirà a soddisfare le sue richieste?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oxYBy8hfkpQvWm3qMFSIw0AAchP.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 67,
+      "title": "Giulia e Lucio",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Giulia e Lucio. Insieme cercano un trilocale di almeno 80mq con un budget di 400.000 euro. Chi tra Nadia, Corrado e Blasco troverà la casa giusta per loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/stA4clJZqal306n7CU3O4O51Z1U.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 68,
+      "title": "Elisa e Niccolò",
+      "overview": "Mariana, Edoardo e Lorenzo riucsciranno a soddisfare le richieste di una giovane coppia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h1jZJ4cMnkkehxGjIy6ZQa2xEcG.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 69,
+      "title": "Ombra e Federico",
+      "overview": "Ida, Nico e Damiano riusciranno a trovare la casa della vita di una coppia con un budget di 800.000 euro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qeyjCq9ccTAeqq3YKqMSFJhcpFm.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 70,
+      "title": "Ileana",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Ileana e Ketty. Ileana cerca un trilocale, di almeno 100mq con un budget di massimo 600.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eBGIGTg7rpup8GnpRcnPktAjZXA.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 71,
+      "title": "Barbara",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Barbara e Veronica. Barbara cerca un bilocale o trilocale dai 60/65 mq con un budget di 350.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTU1HNn9dS9byG3WkZQnRmdKVE1.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 72,
+      "title": "Ornella e Lorenzo",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Ornella e Lorenzo. La richiesta è di un trilocale dai 90mq in su, con un budget di massimo 450.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6voPuHLlcSQA6TAA1uVAMx9uKcG.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 73,
+      "title": "Gabriella",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Gabriella che cerca una soluzione indipendente o semindipendente con un budget di 400.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bZ7Nmp1YY1hmC1dmaCsKnY978eG.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 74,
+      "title": "Matilde",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Matilde e Maria. Matilde un bilocale di minimo 80mq, con un budget di massimo 880.000 euro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/erUDVETG7t7O5KN5WtQ1l5M1Awk.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 75,
+      "title": "Anna Paola",
+      "overview": "Oggi a Casa a Prima Vista conosciamo Anna Paola e Rossana. Anna Paola cerca in montagna una soluzione indipendente con un budget di 500.000 euro. Chi tra il team romano e il team milanese riuscirà a trovare la soluzione perfetta?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dwTudnz2zSrDt1aA6GfAXn41v5F.jpg",
+      "runtime": 50
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Benjamin Basil si reca a Maiorca nella speranza di rilanciare la propria carriera, ma un omicidio trasforma l'attore in investigatore e gli ospiti dell'hotel in sospettati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fVErynkUGlTLVitZoVKn5xNwcPD.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Dopo che l'arma del delitto compare nella sua stanza, Benjamin teme che l'assassino possa colpire di nuovo. Vicky lancia un'accusa, ma per qualche motivo i conti non tornano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/frcBvT2xRvuLdmT0vB3sfv1l9TU.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "L'hotel ricorre a misure drastiche e la polizia risponde finalmente alla chiamata. Benjamin e gli ospiti sospettano sempre di più gli uni degli altri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cHXRnJ2EeJv2usotHZKxAzshcXD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Benjamin non riesce a lasciarsi alle spalle ciò che è successo a Santa Águeda. Le riprese di un nuovo film mettono a nudo la vera natura di tutti e risolvono il problema finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4fvCOuF2iaHOn7GONfOmeBcqPVu.jpg",
+      "runtime": 48
+    }
+  ]
+}

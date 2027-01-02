@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Benessere",
+      "overview": "Per rivoluzionare il settore del benessere, Oobah mette a punto un siero di bellezza a base di lacrime di bambini e un integratore contenente carne umana coltivata in laboratorio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h3cjKe6zGuowjXPXmZ4BFnPbAOQ.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 2,
+      "title": "Vino",
+      "overview": "Oobah cerca di rivoluzionare il settore vinicolo ricondizionando vino imbevibile e vendendolo come prodotto di alta gamma al prezzo di 500 dollari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bN2FoUUb31Q4WbHIzdZ1NR0YZPS.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 3,
+      "title": "App di incontri",
+      "overview": "Oobah crea una nuova app di incontri in cui gli utenti dialogano con un chatbot che potrebbe in realtà rivelarsi una persona in carne e ossa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lT4fYXcfgu3jMsErVSZzH6ZSM3z.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 4,
+      "title": "Musica",
+      "overview": "Oobah collabora con un compositore e crea una pop star fittizia per infiltrarsi nell'industria musicale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eAWgRQdKoNSmLdhhpsgrYsfYhzK.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 5,
+      "title": "Regalità",
+      "overview": "Affascinato dall'ossessione per la regalità, Oobah decide di diventare un principe chiedendo in sposa principesse di tutto il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lasw2tw6qnnyOOwR5le0tA4mtS4.jpg",
+      "runtime": null
+    }
+  ]
+}

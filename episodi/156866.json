@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'Amore",
+      "overview": "Antonia è felicemente sposata con Massimo ma lui la tradisce con un uomo, Michele.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x2ihU10o8HMlXmtXwE6M9CnxMNr.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "L'assenza",
+      "overview": "L’incidente ha sconvolto le vite di Michele e Antonia, che viene travolta da una nuova scoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fW88X0wXcMsv7g04VmqTysL7Tyj.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Il segreto",
+      "overview": "L’incontro/scontro tra Antonia e Michele cambia le loro vite e quelle degli amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vr3UYbb8v7qUs8ZEEsdUNwyiM4X.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Il tradimento",
+      "overview": "Michele e Antonia iniziano ad avvicinarsi. Annamaria affronta il tradimento di Roberta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/op484vPgZSiHzaE9zySdmRB68ES.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 5,
+      "title": "La famiglia",
+      "overview": "L’affinità tra Antonia e Michele è sempre più profonda. Asaf arriva a sconvolgere gli equilibri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yq3mXNBvBpHzIF7JeKc3Ln4DLhr.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Il mondo fuori",
+      "overview": "Un gesto di Antonia destabilizza Michele. Asaf continua a corteggiare Antonia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4y7KUhjIjaXATCrWLB6P5tZWDUz.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "Il viaggio",
+      "overview": "Antonia accompagna la madre Veronica a una festa. Antonia deve fare una scelta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nsWRTd5TdBl2w3rQVxLt1QPX8hC.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "L'altrove",
+      "overview": "Antonia parte per Istanbul insieme ad Asaf e Michele soffre per la sua mancanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qeMO8Fw1jGkBqktA5TTBru2Pox5.jpg",
+      "runtime": 60
+    }
+  ]
+}

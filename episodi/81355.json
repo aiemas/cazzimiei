@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Nella primavera del 1989, cinque ragazzi di colore vengono arrestati, interrogati e costretti a confessare una feroce aggressione a una donna a Central Park.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h2cqbOwbPH6W9GWxQ4nvTSxitjd.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Mentre il caso suscita tensioni in tutta la nazione, le famiglie dei ragazzi e i loro avvocati si preparano per un'aspra battaglia legale contro la città di New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bcRzUAqISiHVSsJdQlLYimLFN0W.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "I ragazzi affrontano la dura realtà della vita dietro le sbarre. Anni dopo Raymond, Antron, Yusef e Kevin tornano a casa ormai adulti in un mondo che è cambiato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/njxWiBpOklUgffQ8okYDQEcVEJM.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 4,
+      "title": "Parte 4",
+      "overview": "A 16 anni Korey inizia un percorso brutale nel sistema carcerario per gli adulti. Una svolta sconvolgente negli eventi rivela la verità a lungo ignorata sul crimine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qH6Lm3BB53vkJdnO2GdJusj6rLT.jpg",
+      "runtime": 89
+    }
+  ]
+}

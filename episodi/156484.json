@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Un uomo indebitato fino al collo accetta di partecipare a un programma misterioso e incontra sette sconosciuti molto diversi. Il primo obiettivo? Capire le regole del gioco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y5qaxtv0x305rk21c9gz3jbXqBr.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Dopo aver scoperto che una certa attività concede loro del tempo, gli otto escogitano un piano, ma presto scoppia il caos perché la strategia smette di funzionare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jNTOSShlXzdQfqueivWCYhb2TWx.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Un concorrente fa una proposta a Piano 3 per cercare di influenzare la scelta dell'attività successiva. Poi si tiene un voto strategico per scegliere la nuova sede del bagno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pK3Baxh9twN5ffLYCHBBGXa4Myk.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Una concorrente cerca di imporsi sugli altri gettandoli nella disperazione. Presto inizia un nuovo gioco di sfide... seguito da una lotta selvaggia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/96rLqyuETqH97l4Us2F0XAgMZLi.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Alcuni piani creano un'alleanza strategica per avere la meglio sugli altri, ma le vittime intravvedono una via di scampo in una possibile ribellione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ozGLBAuVZE7O6uSwrB0KtAE5FWF.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Forti del loro vantaggio, i piani inferiori si preparano alla conclusione del gioco, ma il tempo continua a scorrere mentre si susseguono eventi strani e violenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rNwLAFe5FbIcJqlVhKKGiOb8vAP.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Un atto altruistico finisce male e mette in pericolo alcuni concorrenti, ma una mossa scioccante cambia le carte in tavola... ribaltando ancora una volta le dinamiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e0EQFHUjQFEaPdUX0r7uv4hv3E5.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Una concorrente propone un'idea per far girare di nuovo la fortuna in favore del gruppo, ma il programma sprofonda nel caos di fronte a risultati inattesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7HqxGSXQbHvTs1AKIZotXhpx7G3.jpg",
+      "runtime": 68
+    }
+  ]
+}

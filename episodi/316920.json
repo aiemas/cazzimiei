@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Mele",
+      "overview": "Zach visita un frutteto locale per capire come si coltivano le mele, tra chiacchiere divertenti con bambini amanti di questo frutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1R04LwN7558PsAIQTRU7VCfUz3M.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 2,
+      "title": "Pomodori",
+      "overview": "Frutti oppure ortaggi? Zach si affida ad agricoltori esperti per svelare i segreti dei pomodori migliori... e scopre che non sono solo \"ketchup crudo\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yOOrssSumQyDc3XocOH5S1ayqis.jpg",
+      "runtime": 15
+    },
+    {
+      "episode_number": 3,
+      "title": "Alimurgia",
+      "overview": "Zach lascia l'orto e si immerge nella natura per imparare l'arte di procurarsi il cibo da due esperti di alimurgia francesi, in un'esperienza che culmina con un tè nel bosco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sh0ZSCdTF4hcaxQ4kOI3FQVu2Ll.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 4,
+      "title": "Ortaggi a radice",
+      "overview": "Zach trasforma la sua curiosità per gli ortaggi a radice in un viaggio attraverso la logica dei bambini, i campi coltivati e la vita incredibilmente movimentata di carote e patate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aiKrisioGWSfrvNsmT8L8BJuGaF.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 5,
+      "title": "Mais",
+      "overview": "Zach raccoglie perle di saggezza da un esperto di mais e fa da copilota all'agricoltore Murray.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2CnN954B90pFUbYNY9uHjE7E2Ts.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 6,
+      "title": "Compost",
+      "overview": "Zach e la sua banda di bambini scavano nel mondo del compostaggio e dei suoi odori mentre un'esperta spiega cosa fare e cosa evitare per ottenere un terreno sano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c0R8AT4Nxc22LORELtBxwUeTxUL.jpg",
+      "runtime": 16
+    }
+  ]
+}

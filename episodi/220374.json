@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'incarico",
+      "overview": "Eva fa da interprete ad un processo, e si confronta con i crimini nazisti ad Auschwitz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6cnCJrVtpxoogNJB7yPSbiIEBiz.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Rachel Cohen",
+      "overview": "Rachel sale sul banco dei testimoni ed Eva capisce che i suoi genitori conoscono l'imputato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h8shihsCa5CIyJ4XeXCPUb5wXQT.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Il padre",
+      "overview": "Nel giorno del fidanzamento di Eva, i genitori decidono di rivelarle il loro oscuro segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wmMlnriOLb2usDNq4UFOeafYdrU.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Il sopralluogo",
+      "overview": "Eva se ne va ad Auschwitz, e sarà un viaggio che le susciterà emozioni profonde.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vcmwDghbHHhGPIwFQzhEDh1OAS2.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 5,
+      "title": "Il verdetto",
+      "overview": "Eva scopre la verità sui suoi genitori e si assume la responsabilità delle loro malefatte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h8ic3XwrTJYZYj6cde3iypsgGez.jpg",
+      "runtime": 61
+    }
+  ]
+}

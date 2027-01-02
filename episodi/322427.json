@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Libertà",
+      "overview": "Un giovane George Washington dimostra il proprio valore militare mentre le colonie americane iniziano a ribellarsi alle nuove imposizioni fiscali della Corona britannica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xnVhNOBUtdUwseYKTdlFDXj8DfW.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 2,
+      "title": "La tirannia, come l'inferno, non si espugna facilmente",
+      "overview": "Thomas Jefferson è incaricato di redigere la Dichiarazione d'Indipendenza. Guidato da Washington, l'Esercito Continentale subisce una serie devastante di sconfitte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v7NMDYhBOeJOWk3tYOLLgHVGMZ7.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 3,
+      "title": "Gli Stati Uniti non sono uniti",
+      "overview": "L'esito della guerra è ancora incerto quando gli americani fanno ricorso al fascino di Benjamin Franklin per ottenere il sostegno dei rivali storici della Gran Bretagna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mePocVLtxEh3ZvwmEeuQdrqNEnr.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 4,
+      "title": "Noi, il popolo",
+      "overview": "La guerra è vinta, ma l'\"unione perpetua\" è sull'orlo del collasso. I delegati di ogni stato si riuniscono per mettere a punto una forma di governo innovativa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hKVCkHMPODu9oj69sjM996abRjy.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 5,
+      "title": "L'avvertimento di Washington",
+      "overview": "George Washington si avventura nell'ignoto come primo presidente della nazione. Una frattura ideologica tra Jefferson e Hamilton getta le basi per la polarizzazione politica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aMPPxmz3okxxHFK9BDtjxgpRJpY.jpg",
+      "runtime": 87
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un nuovo inizio",
+      "overview": "Samira trasferisce la sua famiglia in una smart home degli anni '70, ma la sua curiosità si trasforma in sospetto quando il figlio riattiva l'assistente IA della casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iv49PSszYJdU3KpK0dfHAJIyKFS.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Chi sono?",
+      "overview": "Cassandra inizia a mettere la famiglia di Samira contro di lei. Fynn si interessa a una compagna di classe. Nel 1971, una donna sospetta che il marito sia infedele.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qtmY5hAV9ngiFrOKzFY4MGqkoCM.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "L'ultima partita",
+      "overview": "Sentendosi isolata, Samira cerca di convincere David delle intenzioni di Cassandra. Nel 1971, una madre fa di tutto per proteggere il figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rpoa0YZQdvQESEsLIJjksfrUW9A.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Un gioco da bambini",
+      "overview": "Fynn va alla ricerca di Steve. La tensione sale alle stelle durante la giornata di giochi di Juno. Nel 1964, un esperimento medico prende una piega terribile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jAcTiiQtqyCRjHQsuMf0FsO5o6o.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Non sei sola",
+      "overview": "Mentre Samira è fuori casa, Cassandra prende in ostaggio la sua famiglia. Nel 1972, Cassandra si adatta alle nuove circostanze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5MhIGUVaznTwsTwHp3Qk2mDVMbi.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "Buon Natale",
+      "overview": "Convinta che la sua famiglia sia in pericolo, Samira cerca di tornare a casa. Intanto Cassandra esercita il pieno controllo sulla residenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/832Auh53aTsCVjnFBLPeg1HIqxb.jpg",
+      "runtime": 53
+    }
+  ]
+}

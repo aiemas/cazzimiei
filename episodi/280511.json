@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Londra, anni '90. Una donna è uccisa davanti al figlio di due anni. Mentre il padre lo protegge dall'attenzione mediatica, la polizia identifica un forte sospettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8FKAf1DDFq5pd0ESVfb8NUJ6wUg.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre l'operazione sotto copertura dell'ispettore Pedder si sviluppa, avviene un altro omicidio. André e Alex si trasferiscono all'estero, ma il dolore continua a perseguitarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eEntgoIiB9w3lYq1UEACQAdOIil.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Dopo oltre dieci anni, le vecchie prove sono riesaminate da nuovi esperti. André e Alex avranno finalmente giustizia... oppure ci saranno nuove sorprese?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pgLjjgrj4PJcaspMZeF8kizHYtI.jpg",
+      "runtime": 47
+    }
+  ]
+}

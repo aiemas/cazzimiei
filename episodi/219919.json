@@ -1,0 +1,490 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Torino",
+      "overview": "Katia e Damiano iniziano la loro ricerca delle migliori pasticcerie d'Italia. La prima destinazione è Torino. A sfidarsi, saranno le pasticcerie \"Gertosio\", \"Gerla\" e \"Gaudenti\".",
+      "thumbnail": null,
+      "runtime": 65
+    },
+    {
+      "episode_number": 2,
+      "title": "Lucca",
+      "overview": "Il viaggio tra le pasticcerie d'Italia continua nella città natale di Damiano, Lucca. A contendersi il trofeo ci sono: \"Sandra e l'angolo dolce\", la \"Pasticceria Burelli\" e la \"Pasticceria Regina\".",
+      "thumbnail": null,
+      "runtime": 63
+    },
+    {
+      "episode_number": 3,
+      "title": "Bari",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 65
+    },
+    {
+      "episode_number": 4,
+      "title": "Catania",
+      "overview": "Katia e Damiano raggiungono Catania. A sfidarsi saranno le pasticcerie \"Quaranta\", \"Privitera\" e la \"C&G\", cioccolateria e gelateria con più punti vendita in città.",
+      "thumbnail": null,
+      "runtime": 66
+    },
+    {
+      "episode_number": 5,
+      "title": "Bologna",
+      "overview": "Katia e Damiano sono a Bologna per trovare la migliore pasticceria della città. A contendersi l'ambito titolo sono le pasticcerie \"Colazione da Bianca\", \"Regina di Quadri\" e il \"Forno Pallotti\".",
+      "thumbnail": null,
+      "runtime": 66
+    },
+    {
+      "episode_number": 6,
+      "title": "Verona",
+      "overview": "Katia e Damiano fanno tappa nella romantica Verona. A sfidarsi saranno la \"Pasticceria Wallner\", la \"Pasticceria Adami\" e la \"Pasticceria Beltrame\".",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Cagliari",
+      "overview": "Cake Star sbarca in Sardegna alla ricerca della miglior pasticceria di Cagliari. A sfidarsi saranno la \"Bakery Coccodi\", \"La dolce vita\" e la \"Pasticceria Gimbastiani\".",
+      "thumbnail": null,
+      "runtime": 59
+    },
+    {
+      "episode_number": 8,
+      "title": "Napoli",
+      "overview": "Katia e Damiano arrivano a Napoli. A sfidarsi nella competizione saranno la \"Pasticceria Carbone\", la \"Pasticceria Poppella\" e la \"Pasticceria Napolitano\".",
+      "thumbnail": null,
+      "runtime": 58
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Versilia",
+      "overview": "Il viaggio tra le pasticcerie d'Italia ricomincia in Toscana. A contendersi il trofeo ci sono 3 pasticcerie: \"Venere\", \"Aldo\" la pasticceria dei vip della zona, e \"Lorenzo Pasticceria e Caffè\".",
+      "thumbnail": null,
+      "runtime": 62
+    },
+    {
+      "episode_number": 2,
+      "title": "Lecce",
+      "overview": "Il viaggio di Katia e Damiano arriva in Salento. A contendersi il titolo ci sono Matteo con la pasticceria \"Chantilly\", Danilo con la pasticceria \"Danny\" e Gianmarco con la \"Pasticceria Pinti\".",
+      "thumbnail": null,
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Genova",
+      "overview": "Katia e Damiano approdano a Genova. A sfidarsi, A sfidarsi sono tre realtà diverse: la \"Pasticceria Traverso\", la \"Pasticceria Poldo\" e la \"Pasticceria Mantero\" con le vetrine migliori della città.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Bergamo",
+      "overview": "Katia e Damiano arrivano a Bergamo. A capo della \"Pasticceria Bonati\" abbiamo Andrea. Matteo si ispira alla Francia e al Nord Europa per la sua \"Mg2\". Infine \"Cortinovis\" guidata da Giancarlo.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 5,
+      "title": "Firenze",
+      "overview": "Katia e Damiano giungono a Firenze, per una gara tra tre pasticceri fiorentini doc: Gianna con la sua \"Dolci pensieri\", Massimiliano con \"Caramello fondente\" e Massimo con \"Pasticceria Cosi\".",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Trieste",
+      "overview": "La sfida di Cake star approda in Friuli Venezia Giulia dove a contendersi il titolo di Cake Star di Trieste saranno l'\"Amelia dolce q.b\", \"Il pane quotidiano\" e \"Zenzero e Cannella\".",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Siracusa",
+      "overview": "Katia e Damiano mettono piede a Siracusa dove la sfida per conquistare i loro palati esigenti è stata raccolta da Pietro con \"Bar Ciccio\", Pippo con \"Le Voglie\" e Stefano con la \"Pasticceria Archimede\".",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 8,
+      "title": "Modena",
+      "overview": "A Modena, Katia e Damiano sono pronti ad eleggere il vincitore di Cake Star tra le tre pasticcerie in gara: la \"Remondini\" di Mauro, \"Pasticceria Nappo\" di Daniela e \"Pasticceria degli Dei\" di Sonia.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 9,
+      "title": "Perugia",
+      "overview": "Damiano e Katia continuano a girare nel Paese alla ricerca della migliore pasticceria d'Italia. Oggi arrivano a Perugia a degustare le torte e i dolci di 3 pasticceri della città.",
+      "thumbnail": null,
+      "runtime": 61
+    },
+    {
+      "episode_number": 10,
+      "title": "Padova",
+      "overview": "Damiano e Katia arrivano a Padova e sono alla ricerca della migliore pasticceria della città: chi si aggiudicherà la vittoria tra i tre pasticceri?",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 11,
+      "title": "Salerno",
+      "overview": "Katia e Damiano arrivano a Salerno per la sfida più dolce della tv. A gareggiare per ottenere il trofeo le pasticcerie: Mamma Grazia, la Cupcakeria Pasticcia e Pasticceria Sandro.",
+      "thumbnail": null,
+      "runtime": 59
+    },
+    {
+      "episode_number": 12,
+      "title": "Roma",
+      "overview": "Damiano e Katia arrivano a Roma e sono alla ricerca della migliore pasticceria della città: scopri la sfida capitale!",
+      "thumbnail": null,
+      "runtime": 60
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Riccione",
+      "overview": "Prosegue il viaggio di Katia e Damiano alla ricerca delle migliori pasticcerie d'Italia. In questa tappa sono nella Riviera Romagnola: chi si aggiudicherà il trofeo di Cake Star?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Valle d'Itria",
+      "overview": "Il viaggio di Katia e Damiano alla ricerca delle migliori pasticcerie d'Italia arriva in Valle d'Itria: scopri le pasticcerie della puntata!",
+      "thumbnail": null,
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Lago di Garda",
+      "overview": "Prosegue il viaggio di Katia e Damiano alla ricerca delle migliori pasticcerie d'Italia: in questa puntata siamo sul lago di Garda!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Palermo",
+      "overview": "Katia e Damiano arrivano a Palermo alla ricerca della migliore pasticceria della città... quale sarà?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Livorno",
+      "overview": "Katia e Damiano arrivano a Livorno alla ricerca della migliore pasticceria della città... la troveranno?",
+      "thumbnail": null,
+      "runtime": 56
+    },
+    {
+      "episode_number": 6,
+      "title": "Cuneo",
+      "overview": "Katia e Damiano arrivano a Cuneo alla ricerca dei cunesi al rhum... e della migliore pasticceria della città!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Marche",
+      "overview": "Katia e Damiano arrivano nella terra di Giacomo Leopardi e tra una poesia e l'altra... assaggiano anche qualche dolce! Perché sono sempre alla ricerca delle migliori pasticcerie del territorio!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Savona",
+      "overview": "Approdati a Savona, Katia e Damiano non perdono tempo e arrivano nelle migliori pasticcerie della città per assaggiare i dolci tipici.",
+      "thumbnail": null,
+      "runtime": 54
+    },
+    {
+      "episode_number": 9,
+      "title": "Vicenza",
+      "overview": "Arrivati in Veneto a Vicenza, tra una villa del Palladio e l'altra, Katia e Damiano scoprono le migliori pasticcerie della città!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Parma",
+      "overview": "Damiano e Katia arrivano a Parma, capitale italiana della cultura 2020, per scoprire la migliore pasticceria della città!",
+      "thumbnail": null,
+      "runtime": 54
+    },
+    {
+      "episode_number": 11,
+      "title": "Rovereto",
+      "overview": "Katia e Damiano arrivano in una piovosa Rovereto per scoprire le pasticcerie migliori della città!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Milano",
+      "overview": "Una sfida tutta al femminile con le tre pasticcerie di Lucia, Gaia e Francesca... quale sarà la migliore della città?",
+      "thumbnail": null,
+      "runtime": 55
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Lago di Como",
+      "overview": "Katia e Damiano iniziano il loro tour a Como. Dove in gara ci sono Stefano, Paolo e Michele. Chi si aggiudicherà il trofeo di Cake Star del lago di Como?",
+      "thumbnail": null,
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Pisa",
+      "overview": "Il dolce viaggio di Katia e Damiano continua a Pisa con in gara l’ex giramondo Massimiliano, l’ex psicologa Candida e l’ex ciclista Marco: chi vincerà l’ambito trofeo di Cake Star?",
+      "thumbnail": null,
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Alessandria",
+      "overview": "Katia e Damiano si trovano in Piemonte ad Alessandria, zona di grandi vini e terreno di una sfida a colpi di cannoncini di sfoglia. Quale sarà la Cake Star di Alessandria?",
+      "thumbnail": null,
+      "runtime": 58
+    },
+    {
+      "episode_number": 4,
+      "title": "Ravenna",
+      "overview": "Il goloso giro d’Italia di Katia e Damiano continua a Ravenna con una sfida senza esclusione di colpi. Chi dei tre pasticceri in gara si aggiudicherà il titolo di Cake Star?",
+      "thumbnail": null,
+      "runtime": 57
+    },
+    {
+      "episode_number": 5,
+      "title": "Brescia",
+      "overview": "Il dolcissimo tour di Katia e Damiano continua a Brescia, città di grandi maestri pasticceri. Chi si aggiudicherà il titolo di Cake Star?",
+      "thumbnail": null,
+      "runtime": 59
+    },
+    {
+      "episode_number": 6,
+      "title": "Costa Apuana",
+      "overview": "Il viaggio di Katia e Damiano fa tappa in Costa Apuana, zona che segna il confine tra la Liguria e la Toscana. In questa avvincente gara, chi vincerà l’ambito trofeo di Cake Star?",
+      "thumbnail": null,
+      "runtime": 58
+    },
+    {
+      "episode_number": 7,
+      "title": "Treviso",
+      "overview": "Katia e Damiano sono alla ricerca delle migliori pasticcerie d'Italia... oggi arrivano a Treviso per scoprire tre dolci delizie del territorio!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Pesaro",
+      "overview": "In questa puntata Katia e Damiano si trovano a Pesaro la città del famoso compositore Gioacchino Rossini. Chi vincerà tra la pasticceria \"Alberini\", la pasticceria \"Guerrino\" e la \"Cavazzoni\"?",
+      "thumbnail": null,
+      "runtime": 57
+    },
+    {
+      "episode_number": 9,
+      "title": "Pasticceria napoletana a Milano",
+      "overview": "Katia e Damiano hanno voglia di dolci made in sud, ma non potendosi spostare sono alla ricerca delle miglior pasticceria napoletana a Milano.",
+      "thumbnail": null,
+      "runtime": 57
+    },
+    {
+      "episode_number": 10,
+      "title": "Prato",
+      "overview": "Katia e Damiano arrivano a Prato, città natale dei biscotti più famosi al mondo: i cantucci. Ad aprire la gara c’è la pasticceria \"Guastini\", a seguire la super mamma Chiara con la pasticceria \"Betti\", il tour si conclude con \"Vella\" di Marco.",
+      "thumbnail": null,
+      "runtime": 57
+    },
+    {
+      "episode_number": 11,
+      "title": "Reggio Emilia",
+      "overview": "Reggio Emilia ospita una nuova sfida: Chiara, Damiano e Nicola sono in gara. Chi dei tre si aggiudicherà il titolo di Cake Star?",
+      "thumbnail": null,
+      "runtime": 57
+    },
+    {
+      "episode_number": 12,
+      "title": "Brianza",
+      "overview": "Il tour goloso di Katia e Damiano termina nel cuore industriale della Lombardia, la Brianza. Laura, Beatrice e Davide sono i proprietari delle pasticcerie in sfida: quale sarà eletta Cake Star?",
+      "thumbnail": null,
+      "runtime": 56
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Siena",
+      "overview": "Katia e Damiano sono a Siena per scoprire i dolci della città del palio.",
+      "thumbnail": null,
+      "runtime": 63
+    },
+    {
+      "episode_number": 2,
+      "title": "Costa pescarese",
+      "overview": "Sulla costa pescarese tre pasticceri sono pronti per la dolce sfida.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Brindisi",
+      "overview": "Mare, sole ma anche valanghe di dolci, Cake Star torna in Puglia.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Varese",
+      "overview": "A Varese la gara per scoprire la nuova Cake Star sarà ricca di sorprese.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 5,
+      "title": "La Sicilia a Milano",
+      "overview": "Katia e Damiano cercano a Milano la Cake Star tra le pasticcerie siciliane.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Cake Star",
+      "overview": "Tra tenerina e pampepato è il momento di scovare la Cake Star di Ferrara.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Aosta",
+      "overview": "La sfida più zuccherata della tv arriva in vetta ad Aosta. Chi trionferà?",
+      "thumbnail": null,
+      "runtime": 61
+    },
+    {
+      "episode_number": 8,
+      "title": "Mantova",
+      "overview": "Mantova diventa il terreno della sfida delle colazioni. Chi vincerà?",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 9,
+      "title": "Paesi Etnei",
+      "overview": "Preparate i palati, l'Etna fa da sfondo a una gara accesa e gustosissima",
+      "thumbnail": null,
+      "runtime": 61
+    },
+    {
+      "episode_number": 10,
+      "title": "Bordighera",
+      "overview": "L'incantevole paese della Liguria ospita la gara guidata da Katia e Damiano.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 11,
+      "title": "Caserta",
+      "overview": "Nella città della reggia, chi diventerà il nuovo re della pasticceria?",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 12,
+      "title": "Monferrato",
+      "overview": "Tra vigneti e colline è giunto il momento di brindare alla nuova Cake Star.",
+      "thumbnail": null,
+      "runtime": 60
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Castelli Romani",
+      "overview": "Nella patria della porchetta e delle fraschette la sfida si fa più dolce.",
+      "thumbnail": null,
+      "runtime": 59
+    },
+    {
+      "episode_number": 2,
+      "title": "Modica",
+      "overview": "Il cioccolato sarà il protagonista della puntata siciliana. Chi vincerà?",
+      "thumbnail": null,
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Ancona",
+      "overview": "Damiano e Tommaso arrivano nelle Marche per eleggere una nuova Cake Star.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Franciacorta",
+      "overview": "Tra vigneti e bollicine è giunto il momento di brindare alla nuova Cake Star.",
+      "thumbnail": null,
+      "runtime": 61
+    },
+    {
+      "episode_number": 5,
+      "title": "Pavia e l'Oltrepò",
+      "overview": "A Pavia e nell'Oltrepò la gara più golosa della tv sarà ricca di sorprese.",
+      "thumbnail": null,
+      "runtime": 59
+    },
+    {
+      "episode_number": 6,
+      "title": "Reggio Calabria",
+      "overview": "Cake Star arriva per la prima volta in Calabria e tutto sarà piccante.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Lago D'Iseo",
+      "overview": "Lo splendido lago fa da sfondo alla dolce gara guidata da Damiano e Tommaso.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Pistoia",
+      "overview": "In sfida in Toscana tre pasticcerie con delle location molto particolari.",
+      "thumbnail": null,
+      "runtime": 54
+    },
+    {
+      "episode_number": 9,
+      "title": "Torino",
+      "overview": "Cake Star ritorna a Torino per nuova gara tutta al sapor di nocciola.",
+      "thumbnail": null,
+      "runtime": 54
+    },
+    {
+      "episode_number": 10,
+      "title": "Pordenone",
+      "overview": "In Friuli-Venezia Giulia la dolce sfida è piena di dolci della tradizione.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 11,
+      "title": "Messina",
+      "overview": "La città dello stretto ospita una nuova sfida tra cannoli, cassate e gelato.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Milano",
+      "overview": "Tra selfie e stories si sfidano i locali più instagrammabili della città.",
+      "thumbnail": null,
+      "runtime": 58
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Memoria",
+      "overview": "Come funzionano i ricordi? Scopri come il cervello memorizza, elabora e recupera i ricordi e perché a volte alcuni si rivelano inaffidabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5i4KKM4PgzYmVtBxh60HK816ZJ2.jpg",
+      "runtime": 20
+    },
+    {
+      "episode_number": 2,
+      "title": "Sogni",
+      "overview": "Perché sogniamo? Quando ci addormentiamo, cose interessanti accadono nel cervello e nel corpo. Qual è il significato dei sogni e cosa possono insegnarci?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iLqbl3YCGYNN2G6GO4ZYSbUKGgK.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 3,
+      "title": "Ansia",
+      "overview": "Soffri d'ansia? Sei in buona compagnia. La comica Maria Bamford condivide la sua esperienza con il disturbo ossessivo compulsivo in questa puntata sui disturbi ansiosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lgS9cLczglmZCVsCaVO12tNz5P.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Consapevolezza",
+      "overview": "Inspira profondamente ed espira lentamente mentre scopri l'impatto che la meditazione può avere sulla mente e sul corpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/YWM77KKAHYmRbStl1KmDFazWga.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 5,
+      "title": "Sostanze psichedeliche",
+      "overview": "Cosa succede al cervello quando si usano sostanze psichedeliche? Abbandonati a questo viaggio sulla storia e sugli effetti degli allucinogeni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3GUMGLVzJMnQaJ3gWBoaEtwmXBu.jpg",
+      "runtime": 21
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Come concentrarsi",
+      "overview": "Troppe distrazioni! Mantenere l'attenzione è diventato davvero difficile, ma non per le ragioni che ci immaginiamo. Gli esperti analizzano le varie difficoltà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g39FdtTdDkA1Kf16fpE1XpZEF73.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il cervello degli adolescenti",
+      "overview": "Perché gli adolescenti si comportano... da adolescenti? Non si tratta solo di ormoni: le neuroscienze spiegano il funzionamento davvero unico del cervello dei giovani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b3ahqBoFDZTvqnJibPiQTBAwqnI.jpg",
+      "runtime": 20
+    },
+    {
+      "episode_number": 3,
+      "title": "Personalità",
+      "overview": "I test della personalità raggruppano le persone in categorie utili, ma non esaurienti. Scopri come si sviluppano e si evolvono le personalità nel corso della vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nf5sshjYTjnJ19DBW1n44cxIYUt.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Creatività",
+      "overview": "La creatività non è una forza mistica, sembra più un muscolo della mente. Scopri come le tue reti neurali generano nuove idee e impara a stimolare l'immaginazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9mTyn8QsSc5xRd8jInfIRyOtiJ0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Lavaggio del cervello",
+      "overview": "Cos'è il \"lavaggio del cervello\"? Dal panico delle sette sataniche anni '80 alle teorie complottistiche odierne, scopri come cambiano le convinzioni a livello cerebrale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6O1LjR6O04mkTbI5N6sn5idphBl.jpg",
+      "runtime": 26
+    }
+  ]
+}

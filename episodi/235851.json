@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Gli eventi",
+      "overview": "Una serie di eventi misteriosi inizia a tormentare la famiglia Hodgson, spingendo l’inventore Maurice Grosse a indagare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wr0EiKVfTW4D4xqEdTySPLuP50g.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 2,
+      "title": "Forze sconosciute",
+      "overview": "Gli spaventosi eventi sembrano prendere di mira l’undicenne Janet. Quando la voce si diffonde, l’abitazione viene presa d’assalto dalla comunità scientifica e da detective del paranormale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yajLNxksE1b00TorweM0c8KYKSz.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 3,
+      "title": "Questa cosa",
+      "overview": "Le affermazioni di Maurice sono oggetto di scetticismo e la famiglia deve affrontare le accuse di aver simulato i fenomeni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/izD1T6zh8DL3kYXdDrQaMdbNHfW.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Entanglement",
+      "overview": "La giovane Janet viene mandata via. Da adulta, riflette su quanto le è accaduto e sulle conseguenze dell’indagine di Maurice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eBCTLO1GjnnWGlEDho5q7OEaEXP.jpg",
+      "runtime": 53
+    }
+  ]
+}

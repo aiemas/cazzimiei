@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La verità sotto processo",
+      "overview": "Fairfax, Virginia: si apre il processo mentre tutto il mondo resta a guardare. Depp e Heard ripercorrono gli inizi del loro rapporto e gli eventi che l'hanno inasprito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jnkn8NCrUidQmRScnWW1maUyBfo.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Un successo clamoroso su Internet",
+      "overview": "Mentre l'interesse dell'opinione pubblica per il processo cresce a dismisura, la disinformazione dilaga sui social media. Il caso si sposta sugli eventi accaduti in Australia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1iuG6nGo9HUCJD1tTGQZbc6dRHy.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Il verdetto virale",
+      "overview": "Il team di Depp prende di mira la credibilità di Heard, mentre quello di Amber si scaglia contro gli atteggiamenti di lui. Il verdetto scatena un dibattito sul #MeToo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gwihdG6qE75q9TCR9wrT8B4VLxh.jpg",
+      "runtime": 50
+    }
+  ]
+}

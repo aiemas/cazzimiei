@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Samuel scopre che la madre deve migliaia di euro in affitti arretrati e per evitare lo sfratto deve trovare un modo per pagare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bm19PRxIbZg8gimsKdmXGhegXt4.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Omar aiuta Samuel a scattare foto intriganti per il suo nuovo sito web \"Only For You\", ma il loro piano finisce male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/emSQygqmT17TqiJ3UrudEFuX6tZ.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "Samuel è sconfortato dalle conseguenze delle sue azioni, ma i suoi amici gli offrono speranza... e un'idea provocatoria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dRu2oYDieQtfGrrCJAhCFcRScVa.jpg",
+      "runtime": 12
+    }
+  ]
+}

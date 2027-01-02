@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Tutti a terra!",
+      "overview": "Tre mesi dopo un mancato colpo di stato, alcuni uomini armati assediano la Banca centrale di Barcellona prendendo centinaia di ostaggi. Una giovane reporter accorre sulla scena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dwEyGcpgCF0CVYioUVRqb304Pf0.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Off the record",
+      "overview": "Maider sfida gli ordini di Isabel e si scontra con Berni. Il piano di Numero 1 subisce una battuta d'arresto quando emergono teorie contrastanti sull'identità degli aggressori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Icl9zEy4yCBvkmHA0cp10MKO5s.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 3,
+      "title": "Tic toc, tic toc",
+      "overview": "Isabel corre un rischio e pubblica la teoria di Maider. Seguendo una nuova pista, la polizia fa progressi e la Guardia Civil sollecita un intervento armato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7cXm0NE4JT2ltmOF1raMkknjHTZ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Numero 1",
+      "overview": "La tensione aumenta all'interno della banca e il passato di Numero 1 emerge. Dopo aver fatto irruzione in casa di una sospettata, Paco fornisce a Maider una preziosa soffiata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hnXkLrlp1iriYWF7EISDHclv1Dv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "L'ora della verità",
+      "overview": "L'assedio raggiunge un culmine carico di tensione. Mentre il governo rilascia una versione ufficiale degli eventi, Maider lotta per scoprire tutta la verità, a qualunque costo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A9a9JUC52MkXAn8pRiic1BW8biF.jpg",
+      "runtime": 54
+    }
+  ]
+}

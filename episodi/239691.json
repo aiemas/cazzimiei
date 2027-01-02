@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Isabel ci fa conoscere le sue tradizioni natalizie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fhYJ3rJCYsmGt9AyJBeIGoxFwZR.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Isabel ricorda i suoi Natali passati mentre colleziona nuovi ricordi con i figli e nipoti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vDS4FpG1qmpo9qVfAiFI4P7EbUi.jpg",
+      "runtime": 39
+    }
+  ]
+}

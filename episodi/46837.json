@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "L'avventuriero Ed Stafford lotta per sopravvivere in una remota isola delle Fiji. Senza nulla, dovrà immediatamente stabilire le sue priorità in modo da poter superare i prossimi 60 giorni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ktvQKKafMJcfTg1y3mI7ACXtvt.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Sono passate due settimane da quando Ed Stafford è arrivato sull'isola disabitata di Olorua, nelle Fiji, con nient'altro che telecamere per registrare la sua esperienza. Lasciato completamente solo e senza nulla, riuscirà a farcela?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yBDxq7USggNrkp6QrOtbr0uPBO0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Ed Stafford è a metà della sua sfida: è stato anche più difficile di quanto immaginasse, ma sta iniziando a dominare l'isola. Si è costruito un rifugio e non fa più fatica a trovare acqua potabile. Riuscirà a catturare, uccidere e mangiare una delle capre selvagge dell'isola e a superare la paura degli squali di avventurandosi in mare su una zattera di bambù e catturare grandi pesci dalla barriera corallina?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pXg8Y0YMyiN3NeBTzfmQHgVuqeA.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

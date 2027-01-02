@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Senza fili",
+      "overview": "Visione intraprende un viaggio per conoscere sé stesso ma è anche l'obiettivo di una forza letale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zNV1OOF71fzTYand5duFx3uaWlE.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Teseo",
+      "overview": "Visione incontra il suo aggressore e tenta di scoprire se Tommy Shepherd sia davvero suo figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sPFlMWA0YzOfuwys7BumrOJP5HR.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Reboot",
+      "overview": "Visione e Tommy Shepherd uniscono le forze, mentre uno spaventoso killer colpisce ancora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z1uOzIkTteyx3UkWAYKrc3nWUnR.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "Malware",
+      "overview": "Mentre Visione affronta un nuovo nemico, Ultron e Tommy Shepherd si incontrano faccia a faccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6eVHqUOPEe1CIbvg4Dx6H4awFBR.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 5,
+      "title": "Firewall",
+      "overview": "Ultron e Jocasta si uniscono. Lisa arriva in aiuto di Visione per aiutarlo a sfuggire alla cattura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6aBaiK5WPQrJ5L5cyBXJQwu4iGE.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Stallo",
+      "overview": "Visione e Paladino formano una precaria alleanza.Thomas finalmente scopre la verità sul suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6R8uiUzWH4ht7EFhDgwH4u0wZxc.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 7,
+      "title": "Sacrificio",
+      "overview": "Il complicato rapporto tra Visione e Ultron si sgretola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xesTTPkIZoKYAMT0PH0jl49hMaK.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 8,
+      "title": "Per sempre",
+      "overview": "Il cammino di Visione per accettare la sua vera identità arriva a una conclusione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7QkAqbQv2WIvGY4Oak1uG50u2lc.jpg",
+      "runtime": 72
+    }
+  ]
+}

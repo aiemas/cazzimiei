@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nascita",
+      "overview": "L'eroina a basso costo dilaga in Italia. Mentre il governo è incapace di gestire l'emergenza, Vincenzo Muccioli apre una comunità per aiutare i giovani tossicodipendenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s9gQWVO7aapummm2PcNKQIzYFSa.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Crescita",
+      "overview": "Nonostante le gravi accuse che pendono su Muccioli, l'opinione pubblica lo sostiene, così come molti di coloro che sono colpiti dall'incubo dell'eroina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ljUMBsDioL24qr4s1tk7LngDYEu.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Fama",
+      "overview": "Mentre la fama e il potere di Muccioli aumentano, anche San Patrignano si espande al di là del suo diretto controllo. La comunità deve far fronte all'epidemia di AIDS.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3x3V7E7newg4kvKs8uLfRWI3xOn.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 4,
+      "title": "Declino",
+      "overview": "Alla morte di Natalia segue un'altra perdita e infine emerge un atto di spietata crudeltà. Più tardi, l'autista di Muccioli lancia un'accusa schiacciante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wIsXVwF72O0Ux29ZL4KPrMhbpCh.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 5,
+      "title": "Caduta",
+      "overview": "I processi per l'omicidio di Roberto Maranzano giungono a conclusione. Stremato, Muccioli vede la sua salute aggravarsi drasticamente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2LVZFfJhqOk7BWU2jTdix2JzeZw.jpg",
+      "runtime": 64
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo la vittoria alle Olimpiadi Alex Schwazer sembrava avere tutto. Ma dietro la fama e la gloria, nascondeva un forte disagio che lo avrebbe condotto su una strada pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hW55b6wyGS3jg6lf7VKRg7vlH3v.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Una confessione scioccante stravolge completamente la vita di Schwazer e porta gli investigatori a mettere in dubbio le sue vittorie e a cercare possibili complici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ZX4CC3tPw4HlyceZBUam6mNBaw.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Mentre i risultati di Schwazer migliorano sotto la guida di Donati, c'è chi prova a bloccare il ritorno alle gare dell'atleta. Un database incriminante diventa pubblico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pPnrkWFdId4Z7FGX11XckwD6g7M.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Mentre Schwazer lotta per l'assoluzione in un processo ad alta tensione, cominciano a trapelare email e irregolarità nei risultati dei test.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sjjHPatCAeTKfIfYKZppFRqzdrw.jpg",
+      "runtime": 50
+    }
+  ]
+}

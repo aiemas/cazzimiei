@@ -1,0 +1,568 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La puntura di Scorpione",
+      "overview": "Tigre contrae la Febbre del Fiume, una malattia infantile. L'unica cura è il tè fatto con l'Orchidea del Sole che può essere trovata soltanto nella Valle dello Scorpione. Po e Scimmia si assumono il pericoloso compito di recuperare il fiore, ma Scimmia viene catturata da Scorpion che la spinge mediante il lavaggio del cervello a distruggere Po. Po deve ora fermare il suo amico e portare la cura a Tigre prima del tramonto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jKvmHTUENw2MbxPUJrvpXbKJ4Mz.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "La principessa altezzosa",
+      "overview": "Po è incaricato di proteggere la figlia dell'imperatore durante il suo viaggio diplomatico in visita al clan Qidan. Fortunatamente, anche Tigre e Mantide si aggregano alla spedizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iBVBtjPasfeRpQevrJajg7f1NrU.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Situazione appiccicosa",
+      "overview": "Po distrugge accidentalmente gli attrezzi di allenamento del Palazzo di Giada ed invita un genio della meccanica di nome Taotie per risolvere il problema. Po non sa che Taotie è un vecchio nemico di Shifu e questo invito è tutto quello che gli serve per cercare la sua vendetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ws4Pt4VSE9vyndFSnJlKiP2qLm.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Reazione a catena",
+      "overview": "Po fa letteralmente impazzire Tigre con i suoi modi da ammiratore mentre sono in missione per recuperare una statua per conto di Shifu. Le cose peggiorano quando vengono attaccati dal coccodrillo Fung e dai suoi banditi e devono combattere fianco a fianco. C'è però un problema: sono incatenati tra loro. Riusciranno a sconfiggere i banditi e salvare la statua?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rDnExT1sdiNVbHH3iNJIX0CV9sa.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Scorciatoie pericolose",
+      "overview": "Po impara una nuova mossa saltando la lettura di 50 rotoli sacri e finisce per cancellare le memorie dei Cinque Cicloni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r5iFLfGfweqhH0IhHCMWxvKpKZt.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "L'inganno del coccodrillo",
+      "overview": "Fung aiuta Po ad uscire da una fossa nella quale era caduto e questi si impegna a restituire il favore. Ma quando Fung chiede a Po di aiutarlo a liberare suo fratello che è stato catturato dai soldati di Jong Sung Jai Kai Chow, il Guerriero Dragone impara rapidamente che ripagare un favore a Fung potrebbe essere più difficile di quanto si immaginava.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dtcFLe5lyHP2DrWgrzYsibM69WX.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "L'eroe della città natale",
+      "overview": "Quando Po visita la città natale di Mantide, scopre che questi non è stato del tutto onesto con gli abitanti del villaggio sulla vera identità del Guerriero Dragone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vdO90PWIGo3qEtxbqu5EkWohZmw.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Missione in... prigione!",
+      "overview": "Po si reca sotto mentite spoglie come prigioniero nel carcere di Chor Ghom per scoprire dove un criminale diabolico ha nascosto un'arma estremamente pericolosa, il Sacro Martello di Guerra Lei Lang.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bwPeSt4ax7TG71XR7nedRTBVUFB.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Il ritorno di Fenghuang",
+      "overview": "Po apprende una nuova mossa impossibile senza averla mai studiata e sconfigge Temutai e i suoi Qidan. Tutti rimangono sbalorditi ed intimoriti perché è una delle Sette Mosse Proibite praticate da Fenghuang, una dei Cinque Cicloni precedenti...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rDU8ms7MsSffcx3yDSPeLcUeNrz.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Il buono e il cattivo",
+      "overview": "Po deve spolverare tutti i manufatti e le reliquie del Palazzo di Giada. Tra queste trova uno specchio mistico dello Yin e dello Yang, il quale ha il potere di scomporre una persona nella sua personalità buona e quella cattiva. Po subisce gli effetti...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/69sR7zENp4jArePwfoWkb19nRnk.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Intrighi al palazzo di Giada",
+      "overview": "Po e i Cinque Cicloni finiscono fuori dal Palazzo di Giada a seguito dell'inganno di Junji, un Maestro di Kung Fu, collega di Shifu e Chao, i tre maestri del Consiglio del Sacro Onice. Il nostro eroe la fa grossa, perché vede il Combattimento Rituale...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/golnySBub3wbzs1rvjLcrtzovUR.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "La vendetta di Rhino",
+      "overview": "Il nostro Po sta per essere celebrato come una sorta di stella delle arte marziali. Quasi tutti sono contenti e stravvedono per lui; quasi tutti perché a quanto pare c'è qualcuno che non condivide l'entusiasmo per il Guerriero Dragone, un certo Hundun",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qhCasdyoQAvkv33ExIX4whW7mKY.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Maestro Ping",
+      "overview": "Un gruppo di maiali chiede a Po di insegnare le tecniche segrete di Kung Fu. Po rifiuta di insegnarle. A questo punto i maiali banditi decidono di rapire Ping credendo che egli sia un maestro di Kung Fu. Po si mette sulle sue tracce per salvarlo...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xukmpZasQAjef10M4IwtZzKQaYi.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Il fantasma di Oogway",
+      "overview": "Po avvista il fantasma di Oogway, il quale dice che è il momento che lui lo alleni come si deve e gli insegni le tecniche avanzate. Tuttavia, la cosa è sospetta e a poco a poco emerge che dietro il fantasma di Oogway c'è Junjie che vuole avere vendetta...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oAn1TiscWTqDlLyDcNP5lRzNCdf.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Kung Fu Kid",
+      "overview": "Quando un prodigio del kung fu arriva al Palazzo di Giada, l'entusiasmo di Po inizia a svanire quando si ingelisce un po' dell'attenzione rivolta al giovane padrone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rXOl6NrU7S1fOnvAXG4wsTJAvGb.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Le signore dell'ombra",
+      "overview": "Po fa amicizia con una compagnia di ballerini, ignara che in realtà si tratti di una banda di ladri itineranti. Quando un oggetto prezioso scompare dal Palazzo di Giada, Po deve travestirsi per infiltrarsi nella band.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ucehQWg8NBtR4wJrVsF8JDsgg6X.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "Fratellone Po",
+      "overview": "Po deve prendersi cura del figlio di Taotie dopo che viene portato in prigione a seguito di un attacco fallito al Palazzo di Giada. Le sue lealtà si dividono quando cerca di aiutare suo padre a uscire di prigione, anche se si è affezionato a Po.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3wl55q3AdoxOpQl7Y40J9X3vPBF.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Il fan club di Po",
+      "overview": "Po scopre di avere un fan club nella valle, ma loro non rimangono impressionati quando scoprono che la vita quotidiana del Guerriero Drago non è così frenetica come immaginavano. Con questa nuova attenzione che sta calando, Po libera un demone per combatterlo e impressionare il suo fan club.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBkrjlGG68rfjYiaUJEkrKrN1kP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "La sfida",
+      "overview": "È il Giorno della Sfida del Guerriero Drago, e se qualcuno riesce a sconfiggere Po in battaglia prima del tramonto, diventerà il Guerriero Drago.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zsraaqrdY6tvbZ0YmfLbIpmFpXh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il maestro Yao",
+      "overview": "L'eroe personale di Shifu arriva al Palazzo di Giada, ma nel suo eccesso di entusiasmo, Shifu lo lascia accidentalmente scatenarsi mentre Temutai trama per rapirlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5NFz7uurNpRfhTth9EqXinkvrHS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Largo ai vecchi!",
+      "overview": "Quando i Cinque Furiosi escono dalla città e il Palazzo di Giada viene attaccato, Po deve contare su una squadra di anziani giocatori di Mahjong come supporto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/362dPpI2HRUZhy8I3uKaYmvXxTE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Una vecchia gloria",
+      "overview": "L'eroe del kung fu di Po arriva in città per un incontro di esibizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bPuOBhpyleidQoLCzElnW1FNBbv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 23,
+      "title": "L'amore fa male",
+      "overview": "Po organizza una serie di appuntamenti falliti a suo padre, il signor Ping, solo per scoprire che il signor Ping ha già una fidanzata. La felicità di Po per suo padre dura poco quando scopre l'identità della donna misteriosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mFueSlmtJVpeqcC9w78Ae49q2Ql.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 24,
+      "title": "Il trofeo del guerriero",
+      "overview": "Po deve trovare un trofeo da Guerriero Drago fantastico per la Sala degli Eroi o essere umiliato davanti a tutto il villaggio al prossimo Festival dei Guerrieri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c6leEvZQL5fzMYGHlXv4ejCUPfF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Padre furfante",
+      "overview": "Quando il padre truffatore di Shifu torna in città, Po si ritrova nel mezzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sdNRlsnZV9i784jezQirEED4smw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Un fratello scomodo",
+      "overview": "Gli abitanti del villaggio sono indignati per una serie di furti nella Valle della Pace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/noHKtjjj9MgRACw9uDnVI8t2rR9.jpg",
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Asilo nido Kung Fu",
+      "overview": "Tigress deve fare da babysitter a un bambino separato dai genitori. I Banditi Coccodrilli stanno cercando di rapirlo per un riscatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6UzVze63DLYKksFtk10TOppuS9w.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Realmente incapace",
+      "overview": "Po accetta la sfida di addestrare un membro amabile ma goffo della famiglia dell'Imperatore. Tuttavia, l'addestramento di Po sarà sufficiente a proteggerli entrambi dai malvagi disegni di un traditore tra loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AqyubpbQbISu12eSHAsiWSlPDon.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il generale picchiatello",
+      "overview": "Durante una visita a un famoso eroe di guerra di nome Generale Tsin, Po scopre che il generale in pensione ha perso la ragione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/osT5iE3fv1JZSvja3ZeZ3LFNtPv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Po e i fantasmi saltellanti",
+      "overview": "Costretto a passare la notte vicino a un cimitero dove ha accompagnato Shifu per verificare voci di apparizioni inspiegabili, Po si troverà a tu per tu con un Fantasma Saltellante. Nessuno gli crederà, ma quando Shifu viene rapito da altri Fantasmi Saltellanti, i Cicloni dovranno fare fronte comune per salvare il loro maestro da una cospirazione ultraterrena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f2rrVJBhYuKInq7J25Km5gRtsa7.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Le scarpe magiche",
+      "overview": "Nel tentativo di evitare l'allenamento, Po compra delle scarpe incantate che intensificano le sue abilità nel kung fu. Sfortunatamente per Po, le scarpe magiche sono malvagie e presto metteranno lui e tutti intorno a lui in grande pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/U7G0uOGezrjMabA54GEMH2j8ki.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Nemici per la pelle",
+      "overview": "Dopo aver inflitto a Taotie un'altra umiliante sconfitta, Po è inorridito nell'apprendere che il facocero malvagio ha avuto un vero e proprio crollo nervoso. Po è determinato a guarire il suo spirito e Taotie è desideroso di cambiare i suoi modi malvagi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fOpmvxmwilwsG60RMKn7VcfPyNa.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Operazione dragone (prima parte)",
+      "overview": "Po e i Cinque Furiosi affrontano la loro sfida più grande finora: una creatura soprannaturale invincibile ai poteri del kung fu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uVcq5RWS4eRSqq8uOivi8Mmrnl9.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Operazione dragone (seconda parte)",
+      "overview": "Po e i Cinque Furiosi affrontano la loro sfida più grande finora: una creatura soprannaturale invincibile ai poteri del kung fu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z3VmjqeImed0qrcpGnXXdTe5U2V.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Una scomoda parentela",
+      "overview": "Po è l'unico infelice quando Peng torna in città, perché Po sa chi è lo zio di Peng.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3whsH4eM7rbBzC8ZFDItdOzgeMD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Un regalo prezioso",
+      "overview": "Quando l'amico di Po, Peng, torna nella Valle della Pace, tutti sono entusiasti... tranne Po. Quello che nessun altro sa è che Peng è in realtà il nipote di Tai Lung. Ora Po deve ammettere a Peng che ha fatto lo skadooo di suo zio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ETQwVKydImUbrRY59Yi4KNjrBL.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Il sostituto di Shifu",
+      "overview": "Con l'avvicinarsi del Festival Invernale annuale, Po non ha abbastanza soldi per comprare a suo padre il regalo fantastico che merita, così accetta un lavoro come cacciatore di taglie per catturare un pericoloso evaso e ottenere la ricompensa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/apEqf9CSVu6PgfxPYTXVifUSWEm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "L'esercito di terracotta",
+      "overview": "Un fallimento dopo l'altro costringe Fung a tornare a lavorare col padre, dove, per caso, ritrova l'antica formula segreta per far vivere un esercito di terracotta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uYHVPyX5bCjGFcNO6tYR3UaD3D1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "I Globi dello Spirito del Maestro Ding",
+      "overview": "Tigre, dopo essersi accorta che Po è migliorato al punto di riuscire sempre a battertela, comincia a nutrire una grossa invidia nei suoi confronti. Libera quindi i Globi dello Spirito...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i0QSWSeoxUeFzrSIz1mPEJaLFAV.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Giochi da grandi",
+      "overview": "Po e Mantis visitano l'equivalente di un antico Comic-Con cinese, dove l'entusiasmo da fanboy di Po sfugge al suo controllo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qmz5gmBzGzykwNLAPnH8sxpRuRt.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Solo un invito",
+      "overview": "Po è triste quando scopre che tutti sono stati invitati a una cena tranne lui, a causa delle sue scarse maniere a tavola. Shifu riuscirà a insegnare a Po la corretta etichetta E a sventare l'attacco del malvagio Temutai e del suo esercito?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zTr4WYypNIrPVk0m7PnMklfJzW0.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Lo sconosciuto della notte",
+      "overview": "Quando il kung fu viene vietato, Po si dedica a indossare una maschera per combattere il crimine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dradM3x89x5IM4heKAhEPd02btH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Ambasciator porta pena",
+      "overview": "Po e Tigress devono rintracciare e fermare un messaggero che consegna un rotolo che potrebbe spingere la Cina in una guerra totale!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h1qLezavkAyJ1gL8FVFqPbusXmc.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Addestramento al Palazzo di Granata",
+      "overview": "Quando il Maestro Mugan del Palazzo del Granato decide che ha bisogno di un nuovo Maestro di Kung Fu, Tigress si offre volontaria. I Cinque Furiosi saranno meno uno o Po convincerà Tigress a tornare al Palazzo di Giada?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ntJHERZMnuFGLFW9SIcXbbvG7mx.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "La vendetta di Fenghuang",
+      "overview": "Po cerca di aiutare Crane a riconquistare il suo \"mojo\" dopo essere stato umiliato a un evento di beneficenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AiYkEtFeG37d6hHbU8JzJtfmDzT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il museo segreto del Kung Fu",
+      "overview": "Con Po e i Cinque Furiosi l'uno contro l'altro, Shifu li porta tutti in un viaggio disastroso in auto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oSZ7GzV8cx4iQXNHjlSJjT8hD9W.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "La sposa di Po",
+      "overview": "Po salva una ragazza da alcuni banditi, solo per scoprire che è fidanzata con il Guerriero Drago.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wGWabdPaR3JO3eNNHcIWFmwhOwm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "I sei cicloni",
+      "overview": "Il Maestro Chao visita la valle per supervisionare un Torneo. Shifu è convinto che Po e il Maestro Chao vogliano sostituirlo. Il vecchio nemico di Shifu, Pai Mei, arriva nel mezzo del torneo e minaccia di distruggere Shifu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tfllrbjCEUMQjpa5dbUWD6zGe3g.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Una mamma iperprotettiva",
+      "overview": "Quando la madre di Crane visita la Valle della Pace, Crane chiede ai suoi amici di aiutarlo a tenere un segreto da lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tSYuE2d5vUGV4R1x7c3ZkFZda61.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Scimmia innamorata",
+      "overview": "La madre di Crane visita la Valle della Pace. Crane rivela a Po che sua madre odia il Kung Fu, quindi le ha promesso che non avrebbe mai avuto nulla a che fare con quello. Crane chiede a Po e agli altri di aiutarlo a mantenere il segreto dalla madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xZU8LBgTRKqRNnpS8P16dQPJQdq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Arriva il Qilin!",
+      "overview": "Dopo che suo padre lo porta a caccia all'oca, Po si imbarazza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hDLoJ1HC4TgqPAJRjxriqlMhmj4.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 26,
+      "title": "Grande a dismisura",
+      "overview": "Mantis ingerisce una pozione di crescita che lo rende enorme e mette involontariamente in pericolo sé stesso e i suoi amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/85JHziKfrEgXOO8UAML7iF6gxYw.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La Ex di Shifu",
+      "overview": "Quando l'ex fidanzata ladra di Shifu visita il Palazzo di Giada in cerca di redenzione, Shifu capisce rapidamente che vuole più di un semplice perdono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9P9zXMIekaNnMaOJWEyE0IfxGIt.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Il ristorante di Hundun",
+      "overview": "Hundun apre una bottega di noodles nel villaggio, minacciando di far fallire il signor Ping.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7D8KR0L7kqv6o3gTLl3qMPQeBNZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Un nuovo figlio per Ping",
+      "overview": "Po e il signor Ping devono sistemare le cose quando due banditi coccodrilli litigano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hb9gDpl7g131Sjf6St0Ub9Liurw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Il nuovo potere di Po",
+      "overview": "Po viene colpito da un fulmine che gli conferisce il potere di leggere la mente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/52A6eiRxKgTR65m6IPps9RvrEzl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Meraviglie e domande",
+      "overview": "Il Maestro Yao annuncia che chiunque gli porti una nuova meraviglia potrà fargli una sola domanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zr1uUcyyAdBhEPiKip8sOcTKtVr.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Il Clan delle Valve",
+      "overview": "Nonostante le obiezioni di Po, Shifu chiama un gambero samurai per aiutare a sbattere un cattivo giapponese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zEIpGoRGzEOqj3hLQg8l7Y6AdPs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Silenzio!",
+      "overview": "Shifu suggerisce a Po di fare un voto di silenzio per aiutarlo a concentrarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rkiJ3tf0QcLBoriIWr2YD0iiCxS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Dente di serpe",
+      "overview": "Gli abitanti iniziano ad adottare un sentimento anti-serpente quando Fu-xi diventa rinnegato e attacca la Valle della Pace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zZyrPjDDhvaDPtLarsud20Peo6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Il boss della zuppa",
+      "overview": "I teppisti locali amano così tanto la zuppa del signor Ping che la bottega di noodles diventa un ritrovo per i cattivi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dtleNsNoUrVRxZYyjXn9IGMSkqs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Piccoli furfantelli",
+      "overview": "Po fa amicizia con un gruppo di giovani (e adorabili) orfani—che stanno anche rubando denaro e merci agli abitanti del villaggio. Po riuscirà a riformare i ragazzi o cadrà nelle grinfie del loro malvagio leader?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fl9uP4CU2mPpypArum9JAxc6qEl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "I nuovi Cinque Cicloni",
+      "overview": "Stanco delle sue continue lamentele, Shifu mette il pigro Po a capo dell'addestramento dei Cinque Furiosi. Le cose peggiorano quando i Banditi Coccodrilli ricevono addestramento da un misterioso maestro di kung fu e diventano i nuovi eroi della Valle della Pace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vVbf5EIjNEBbmgfgJfmYkaWvdU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Un picnic per sempre",
+      "overview": "Po è sospettoso quando Shifu torna con la sua ex fidanzata malvagia, Mei Ling.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q4kJ8XvOkcAeZSj1eXY1x0tGFRd.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Il Club del Kung Fu",
+      "overview": "Shifu manda Po a chiudere un club di combattimento clandestino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5SiRDFHsEm65zagBwKRZbET0qbc.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Razzie al villaggio",
+      "overview": "Po e i Cinque devono fermare i ratti rubatori di cibo per porre fine a una carestia, ma la debolezza di Po per il cibo potrebbe ostacolare la missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8YZZlxRwfJ4gfnpJVCNpTuBTIvl.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Indietro nel tempo",
+      "overview": "Po scopre i semi di Shuyong: oggetti magici che possono effettivamente riportare l'utilizzatore indietro nel tempo. Dopo che Po disobbedisce a Shifu, il malvagio Fenghuang ruba uno dei semi, mettendo in pericolo il mondo intero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ltyE2j6unBHn9A2gdLWmSXAr5YN.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "L'Accordo Eterno",
+      "overview": "Po e i Cinque devono fermare una carestia portando alla giustizia una banda maniacale di ratti ladri di cibo. Ma, la debolezza di Po per il cibo lo allontanerà dai suoi amici e dagli stessi abitanti del villaggio che sta cercando di aiutare?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lATEYs2933HtlY59Jc6kTUZjd6z.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "I Cinque Grandi Segreti",
+      "overview": "Segreti mistici vengono rubati dalla testa del Maestro Yao, così il maestro si rivolge a Po per chiedere aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A7UqoSfwJWexepXofx0UIZhUkfG.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "Il vero guerriero dragone",
+      "overview": "Po e Monkey scoprono un piccolo villaggio e incontrano un impostore che sostiene di essere il Guerriero Drago.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oftmcuAtr9lw96Q6pVe4cYO3dCq.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "Rivolta giovanile",
+      "overview": "Bian Zao ruba poteri magici di fulmine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3W8tUrfxqar2KzDmkJQ4pkr64aI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "Messi alla Po-rta",
+      "overview": "I cinque furiosi lasciano il Palazzo di Giada e si dirigono per conto proprio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qRuI1wkAj0IDp7U1eC6CZzHWRrx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Po il coccodrillo",
+      "overview": "Po rimane con l'amnesia dopo un colpo alla testa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b7wRDzwt2qegRpSwbSSVxXY3TOF.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 22,
+      "title": "CampPing",
+      "overview": "Shifu e il signor Ping competono per attirare l'attenzione di Po.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rTjW5ex1uILd4TqYmdc2aK96k8Y.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 23,
+      "title": "Ricerca inutile",
+      "overview": "Zeng lascia infelicemente il suo lavoro al Palazzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nj7T7ryBM3kfDQTpjMTuERpatHv.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 24,
+      "title": "I primi cinque",
+      "overview": "Po organizza una riunione per i First Furious Five, e l'eredità eroica di Shifu viene messa in discussione durante l'incontro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xyHEqfYeXFF1H735hXiyuudKStE.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 25,
+      "title": "La pazzia del Generale Tsin",
+      "overview": "Il generale Tsin ha una teoria del complotto sui punteoni del riso alieni che stanno conquistando il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iXIEsALUidPa64K6qhef6Ed9w70.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 26,
+      "title": "Un bullo per Po",
+      "overview": "Il generale Tsin ha una teoria del complotto sui punteoni del riso alieni che stanno conquistando il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cyRQlvbqoZGJTUU3q4QNEPui6fA.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 27,
+      "title": "La scelta dell'Imperatore (prima parte)",
+      "overview": "Po diventa capo della Sicurezza Imperiale quando Lu Kang torna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4rTU3y0pkX4LSTWFLODUzIHKeXI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 28,
+      "title": "La scelta dell'Imperatore (seconda parte)",
+      "overview": "Po diventa capo della Sicurezza Imperiale quando Lu Kang torna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t4la22Qn1VNrZbuhZ7H6eAoYOcB.jpg",
+      "runtime": 21
+    }
+  ]
+}

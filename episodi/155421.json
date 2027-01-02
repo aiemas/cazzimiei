@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Agosto 1944. In una Saint-Malo occupata dai nazisti, Marie trasmette via radio durante un raid aereo: un atto punibile con la morte. Il giovane soldato tedesco Werner è in ascolto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8JwfriiXedd5MUxuwaBDmakvHQy.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Durante un intenso interrogatorio Marie rievoca l'invasione nazista di Parigi, mentre Werner ricorda la fatidica visita di un ufficiale delle SS al suo orfanotrofio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tjL5G0vTNVQmYOTqiSJ1HO3xifM.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Una volta ottenuta la fiducia di Etienne, Werner gli racconta del suo passato tormentato e dei suoi legami con l'onda corta 13 e 10. Daniel fa di tutto per ingannare la Gestapo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bl7EfZkdUr4no9nHIkeTTtHfVXd.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Infuriato, Von Rumpel fa un tentativo estremo per trovare il Mare di Fiamma. Sotto il fuoco d'artiglieria e mentre gli americani entrano in città, Werner corre in aiuto di Marie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ocwnA7qsYGxhJzwHCWd782yw6nA.jpg",
+      "runtime": 53
+    }
+  ]
+}

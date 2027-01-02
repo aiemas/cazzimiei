@@ -1,0 +1,942 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Beverly Hills",
+      "overview": "Spencer James, ragazzo di un quartiere povero di L.A. con la passione per il football, viene reclutato da un liceo di Beverly Hills proprio grazie alla sua bravura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qPCPgjeCH3ZNS0vH5x6rnPyyk6p.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "99 problemi",
+      "overview": "Spencer si è trasferito a casa del coach e questo continua a scatenare gelosie da parte di Jordan, che si sente non apprezzato dal padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/212a6CoGFBqaKMAlZGAemjRaMjX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Tutti per uno",
+      "overview": "Spencer capisce alla fine cosa vuol dire far parte di una squadra. Il padre di Jordan decide che è tempo di far conoscere al figlio il suo difficile quartiere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qBWXAVvBO1Gkx4TBN4lXWWIEqv9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il bonifico",
+      "overview": "Spencer comincia a integrarsi con la squadra e la vita a Beverly Hills. Durante una festa a casa di Asher, Spencer viene coinvolto in una particolare partita di poker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xaRWzke1IiY51kqsFuxNgaASWdg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Tutto ciò che abbiamo",
+      "overview": "Le indagini di Olivia e Jordan sul misterioso mensile versato dal padre Billy a un indirizzo di Crenshaw, li portano a conoscere Willie, il nonno paterno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eep97IlZ5cIXYWsf98RdB3z3tqq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "La scelta è tua",
+      "overview": "Layla cerca di recuperare il rapporto col padre, ma ancora una volta rimane delusa. Olivia vede Spencer e Layla che si baciano, e questo la farà piangere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qEKsUWzSii7QwTG7joexT4puSsB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Una serata indimenticabile",
+      "overview": "Gli studenti della Beverly High School si ritrovano al gran ballo della scuola alla vigilia di un'importante partita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4vr2hC2cCqKKoXNBQqY1iOpVX8n.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il raduno",
+      "overview": "Tra Jordan e Billy i contrasti sono sempre più forti perchè il ragazzo si dedica più alla sua vita privata che allo sport.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6iQY024cFCTpzsge9vWwf27PCcR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "A testa alta",
+      "overview": "Billy e Spencer vengono eletti migliore coach e migliore giocatore dell'anno del campionato di divisione. Ma Spencer è sconvolto dalla morte di un suo amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6w0lKTdkc3rhSImO17DDqv45XZ3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "La petizione",
+      "overview": "Spencer vuole a tutti i costi tirare fuori Coop dal giro nel quale è entrata. Ma Coop gli rivela che è stato Tyrone a far uccidere Shawn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pY0FcEPdaB7gGg9kp3bGeQz2H8V.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Osservati speciali",
+      "overview": "É il giorno decisivo: gli atleti mettono in mostra le loro qualità davanti agli osservatori inviati dalle università per i futuri ingaggi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tV8l8jl29Q9Efs8ZjviINpBkvgZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Tanto tempo fa",
+      "overview": "Olivia si sente trascurata dalla sua famiglia e rischia di ricadere nella droga. Ma per fortuna Layla e Jordan la salvano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/etoNB7UIbNGT2Xp52Np0ZaHB1H4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Sotto pressione",
+      "overview": "Nella prima partita dei playoff Billy decide di lasciare in panchina Jordan perchè non lo ritiene capace di reggere la pressione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5fzWeMlaMQ8CfrbDuPFW951kf98.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "La verità",
+      "overview": "Spencer decide di organizzare una festa al parco per il compleanno di Dillon e questo fa andare su tutte le furie Tyrone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ng0XvVRVnKuMr6v2iMpSith6AEc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Un segreto ben custodito",
+      "overview": "Coop cerca di mettere in cattiva luce Tyrone, e poi lo avverte della \"spedizione punitiva\" contro di lui per spingerlo ad andarsene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2fUjECVxBQ5vrobTXoUeYN6vPfM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Championship",
+      "overview": "La finale del campionato si avvicina, gli Eagles dovranno giocare contro i Crenshaw e questo è motivo di grande angoscia per Spencer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNGZq3jY23Ie01yv0TXl7NrjPFM.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "La scelta",
+      "overview": "Spencer, dopo la vittoria del Campionato con gli Eagles, decide di rimanere a vivere a Crenshaw e di giocare per la squadra che allenerà suo padre Corey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iKlsP3kfDHYAZFezVba60UB5DMv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Parole in musica",
+      "overview": "Spencer non riesce ancora a decidere per quale squadra giocare e quindi evita suo padre. Gli Eagles, abbandonati da Billy, non si allenano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6FIz51dnyqpQvxj9O8jAUyQJxhC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "L'ultimatum",
+      "overview": "I rapporti tra Jordan, Spencer e rispettivi padri sono sempre più tesi. Jordan fa una vita dissoluta e non partecipa agli allenamenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yAk652vAlZCU1wBv8qIBbKxC8xd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Un tuffo nel passato",
+      "overview": "In occasione dei 25 anni dal diploma, a Crenshaw ci sarà una rimpatriata a cui parteciperanno tutti, compreso Billy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lWSlvKMw2d4RzQ7Q5MgZaljpCrw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Festa a sorpresa",
+      "overview": "Spencer, Olivia e il padre di Layla sono ormai certi che abbia bisogno di cure psichiatriche. Layla non gradisce l'ingerenza di tutti nella sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/83TxCtj33PS3j2HWjVBC4E8SWt8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Le difficoltà della vita",
+      "overview": "Cliff ha deciso di lanciare la squadra con interviste e video degli allenamenti e di quanto accade dietro le quinte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vWv9pAu5cg2R8BKYB0fpMp5aBqt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La baita",
+      "overview": "Grace, Spencer, Dillon e Darnell decidono di andare a cercare Corey perchè non affronti la malattia da solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lWRBw6a41EDKPnVT9PhcmiPBnPp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "La vita va avanti",
+      "overview": "Dopo la morte di Corey, Spencer è molto provato e non riesce a gioire neppure del fatto che probabilmente sarà fra i primi 300 giocatori del paese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ykbI2cxCZo0cTpQWteWTHnVIDgx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Una di quelle notti",
+      "overview": "Da quando Spencer ha lasciato il football lavora giorno e notte per pagarsi il college e Dillon sente molto la sua mancanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/50FsOCWjzRiY5hCUM0w2UNBSHtV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il ballo delle debuttanti",
+      "overview": "Spencer si offre di accompagnare Olivia al ballo delle debuttanti dal momento che Asher non può farlo a causa degli allenamenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5eFKc0vGi1etDuBLACmCEKlYLIY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il bivio",
+      "overview": "Spencer, portato in ospedale, è vittima di un comportamento razzista da parte del medico del pronto soccorso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vcR3yQfcfTvIx7Zv48OUlhUsYq6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Chi vivrà vedrà",
+      "overview": "Spencer non è ancora pronto a tornare sul campo, e gli sponsor che avevano mostrato interesse nei suoi confronti fanno un passo indietro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gM13O7rCP3THZXBMXzkEKL7U4d.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "L'unione fa la forza",
+      "overview": "Tyrone è tornato in città intenzionato a vendicarsi di tutti. Spencer vuole ad ogni costo ricominciare a giocare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/doinUusJuPzhqjbthzctRpDInrY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Un'altra chance",
+      "overview": "Coop, dopo aver scoperto che Patience ha gettato nel fiume la pistola che avrebbe potuto scagionarla, decide di costituirsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rLbReuL9JUlyV2pj29PpkFxyOUG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "La resa dei conti",
+      "overview": "Quando il padre di Layla le offre un contratto, Coop rifiuta e chiede a Layla di creare una sua etichetta e di scritturarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ecIDcXacwRiWPdjMd99FI4CBeKJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Decisioni",
+      "overview": "Billy è sotto indagine per aver nascosto che Asher faceva uso di steroidi, perciò gli sponsor non lo vogliono più come coach.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ymgu9C7RHIFPW5WJ9cCkWqcH1ek.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Stagione dopo stagione",
+      "overview": "Spencer torna a giocare nella squadra di Crenshaw e Billy accetta di allenarla. In un'intervista però, Spencer fa delle dichiarazioni che feriscono i suoi ex compagni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kOC4qxGNCzmy3X6YAmCt2KLwOxw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Decisione difficile",
+      "overview": "Dopo il trasferimento di Billy a Crenshaw, arriva il nuovo coach degli Eagles: il fatto che sia una donna suscita grande perplessità nella squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lJIFId33t8gML3u3aPTzF5BtG1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Aspettative tradite",
+      "overview": "Le squadre del Beverly e del Crenshaw sono pronte a giocare le rispettive partite di campionato. Layla e Simone tentano di riappacificare Spencer e Jordan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8sN9F061pIWmuQSGLMCZV5kX9Gc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La mente gioca brutti scherzi",
+      "overview": "Durante le sedute di psicoterapia, il dottor Spears spiega a Spencer che per superare il trauma della sparatoria deve identificare il suo \"punto di blocco\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aicBCyDAOpvsLrMAePbZl9ERlmo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Punto di blocco",
+      "overview": "Durante una partita Jordan si infortuna e il medico sospetta che ci sia un trauma cranico, perciò deve uscire dal gioco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6x9bG6FDCqn1LJfrjtOEK8wAxQR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Pene d'amore",
+      "overview": "Spencer decide di recarsi da solo alla baita di famiglia dove è morto suo padre, per svuotarla. I suoi amici gli fanno una sorpresa e lo raggiungono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dkklUKxbkaBJ0uFqn6g6t4xCecO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Tutti a Las Vegas",
+      "overview": "Durante l'estate vanno tutti a Las Vegas per assistere al concerto di Coop, tranne Olivia e Asher. Olivia decide di fare una sorpresa a Spencer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tLsoXm0HEsCQtY9iZ6aQaceS3IF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Re e regine",
+      "overview": "Spencer confessa a Layla il suo amore per Olivia e i due si lasciano. Mentre va a giocare con Dillon, incontra Jabari, uno studente da poco uscito dal riformatorio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/57VCGwoqJEY0KWo8oqlSF1xffZZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Niente segreti",
+      "overview": "Durante una cena a casa dei Baker, Spencer decide di confessare che Olivia la sera dell'incidente era ubriaca. Billy e Laura ipotizzano di rimandarla in riabilitazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nyDqDOn4md64HKQnbHQ8Y0H00Zj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Touchdown",
+      "overview": "Olivia inizia a partecipare alle sedute di riabilitazione. Qui incontra Joy, che lavorava come infermiera nel centro di riabilitazione dove era stata, e che la tratta duramente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Onvl4g0c0SV04yJQFtytyflROT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il quadro completo",
+      "overview": "Jordan, dopo aver saputo che non potrà finire il Campionato, cade in depressione: gli amici cercano di scuoterlo, ma senza riuscirci.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3BETncQKauGnIRRTRWPzTibNLe4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Lotta al potere",
+      "overview": "Laura vuole far annullare il matrimonio tra Jordan e Simone, mentre la famiglia di lei si oppone perché lo considera disdicevole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nrnr34CkhNWzGxaZ2S8g3BQ0qGj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Festa di laurea",
+      "overview": "I poliziotti responsabili della morte di Tamika vengo licenziati, ma Olivia vuole continuare a combattere perché vengano arrestati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/foBtpwJDl4PrKoSoTPihr39lTOC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Un gioco da ragazzi",
+      "overview": "Il giorno della sfida con i Westlake si avvicina, ma Chris, il quarterback dei South Crenshaw, deve partire all'improvviso dopo la morte della nonna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kxsME8gYWzlRZMXBBYL7GNNwfJn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Serate particolari",
+      "overview": "Olivia tenta di riconciliarsi con Layla invitandola a casa sua, ma lei si presenta con Carrie che si è trasferita a casa sua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2DjuiH6RZFP7s8AEMCpmavruZtx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Legami indissolubili",
+      "overview": "Preach, dopo aver scoperto di avere una figlia, la frequenta di nascosto dalla madre Monique. Spencer e Coop si riavvicinano durante la festa di Patience.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mmFn3UaBzlM555L7xv1RjO6OmdD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Homecoming",
+      "overview": "Jordan, Simone, Olivia e Spencer vanno a Bringston a trovare la zia di Simone e a visitare il college afroamericano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cHnqypwbpKixMWSJhlnawctOuCo.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "Atmosfera d'amore",
+      "overview": "È il giorno delle nozze di Jordan e Simone, ma la sposa non è più convinta di volerlo fare, soprattutto per la decisione di Jordan di andare con lei a Bringston.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Dh3CgLmY26zS0kHvMkwMRKRLB9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Colpi di scena",
+      "overview": "Coop sta per partire per Las Vegas non con Preach e Layla, ma con Andre e perciò chiede a Patience di accompagnarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oQfijTw9obrK3OKhk4gHcex3WRh.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Eroi a tutti i costi",
+      "overview": "Coop è in fin di vita, ma alla fine ce la farà. Carrie cerca di suicidarsi coinvolgendo anche Layla, che però riesce a convincere la ragazza a non farlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tknJ1l0FNzs7coTZvwuCA18EdH4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Sogni infranti",
+      "overview": "Olivia è risoluta a mettere pace fra Spencer e Billy, soprattutto ora che Spencer è ufficialmente il suo ragazzo, ma suo padre è un vero osso duro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eBdMs5z10gbnnm0ht2EncNuxylp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il senso della vita",
+      "overview": "Spencer si sta preparando a partire per Toledo grazie a una promozione anticipata a scuola e Olivia è preoccupata perché loro due non hanno ancora fatto l'amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b3WwpozB7tp8s1mmIKNpzxDmr7j.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La grande occasione",
+      "overview": "Si gioca il Platinum All-American e il Coach del Toledo State viene ad ammirare il suo nuovo acquisto: Spencer James.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7TzlH1ISkJ9xPgb2vGmE080yPY9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Un ragazzo speciale",
+      "overview": "Billy organizza una selezione dove invita alcuni dei migliori coach del paese perché i giocatori trovino una borsa di studio per qualche college.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gNcYk21seMzjGcPYF8hI3GF78wi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Le capsule del tempo",
+      "overview": "I ragazzi dell'ultimo anno festeggiano la vicina fine del liceo, prendendosi un giorno di vacanza dalla scuola. Spencer ha organizzato una fuga romantica con Olivia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j2rIMcw5BTKYEwfjBoFzrtIOeEi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il ballo di fine anno",
+      "overview": "Sia la Beverly che la Crenshaw stanno preparando il ballo di fine anno, ma la palestra del Beverly si allaga e la Crenshaw gli offre di unire i festeggiamenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pE01eQPbCTvxXjEZwmpMCgCzB83.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Nessun colpevole",
+      "overview": "Il Consiglio della Beverly vuole a tutti i costi trovare il colpevole e minaccia di espellere Spencer, che si rifiuta di indicare il vero responsabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9i2HaorR1fGOYBswpfjPoKpFQJ0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Solo per soldi",
+      "overview": "I ragazzi sono tutti in vacanza e cercano di divertirsi il più possibile. A Spencer viene proposto di sponsorizzare una palestra, senza ricevere alcun compenso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AohLLm55ScEo02si9mgVWGpl9NN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Dalle sei del mattino",
+      "overview": "Spencer ha difficoltà a seguire i ritmi del programma di allenamento e il nuovo Coach non sembra avere simpatia per lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nBWaZLCTYx80liixvfkn2lUeIMr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Ad interim",
+      "overview": "Spencer non viene scelto nemmeno come terza riserva e quindi non potrà giocare. Questo lo rende molto nervoso ed è inevitabile che litighi con Olivia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9PESrVLYx2lkNuDPK75HrKRJtQL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Caso chiuso",
+      "overview": "La Commissione di Ricerca assegna una nuova Preside alla Crenshaw, ma Billy è risoluto a mantenere il suo posto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6D6zJ9zW7D2rjYRtS5FVQB0gCZq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Conquiste difficili",
+      "overview": "I titolari della squadra chiedono a Jordan e agli altri inquilini della casa di fare una festa: è il dazio da pagare per le matricole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fUMrIKfxGUMadaxQGzbFiRRacuX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Cambiamenti",
+      "overview": "Spencer fa la conoscenza di Davita, una calciatrice che cerca di convincerlo a entrare nel mondo delle sponsorizzazioni e del marketing.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tUcCh2B96X2QmqmHPCcAB3EQAgy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Vortice di potere",
+      "overview": "Olivia continua ad interessarsi alle sponsorizzazioni e agli effetti negativi sui giocatori, mentre Christel la invita a scrivere su qualcos'altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Za6UqOQJMlNJBAvUlNaz5zGwDp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "La forza delle origini",
+      "overview": "Spencer deve creare un suo brand e cerca aiuto fra i suoi amici per descrivere se stesso. Dillon è depresso perché un insegnante ha sminuito il suo talento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sOh6PlVhpVGDdOL9bjGxD7vjCRO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Un po' di gloria",
+      "overview": "Spencer comincia a ottenere un po' di gloria, a discapito dei rapporti personali. Jordan non gli perdona di aver definito Waters il miglior quarterback del Paese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5M3c2W1QRhNKSD4dRqwF6ahLzwr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Niente segreti",
+      "overview": "Simone torna a sorpresa in città, ma si rende conto che tra Jordan e Layla sta nascendo qualcosa: prima di ripartire decide di mettere fine al rapporto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z6E1FPRkRd4eUEq2fgdpgxmkhG5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Festa con delitto",
+      "overview": "JJ organizza una festa di Halloween molto particolare, in cui tutti interpreteranno se stessi dieci anni dopo e dovranno scoprire l'assassino di JJ.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pulnpOt04eXQ7aA2zolrYmyuYJS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Bicchieri di champagne",
+      "overview": "I contrasti fra Olivia e Spencer aumentano quando si scopre che è stato Wade a inviare la polizia alla festa di Halloween.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cjfcpTz4r9E8iLbJy96SZxuiI0j.jpg",
+      "runtime": 43
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "La vigilia della vigilia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/be2UU82Z1GZ9eV612eeceadLVTo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "La forza della determinazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lJ1K5EvSkGYZS4RfXe7DnlkLMJb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nqxkvIo5ZA0ReRRsfCWlN0BDxff.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hOD4TpXVAyq5Q37sV9TDbHpmHRw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fYWVbmGJNhLTS51Z1ohIe1T7BLk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sJ5EqMzXhA5tMAmNh94NvSciglX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v0LLZFr0k0SudLD1JVN9LAJfOj6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kWOZwEng1Y7r3buvs1XrD3hXwUG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/536hMclcvnlepc6Z15i8nAyMsNV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iEoW1pDAu1j7deI8wattOCY4sxm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqCiWL0HzPkui1LWkE1LPgZeqpf.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pZBdilPi4hKd926ZxoM7AUEKAZI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iuhHPZaGHAVSY8E6TEGTrk2FJFx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vNl5XAVj7Ufx1IZNHgKWfVVy0KA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7dJ8merupDJ9Y21mpHqdkcWj7w8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aFqKW498Q5cUff0aP6eCRV69649.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xNGsM5FqXzvbnHkVGTYGXU2VaTa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wGmeBJaKj2dzgDvhBNcwQ1Xuo3q.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5fEfeZTBCVfdb09UkyixQGGU8xb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AbgDBfeZMN0oVm2Vdbh15r0Ne3s.jpg",
+      "runtime": 43
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rLrpyEpmw3hDWKlY0rU6KWFJHu4.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3gbCCudYMs3DW3rC5g8gKuRu4pE.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iGV6ubdVHJw8R58h9pDqrirRUig.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sF1WZeHIxU2Q1Wevtnj21JlUqI3.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f0kZjf0LAr7krlk4bcbAhGGIsEG.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8snqqGRcyOzyUXVjQaaKlZJcWnD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aLYpEKEh9zdSg0ocdaQHLEk3mhg.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pytQvsqEegG2NH8nOT8ON1K4g3f.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hdqKnX88MUeufKITKMoe3lnGE4d.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h64XiSEwC82SaLX8NsFbRupWgnb.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eRkhvvDZtguy9DmMYdEzYVcvV5W.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gvtcsNAlGnn7w4lkCzOXqoWXXoy.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bMJ6G5k5ufnTwCNxuD0qe3jPIHw.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q5YBD1uvxEIcBVIfwpoCk4iNC5X.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oekJfOtJqkoxFMe2tXumqjfdXfA.jpg",
+      "runtime": 42
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hgrm2Un0G7JIBfIIjk9aZ56uJkI.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o7FoAOjzKzOs4kc86x0q3TZt7Oa.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5KAHHwiSyHcTU6slFkV576evQlv.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3jrl3iwyWx8bgVpmmNf8ZlW6mV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2C65L6ET6uqZScXIoOzUwr3RxCt.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jFxqfgBtOA3EnqLPjPB6g1bP1pN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x8iWv3d0CHKX0vQg5xZ1yZTXFAC.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i5TtGWOxMZNAQLYVIgvh433bDgD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xLPO0ynIr4dkINua1BZfRiklsnO.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jdvxLhYiXzemOiRHIgs5gFJuvX9.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tF3nzy4PyE98ZRTtmxBTaTv4cvw.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kY53dsYs7QF7n6c5ofLhYdIzFVJ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vGvqq3d6uufQZCL8oMUdwuTZjis.jpg",
+      "runtime": 42
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xjESkY0fswNwxuQ76iNAsfjM5kR.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3IeE5UC44uERo5sVoUYMAywkHz6.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2DoBpDKrDbVTZsnCweYdJxS2iNg.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g8ZrvIvQtvPfQpzf7kXekXtsykY.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vTEwfw3eW57e1RTFkkY8uAPDxcJ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6nprqylgJrJCcNIv9pnPUUhmzC1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tF7HwbkWRvT0V9Zm9Wpe5yv1NRu.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hkZ1qJyP6SesRX9EAPgFhmd8RG0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xbiV2VkTWGTO6ezoldnz5gBEQ9l.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8IW0YwWWyPQkJkP5zDjZD9886Ca.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hsE71PHp5VREiwZyuvFwVPPahs6.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/59Su9x3Vhdr3vqpq80e7icHZE1t.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zMeKUBU2NHMmGOY4ETF2uHAt2ZC.jpg",
+      "runtime": 42
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La Cantina",
+      "overview": "Durante la ristrutturazione di una vecchia casa colonica in Iowa, Sam scopre in cantina una porta del tempo che lo trasporta nel 1919.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4AypKuJqIWAbGrrOGBwEORnF9e9.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "L'ardore",
+      "overview": "Tuka e Sterling sono migliori amiche. Il loro legame trascende il mondo reale mentre inseguono i loro sogni dopo la tragedia che le ha colpite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k0gEbaxdpzjlv5OsH40U2mFm1Zq.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Dynoman e Volt",
+      "overview": "Un bimbo impacciato e suo nonno vengono trasformati dall'arrivo di un misterioso anello ordinato da un libro a fumetti sessant'anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dQGdbt9KQEPMq76lnhy10999JR2.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Segni di Vita",
+      "overview": "Al risveglio della madre da un coma di sei anni, la teenager Alia si scontra con la difficoltà di riconnettersi con un'estranea che non è in grado di ricordare la sua vita passata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uJh8Nt9kmSloCojNRZQBigCVE0D.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Varco",
+      "overview": "Quando un pilota della Seconda Guerra Mondiale precipita nell' Ohio dei giorni nostri, una giovane vedova e il suo figliastro vengono coinvolti nella sua ricerca di casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y0BhBzWH6DekxtSzBDTOGIj6Xai.jpg",
+      "runtime": 51
+    }
+  ]
+}

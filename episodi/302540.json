@@ -1,0 +1,139 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Cominciamo male",
+      "overview": "Mr. Wolf e la sua fedele banda di ladri decidono di farsi un nome rubando un dipinto iconico dal museo locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sfHsYuIs3IkF2CABT2RGPAhg9rg.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 2,
+      "title": "La dolce rapina",
+      "overview": "Ancora desiderosi di essere riconosciuti per i loro crimini, i Troppo Cattivi decidono di rubare una ricetta top secret a una caramellaia sospettosamente dolce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dnUtjyMD3ctLT0Fg30523zOByLd.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 3,
+      "title": "Nessuna notizia è una cattiva notizia",
+      "overview": "Wolf organizza un'intervista televisiva per la squadra con l'obiettivo di pubblicizzare le loro rapine. Ma i Troppo Cattivi sono davvero pronti per il grande pubblico?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qW9y4O8emmOS1AR40qbNc01YaFD.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 4,
+      "title": "La ruota delle faccende",
+      "overview": "Stanco di vivere in un covo disordinato, Piranha crea una ruota delle faccende. Purtroppo per Wolf, l'organizzazione del colpo perfetto dovrà aspettare...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kLQwZrcogNvmsOChoGn4Q3LTexy.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 5,
+      "title": "Il ragno, il mago e l'armadio",
+      "overview": "Dopo aver mandato all'aria un colpo, Webs teme che la squadra voglia cacciarla... così chiede a un leggendario artista della fuga di insegnare loro qualche nuovo trucco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6DTKiWA9v6Nfl363WE5bJDMU0tt.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 6,
+      "title": "La dura vita dei ladri",
+      "overview": "Una crema antietà trasforma Snake in un adorabile cucciolo e i Troppo Cattivi sfruttano la sua tenerezza per cercare di raggirare un barone senza figli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/40mhiMZ1CsRbeHShX14oi443sED.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 7,
+      "title": "La rapina a piedi",
+      "overview": "I Troppo Cattivi vogliono battere i famigerati Gufi Notturni... ma vantarsene online prima ancora di esserci riusciti non è la mossa più furba.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/huVIULReNI74u62yJomVuFn2ucv.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 8,
+      "title": "Furto è dove batte il cuore",
+      "overview": "Sospettando che Snake nasconda qualcosa, gli altri Troppo Cattivi lo seguono fino a un misterioso palazzo e si ritrovano faccia a faccia con una ladra leggendaria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tHSU0KUXEjkh2JnPrhyF1fs5y66.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 9,
+      "title": "Un crimine tira l'altro",
+      "overview": "I Troppo Cattivi scoprono che l'amato mentore defunto di Wolf gli ha lasciato un'eredità. Ma per ottenerla, la banda dovrà mettere a segno cinque colpi in una sola notte!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AudXDwco14Hh96fUjYYbxewVe3b.jpg",
+      "runtime": 25
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Una notte da ladroni",
+      "overview": "C'è puzza di guai! I Troppo Cattivi non riescono a trovare Piranha e non ricordano nulla della notte precedente, così provano a ripercorrere quello che hanno fatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dcieWtmEzXvB5ostINnHSrC5jJ8.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 2,
+      "title": "Innocenti per un giorno",
+      "overview": "Riusciranno i Troppo Cattivi a tenere a freno i loro istinti criminali? Webs fa da arbitro mentre gli altri cercano di arrivare a fine giornata senza mettere a segno un colpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aUVM8qhF2647bxPqaV248STxiVk.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 3,
+      "title": "Ladri di natura",
+      "overview": "I Troppo Cattivi riscoprono il loro lato primordiale quando un criminale lupanderthal estinto evade dalla sua gelida prigionia e torna nel presente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wtBs4ek4y0eysGCipff8j4NwPaR.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 4,
+      "title": "Una bella giornata per un brutto matrimonio",
+      "overview": "La madre di Snake lo sorprende con la notizia che sposerà uno dei più grandi nemici dei Troppo Cattivi, così lui recluta la squadra per rubarle la felicità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q3WjfdeKKK5wkJE6MAmODYNmGHS.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 5,
+      "title": "Il ritorno del mentore",
+      "overview": "Costretto a fare i conti con le sue colpe, il leggendario mentore di Wolf torna misteriosamente per reclamare il resto del bottino... seminando dubbi nella squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xYuKHo1cYXWvjcvJOYQD8FTMQNV.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 6,
+      "title": "Rapinatori traditori",
+      "overview": "Per continuare a commettere crimini a pieno ritmo, i Troppo Cattivi provano ad allearsi con alcuni imitatori in cosplay che hanno un gran bisogno dei consigli loschi della banda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gq2ehJvHQtTDh8Jas1e9d9hM9zE.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 7,
+      "title": "Io, Webs",
+      "overview": "La banda convince Webs a creare un'auto per la fuga dotata di intelligenza artificiale. Ma la tecnologia avanzata cerca di prendere il controllo e le cose si mettono male...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8GHn8iPuz41o9TmNM7zR2haUY4O.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 8,
+      "title": "Pessimi attori",
+      "overview": "I Troppo Cattivi vanno a Hollywood dove tutti impazziscono per il nuovo film di una superstar e i sogni di gloria di Shark alimentano la loro vena criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8LJLzIhA8Ayo89DvbsaFUclztiA.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "Attenti alla Ripper (1)",
+      "overview": "A un passo dal diventare leggende, i Troppo Cattivi si trovano di fronte a una vigilante vendicativa decisa a eliminare tutto il crimine in un colpo solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rTZO2LpYfKxx36OxV9l2Q5g0vlv.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 10,
+      "title": "Attenti alla Ripper (2)",
+      "overview": "Grazie a una paladina della giustizia nota come Ripper, la città è irriconoscibile. Riusciranno i Troppo Cattivi a usare tutti i loro trucchi per riprendersela?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ngbLGT6ph0oGZzPRRaOoxQzpAz1.jpg",
+      "runtime": 24
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "I primi passi di Groot",
+      "overview": "Groot muove i primi passi fuori dal vasetto, solo per capire che prima di correre bisogna camminare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iecIwrRoq1uZfhJ9XRrZD29Zr4R.jpg",
+      "runtime": 6
+    },
+    {
+      "episode_number": 2,
+      "title": "Il piccoletto",
+      "overview": "Groot scopre una civiltà in miniatura che lo ritiene l'eroe che stavano aspettando.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6pFcTY18M9EpKQEEZZMzVnX4bMF.jpg",
+      "runtime": 6
+    },
+    {
+      "episode_number": 3,
+      "title": "Il passatempo di Groot",
+      "overview": "Groot indaga su uno strano suono che tormenta il Quadrante e conduce a un'intensa gara di ballo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nv0q5V1vGwRVO4Rv3MOEmniUbWj.jpg",
+      "runtime": 6
+    },
+    {
+      "episode_number": 4,
+      "title": "Groot fa il bagno",
+      "overview": "Tutti hanno bisogno di fare il bagno, ma le cose sono diverse quando si è un piccolo Flora Colossi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/stKeLppDBwscxoE9RXxNyrur27G.jpg",
+      "runtime": 6
+    },
+    {
+      "episode_number": 5,
+      "title": "Magnum Opus",
+      "overview": "Groot dipinge un quadro di famiglia di sé e dei Guardiani, ma scopre quanto possa essere complicato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cnhzecqkKHBIyM4QMbxRy5fbW3l.jpg",
+      "runtime": 5
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Vuoi essere il mio Groot?",
+      "overview": "Groot inciampa in uno stano uovo e adotta, a modo suo, la piccola creatura che l'uovo conteneva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rJelmgL1yTFfH2PhC3LufMhYQko.jpg",
+      "runtime": 5
+    },
+    {
+      "episode_number": 2,
+      "title": "Nasi di Groot in giro",
+      "overview": "Quando Groot acquisisce l'olfatto, impara a non ficcare il suo nuovo naso dove non è opportuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bf39ykfbUodisUirJXcUbI8bRFe.jpg",
+      "runtime": 4
+    },
+    {
+      "episode_number": 3,
+      "title": "Groot sulla neve",
+      "overview": "Groot costruisce un pupazzo di neve con dei rottami, creando un robot inarrestabile che crea caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6H9lUVRUJyWn7t0VAix83TszrfJ.jpg",
+      "runtime": 5
+    },
+    {
+      "episode_number": 4,
+      "title": "La dolce delizia di Groot",
+      "overview": "Quando un furgone intergalattico del gelato si avvicina, Groot cerca freneticamente del denaro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4PSxBL0Muya07GIteMxJhA4A2iB.jpg",
+      "runtime": 4
+    },
+    {
+      "episode_number": 5,
+      "title": "Groot e la Grande Profezia",
+      "overview": "Groot atterra in un tempio antico e deve far avverare la profezia, per salvare l'universo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o7gblk3nygQh2lEIjCHEdLK3RHA.jpg",
+      "runtime": 6
+    }
+  ]
+}

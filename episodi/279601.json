@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Capitolo 1",
+      "overview": "Trevor è intento nei preparativi natalizi, ma si ritrova inaspettatamente a dover badare a un bambino smarrito... proprio quando gli capita un'allettante offerta di lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hVVK3uQrN6yka7n5U5CubnfMlPQ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Capitolo 2",
+      "overview": "Dopo aver superato il colloquio per badare alla casa tenendo nascosto il piccolo birbante, Trevor affronta la sua prossima sfida: cambiare i pannolini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u6B0yi5IFu4hs66oZXkUhW0iFKk.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Capitolo 3",
+      "overview": "Come se non bastasse restare chiuso fuori dall'attico e dover affrontare intrusi notturni, uno sfortunato equivoco porta Trevor a consegnare il bambino sbagliato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f2jmWWl8l3vYnWlh78Ybb3TOd74.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 4,
+      "title": "Capitolo 4",
+      "overview": "Una notizia inaspettata dai proprietari dell'attico spinge Trevor in una corsa disperata per salvare il Natale e il bebè da un disastro annunciato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rpHweGjJKyl8SA9TdCFyveYYKMp.jpg",
+      "runtime": 36
+    }
+  ]
+}

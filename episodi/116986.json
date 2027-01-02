@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Sorveglianza tecnologica e aerea",
+      "overview": "Nello spionaggio, l'ascolto è d'importanza cruciale per acquisire informazioni e la capacità di farlo di nascosto ha richiesto un grande ingegno creativo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qvELG2ZWBUA4UHFYtmvv2ukygCO.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 2,
+      "title": "Veleni letali",
+      "overview": "Nelle missioni sotto copertura l'obiettivo non è l'informazione, ma l'omicidio. A questo scopo i servizi segreti hanno usato tossine letali per eliminare gli avversari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jegeIVCIcSzpfrbjGeNOAflQ64F.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 3,
+      "title": "Spionaggio sessuale",
+      "overview": "Da quando esiste lo spionaggio, il sesso e la promessa di favori sessuali sono stati potenti strumenti di persuasione e ricatto... una prassi tutt'oggi in uso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f7z1dg6wD62HNCvXGS0tMQdVioz.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 4,
+      "title": "Raccolta clandestina",
+      "overview": "I metodi per acquisire dati sensibili di nascosto si sono evoluti enormemente, mentre i dispositivi usati per farlo sono diventati infinitamente più piccoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1VZh6VOUk2z720sKLU9WXmGyvCu.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 5,
+      "title": "Comunicazione segreta",
+      "overview": "Dai \"punti di scambio\" della vecchia scuola ai trasferimenti digitali, scopri come gli agenti dell'intelligence acquisiscono e raccolgono le informazioni dalle fonti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7bKc74JteY4iVRM6tJYU6Lxg8g5.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 6,
+      "title": "Le forze speciali e il sabotatore",
+      "overview": "Le forze speciali hanno bisogno delle persone migliori. Ma alcune delle missioni più famose della storia moderna si sono basate anche sull'uso di tecnologia avanzata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pzrtIXh70l7tetxoq7vQpomGtCz.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 7,
+      "title": "Crittografia",
+      "overview": "La cifratura è uno strumento chiave per mantenere segrete certe informazioni, ma alcune menti geniali sono riuscite a decifrare codici apparentemente impenetrabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tHdZiEiweWxV8Z59S8X3wFvGy0j.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 8,
+      "title": "Come reclutare la spia perfetta",
+      "overview": "Cosa spinge una spia ad agire contro la propria nazione? Le motivazioni sono diverse ma tendono a rientrare in quattro categorie, come dimostrano casi noti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rqO4IkbL8ZcpWnrcqhSIeCKIQTz.jpg",
+      "runtime": 38
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il calcio",
+      "overview": "Un gol storico nel 1996 porta David sul sentiero della fama. Grosse cifre e accordi con marchi alimentano la sua popolarità e attirano una certa Spice Girl.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/an39NPXjrrDd0ezPBXqxUXcDKuK.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 2,
+      "title": "Rosso di rabbia",
+      "overview": "Dopo la Coppa del Mondo del '98 David affronta la depressione, minacce di morte e persecuzioni a livello nazionale. Lui e Victoria hanno il loro primo figlio, Brooklyn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3MVdwhWYPG6Us5R2wLDmwraaEkb.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 3,
+      "title": "Palle d'oro",
+      "overview": "David si destreggia tra vita familiare e attenzione mediatica, ma aumentano gli attriti tra lui e Sir Alex Ferguson. Cerca quindi di ritrovare il suo equilibrio con il Real Madrid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9odM4HHGPHQVCCVZTkYHEz1hwfI.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 4,
+      "title": "Mai fermarsi",
+      "overview": "David e Victoria ripercorrono il complicato periodo con il Real Madrid, l'LA Galaxy, l'AC Milan e il Paris Saint-Germain e parlano di dove sono oggi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xF35S3jgEtG51v4P5z5OY9vnmY9.jpg",
+      "runtime": 77
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo aver perso tutto ciò che possiede in un incidente quasi mortale, Lee fa l'autostop fino all'isola di Skye per chiedere aiuto al gemello Adam con cui non ha più rapporti.",
+      "thumbnail": null,
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un tragico incidente costringe Nicola e Lee a prendere una decisione impossibile. Il sergente Marty Munro affronta ostacoli mentre indaga su una morte improvvisa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jvwDooB8MTFllAhW1jynygNUpYC.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Man mano che emergono nuove anomalie nel caso, crescono anche i sospetti di Marty. Nicola fa una scoperta sconvolgente su un segreto custodito dal marito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e9ooVlSISTX75wn3kzCD2Vz7vM1.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "In attesa dei risultati di un'autopsia fondamentale, Nicola e Lee finiscono sempre più in basso mentre provano a fatica a salvare le apparenze in vista del compleanno di Noah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iyTrOWkvBhv6O7bBMOBMjDbMbp0.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Alcune notizie allarmanti sulla salute di Caitlin mettono in ombra la sconvolgente confessione di Nicola. Una nuova rivelazione offre a Marty una pista promettente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ylgUUcgGKTWvUtSOQKbbPVPjDQg.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Il cerchio si stringe attorno a Nicola e Lee, dopo che una decisione presa d'impulso rischia di svelare il loro segreto. Riusciranno a proteggere le persone che amano?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A59ZuKmjMjQvrddOrwjyS0H7QYl.jpg",
+      "runtime": 47
+    }
+  ]
+}

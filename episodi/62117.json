@@ -1,0 +1,604 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "A quarant'anni Liza affronta la discriminazione in ogni colloquio di lavoro... quindi si reinventa come un'inesperta ventiseienne e ricomincia da zero nel mondo dell'editoria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qrHbxmkH8MffurEYpdbPACF8ZhJ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "Innamorarsi ancora",
+      "overview": "Dopo un appuntamento con un tipo molto più giovane nella sua nuova vita, Liza rende virale un'autrice americana sui social media dominati dalla cultura giovanile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9CDBd0IfFb3GkJVO2QdVcZ6g3I8.jpg",
+      "runtime": 20
+    },
+    {
+      "episode_number": 3,
+      "title": "La borsa di Diana",
+      "overview": "Liza è preoccupata di fare sesso con un millennial, mentre la sua capa Diana esplora gli appuntamenti online. Kelsey vuole ingaggiare un promettente scrittore svedese di tendenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aHKC7XwTnYYJt1g3rOASaS2mXVF.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Sensi di colpa",
+      "overview": "Kelsey festeggia l'ingaggio dello scrittore svedese con una sbronza che si conclude con Liza e Josh in una situazione imbarazzante dai tanti sentimenti inaspettati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sYbklkFJyH95htKSADDDsdvkJGg.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Il codice delle ragazze",
+      "overview": "Vecchi e nuovi amici si scontrano quando Liza partecipa a un'inaugurazione in galleria con Maggie per poi andare via con Kelsey. Un nuovo editore fa battere il cuore di Diana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bFHLrCZD4w7RHuvsAuOSAdBTcdY.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "Una festa indimenticabile",
+      "overview": "La pressione è alle stelle mentre Liza si occupa in prima persona dell'importante festa di lancio del nuovo libro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m73EhJnOz9zL7ee0QFByMLzlmyj.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Lavori pericolosi",
+      "overview": "Liza lavora in nero per pagare la parte della retta universitaria della figlia Caitlin che il suo ex si rifiuta di dare. La storia tra Kelsey e l'autore svedese si fa bollente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/58fVSet5mFo2gWJu4J9DHVZCKRi.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Attrazioni pericolose",
+      "overview": "Dopo essersi presa uno schiaffo al posto di Kelsey, Liza lavora fuori orario facendo da babysitter alle due figlie dell'editore Charles che deve partecipare ai premi PEN.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oX7Ake0UX8nzJ8jLahCdXxNhf8r.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Dubbi e paure",
+      "overview": "Un club del libro del New Jersey aiuta Liza a far pubblicare un manoscritto proveniente dalla pila di quelli non richiesti. Josh si sente svalutato e Liza capisce perché.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7WjYeEtQH7v9nI0XaQpjknoGeoB.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Il ragazzo con il drago",
+      "overview": "Liza dorme in luoghi tutt'altro che comodi in attesa che le cimici spariscano dal suo appartamento. Intanto in ufficio la sua nuova e promettente scoperta perde presto fascino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zVqQMMYbPREfzJF5RjItkUWdfhN.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Dopo essersi ripresa da un'intensa revisione editoriale, Liza partecipa al bat mitzvah rivisitato di Lauren, dove scopre che essere troppo sinceri non è sempre la scelta migliore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bdJDFwR2Wjelb0fGjhXnpBXYKjg.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "Un nuovo inizio",
+      "overview": "Liza si ritrova con le spalle al muro, sia nella vita privata che in quella professionale. Avendo ben poco da perdere, prende l'iniziativa e dice la verità… o quasi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vapOO07YHVGMdY09NcEH2li5Uqh.jpg",
+      "runtime": 21
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il tatuaggio",
+      "overview": "Liza cerca di chiarire la sua relazione con Josh dopo il bacio, mentre Caitlin torna dal viaggio, complicando la doppia vita della madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mHv9vhESvCBpCSnXZCnvoLyO0EU.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "Un nuovo inizio",
+      "overview": "Charles alza la posta in gioco quando un altro editore cerca di convincere Kelsey a cambiare con un'offerta allettante. Liza teme che la sua età sia ormai una fissazione per Josh.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nPiEajB3mkiFOZyQ1oYcGS1A09P.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Kelsey in carriera",
+      "overview": "Alla festa di lancio della casa editrice Millennial, Liza aiuta Kelsey a riprendersi dalle aspre critiche online e da un vestito disastroso. Josh si fa desiderare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/epsjyVFBLTPeYoebkXyQenzJ48U.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Uragano Jade",
+      "overview": "Per attirare una fashion blogger, Liza e Kelsey vendono Millennial come l'emblema della tendenza... finché Josh non rovina tutto. Charles diventa virale online.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mVDtodLxG00l6IOVfuI6yLplHWp.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Una serata in New Jersey",
+      "overview": "Mentre è fuori con Josh, Liza incontra un'amica del passato. Nel frattempo, Kelse ha dei problemi al lavoro quando una scrittrice non riesce a consegnare un manoscritto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/piaWVCyH4hXvuGjQscFFSLKy4lY.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "L'inganno",
+      "overview": "Dopo aver speso tutti i loro soldi e non aver prodotto nulla, Kelsey e Liza escogitano un piano per scaricare Jade a un altro editore. Diana esce con un femminista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nVKAXkBSi65ePanABCCekBjIUhF.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Un weekend movimentato",
+      "overview": "Durante un festival bluegrass con Josh e la sua band, Liza beve birra a colazione e invia accidentalmente un messaggio sessuale a Charles. Diana abbatte il patriarcato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p9siat5Vis6qkOWdXrY71I6tNbE.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Matrimonio in vista",
+      "overview": "Un articolo su una rivista crea problemi a Josh. Liza ingaggia un'autrice e trova una terapeuta. Kelsey compie 27 anni e inizia a mettere in discussione tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ecwnEvxuPTJUywYRWS5j7vEabpi.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Il buon pastore",
+      "overview": "Liza fa visita a un pastore-filosofo fuori New York sperando di scoprire un Thoreau in versione hipster. Kelsey aggiorna la sua situazione sentimentale sui social.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gf41iW0mZCJaIL8FIoBDhSEriid.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Storie sbagliate",
+      "overview": "Kelsey cerca di strappare il proprio matrimonio dalle mani di Lauren, mentre Liza scopre più di quanto vorrebbe su Thad. David tenta il ritorno con un'esibizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/liL1fHpfl9iHFf5Pm33iiHRsdSv.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Segreti e Liza",
+      "overview": "L'arrogante autore di un franchise di successo mette a disagio Liza. Nel frattempo Liza fa pressione sull'altrettanto insopportabile Thad perché confessi tutto a Kelsey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6VIO0TsXVXlEmHLJRBI24J6J1aU.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "Nessun matrimonio e un funerale",
+      "overview": "All'improvviso tutto cambia: Kelsey affronta un futuro inaspettato, vecchi legami finiscono allo sbocciare di un nuovo amore e Liza si prepara a ricominciare... ancora una volta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4tEE3tXFqa5wuiZz8mD78yITAZm.jpg",
+      "runtime": 21
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Un bacio è solo un bacio",
+      "overview": "Josh è molto dolce, ma una nuova situazione in ufficio mette Liza in subbuglio e crea un momento rischioso. Diana aiuta Kelsey a superare il dolore cantando.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tcpp5duzhW5acmftsREw0NO3Nym.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'esperimento dei marshmallow",
+      "overview": "Tra il laptop incriminante di Thad e una campagna editoriale pressante, Liza rischia di essere scoperta. Un miliardario della tecnologia investe nella Empirical Press.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7PXtt3ARNC9DAWBMRX30BXFMkH8.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Una libreria da salvare",
+      "overview": "Kelsey tenta di dimenticare Thad cercando un nuovo uomo e Lauren riscopre che la sessualità è una gamma di esperienze diverse. Liza cerca di salvare la libreria della sua città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/za0ffxvjXQQjDNHOpzkRZMaUAVk.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Una serata all'Opera",
+      "overview": "L'investitore della Empirical Press incarica Liza e Kelsey di ingaggiare due celebrità di YouTube. Il sesso con le mestruazioni diventa accettabile. Diana fa visita a un idraulico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/81VfIbkqPHWvPbr1FMgrQPa9Ghe.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "P come pancake",
+      "overview": "Gli amici di Kelsey temono che l'uomo con cui esce sia troppo perfetto. Liza scopre che l'inferno è una festa che pullula di medici ubriachi. Charles difende la letteratura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjiS8xMnMPwVieCMU8emMjG6jxG.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Io, me stessa e O",
+      "overview": "Le investigatrici dilettanti Liza e Kelsey scoprono la sconvolgente identità di un misterioso autore di libri erotici il cui ultimo titolo potrebbe salvare la Empirical Press.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a1Ib4ejZPucdmzieWJGUeJuuCnu.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Donne che desiderano",
+      "overview": "L'autore di bestseller erotici di Liza e Kelsey minaccia di rovinare la lettura pubblica del libro costringendoli a inventare una copertura... alzando la voce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iPzjkfWchEEImuUM7GMNpxEhpOg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Diana in bicicletta",
+      "overview": "Un incidente in bici, la somministrazione di morfina in ospedale e tre potenziali pretendenti aggiungono complicazioni per Liza. Kelsey accetta di leggere il manoscritto di Colin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rvflmqhWlCtkbSCO5vEygY1RgUI.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Venerdì d'estate",
+      "overview": "Kelsey esagera nel promuovere Colin. Diana esce con un terapeuta e rompe con un altro. Liza si lascia coinvolgere da Josh e scopre qualcosa di nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sR0vgqpcirQRlvqdiyoGMPLqZx2.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Piccioni, pappagalli... e cicogne",
+      "overview": "Un incidente con un contraccettivo provoca reazioni diverse in Liza e Josh. Diana cerca di aprirsi ad altre persone. Colin monopolizza il tempo di Kelsey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uATt7gGTx8PIPnJWDCq7iBrl9Tr.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Una fiera del libro da ricordare",
+      "overview": "Alla fiera del libro negli Hamptons Kelsey compete con Colin. Liza neutralizza una minaccia all'insaputa di Kelsey mentre la sua vita sentimentale si fa sempre più confusa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iuSu7SPzkRDDT1Zvf9XOgqQuN6c.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Guarda la realtà",
+      "overview": "Di rientro dagli Hamptons Liza subisce l'imboscata di una life coach per celebrità che cerca di convincerla a raccontare tutto ai suoi cari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dbRULpSQ7MgKPvrQwK8FtEk0Dqe.jpg",
+      "runtime": 23
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Dopo la rivelazione",
+      "overview": "Liza cerca di rimediare con Kelsey, la quale si accorge che cercare un posto dove vivere e confidarsi con Josh sono in realtà la stessa cosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bvYjLgwV5d9r5RiReWyrUk8kDgF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Trovare la via per l'hygge",
+      "overview": "Dawn dà un party hygge. Kelsey ignora Liza e dà il benservito a Colin. Maggie conosce un'artista ambiziosa che si fa chiamare Montana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3wWR7ck0tHbCofHqXziLcb3asz2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Le cose importanti",
+      "overview": "Al ritiro di editoria Bonfire Liza si destreggia di fronte a un'offerta allettante, seguita da una notizia che le fa fare i bagagli. Josh cerca goffamente di girare pagina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/paagKjE9tiUjhrzCTgmrknGXfv7.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Ragazze in rosa",
+      "overview": "Con un nuovo ruolo ma le stesse responsabilità di prima, Liza si rimette in gioco uscendo con un architetto argentino. Lauren si rende conto di essere a un punto morto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iElBVI4AYJw8JVKG2fF6wABG7AH.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 5,
+      "title": "Il regalo di Maggie",
+      "overview": "Liza cerca una scrittrice di romanzi che possa diventare la nuova Belinda Lacroix. Kelsey sottrae un autore al suo nuovo interesse romantico. Maggie usa un coltello a serramanico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kfjh0sspgRY3cugfnU5rKg9ytrO.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 6,
+      "title": "Il gioco di Kelsey",
+      "overview": "La competizione tra Kelsey e Zane ha gravi conseguenze sulla loro relazione quando lui le soffia un'importante risorsa. Charles fa una confessione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tBfxx2F0axxkJZkEmb7r1NihEac.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Aspiranti scrittori",
+      "overview": "Al PitchFest Liza scopre una nuova autrice di talento... ma c'è un inghippo. Kelsey, Josh e Lauren si divertono durante un viaggio fuori città sull'Hudson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nymJ45FxkShrjKJgKE8QyZwBGHY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Rivelazioni scottanti",
+      "overview": "Charles e Pauline sistemano le cose. Liza fa da babysitter alle bambine, lavora all'editing del libro di Pauline e organizza un appuntamento tra Josh e una barista irlandese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b6yqLaIojs3MWZYzGaVsaPIfyeI.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Un incidente a Pound Ridge",
+      "overview": "Al picnic annuale della Empirical Press Pauline cerca l'altra donna della vita di Charles, mentre Liza tenta di tenere separate le sue due storie d'amore finite male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/61QVm2TtR3rbcDwQXTu6NWNISE1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Sogni e speranze",
+      "overview": "Lauren esagera nell'ampliare la rete di contatti in un club esclusivo per sole donne. Liza ha un incontro ravvicinato alla presentazione di un libro nell'Upper East Side.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tko9ck7DF5yOCTZZTuWevh3rczu.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "È amore, solo amore",
+      "overview": "Josh e Richard si mettono in viaggio per motivi diversi. Liza e Kelsey vagliano altre opportunità. Empirical amplia la sua rosa con due nuovi membri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3c69HeC8MQqTWIYxNHgWPmkIRrA.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 12,
+      "title": "Addio Irlanda",
+      "overview": "Una chiamata inaspettata fa volare Liza e Maggie in Irlanda per il grande giorno di Josh, che ha una confessione ancor più grande. Charles è tratto in agguato in diretta TV.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Dd1Nvk6RyfB399Pt5knPCzlFhS.jpg",
+      "runtime": 26
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Liza si ritrova in mezzo alla bufera dopo che alcune donne accusano un famoso autore di molestie sessuali. Kelsey si oppone quando Charles prende il controllo del libro di Pauline.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u4PULTDFiKgva2cCrXyiwDyRy9r.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Come il Titanic",
+      "overview": "Reese Witherspoon sceglie \"Vacanza dal matrimonio\" per il suo gruppo di lettura e Liza coglie un'opportunità. Charles ha un ripensamento sui suoi sentimenti per Liza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eH3qarfEBjsgTFFBkuFrlUcZUz8.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Alla fine del tour",
+      "overview": "Il comportamento di Pauline durante il tour promozionale del libro crea problemi a Liza e Diane. Kelsey e Zane competono per l'autobiografia di un ex speechwriter presidenziale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l3rOLzqKkyT1KiLpzFnx0SXogX9.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Il talentuoso Mr. Ridley",
+      "overview": "Liza incontra un giornalista interessato a lei. Diana si imbatte in un vecchio amore quando arriva un idraulico a ripararle il gabinetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hh2iNHJkrWPGae6ehdSRKO3D6B8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Piccola grande Liza",
+      "overview": "Don scopre il segreto di Liza e la mette in una posizione difficile. Kelsey fa la conoscenza fin troppo approfondita del nuovo autore. Josh deve prendere una decisione importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jACPoAvC2ZOACJruuXtmAWBTLsp.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Sesso, Liza e rock 'n' roll",
+      "overview": "Charles chiede aiuto a Liza per recuperare il manoscritto autobiografico di una rockstar ribelle su Shelter Island. Maggie esibisce le sue opere in un'importante mostra d'arte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cKtVcYxjHfbu6QEwKBtQw2trTRL.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Miracolo di Natale",
+      "overview": "Kelsey trova difficile vedere due uomini contemporaneamente. Durante una festa di Natale Charles vede Liza sotto una nuova luce. Enzo fa entrare Diana nello spirito natalizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5rn6p462iaAgdvvKtfp1eQDyH3L.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 8,
+      "title": "La bolla",
+      "overview": "La vita sentimentale di Liza si intensifica. Kelsey cerca di mettere ordine nelle sue complicate relazioni. La cena di Lauren finisce male e l'ex di Maggie ha un confronto con lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5xYGSGJZhv27i1di1zZeymYL8FJ.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 9,
+      "title": "Rumori a letto",
+      "overview": "Liza cerca di tenere nascosta la sua relazione. La proposta di un libro di una miliardaria crea tensione tra Kelsey e Liza, che sono ai ferri corti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z0fiQpDDnSoCMJebQm1QxSsqiVg.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Relazioni nascoste",
+      "overview": "Liza critica il nuovo fidanzato della figlia. Diana conosce la famiglia di Enzo e affronta la sua opprimente madre. Josh mette in discussione le scelte di Liza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9FTpJv4oTCdQASwKNQnaElHZx8e.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "Frodelein",
+      "overview": "Tutti vanno alla fiera del libro di Francoforte nel tentativo di consolidare la casa editrice. Liza riceve un'offerta inattesa da una ex nemica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cByi8PjA65uvvcHDmboZNxXhruq.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Il prezzo di Liza",
+      "overview": "Alla Empirical Press arrivano volti nuovi, mentre Liza valuta le proprie opzioni. Zane fa una nuova scelta. Charles cerca una soluzione e Josh riflette sulla paternità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/keKMWR6nJisBSbbZUqs0tEHcChz.jpg",
+      "runtime": 22
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Il grande giorno",
+      "overview": "ll primo giorno da editrice Kelsey deve affrontare problemi finanziari, un articolo di gossip e una dipendente pronta ad andarsene. Josh riceve una grande notizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ccQ0rPeRaFyMPzfafkU28xZBBhz.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Scarico con amore",
+      "overview": "L'inflessibilità di Quinn provoca una frattura con Kelsey e Liza. A una festa, Charles ricuce i rapporti con Diana, che poi offende Enzo involontariamente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r9eGr75hETKdDnlbYZlsRwOW9Yw.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 3,
+      "title": "L'insolita sospetta",
+      "overview": "Kelsey e Liza cercano di acquisire le memorie di una presunta assassina, protagonista di un podcast true crime. A sorpresa, il libro di Quinn diventa un bestseller.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zhktJYaReTKg55XEY4HMjpWa0wW.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Uso interno",
+      "overview": "Kelsey affronta lo stress dovuto al lavoro, mentre Liza sospetta che Charles stia nascondendo qualcosa di grosso. Maggie si pente di aver usato un rimedio naturale imbarazzante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xCPPHquzCugn9jaezehvf420fw4.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 5,
+      "title": "Concorrenza spietata",
+      "overview": "Liza si contende gli autori con Charles, ma il fatto che i due stiano insieme crea qualche dubbio in Kelsey e Diana. La bambina di Josh diventa un fenomeno virale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cPPwsY7UnO4K7RpcDk5uuhhHSxy.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "La signora della fusione",
+      "overview": "Liza e Charles partecipano a un ritiro di un autore sul microdosaggio, dove incontrano qualcuno di inaspettato. La donna finisce per avere allucinazioni rivelatrici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qb2S0FVP5C9PYEcvjK3PYn3FZOR.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "Amici speciali",
+      "overview": "Kelsey fatica a mantenere la sua autorità con i nuovi dipendenti alla Millennial. Liza si avvicina a Josh mentre lui affronta qualche cambiamento nella sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lQ9cuCt3hU07GQshcNbEpR1XFqy.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Scandalo al ballo delle debuttanti",
+      "overview": "Liza incontra Pauline, che vorrebbe fare pace, ma c'è un inghippo. Charles vuole fare un passo avanti con Liza. Diana fa un annuncio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Ctn28bPdTQdjUMXDn517zDqKRr.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 9,
+      "title": "Millennial's Next Top Model",
+      "overview": "Una bufera mediatica si abbatte su Liza dopo la rivelazione pubblica di Pauline, Maggie esce con qualcuno di inaspettato e Kelsey cerca di rimettere le cose a posto con Zane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lyzLsRf3bUinvkUN351gtJ5LZo3.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Indovina chi ha incassato, tesoro?",
+      "overview": "Mentre Kelsey e Charles fanno il filo a un potenziale investitore per salvare la Millennial, Liza cerca disperatamente di far rimuovere una foto del suo servizio per Infinitely 21.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/41T2x2wIty7UZhBgpJ3LYDmIDn.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 11,
+      "title": "Eroina",
+      "overview": "Dopo il cambio di sorte, Kelsey prende alcune decisioni sorprendenti. Liza scrive una lettera dolorosa a Josh che, a sua volta, pensa a espandere l'attività.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/PlD76zIuzgY0WxYPi84iif4oR4.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 12,
+      "title": "Per sempre",
+      "overview": "Kelsey si rivolge a una fonte inaspettata per finanziare per una nuova impresa. Tutti si riuniscono per un matrimonio, dove Charles fa una proposta a Kelsey e una a Liza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6vc9506vVmmztF2bcddmjFIjICo.jpg",
+      "runtime": 31
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Una proposta decente",
+      "overview": "Liza riflette sull'offerta di Charles. Kelsey vive un trionfo professionale e una perdita personale. Lauren dà una mano mentre Diana è in luna di miele.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b96JVH4RdjUtWFkbG5dpypeRhPj.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 2,
+      "title": "È la fine del mondo, ragazza dei vermi",
+      "overview": "Liza e Kelsey fanno di tutto per acquisire il libro di una giovane attivista climatica di fama internazionale. Lauren mette in imbarazzo Charles e Liza al lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/57ZXxGLghREglC44ZqCGHrrZW9H.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Ex Millennial",
+      "overview": "Charles, Liza e Kelsey cercano di ritrovare l'equilibrio mentre Empirical riceve proposte editoriali dalla miliardaria Quinn Tyler e da una leggenda australiana del surf.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wkZVlNDQV39rF5lMQmmY6i55Er1.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Affari rischiosi",
+      "overview": "Liza trascorre un fine settimana a Montauk per conoscere meglio un nuovo autore e scopre che lui vuole unire l'utile al dilettevole. Quinn e il team giocano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gSSJhRwWyGNXITmcz9P2qBxrPZ0.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 5,
+      "title": "Una donna rara",
+      "overview": "La nuova relazione di Quinn diventa pubblica e Liza verifica i fatti riportati nel suo libro. Maggie ottiene un ottimo lavoro e un grosso problema. Liza incontra un vecchio amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r8kO9WFjurQibqYtMll1f6ibnSK.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Liza vuole rivelare a Charles le intenzioni di Quinn. Insoddisfatte degli autori di Empirical, Kelsey e Liza cercano di entrare in contatto con giovani scrittori promettenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nwW78QdAWeyteoUZHw6j5DjCWfR.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 7,
+      "title": "Il figlio sorgerà ancora",
+      "overview": "L'incontro con una donna del suo passato scatena in Charles dubbi spiazzanti. Maggie rischia grosso con la capa. Kelsey cerca un nuovo appartamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kkuxawHCQP3kPiGCyPPXjJvKwlA.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 8,
+      "title": "La baronessa",
+      "overview": "Liza si rivolge a una nemica per aiutare la figlia. Il titolo di una delle vecchie mostre d'arte di Maggie provoca scalpore. La nuova iniziativa di branding di Kelsey finisce male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o3fh8SqUPXe16RAAsSATiAyGa80.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 9,
+      "title": "Disastro",
+      "overview": "Charles e Liza uniscono le forze per conquistare una famosa coppia di scrittori. Quinn chiede consigli sentimentali a Liza. Kelsey fa una mossa importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vZZthteBGETkjWJKsEH00JnF0jT.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 10,
+      "title": "Inkubator",
+      "overview": "Le vite professionali e personali di Kelsey e Clare si intrecciano. Charles accetta di partecipare a un evento di Inkubator, dove si presenta un'autrice inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vRss3mCpt7rsewRbNn8nsueUEoW.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 11,
+      "title": "Errori a Mustique",
+      "overview": "La movimentata inaugurazione della casa di Kelsey vede un nuovo contratto editoriale e un'emergenza medica che porta a un incontro inatteso. Pauline interviene nella vita di Liza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iViguwoMGcM0qFjCPggfcmFr5SD.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 12,
+      "title": "All'antica",
+      "overview": "In un clima più sereno, Charles e Liza decidono di essere completamente onesti in futuro... ma il loro patto non dura a lungo. Kelsey sceglie una nuova strada.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aokStw7OLb4JaJIYHU7WwhmqJoC.jpg",
+      "runtime": 46
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Ecco il piccolo strambo genio. Tutto gli è andato per il meglio. Aspetta, wow. Che colpo di scena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/euQUHCCiaTM7DZyULE4AIYsYVcD.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Se è così furbo, come ha mandato tutto all'aria? Forse può aiutarlo il padre. Anzi, no.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mLSBftIQaBOWTMXWjnqRmrqMe5f.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Fra', questa è pazzesca! Scontri, primi amori, segreti oscuri, rapimenti... Aspetta, niente spoiler.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mBrq6XJD8AqcS1bzFB7SEkLJ84b.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Non ce la faranno mai a risolvere tutto in un episodio. Impossibile. Voglio proprio vedere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p81euZyFRN2VwogyyX8VZfBjMAk.jpg",
+      "runtime": 35
+    }
+  ]
+}

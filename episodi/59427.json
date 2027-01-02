@@ -1,0 +1,894 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il protocollo Avengers (1)",
+      "overview": "Iron Man riunisce la squadra per fermare Teschio Rosso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jEiJjKjt6rK1wSIbYYUZIEZ3tFc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il protocollo Avengers (2)",
+      "overview": "Gli Avengers devono fermare Teschio Rosso e Modok.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fThrzqnoSG6cw2aJYkECFVreUFQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Una possibilità spettrale",
+      "overview": "Il novellino Falcon salva la squadra da solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/saPQClBJywQl555bKucgTaBlh38.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "La serpe del destino",
+      "overview": "Thor è convinto di doversi sacrificare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xfwUiIucyt4IAsx1Yf4UG9Lhui6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "All'ultimo sangue",
+      "overview": "Captain America si batte contro un suo ex alleato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7mdTLqHiURaBmlbXd5SpHjhJJn7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Super Adattoide",
+      "overview": "Gli Avengers vengono battuti dall'Intelligenza Artificiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xGiXUS3NXiX4b6zUXxlcrKIHSE4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Hiperyon",
+      "overview": "Gli Avengers battono Hyperion per salvare il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/egBPSR93jlFE9sJnz8yCIgzBO1v.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il ragazzo molecola",
+      "overview": "Hawkeye e Vedova Nera vanno in missione sotto copertura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/joPEGe3sIxyBJLv1AB46wf8fIhQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Attacco dagli abissi",
+      "overview": "Hulk deve dimostrare la sua forza in un tentativo letale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p1WXLEO6r56ZTamKmKowbpj2QAH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il Destidistruttore",
+      "overview": "Il Dottor Destino controlla l'armatura del Distruttore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1AJnDHwVvhF8ezdghFyIxvWrwJq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Eroi Hulkizzati",
+      "overview": "Gli Avengers vengono trasformati in mostri rabbiosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/le8hw7BjXZ5fURkB2ZfXg0NTqAC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Avengers: Impossibile",
+      "overview": "L'Uomo Impossibile fa di Falcon la star del suo film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zy7QuBBFsFXP8JUHvS4jmdjNNpB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Negli abissi",
+      "overview": "Iron Man e Captain America si infiltrano nella Cabala.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rQhPEGidjbw6mSTZuKFquGbwQi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Il giorno mancante di Hulk",
+      "overview": "Hulk si schianta sulla Terra ed è colpito da amnesia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/522gCWrflV7mBAXKkjHAyilizQy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Pianeta Destino",
+      "overview": "Thor scopre che la Terra è controllata dal Dottor Destino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/58qD1E1BWT0r0NOJYzaLznySh2O.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Un Supercriminale in più",
+      "overview": "Gli Avengers iniziano a capire quanto sia forte la Cabala.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z9QSsF9487rEltK3Evsjz2rAhsL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Selvaggi",
+      "overview": "Cap sfida Tony a non usare la sua tecnologia per un giorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dX9syIZXMK8vIH7ybO8BUTQwVQ1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Il Mojo Mondo",
+      "overview": "Hulk e Hawkeye si ritrovano in una gara letale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cNkUYsqRHnGct73Y6qEc2mpVteL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "L'ambasciatore",
+      "overview": "Gli Avengers rischiano la vita per il Dottor Destino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zMli85hBYNaxbO66OqLfbUW8CtE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "A proposito di Odino",
+      "overview": "Odino ordina a Thor di tornare ad Asgard.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u0nmnqi35MeraWMGnbWuMDO9Nfi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "I numeri non mentono mai",
+      "overview": "Gli Avengers e la Cabala hanno un grosso scontro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x17ZRzPawmQfTwwOhnySZj2Lr86.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Alleanza Galattica",
+      "overview": "Iron Man dirotta Galactus su di un altro pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nE1cY7VkyaVmzJtXv4JXp5VHMNr.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Una cosa piccola",
+      "overview": "La mamma di Falcon non sa che lui è un Avenger.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jQe6p3dNneBaD7O1Gnc9HRZ445v.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Il circo del crimine",
+      "overview": "Il passato oscuro di Hawkeye mette in pericolo gli Avengers.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zkTiFvenjrtrxucamOVGCkbjHK2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Esodo (1)",
+      "overview": "Tony mette da parte i dilemmi per essere un leader.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1zmx5ZlLkBRh1Hn3qaFY9XnylcW.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "La resa dei conti (2)",
+      "overview": "Iron Man fa squadra con il resto della Cabala.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o72TIdER5ARagqQXZ8ziH7u2CWD.jpg",
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Arsenal",
+      "overview": "Gli Avengers si imbattono in un pericoloso criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tX0WkJV5SpV4OqCBQuDy4GRTITp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "La minaccia di Thanos",
+      "overview": "Thanos non riesce a prendere la Gemma dell'Infinito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wC47HLq2NNudyI3K1fjQiFbdfAo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Valhalla può attendere",
+      "overview": "Loki inganna Hulk e Thor spedendoli nel Valhalla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4lu8NgOiZsyPqFhFvFWlmXIJ6ml.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Fantasmi del passato",
+      "overview": "Il Soldato d'Inverno rapisce il prigioniero Teschio Rosso",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xQ4gUeR4XPvJqOhOEyPlJy6vEbe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Sotto la superficie",
+      "overview": "Hawkeye scopre che le sue abilità di spia sono arrugginite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5hqAFBmUKvFmCGVE6C6yLOLybTV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Nottolone",
+      "overview": "Un criminale nuovo e misterioso sconfigge gli Avengers!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Off9CZeBekbOaItvHiBhElx1rN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "L'età di Tony Stark",
+      "overview": "La Gemma del Tempo fa regredire Tony a quando era bambino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1IoXEpK6xyyBqDA6P7Ra6lRj8ga.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Testa a testa",
+      "overview": "La Gemma Mentale scambia le menti degli Avengers.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o4ejCc0mLISzSWSQd2Tdp0pFIbK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Gli Avengers oscuri",
+      "overview": "In una realtà alternativa, gli Avengers sono i cattivi!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c1V4ePteGwDJhe9QCkhbZsR1DjQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Ritorno all'Istituto di apprendimento",
+      "overview": "Thor e gli Avengers tornano ad Asgard per affrontare Loki.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1fQASEIoQ8lHNiJa8O4KqyUg78C.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "I Nix dell'Ombra",
+      "overview": "Falcon è in un regno dove la sua attrezzatura non funziona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/54ucznkmbpPUiZU5rRGqcJHCj8x.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "La fuga di Vedova",
+      "overview": "Thor e Vedova Nera  eliminano dalla Terra le Gemme dell’Infinito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gYDrbTbX58F6TUX4to1b2X5egr.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Il trionfo di Thanos",
+      "overview": "Thanos ha recuperato tutte e 5 le Gemme dell'Infinito!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1JF16TzHr1po7xCRhQS463ti4En.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Errore nel sistema",
+      "overview": "Cap scopre che Iron Man nasconde segreti su Ultron.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uybqxS8EmrQGexmJfFs6BuuCMQd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "La squadra si divide",
+      "overview": "Il ritorno di Ultron distrugge la squadra degli Avengers.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dnrrecJMHLuwvsv7CMIXpHPi2xm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Il ritorno di M.O.D.O.K.",
+      "overview": "Tony e Ant-Man si alleano per combattere Modok.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v8v3uJ8k6Zgl82ememFF989bv25.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Avengers segreti",
+      "overview": "Cap incontra Crimson Dynamo e la Winter Guard.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f7alyvstIbHqQrhhjphtg1zgxvp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "L'attacco di Ultron",
+      "overview": "Cap e Iron Man si riuniscono per salvare il mondo da Ultron!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1JLa4PMtf2TDpdc4DpEQnjxbpIh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Un nuovo Avenger",
+      "overview": "Teschio Rosso si nasconde usando i poteri di Dormammu!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ci9KKm7s1LaH8ZVmJ9xpbq5pzwW.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Una montagna di energia",
+      "overview": "Hulk combatte contro Speed Demon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cAf1Iomckmma4jS5Kvm1v1qkvjc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Vincere le proprie paure",
+      "overview": "Ant-Man  combatte contro l'ex alleato Dottor Spectrum.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9gO7h1zHbjus5KOzfslUEqsVwup.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Il giuramento del guerriero",
+      "overview": "Thor non ascolta gli avvertimenti di Hulk su Zarda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4gwR3PZjimbfSZGBxyW7gmXobQm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Lo Squadrone Supremo (1)",
+      "overview": "Gli Avengers combattono contro misteriosi invasori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Oj4eGpKHbOEwgA4sK0tLVcpmHg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Avengers al centro della Terra (2)",
+      "overview": "La squadra si nasconde per pianificare la sua vendetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vR9AFEabqJSqeJ0KT4THW1TMPPH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Nuove frontiere (1)",
+      "overview": "Gli Avengers combattono contro misteriosi invasori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/73jwzLSYW6XeZrSV6tNlXVdASLr.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Il mondo degli Avengers (2)",
+      "overview": "Gli Avengers contro Thanos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cBzP6W1rBJDjYHJug2ReM1Qspy0.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Adattarsi al cambiamento",
+      "overview": "La squadra deve combattere l'ultima arma dell'A.I.M.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gOb7rwEenAqixeo9KGVPnbrSilv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Gli Ultimates",
+      "overview": "Ultron progetta di rimpiazzare l'umanità con dei robot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9vbQRiXQbSF8J2t8ZQgUXnSH2HD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Salvate il Capitano Rogers",
+      "overview": "Captain America è in missione per salvare Bucky.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iFHdB1R3TsQC2QK1zBi3MhBqcCF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Sotto assedio",
+      "overview": "Hawkeye difende la torre degli Avengers dal Barone Zemo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sJyQKYBJBJgtVapGpQzEB6ierB8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "I Thunderbolts",
+      "overview": "Gli Avengers incontrano una nuova squadra di eroi",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kF3b8mK32rC5GCysqg1ISwgh57Z.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Smascherati",
+      "overview": "Gli Avengers scoprono la vera identità dei Thunderbolts",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qAsFb4V8fDUMdxA60Qw0J6mZjz.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Nella Dimensione Oscura",
+      "overview": "L'Occhio di Agamotto è stato rubato",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m7GgEczGmqGBNKEToQAExTTrFD0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Dehulkizzato",
+      "overview": "Hulk viene privato delle sue radiazioni gamma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tLiHS6a57LE4mnkbBjeET01buSs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Gli Inumani tra noi",
+      "overview": "Avengers e Inumani lavorano insieme per difendere la città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y1e6iGLHavbc2MgRMmvrTbMpb6E.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "La condizione degli Inumani",
+      "overview": "Gli Avengers collaborano con gli Inumani per fermare Ultron",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7nIrJAc8G6qsSdsKhrcr7XOZidr.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "I ragazzi stanno bene",
+      "overview": "Inferno e Miss Marvel contro un altro Inumano: Fantasma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yo00vVpz6D4GTtNJmTYgsR6kusA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Il Conquistatore",
+      "overview": "Gli Avengers e l'A.I.M. attirano l'attenzione di Kang!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y7bsecQB6Rt4zIyVJ7Hk8rco6L4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Nel futuro",
+      "overview": "Gli Avengers combattono Kang nel trentesimo secolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dKkWoLCcM7O3rGtt2MZDcsCFOih.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Due Vedove",
+      "overview": "Hulk viene trasformato in un soldato d'inverno",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qx9afvZmN91oAL0C6RG1rUgg3sT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Un amico in difficoltà",
+      "overview": "Thor e Visione combattono la potente armatura di Ultron",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aNWxKLrSPvFG36l42kJiGckt990.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Captain Marvel",
+      "overview": "Gli Avengers si uniscono a Captain Marvel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bPYovg0uTKJNqJmsF9AMAJ2jXoY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "L'ira di Black Panther",
+      "overview": "Gli Avengers combattono a fianco di Black Panther.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xtdqkUEJ8fBHGKs4uFXOFnXdJKX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Ant-Man sul grande schermo",
+      "overview": "Gli Avengers si uniscono ad Ant-Man per fermare Testa d'uovo",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wb4SWCbX8kCdyH4EKlI4BkvzCSb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "La casata Zemo",
+      "overview": "Il Barone Zemo torna con l'aiuto di suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n5KiMIA6oDD7pAS7YQkKeNq8hN5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "U-Foes",
+      "overview": "La squadra deve combattere nuovi super cattivi, gli U-Foes.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vUUlGZw1XYXubtii6HnHXjIG6LO.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Costruendo l'arma perfetta",
+      "overview": "Gli Avenger si uniscono a Red Hulk per fermare il Capo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4upokE4D2qwPM0WwVn7XVMvanT5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "World War Hulk",
+      "overview": "Red Hulk minaccia di distruggere l'intera città",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sCaTeJkPwkSMt0wR8oiQXubufkI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Civil War (1) - La caduta di Attilan",
+      "overview": "La squadra deve impedire a Maximus di distruggere Attilan",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y6C4l3tYs5foSQkrSJY5ukPVy0a.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Civil War (2) - I potenti Avengers",
+      "overview": "Si forma una nuova squadra: I Potenti Avengers!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gLG78LCNGFanlRrpfjFhpUwBmTR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Civil War (3) - Tamburi di guerra",
+      "overview": "La squadra combatte gli Inumani per fermare la guerra",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1KtXixmRfmI8oo46QLCKknGWmq8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Civil War (4) - La rivoluzione degli Avengers",
+      "overview": "La squadra deve liberare gli Inumani dal controllo di Ultron",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/olxssDPQNwKCph3q6vV7BBUWV3M.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Niente più Avengers (1)",
+      "overview": "La squadra combatte contro il Capo e la sua nuova Cabala.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h4S8vzhDnVb9CFybgzr6lmKC7ve.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Niente più Avengers (2)",
+      "overview": "Black Panther mette insieme una nuova squadra di Avengers.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jIbWMOWqsujqekLL2ynkTIB9tAi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il dormiente si sveglia",
+      "overview": "Gli Avengers devono fermare Teschio Rosso e i Dormienti!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1VSCM2u4RnNUUw6r05TNeP4wYFV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Evasione",
+      "overview": "Captain Marvel e Wasp devono fermare un'evasione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cqjGxytC0k0t56vFl9SfLorl07Q.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "L'incredibile Herc",
+      "overview": "Gli Avengers accolgono Ercole nella squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hSzwTPQxu2u8k2MyXDSiWdAAtMx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Mostrami che cosa sai fare",
+      "overview": "Gli Avengers e Taskmaster combattono Modok.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2m0Wg2gtLhBxH0rxCTjhaAZjX9Q.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Segreti pericolosi",
+      "overview": "Ant-Man e Black Panther devono fermare il Barone Zemo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fyxpPgnILOtUPQzvRPTZ7IvI5aR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Perché odio Halloween",
+      "overview": "Gli Avengers proteggono una scienziata dell'Hydra da Dracula",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kCIONzkVdGkWdQvd581NDf6emlV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "L'eterno Kang",
+      "overview": "Visione e Wasp raggiungono il futuro per salvare Falcon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gj6KA7oGSiJRtM9d3J7Cnewxtia.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Dimensione Z",
+      "overview": "Ant-Man va in un'altra dimensione per salvare i suoi compagni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6gMq0JOb7Lm3gXAeNEfciZsBxFT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "La caccia più pericolosa",
+      "overview": "Black Panther e Hulk fuggono da Skurge.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r0FaKEYs6RQMpWl4DVRYA7Dcjq8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Sotto l'incantesimo dell'incantatrice",
+      "overview": "Captain Marvel e Miss Marvel cercano di salvare Thor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lxbiXTIJpu2XAfIJPtWdHpFkq54.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Il ritorno",
+      "overview": "Gli Avengers scoprono che Loki ha conquistato la Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mXoNaB0eQ8hXWjCQo5z9BrrmVs6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Resa dei conti a Capodanno",
+      "overview": "Eroi del passato e del presente si uniscono per fermare Kang",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fqQB16FyOjwVlJS3JyopYz6k54S.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "L'Occhio di Agamotto (1)",
+      "overview": "Captain America e Black Panther avvertono una minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A1UBkKaUdmTVvjSCYW8fBYGOeCu.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "L'Occhio di Agamotto (2)",
+      "overview": "Agamotto cerca di recuperare l'Occhio di Agamotto!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/51GQZTCGh3Qm16gr7f25DyKPSIM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Il regno dell'arcano",
+      "overview": "Captain America e Vedova Nera combattono contro Moon Knight.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3YF18oU4gb36B5xJ7eQcQDHCHNI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Il mondo sotterraneo",
+      "overview": "Gli Avengers cercano un modo per distruggere Battleworld.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9XItsjMUWkAOOl5jYKPW4XRgKyB.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "L'arma immortale",
+      "overview": "Black Panther e Falcon si alleano per sconfiggere Dracula.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6sRoORoGHCR3L3ppDpLW3xcZ1aL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "La costa di vibranio",
+      "overview": "Ant-Man e Miss Marvel si alleano per sconfiggere Teschio Rosso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lfYE8h0FSXLUkYi4OpVGzYPD9gX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Weirdworld",
+      "overview": "Bruce Banner e Hulk sono separati adesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/thNNadTd852ALKchbbbSgIc8Ire.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Westland",
+      "overview": "Hawkeye, Visione e Wasp si recano nel vecchio west.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bsC9T8amUHCNj6PhjChukU9Y1gF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "La cittadella",
+      "overview": "L'Arcano mette insieme una squadra di cattivi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tuDxoFcwTBpehqOODtqKpIPpfFf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Terre desolate",
+      "overview": "Gli Avengers devono sconfiggere un esercito di cavalieri fantasma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mpfDvkxisHWqNBRuWQ88ckVO2mm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Tutto deve finire",
+      "overview": "Loki diventa lo Stregone Supremo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s0Cjj3lBQ5r83Bx5QjjxVRMJLT8.jpg",
+      "runtime": 22
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "L'ombra di Atlantide (1)",
+      "overview": "New York affronta un'invasione di mostri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9HmrpzpRi0JHbIwar14WpkBX8sq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'ombra di Atlantide (2)",
+      "overview": "Black Panther e Avengers devono fermare l'invasione di New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aG0laM3u73pMG89NFyAAYdn1FpY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Negli abissi",
+      "overview": "Black Panther e Avengers devono fermare l'invasione di New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lwOqk9Qc7MWihesaNp7pCJM8tgG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "La pantera e il lupo",
+      "overview": "Black Panther e Shuri cercano nemici nel Wakanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zGlrKgv3pqfW40TXisa3sYWKIVX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "La redenzione di Zemo",
+      "overview": "La missione di Black Panther lo conduce dal Barone Zemo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h4EtJ6BoHQCU2XYoVFPhkWov5Fj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Le nebbie di Attilan",
+      "overview": "Black Panther e Ms Marvel vanno ad Attilan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yRsshMxCeHbpUhX1mUGLiZGLL4p.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "T'Challa Royale",
+      "overview": "Black Panther è braccato da Kraven il Cacciatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37z8ODxXvEyqkttT6p4oP8DULen.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "La notte ha le ali",
+      "overview": "Black Panther indaga su misteriosi attacchi di mostri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQWU0LyY437FLWanYrmDi9HQDIe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "La maschera della pantera",
+      "overview": "Black Panther scopre un reperto dell’antico Wakanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qRemdfdyLclVm4kqKmYkYmWCF9N.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il bravo figliolo",
+      "overview": "La chiave che cerca Black Panther è stata rubata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tHfXnIC6FmoI1HrLhuZzUlK0NLJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Il tempio perduto",
+      "overview": "Black Panther ritrova l'artefatto che stava cercando.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fbg96ZfQQuoVFN1ytRrrGWY1QU9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "La calata dell'ombra",
+      "overview": "Black Panther e gli Avengers proteggono New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gOdvN9lVKZbFa0r3ZYiZNTVQaKU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "L'ultimo Avenger",
+      "overview": "Black Panther deve proteggere un'arma pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xv0NpDPBx3Tyl8fKBbsrjkSG5hf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "La cortina di vibranio (1)",
+      "overview": "Black Panther escogita un piano per ottenere informazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lHcaw83zXc1FT2GB78xFRzY0xyU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "La cortina di vibranio (2)",
+      "overview": "Black Panther progetta la fuga con un improbabile alleato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A1UBkKaUdmTVvjSCYW8fBYGOeCu.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "T'Chanda",
+      "overview": "Black Panther impara cose su suo nonno, T’Chanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mcYUu3Pl98LbZBL0xS26e9CZUnS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Yemandi",
+      "overview": "Black Panther scopre i segreti di una sua antenata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2hGHh1RqvmUWbfrGupukLDpoN4I.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Bashenga",
+      "overview": "Black Panther viene a conoscenza del fondatore del Wakanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3njvrYUvBUrbXdu02fcQr6ojBn3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Lo spezza re (1)",
+      "overview": "Black Panther deve salvare i nemici da una minaccia più grande.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/da1539ES7uazZyFgWRLIusrXZKD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Lo spezza re (2)",
+      "overview": "Black Panther cerca aiuto da una fonte improbabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r2pssNehqlAhQO2xqYZzXnho3CD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Il crea-vedove",
+      "overview": "Black Panther esplora una base segreta del nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dMUhQBQnMLXH2BnTvSaaLHAGSIS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Atlantide attacca",
+      "overview": "Black Panther si scontra con un nuovo nemico che minaccia il Wakanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aMoNXqDGQAWoD6vIYvwa4DykHPS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "La casa di M",
+      "overview": "Il passato di Black Panther torna a perseguitarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u0VRv6E3M48NzdZ4LoUurx4LVB.jpg",
+      "runtime": 22
+    }
+  ]
+}

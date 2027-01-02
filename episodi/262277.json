@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il 7 luglio 2005 quattro esplosioni scuotono Londra, provocando una devastazione immensa e dando inizio alla più grande caccia all'uomo che il Regno Unito avesse mai visto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/60pAYi2oGy1Tp0HqoB6WeiDVakd.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Gli indizi portano l'indagine da Londra a Luton, fino ad arrivare a Leeds, dove la comunità è sconvolta dalla notizia e dalle reazioni dei media.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tmtXN08foI3zhK9mRIfmu9hpR4F.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Due settimane dopo gli attentati, la situazione precipita nuovamente. Nel disperato tentativo di trovare i responsabili, la polizia intensifica la caccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bCkKVtoxJyPijd6vUdUQnNhv3Y.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La polizia è determinata a trovare i responsabili degli attentati, ma l'indagine sta entrando in un vicolo cieco, finché la segnalazione di un cittadino non ribalta la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oUjEZRHRNr7uMmLMX3QCIX725BO.jpg",
+      "runtime": 43
+    }
+  ]
+}

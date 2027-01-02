@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il mio re non ha voluto vedermi",
+      "overview": "Dopo essere stato rifiutato dal re del Portogallo, Magellano cerca un altro modo per realizzare il suo sogno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x60NoQXmasbFnbQ2FOf8LD3rlO0.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Ricercato per tradimento",
+      "overview": "La flotta portoghese non può permettere che la spedizione abbia successo e farà di tutto per farla fallire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9W5G8aHhQxXnQhGFeWNK9FI4naU.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 3,
+      "title": "La ribellione è punita con la morte",
+      "overview": "Dopo quasi un anno di viaggio, e senza aver trovato il passaggio, l'equipaggio si ribella a Magellano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oyXlqg7ZtTB736cjEOzqj039Rcd.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Le balene non nuotano nei fiumi",
+      "overview": "La gioia e l'euforia per aver trovato il passaggio, stridono con la morte e la disperazione che l'equipaggio patirà lungo la traversata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5FTXQ9lnVOtU9w61ZIshsrSzZen.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Ti hanno scelto come capitano",
+      "overview": "Il popolo di Mactan dovrà vedere la luce, cioè convertirsi al Cristianesimo, o affrontare i cannoni e la croce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4fPRyKPkZ6RlQ6QWgYd1lFLte9p.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Venti da est",
+      "overview": "Elcano prende una decisione rischiosa che cambierà il corso della storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/leuBJM49hC4ZPFlzd2VBaSmDMWJ.jpg",
+      "runtime": 43
+    }
+  ]
+}

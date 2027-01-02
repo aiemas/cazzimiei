@@ -1,0 +1,805 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Benvenuti al Cloud9",
+      "overview": "Il primo giorno di Jonah al Cloud 9 inizia con il piede sbagliato quando irrita la responsabile Amy e attira l'attenzione del vicedirettore Dina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/txYMUaJyqCLcZCw5yX2dKPFsjNb.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "La rivista aziendale",
+      "overview": "Durante un servizio sulla sede del Cloud 9, Glenn vuole fare buona impressione sulla reporter, che però sembra più interessata a Jonah. Bo e Cheyenne creano un jingle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sypMRI57oRuabjgwUBtREVBBDRT.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Vaccini e salse",
+      "overview": "Le richieste per il vaccino antinfluenzale aumentano e Jonah offre il suo aiuto in farmacia. La salsa debutta nello store e Amy cerca di eliminare gli stereotipi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/illpd8L69hpusvz8uqLLhTpKxL3.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Manichino",
+      "overview": "Jonah diventa lo zimbello di tutto lo staff quando spunta un manichino che assomiglia a \"qualcuno\". Cheyenne ha un'idea sull'adozione che crea disagio tra Glenn e Dina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y6EjrPM17mZCPxOVoQQZYOe9UZ3.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Furto al negozio",
+      "overview": "Quando Amy porta la figlia al lavoro, Jonah finisce per occuparsene. Dina punta gli occhi su un obiettivo. Mateo e Cheyenne vogliono entrambi lo stesso divano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mBLUgAu8JIm3F0nhoVrP7uOlqZB.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "Il cliente misterioso",
+      "overview": "Jonah passa a pieni voti un test per lo staff che scatena una lotta con Amy tra \"intellettuali\" e \"svegli\". Il team del Cloud 9 è alla caccia di una spia aziendale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iefqOQIu5ravOYrOdllOOhhzgA3.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "La guerra dei colori",
+      "overview": "Gli impiegati si danno da fare quando scoprono di poter ricevere un bonus di 100 dollari se lo store raggiunge un certo numero di vendite entro la fine della giornata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jsep6px5PdeYRqrk3CmiuKLVQH0.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Saldi nuziali",
+      "overview": "Tra il caos della svendita annuale di articoli matrimoniali, Bo è sconvolto da quanto costi avere un figlio. Glenn cerca di mostrare supporto per i matrimoni gay.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2q3WPnmhBrLSeK9Lf9s0QnKa54O.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Una notte al Cloud9",
+      "overview": "I dipendenti del Cloud 9 attendono la consegna dei cartelli da appendere per la mattina successiva, ma un ritardo li obbliga a pernottare nello store.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lEFyDTfK4J9Bmpi8IfAsEYY63iJ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Una decisione inaspettata",
+      "overview": "Dina annuncia di dimettersi da vicedirettore, lasciando Jonah in una posizione scomoda. Glenn cerca qualcuno che possa prendere il suo posto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qWX8f7DzDZN7W7eO60QaP0MRoPQ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Sciopero!",
+      "overview": "La Cloud 9 non offre il congedo di maternità pagato e Cheyenne si rifiuta di smettere di lavorare. La situazione si complica quando Amy e Jonah chiamano la sede centrale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j1vTVlRaGfl1qosDS3STJlRFsF.jpg",
+      "runtime": 21
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Le olimpiadi",
+      "overview": "Una promozione olimpica nello store permette ad Amy di incontrare il suo idolo d'infanzia. Glenn mostra il suo patriottismo in modo estremo. Mateo fa una scoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qW0xqhO9AoHGEse9Pudx2Q6wi77.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "Lo sciopero",
+      "overview": "Quando lo staff sciopera per protestare contro il licenziamento di Glenn, Amy e Jonah cercano di aiutarlo mentre il responsabile di zona prova a risolvere la crisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u5TkEd1KBipBfhBuPh6h4oks5RG.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "L'ispettore",
+      "overview": "Amy vuole fare bella figura col responsabile di zona, ma un incidente le rovina i piani. Glenn cerca di essere un capo severo. Jonah aiuta Dina a scusarsi con lo staff.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9fW9qE3nTrU9zt4h0zPoSKZUpng.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Armi, pillole e corvi",
+      "overview": "Jonah viene assegnato al reparto armi del Cloud 9. Glenn cerca di comprare tutte le pillole del giorno dopo dello store. Un corvo tiene occupato lo staff.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ktw3lSWyzjH40aubaqffLsbXFIj.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Il test antidroga",
+      "overview": "Quando il portavoce della Cloud 9 è accusato di un crimine orribile, Glenn pensa di sottoporre lo staff a un test antidroga. Gli scherzi di Amy e Jonah continuano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vuGE33FSitiHtyW8zgHzXW2Hm45.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "L'adozione dei cani",
+      "overview": "Mateo e Jonah sono responsabili per l'adozione dei cani. Amy e Glenn offrono consigli contrastanti a Cheyenne e Bo quando attraversano una crisi di coppia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tc1HlfVrel91hQParCtsXA5wfb6.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Il furto di Halloween",
+      "overview": "Dopo un furto, Dina avvia un'inchiesta in tutto lo store che rovina i piani di Halloween a tutti, mentre Garrett la evita di proposito per altri motivi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2ePvJI6CuDToboY7zpJGVBwsCsI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Il giorno delle elezioni",
+      "overview": "Il Cloud 9 diventa un seggio elettorale. Dina e Glenn restano coinvolti in un complotto con le schede, mentre Mateo nasconde il suo stato di immigrato clandestino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jOgVUi3P6dESXYsO2Jv28rokn6g.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "I lavoratori stagionali",
+      "overview": "Glenn assume un nuovo impiegato che ha un legame personale con Amy e cerca la persona più adatta a impersonare Babbo Natale. Jonah e Garrett scommettono sui precari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/445IFOV0aSpXbEvm4NFIpf7Tzag.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Il giorno delle prime volte",
+      "overview": "Un caso di intossicazione alimentare colpisce lo staff in uno dei giorni di shopping più intenso, ma Amy pensa che la sua nausea presagisca qualcosa di diverso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fH6bqomsxLdA7EmwFLwAP1s88Ez.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Oggetti smarriti",
+      "overview": "Dopo aver smaltito gli oggetti smarriti, Amy riceve un rotolo di banconote e Jonah la aiuta a trovare modi per spenderle. Dina spinge Garrett oltre il limite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dtEqSiPojtN40V2CkJ81cElVdJP.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "Il nuovo che avanza",
+      "overview": "La visita di un vicepresidente diventa una reunion per Jonah. Mateo sta al gioco quando circolano pettegolezzi di una relazione tra Jeff e una dipendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/piblBEXUgKFfoJKjWG4c5gxVAbj.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Pranzo tra donne",
+      "overview": "Quando Glenn rivela per sbaglio gli affari personali di Amy, Dina cerca di sollevarle il morale invitandola a un pranzo speciale con le donne del Cloud 9.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w6pxTyl3kgjqsMv6yuTtQo7742s.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Il giorno di San Valentino",
+      "overview": "L'amore è nell'aria... o quasi. Mentre Amy e Glenn giocano a fare da cupido, Mateo si ingelosisce di Sandra e Jonah cerca di fermare una taccheggiatrice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2oG5leQYYPnHxfstjV2DqUUHFRL.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Tutti pazzi per il caldo",
+      "overview": "La temperatura e le tensioni salgono al Cloud 9 quando il riscaldamento ha un problema. Data la scarsa assistenza dalla sede centrale, Glenn decide di ripararlo da solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jl3ewMVSJxUSoVGiaDNhS7khVJO.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "Bugie su bugie",
+      "overview": "Quando Amy vede Mateo e Jeff uscire insieme, Garrett le consiglia di starne fuori. Glenn e Jonah hanno un diverbio durante un evento sul wellness al Cloud 9.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tMUePRePpEBMxaFwdXmnhsjlV9Y.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "Il premio per l'integrità",
+      "overview": "Jonah accompagna Amy dai genitori per aiutarli a traslocare dalla casa della sua infanzia. Nello store, Glenn vede Garrett come un concorrente per un premio ambito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/grsknPHfZOR1ogYNfiawdpA9muO.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "Cattive recensioni",
+      "overview": "Quando Mateo incappa in ostacoli per il trasferimento in un altro Cloud 9, Jonah e Cheyenne gli offrono alcuni consigli. Glenn affronta un troll su Internet.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f5p6DNZ5BfgmjtozuvujIjGXqck.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "La figlia del capo",
+      "overview": "Glenn invita i suoi figli nello store, scatenando il caos al Cloud 9. Mentre volano scintille tra Jonah e la figlia maggiore di Glenn, una bambina si smarrisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3sHPi73zT1jSjz7umdkYOc9yusn.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "Pulizie di primavera",
+      "overview": "Jonah vuole l'approvazione di Glenn per uscire con la figlia. Il fidanzato di Cheyenne inizia a lavorare al Cloud 9. Amy e Garrett avviano un'inchiesta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vuqcmUlTi9LbWSAcAkivgBQV1Bo.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "Il matrimonio di Cheyenne",
+      "overview": "Il giorno speciale di Cheyenne e Bo è arrivato, ma non tutto va secondo i piani. Amy e Jonah ignorano le voci sulla loro relazione, mentre Mateo evita Jeff.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4BiRPO7cPrz7oa9adIyuLMPob.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 22,
+      "title": "L'ora della verità",
+      "overview": "Mentre Glenn cerca di capire quali impiegati licenziare, si attiva un allarme tornado che obbliga lo staff a formare coppie scomode.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eL6ycWAIcxx8NhZR5gxzXxCJ1fi.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La grande riapertura",
+      "overview": "I dipendenti si affrettano a finire i lavori per la riapertura dello store. Tra Amy e Jonah resta una tensione imbarazzante. Dina trova pane per i suoi denti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1KJEB8unEMeCP3qLYLlCpb6s1G0.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "Il trauma di Dina",
+      "overview": "Convinto della morte di Brett, lo staff gli rende omaggio. Mateo e Cheyenne cercano di evitare il lavoro. Amy teme che Dina possa avere problemi di ansia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t2fR4HPlFF83M0m3UVj6tml3A61.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Assunzioni part-time",
+      "overview": "Quando sua figlia ottiene un lavoro al Cloud 9, Amy chiede consigli educativi a Jonah. Nel frattempo Garrett e Dina discutono su chi ha lasciato chi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p5QwUE8aziQjxYLnLs4XyCuprGl.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Bullismo sul lavoro",
+      "overview": "Le tensioni tra i dipendenti crescono dopo una tentata rapina. Amy scopre che i suoi colleghi escono per divertirsi senza di lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cueO138dwlqNiUOKLq2qLLTIBnp.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Felice Halloween",
+      "overview": "Un'inquietante scoperta ad Halloween scatena il panico per Glenn e la confusione tra la clientela. Amy e Garrett usano un'app di incontri sul telefono di Jonah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eGfkiRuALvzmfIRpiEqbqdAW9hb.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "Il fondo salute",
+      "overview": "Mentre Mateo usa strani rimedi casalinghi per un'infezione all'orecchio, Amy e Jonah decidono di offrire un'alternativa alla terribile assistenza sanitaria del Cloud9.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/su8cAbENTjBsOEguxHAP6iHIWX4.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "La vigilia di Natale",
+      "overview": "Amy trasforma una noiosa vigilia di Natale in una folle avventura. I problemi tra Jonah e Garrett giungono a un punto di rottura. Glenn promuove lo spirito natalizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1lsTPl9M7quganwxAaNDDwUrMvb.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Video virale",
+      "overview": "Dopo che un'impiegata del Cloud 9 pubblica un video online, Dina inizia a monitorare gli account social del personale, mentre Amy cerca di ottenere visualizzazioni su IG.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d93J62JGt2xPGRuhPAfcpElmMjF.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Il party per i Golden Globes",
+      "overview": "Amy chiede a Dina e Jonah di aiutarla a organizzare un party per dimostrare di aver reagito bene al divorzio. Dina finisce per fare un grande sacrificio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8KvIEGqX6pNSRZHVA4PToBHOFIA.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Quadrupla A",
+      "overview": "Amy, Jonah e Dina analizzano i pro e i contro delle migliorie apportate allo store. Cheyenne si offre per sbaglio di fare da madre surrogata per Glenn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Czv01SaCBNotO7lIdyf2iK4pAC.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Angeli e sirene",
+      "overview": "Amy rimane coinvolta in un diverbio tra Cheyenne e la madre ex galeotta, mentre Jonah minaccia di rovinare i perfetti piani di Garrett per il fine settimana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q5Zyy2szZmROFqGBjiTY46EjDIQ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "Il giorno della marmotta",
+      "overview": "Fresca di divorzio, Amy non è pronta a incontrare nessuno, ma quando Mateo cerca di combinarle un appuntamento, lei vuole dimostrare a tutti di poter fare di meglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8iGx8k17WQQxkbYdBUnzgXYxhtI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Caccia al videogame",
+      "overview": "Quando i gamer invadono il Cloud 9 per l'uscita di un popolare videogioco, Amy cerca di procurarsene una copia. Glenn e Sandra cercano di cambiare il proprio atteggiamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qZxUREgtA1g3x6VtBTBUHHtVqIJ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Sicurezza sul lavoro",
+      "overview": "Quando Mateo resta infortunato, Jonah cerca di aiutarlo a rifiutare l'offerta della Cloud 9 per motivi personali. Amy tenta di convincere tutti che Kelly le è simpatica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3rawVbxkrAv1dRFrf3ooh62MV4C.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Amnistia",
+      "overview": "Jonah e Amy cercano di sdrammatizzare una situazione imbarazzante. Glenn e Dina garantiscono l'immunità a tutti i dipendenti che ammettono di aver commesso qualcosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d0kDCUwsPlouU70lutyRbNG8fbV.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "Concorrenza sleale",
+      "overview": "Quando Jeff lascia il Cloud 9 per andare a lavorare presso Target, Garrett fa credere a Glenn di voler convincere altri dipendenti a seguirlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tPtjwZ5MkPTRwjsY5E6ThAOtNxJ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "Pari opportunità",
+      "overview": "Quando la nuova responsabile di zona visita lo store e decide di apportare dei tagli per risparmiare, Amy e Jonah la implorano di non licenziare nessuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cmb1nFmaKzm03KMHKDfoEQ5A2TJ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "La giornata del piccolo commerciante",
+      "overview": "Quando alcuni artigiani allestiscono i loro stand nel Cloud 9, Glenn cerca di aiutare Jerusha a vendere i suoi ricami fatti a mano. Un uomo flirta con Amy in spagnolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y24O4whKZA85lsrvL8RQq8qiW1V.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "Strategie di risparmio",
+      "overview": "La mania per il superlotto invade lo store e Dina incoraggia i dipendenti a vendere più biglietti possibile. Amy cerca di rintracciare Laurie per chiedere un aumento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8IFxbFa3f5CsJkkLi7hhw5UQ68S.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "Maschietto o femminuccia?",
+      "overview": "Lo store ospita una festa per rivelare il sesso del bimbo di Glenn e Jerusha, mentre Dina è sconvolta dalla propria situazione. Amy riceve notizie sconcertanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uB25D0jAZtWdkwEPR2NE9jElIOo.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "Una grande famiglia",
+      "overview": "Amy e Jonah affrontano le conseguenze dei loro recenti incontri. Glenn e Dina chiedono a Garrett di aiutarli a \"vincere\" una visita dell'AD della Cloud 9 nello store.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8xONeUbJwo0lp3MyXEDTkMGxNRS.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 22,
+      "title": "Un piano perfetto",
+      "overview": "Quando lo store organizza una riunione aziendale, Amy e Jonah sono costretti a mettere da parte le loro divergenze, mentre Glenn si sente sotto pressione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/svstKgcq5LsQDjYi91d5dL4EKvE.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Si torna a scuola",
+      "overview": "Al ritorno dalla sospensione, Amy e Jonah si preparano a una valanga di battute e frecciatine, mentre Jeff fa di tutto per riconquistare Mateo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v37aTnsLotivOX0Eidstu94vfto.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "La festa per il nascituro",
+      "overview": "Jonah aiuta Amy a procurarsi prodotti per bebè, mentre le fotografie per la maternità di Glenn e Jerusha ispirano Dina a farsi fare un servizio fotografico da Mateo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vVge38qmsuMddEZdnL8lOnksUdR.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Un posto di lavoro asfissiante",
+      "overview": "Amy e Jonah cercano di tenere nascosta la loro relazione. Kelly si vuole trasferire in un altro store. Cheyenne fatica a trovare colleghi per il carpooling.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wXWxOiIKXzpyfO4TQSR1GH6544q.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Il costume più bello",
+      "overview": "Amy e Mateo usano qualsiasi mezzo per vincere una gara tra i dipendenti per il costume più originale. Glenn è occupato con un nuovo portacarrelli telecomandato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kLb2JXy2his8ONUE8AvKnb1gd5l.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Il giorno del parto",
+      "overview": "Dina e Amy entrano in travaglio contemporaneamente. Mentre Dina riceve un trattamento di lusso in ospedale, Amy ha un'esperienza molto diversa in una clinica della zona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ktQg56bXjTUaqeggnasHwYDFeZr.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "Congedo di maternità",
+      "overview": "Amy ha una giornata da incubo al lavoro quando scopre di non avere diritto al congedo di maternità. Jonah e Garrett si occupano di assumere il personale stagionale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eRqCCkioKp7UgffbpbU5doLRzHi.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Sorriso extra",
+      "overview": "Una nuova iniziativa della Cloud 9 ispira Garrett e Dina a scoprire chi riuscirà a sorridere più a lungo, mentre Amy finisce per incontrare i genitori di Jonah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Ew71D3V0U1fq4f1lFCxx28iNAO.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "La conferenza dei manager",
+      "overview": "Jonah e Amy usano i biglietti di Glenn per il convegno dei manager a Chicago per godersi una serata gratuita in città. Nello store la situazione di Mateo viene a galla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aq9RBdybWy0GtxnKpby0KeMuWFc.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Momenti formativi",
+      "overview": "Glenn presenta un sistema di formazione innovativo. Cheyenne e Mateo si scambiano idee su una possibile nuova attività. Dina nutre dubbi sul proprio futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1nf944QRXQzEKKCWc1FG6IdiZqq.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "L'accademia del Cloud 9",
+      "overview": "Amy e Cheyenne frequentano la Cloud 9 Academy per favorire la loro carriera. Dina e Garrett fanno da babysitter alla figlia di Glenn. Jonah e Mateo diventano attivisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4TKtRjHJVcssD2Cw2Jr3JM1NRJ8.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "La gara dei passi",
+      "overview": "Una sfida amichevole per contare i passi tra diverse sedi della Cloud 9 spinge Amy, Jonah e Dina a creare una finta rivalità per ispirare gli impiegati dello store.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1vAn0lucdRXWRo4r8LE5amAf32J.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "La bufera del secolo",
+      "overview": "Una forte tempesta di neve su St. Louis blocca impiegati e clienti all'interno del Cloud 9, scatenando tensioni e discussioni accese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ehfCPbXgdaFlflTN5Ap1wseh7aL.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Piccioncini",
+      "overview": "Il primo San Valentino di Jonah e Amy va all'aria quando Dina porta i suoi uccelli allo store, causando guai anche a Garrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yL9M52QgX8WRFNdR7kFMptfx1eQ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Il nuovo direttore",
+      "overview": "Amy si butta su un'opportunità di carriera, ma deve vedersela con un dirigente. Glenn ha problemi finanziari. Garrett e Cheyenne provano a fare a meno dei cellulari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tbRniZO75Wm62arJLjkmpdSRW7.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Uno stipendio da capogiro",
+      "overview": "Quando gli impiegati scoprono gli stipendi di alcuni colleghi, Amy si trova in difficoltà con loro, mentre Mateo cerca di concedersi una promozione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5M5mniVuOZCKw2Gt4sspwP88lok.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "Il coniglio pasquale",
+      "overview": "Amy teme di essere presa in giro e così spia il personale. Dina cerca un \"coniglietto\" di Pasqua nello store. Glenn si prepara allo spettacolo in chiesa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lrZBt5SPXOObtR4FCNJ2yJ1KFNZ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "15 anni",
+      "overview": "Jonah non riesce a sentirsi a suo agio alla quinceañera della figlia di Amy, mentre Dina dimostra di essere molto popolare tra alcuni adolescenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v4KPXc7Cpzjn3UlSyeHAtYW0U88.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "La giornata della Terra",
+      "overview": "Anche se Dina si oppone, Amy consente al pastore di Glenn di allestire uno stand per la Giornata della Terra. Jonah guida senza successo l'iniziativa verde della Cloud 9.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s5z8m3dr3g47GkXdOrw1wYW7H7V.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "A colpi di scanner",
+      "overview": "Dina accetta il ruolo di \"cattiva\" quando i dirigenti obbligano Amy a ridurre i turni di ognuno. Jonah e gli altri impiegati organizzano una partita di laser tag.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFZUTR5noSrBMSUhxXhsRtrdSmK.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "Meno ore per tutti",
+      "overview": "Quando una foto imbarazzante dello store 1217 diventa virale, Amy e Jonah provano a sfruttarla a loro vantaggio, mentre Dina dà la caccia all'anonimo twittatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nvyDPRWHKXB624YQP8EDaVuwtmJ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "Il sindacato",
+      "overview": "Dopo che Sandra avvia discussioni sulla creazione di un sindacato, Amy e Dina visitano la sede centrale della Cloud 9. Jonah cerca di sabotare una riunione dello staff.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ZHsJOaOID0c9HtR2upPkE0xF62.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 22,
+      "title": "La giornata dei dipendenti",
+      "overview": "Amy e Jonah si trovano ai poli opposti quando i dirigenti cercano di ingraziarsi i dipendenti. Più tardi tutti uniscono le forze per proteggere uno di loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bLFSwetDDTHo2FMjVdn4hco07Gj.jpg",
+      "runtime": 21
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Cloud 9.0",
+      "overview": "Amy cerca di aiutare i dipendenti ad affrontare l'arresto di Mateo da parte dell'immigrazione. Con l'arrivo di un nuovo collega robot, tutti temono di essere rimpiazzati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AuGXoNBcee5KFuDjXPKf9x0zIfb.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "Testimoni a doppio taglio",
+      "overview": "Amy cerca di trovare testimonianze positive per Mateo. Jonah organizza una festa di fidanzamento per Sandra. Glenn e Marcus si contendono l'armadietto di Mateo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hVXbjkE4TZI4Eb0vUFxtTQB8Q8G.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Tattiche di licenziamento",
+      "overview": "Amy assume Colleen, nemica di Dina, che quindi ricatta Garrett per rendere la vita impossibile alla nuova arrivata. Jonah e Marcus vogliono i magazzinieri nei sindacati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ppT0WwHdfFoG7XsPTmENFmiRKA8.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Scontro generazionale",
+      "overview": "Quando il centro commerciale chiude, Amy e Dina sono entusiaste per l'afflusso di nuovi clienti... ma presto capiscono che non tutti sono lì per comprare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sqtOfsClEp1D8qDkkGCHdySWkLA.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Prendersi cura di sé",
+      "overview": "Glenn ha un problema di salute e Dina interviene. Jonah e Cheyenne vogliono convincere Amy a fare una pausa. Mateo fa un colloquio per una nuova posizione allo store.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wverbY2tWSUz603556Za9rQzN2J.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "Dolcetto o scherzetto",
+      "overview": "Amy rende più intensa l'atmosfera di Halloween per stupire la nuova manager distrettuale. Jonah ritira l'ultima tessera sindacale e ritrova un volto familiare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3HFKVteyWhSPN7VRT0F78Lqvu4J.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Taccheggiatori in riabilitazione",
+      "overview": "Amy cerca di sembrare un capo severo agli occhi della manager distrettuale. Dina recluta Mateo per aiutarla con il programma di riabilitazione per taccheggiatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2BFAf10qpf1mWH1oqsteAPh9ND7.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Beneficenza forzata",
+      "overview": "Amy e Jonah aiutano Mateo con una raccolta di giocattoli per fare bella figura all'udienza con l'immigrazione, ma si scontrano con il rappresentante di un ente benefico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AfUqkdI9za9DqNXGoQ7iWbMtjUH.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Consegne in macchina",
+      "overview": "Una nuova iniziativa aziendale travolge Jonah, Cheyenne e altri dipendenti già oberati di lavoro. Amy fa da cupido quando il fratello Eric va a trovarla allo store.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tVIJH7SSsmxifWg6YgbOwXtGbph.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Trattative sindacali",
+      "overview": "Jonah e Sandra rappresentano i dipendenti del Cloud 9 alle trattative con l'azienda per il contratto sindacale. Amy è preoccupata e cerca di distrarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6wfwnqCUczAEfxn4FL8Ai6BW23t.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Donne al potere",
+      "overview": "Dopo l'acquisizione, Amy fatica a contattare la nuova azienda madre di Cloud 9. Sandra ha bisogno di aiuto per affrontare Carol. Jonah si batte per le pari opportunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mSA6tJVlYkGwHlXrrOZQLkJPgJk.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "Il prezzo del Paradiso",
+      "overview": "I dipendenti affrontano la perdita di un'amata collega. Cheyenne coinvolge Mateo in uno schema piramidale. Dina si riavvicina a un visitatore inatteso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bNX6GfbptfVRfPucklIw9mn93uG.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Meritocrazia",
+      "overview": "Amy prova a far diventare Mateo il suo nuovo assistente, scatenando una competizione di gruppo nello store. Sandra finisce in una lotta di potere tra Glenn e Dina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5UTkRTE9ABzmbHPmHVzN7UJMLoI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Il matrimonio di Sandra",
+      "overview": "Sandra e Jerry si sposano! Amy fa di tutto per salvare il grande giorno quando l'ossessione di Dina per la sicurezza rischia di mandare a monte il matrimonio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2MvNRAVQjNRy3XK5refaoj7nWgK.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Cereali per tutti",
+      "overview": "Quando lo store riceve un nuovo erogatore di cereali, Amy e Jonah speculano sui secondi fini di Zephra. Dina affronta un truffatore. Garrett tenta di imbrogliare Glenn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/41IhwEO3gtIVcV7CiAORgKZVj1n.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "Impiegati sotto app",
+      "overview": "I dipendenti del Cloud 9 vanno incontro a problemi imprevisti con la nuova app di Zephra. I messaggi di Dina causano ostilità. Jonah cerca di fare uno scherzo a Garrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9oBF6Ot4R9SqyRFPZbBuEFMXZhK.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "L'angelo custode",
+      "overview": "Amy organizza un evento che viene messo a rischio dal ritorno di Jeff e dal desiderio di Glenn di aiutare... mentre una dipendente di Zephra deve scrivere il suo profilo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ke3o4dm8oZCBXTGVRd8UtPlXjn.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "La super mamma",
+      "overview": "Quando Amy deve portare suo figlio allo store, viene criticata dallo staff per il suo modo di essere madre. Sandra e Cheyenne elaborano una teoria del complotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gt8lJBULkRQ1VdF9ujdXa2uZpvW.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "Il ritorno di Carol",
+      "overview": "Carol torna al Cloud 9 e Amy scopre che i dipendenti si rifiutano di lavorare con lei. Jonah cerca di convincere i manifestanti per l'aumento salariale che è uno di loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5fwwA1nvIIACTlaqxN82z8bVolW.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "Premio stravaganza",
+      "overview": "Amy accompagna Jonah a un pranzo con la famiglia, ma è colta alla sprovvista dalle loro dinamiche relazionali. Il nuovo fidanzato di Dina le fa una sorpresa al lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zqmBAdGCbqqemuG7Swz0NZcbNc3.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "California: Parte 1",
+      "overview": "Mateo aiuta Cheyenne a organizzare la festa per i suoi 21 anni. Sandra è pronta per un’adozione e Glenn prende l'iniziativa. Amy tenta di nascondere un segreto a Jonah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kseNBE5KzmDSFxxfdpTmtykXrLT.jpg",
+      "runtime": 21
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "I nuovi eroi",
+      "overview": "Tra mille indecisioni, Amy e Jonah cercano di riportare ordine nel caos in cui versa il Cloud 9 durante la pandemia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mVu0Z0fvn6qyuk6wUc2w2Lz5mAG.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "California: Parte 2",
+      "overview": "I dipendenti del Cloud 9 si preparano a salutare Amy e Jonah, mentre Mateo e Glenn tentano di organizzare un tributo video. Dina è in cerca di una nuova migliore amica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zF38GCnhP1yu588FHU2Cz5mfvqN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Tempo di elezioni",
+      "overview": "Jonah e Cheyenne competono e fanno campagna elettorale per ottenere la posizione di supervisore. Glenn e Mateo faticano a trovare un equilibrio sul lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qp94x3O1LeddKxjIgnql1Hop9vu.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "La ruota della fortuna",
+      "overview": "Durante la \"store-vaganza\" del Cloud 9, Dina ha finalmente la possibilità di gestire il negozio. Garrett e Cheyenne cercano la provenienza di un odore misterioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pGvQQqYKsEyAwHorGwYt6wwUZQS.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Pizza party",
+      "overview": "Quando il Cloud 9 cambia la politica sui prodotti di bellezza per le persone nere, lo staff deve fare i conti con il razzismo nel negozio sotto la guida di Garrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vZWBME42iqDkFYxKgSKMA8KFxMH.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "La forza della condivisione",
+      "overview": "Glenn torna dalla quarantena e cerca di convincere Dina a rinunciare al controllo. Jonah e Mateo non sono più così sicuri di voler aiutare Sandra con il suo dilemma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ssTONGegi9dQ6LUSrqBq1x9QqdZ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Il trogolo",
+      "overview": "Quando i dipendenti iniziano a preoccuparsi dello stato emotivo di Jonah, Mateo, Glenn e Sandra cercano di aiutarlo a voltare pagina dopo Amy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7IN1HQUbzdAlemM57eDMXuLPbdW.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Regole di base",
+      "overview": "Tony, il figlio di Sandra, inizia a lavorare al Cloud 9. Mateo cerca di aiutare Cheyenne a migliorare nel ruolo di supervisore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9rkxllFgY4UPxDLEVp3ivgYvFjB.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Il complotto",
+      "overview": "Glenn è confuso dalle nuove regole di Zephra e chiede aiuto a Sandra e Marcus. Jonah ha un vuoto di memoria e mette in discussione l'amicizia con Garrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4iSPgBpZxv14Hzzsa1WfBYvJsgo.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Testimonianze",
+      "overview": "L'avvocato di Carol è al Cloud 9 per raccogliere le deposizioni dei dipendenti e Jonah cerca di calmare Glenn. Mateo tenta di nascondere i dettagli del suo accordo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x0dI1rrHBnwNZ4vTOC6qOil0gj4.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Grandi pulizie",
+      "overview": "Il giorno delle prime grandi pulizie dello Store 1217 dall'inizio della pandemia, Glenn convince Garrett a organizzare una festa per tirare su il morale dei dipendenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9n1WCX0pZygOw69VTAawa7MovmS.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "Il sondaggio",
+      "overview": "Jeff ritorna per promuovere i sondaggi sul gradimento e Mateo cerca di tenere segreta la propria relazione. Il piano di Dina, Glenn e Cheyenne crea nuovi problemi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zPTZRYigZRBA7gaq1VREGcqkkY6.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Lowell Anderson",
+      "overview": "Un visitatore inatteso arriva al Cloud 9 e i dipendenti faticano ad accogliere le sue idee audaci. Garrett aiuta Dina a superare una situazione difficile con Brian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/un7RFZYiTpplFJ1kxzZ8oVxGevv.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Lo store perfetto",
+      "overview": "Alcune informazioni interne portano la squadra del Cloud 9 a cercare di far sembrare il negozio perfetto per un giorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/neDxmCz9BZDfLuIN34GMXiMfA1B.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Liquidazione totale",
+      "overview": "I dipendenti celebrano il passato, il presente e il futuro del Cloud 9.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m7JAVHDWKG3dGLlM8k2wQocbfu8.jpg",
+      "runtime": 21
+    }
+  ]
+}

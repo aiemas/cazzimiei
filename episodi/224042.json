@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Niente di particolare",
+      "overview": "Pauline vuole andare all'università. Una gravidanza è l'ultima cosa di cui può avere bisogno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zgCFhhWxvHYCq9ihxJcyHhvLp4.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Sei pronta?",
+      "overview": "Mentre cerca di risolvere i propri problemi, Pauline ha l'impressione di impazzire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vtX5HOTzvw7ov1pI7pu5T2jHFC2.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 3,
+      "title": "Caos e controllo",
+      "overview": "Pauline deve riuscire a controllare i suoi nuovi poteri. Solo Lukas può aiutarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aFV46KZwbesBTqVEHwm66pQQsLq.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Chi era mio padre?",
+      "overview": "Pauline scappa nella capanna nel bosco del padre. Ma non è sola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ghKUtCssqq8lsFfjsXCyyxkfCQg.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Fiducia",
+      "overview": "Finalmente Pauline riceve aiuto. Ma può fidarsi di quelli del lato Illuminato?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tVVDoGjNHBcVGh3Io9lfiHUm6mb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Team Pauline",
+      "overview": "Per poter tornare alla sua vecchia vita, Pauline trova un accordo con Lilith.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o9OmFKgttvkm5K5W4gzUD81oIU2.jpg",
+      "runtime": 41
+    }
+  ]
+}

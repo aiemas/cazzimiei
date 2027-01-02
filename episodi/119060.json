@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "5 dicembre 1986",
+      "overview": "Malik Oussekine è picchiato a morte dalla polizia. La sua famiglia inizia un'aspra battaglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yNaucAUIkaiHFT306GRL3UC2Jxs.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 2,
+      "title": "La Francia si ribella",
+      "overview": "Gli Oussekine tentano di farsi sentire, mentre le autorità provano a scagionare la polizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r8RbWuMGTUk80I9QKumek8jsZOi.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Le elezioni",
+      "overview": "Una ricostruzione dei fatti è la migliore chance degli Oussekine per stabilire la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7d1Dln11HgKR8CwGGEDouJ3rkPI.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Il processo",
+      "overview": "È il 1990. Il processo ai due agenti accusati della morte di Malik ha finalmente inizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tPt0rrcVEslzUxe0tCCz0dAE2rR.jpg",
+      "runtime": 65
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il Major Trauma System di Londra entra in azione dopo che un guasto a una giostra in un luna park a Brockwell Park provoca numerosi feriti in condizioni critiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tQZH8tC9jw1ktaQdLstmn2b78AH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Una ferita potenzialmente letale alla testa durante un'aggressione e una frattura esposta per un incidente in moto richiedono interventi chirurgici urgenti per evitare il peggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pyEy8JwqXbUKBGxuDlt6P4zGVfS.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Mentre i team chirurgici valutano diverse opzioni, l'eliambulanza recupera un paziente politraumatizzato, il tipo di lesione più grave.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/36e0IEhwfUxpEYcqmZlblvWECHN.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "L'unità operativa invia un'ambulanza per recuperare un manovale che ha riportato una lacerazione al polso dopo essere caduto attraverso una lastra di vetro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/atVJStDX0LVTHqMygNGpPf9iRa2.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Quando il team di terapia intensiva risveglia dal coma un giovane che ha subito un'aggressione, la famiglia deve affrontare il suo cambio di personalità causato dal trauma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zcOpog9OU7Pz7MdvP2U8Fp9YIYY.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Un team di chirurghi ortopedici si prepara a un intervento al bacino ad alto rischio, in cui anche il più piccolo errore rischia di causare danni permanenti ai nervi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6UMvaQew06yAFkYTsNHkk6OnIA.jpg",
+      "runtime": 47
+    }
+  ]
+}

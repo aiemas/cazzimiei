@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un nuovo giorno",
+      "overview": "L'arrivo di Ronaldo all'Al Nassr della Lega saudita professionistica accende le speranze di una nuova eredità con i giocatori locali e di un ritorno alla gloria della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jaRAmFjdApsE3xeUgCVpSf4mGam.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Raccogliere la sfida",
+      "overview": "Con Neymar fuori gioco, l'Al Hilal deve dimostrarsi all'altezza. Riuscirà a colmare il vuoto e a mantenere vive le speranze di vittoria tra le pressioni crescenti?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h9kmZfis7f4F9hHSyu09AnLLKv8.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Battersi per il futuro",
+      "overview": "L'aggiunta di Benzema all'Al Ittihad e una maggiore concentrazione sul lavoro di squadra ispirano una nuova generazione di talenti emergenti, come il sedicenne Talal Haji.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rqHmeNpitzMS1vvpkZ34vj0mJdT.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Sotto pressione",
+      "overview": "Steven Gerrard prende le redini dell'Ettifaq. Dopo una stagione mediocre, la sua missione è quella di voltare pagina e ravvivare lo status leggendario della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a2kNJwj9LVDhgLyisNlShE65T1A.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 5,
+      "title": "Il ritorno",
+      "overview": "L'Al-Ahli cerca di qualificarsi alla Champions League asiatica sotto la guida di Matthias Jaissle. Riusciranno a riprendersi dalla retrocessione del 2022 con una nuova partnership?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tegT7YLNH2pxvafvPtHno2VGg27.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Fischio finale",
+      "overview": "Le squadre riflettono alla fine della stagione. L'afflusso di campioni e l'attenzione globale stimolano la crescita della lega e promuovono con successo i talenti locali?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n1JKS9nSYkMKS51qOjmJgsvvXwV.jpg",
+      "runtime": 39
+    }
+  ]
+}

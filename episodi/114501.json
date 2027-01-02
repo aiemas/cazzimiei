@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Scoiattolo!",
+      "overview": "Dug si trova faccia a faccia con il suo nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lksiSXfkhVkMgJ04kfFkUzXqcYP.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 2,
+      "title": "Cuccioli",
+      "overview": "Dug aiuta Carl a occouparsi di alcuni cuccioli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gS8Gsmn3aSI4nZjPcKgTrZOJd5E.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 3,
+      "title": "L'odore",
+      "overview": "Dug vaga nel mondo degli odori e scopre un nuovo odore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z25T5QcktMdrK3QfX0P3W5wHoKO.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 4,
+      "title": "Fuochi d'artificio",
+      "overview": "Dug scopre di non amare i fuochi d'artificio tanto quanto Carl",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jULfvmjv3FTpdHAJp5kUlbM09Av.jpg",
+      "runtime": 9
+    },
+    {
+      "episode_number": 5,
+      "title": "Scienza",
+      "overview": "Dug aiuta Russel a trovare un modo per comunicare con i cani dei vicini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lXcU9Cbler2kQu2nTytS1C8fHlw.jpg",
+      "runtime": 11
+    }
+  ]
+}

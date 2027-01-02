@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pilot",
+      "overview": "Miep, una giovane e spensierata segretaria, accetta di nascondere la famiglia Frank dai nazisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w25VQAY63VrFe4FO8VRX3xOhdKo.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Benvenuti in Svizzera",
+      "overview": "Con la famiglia Frank al sicuro, il dentista di Miep le chiede se conosce un posto dove nascondersi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/46UmLQbD90wkryFjMjoFRP0DA5x.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Madrepatria",
+      "overview": "Mentre le leggi contro gli ebrei si intensificano, due bambini vengono affidati a Miep e Jan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d6WlO76Aa84rem08p2nXWT0LKNv.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "La farfalla",
+      "overview": "Miep deve scegliere tra la sua morale e la sua migliore amica. Jan viene coinvolto nella resistenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bjcabEhoWf0wkW8osN9FqdH3tQL.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Scheissfeld",
+      "overview": "Jan si rifiuta di abbandonare una missione pericolosa e Miep teme per la sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d37lZ2ErH6Q9rhOzmKmUZCdS28t.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Punto di ebollizione",
+      "overview": "Le repressioni naziste aumentano, e Miep deve nascondere uno studente innocente dal suo vicino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qK5StVDqHERv3Ym7A1H3tlsq48.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 7,
+      "title": "Salviamo il salvabile",
+      "overview": "La peggiore paura di Miep si avvera quando i nazisti fanno irruzione nell'Alloggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7tvsCoY7m6UBqIYEy2UXsd9BtOU.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Eredità",
+      "overview": "Con la fine della guerra, Miep e Jan cercano di ritrovare i Frank e gli altri ebrei dell'Alloggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Hs2w61WdptZmetHfzqzKHyIadA.jpg",
+      "runtime": 55
+    }
+  ]
+}

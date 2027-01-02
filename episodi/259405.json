@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il solitario",
+      "overview": "Lucky Luke incontra Louise, una ragazza coraggiosa che lo accusa del rapimento di sua madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kK05PLKG6P977t0sKVhd9GBf1Ms.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 2,
+      "title": "Sulle tracce di Charlie",
+      "overview": "In cerca di un testimone, Luke e Louise trovato un alleato inaspettato: Billy the Kid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9IMBQ0PmolNRAz6DLswZGbee8Is.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 3,
+      "title": "Lo smemorato",
+      "overview": "Finalmente Luke e Louise trovano l'ultima persona che ha visto Charlie in vita: Joe Dalton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ckptddV29CM8gdQhV8MEpHb2FXW.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 4,
+      "title": "La febbre dell'oro",
+      "overview": "Luke, Joe e Louise cercano Charlie nel labirinto di una miniera d'oro non più abbandonata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Kcwptn8VRis9NWhpboITRzYkiU.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 5,
+      "title": "Le origini",
+      "overview": "Louise si tuffa nei sogni del cowboy e scopre le origini della sua leggenda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sr3zDr2dGnypgFQQUEtCfIelEnh.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 6,
+      "title": "Marshal City",
+      "overview": "Luke, Louise e Joe finalmente raggiungono Charlie. Lei però è a Marshal City, la città da cui non si può mai uscire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ciLUyrAXSmZALMeKrWP7lOqru15.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 7,
+      "title": "Il complotto",
+      "overview": "Luke, Charlie e Louis si muovono sotto copertura per sventrare il complotto di Zee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3bjrOfOv8FQ4FHA6aDNkHU8F4wG.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 8,
+      "title": "Ritorno alle origini",
+      "overview": "Per salvare Lincoln dalla stretta di Zee, Luke deve affrontare il più oscurso dei suoi fantasmi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/84aAnx47SBCikTBQiDUwW9RgkJq.jpg",
+      "runtime": 36
+    }
+  ]
+}

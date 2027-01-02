@@ -1,0 +1,852 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Fozzie si cimenta in un nuovo numero - battute su qualsiasi argomento - e fa impazzire tutti. Quando sale sul palco, chiede una parola qualsiasi. Naturalmente, Statler e Waldorf scoprono il suo bluff gridando “Amoeba!”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNVxgctVNSb2pUjsSbgqZkiZjQJ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Sul palco, la star Rita Moreno, si scontra con diversi Muppet, tra cui Animal, che suona la batteria nel suo numero di chiusura \"Fever\". Nel backstage, Fozzie risponde a una serie di telefonate piuttosto insolite (e molto divertenti).",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1rUAmsRxZnUyo6x1W9puET2DMfG.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Tutti nel teatro parlano dello sketch della banana e di quanto sia divertente e prendono in giro Kermit per il fatto che non sa cosa sia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4HLcpeVt5OGubDgV2Ftt3f0yKOi.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Un ragazzino di nome Scooter si candida per un lavoro come aiutante. Quando Kermit gli dice che non gli sembra adatto, Scooter spiega che, tra le altre cose, porterà caffè e panini. Kermit dice di non avere i soldi per pagarlo, ma poi Scooter fa sapere che suo zio è il proprietario del teatro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b8x69UZJrHMOuDOvaIjzDxNICWx.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Lo zio di Scooter, J.P. Grosse, invia un presentatore meccanico a vento che assomiglia in tutto e per tutto a Kermit. Ben presto, il duplicato inizia a molestare Kermit e a flirtare con Miss Piggy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kowdo15NMbkwox1l5CduxHMxW7i.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Scooter convince Fozzie a fare “Il numero del palo telefonico” e Fozzie si esercita doverosamente finché non scopre il vero significato del numero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/47ycqUb2WLQvbLDDGyzu0c9mAda.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Il Teatro dei Muppet è afflitto da problemi legati ai maiali, con i fratelli Borcellino che sbagliano il loro numero d'apertura e Miss Piggy che si lancia contro un Kermit disinteressato, per poi ingelosirsi con la guest star Florence Henderson che pensa voglia rubarle la rana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mHUqVHjYmH6a9a6YhInJ5grkWGv.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Kermit diventa geloso quando Miss Piggy, Fozzie, Hilda e Scooter sono entusiasti di Peter Ustinov che in seguito ammette di essere geloso di Kermit dicendo di aver sempre desiderato essere una rana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dTGGgUpppH1zC1SOPKGUx4LEM92.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Lena Horne si è esibita per la prima volta con Kermit all'inizio degli anni Settanta in Sesame Street. Cantò una struggente versione di “Bein' Green”. Tornò a Sesame Street circa cinque anni dopo, aiutando Grover a superare la sua timidezza nella canzone “How Do You Do”. (Questa canzone è stata pubblicata nell'album del 1979 “The Stars Come Out on Sesame Street”). In questo episodio, dimostra il suo naturale rapporto con i Muppet, soprattutto nella scena con Gonzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g2ohZ4kAK9EmMhIJRIh5JqqYH2R.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Kermit inizia a preoccuparsi che la guest star Harvey Korman non si stia divertendo molto perché si lamenta di essere \"l'unico essere umano” dello show con tutti i cani, le rane, i maiali e le galline, oltre a temere la malattia degli zoccoli e della bocca. Così il resto dei Muppet escogita una soluzione: vestire Harvey con un costume da pollo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kttNSMghyajdU9arnaPl6q1I1pm.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Fozzie porta una serie di consegne a Kermit che si traducono in alcune gag davvero pessime che fanno impazzire la povera rana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tL6OJh8L4iFRNqsBEiwCRXiPGAK.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "Ben Vereen ha ricevuto un Tony Award per il suo ruolo in “Pippen”. Prima di diventare una star a tutti gli effetti, Ben è stato un sostituto di Sammy Davis Jr. nel 1964. In questo episodio viene presentata una nuova versione di Janice con la testa modificata. Anche Sam ha ricevuto un restyling. I costruttori hanno rivisto la sua testa e l'hanno resa leggermente più blu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AhqmhMmkUyO76fEbkEie4Df0JBh.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "Non riuscendo a ottenere un posto nello show, Gonzo chiede a Scooter di fargli da manager. Scooter pensa che Gonzo debba esibirsi in un numero rock sbattendo un grosso sasso con un martello. In seguito, Gonzo prova a impersonare una donna con un vestito e una parrucca bionda. Ma Scooter rinuncia a fare il manager quando Gonzo si mangia il suo contratto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8dY207HoBQTE7lyTWa3C01PDfgo.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "L'amore di Jim per il jazz è evidente nell'interpretazione di “Hugga Wugga”. Questo sketch si è evoluto da uno degli pezzi preferiti di Henson, intitolato originariamente “Sclrap Flyapp”, nei primi anni Sessanta. Era stato interpretato originariamente al “The Today Show”, al “Tonight Show” e all'“Ed Sullivan Show”. Jim ha giocato con l'idea di combinare musica inquietante, immagini visive ed effetti speciali. A questo sketch ha abbinato una delle sue canzoni preferite, “You Are My Sunshine”. Fu ribattezzato “Hugga Wugga” per lo spettacolo di Nancy Sinatra a Las Vegas dei primi anni Settanta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6X5cYTzSKrUHUHuq3FlbRAEEysP.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "In questo episodio si parla molto del fatto che Avery Schreiber è la metà del duo comico Burns & Screiber. L'altra metà? Lo scrittore capo della prima stagione Jack Burns. Questa sarà la prima di alcune volte in cui Scooter finirà per assistere Miss Piggy nei suoi strambi piani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4eWL61bXoXXydRFIm2ubNesq00j.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "Kermit è scettico quando tutti nel backstage vengono terrorizzati dal “Fantasma del Muppet Show”, un mostro-attore che si è esibito in teatro anni fa, è stato stroncato dalla critica e ha giurato di non esibirsi mai più, e di non permettere a nessun altro di esibirsi, avvertendo i Muppet: “Andatevene o sarete condannati!”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d4W2Jd6KWYB88zEPZikyy4t6F56.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "Questo è uno dei pochi episodi del Muppet Show che aprono lo spettacolo dopo la sigla con una sorta di scena fuori scena. Ci sono anche un paio di scene con la guest star nel suo camerino che conversa con i Muppet invece che sul palco nel Talk Spot. Il camerino si sarebbe integrato maggiormente nella struttura dello show nella seconda stagione. Nella puntata “Al ballo” della scorsa settimana, Boppity ha ballato travestito con un altro mostro. Questa settimana Boppity si presenta normalmente, ma il suo partner è travestito. In entrambi i casi, finisce senza testa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x0sfeFUyVRuGopIB1MBvJRYSCpC.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "Questo episodio segna il debutto di uno dei marchi di fabbrica di Gonzo. Lui che si precipita rapidamente sulla telecamera con un effetto sonoro “WHOOSH”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgdBk0EYmSwmgLik4BtKeDsw36Y.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "Kermit è costretto a permettere a Scooter di fare un numero musicale con il cane Muppy. La guest star Juliet Prowse balla su una melodia di Scott Joplin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/20KznOBYheAjEAb4zEY3wLvyrAi.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "Imbarazzato per la musica “piatta” che lui e gli altri devono suonare ogni settimana nello show, Floyd annuncia che la band si ritira.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ooRxGlbMobmnduhdTmWwAlLtG0m.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "Fozzie escogita un piano per vendicarsi di Statler & Waldorf quando fa il suo numero. Ma l'orso viene schiacciato quando viene sostituito dall'ospite Bruce Forsyth.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yVVPr4poG1ONKMbkkogPpG2Y6Js.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "L'agente di Fozzie, Irving Bizarre, arriva a teatro per negoziare il contratto di Fozzie con Kermit, che finisce per offrire a Fozzie dieci volte tanto, nonostante l'orso non abbia mai guadagnato nulla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/41bAr3bHgedIUWAkZuhkVwE4eXW.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 23,
+      "title": "Episodio 23",
+      "overview": "Quando Fozzie sente Hilda, Kermit e Scooter parlare di sbarazzarsi di “quell'orso”, pensa che stiano parlando di lui, mentre in realtà è l'orsacchiotto di Gonzo a essere preso in giro. Nel frattempo, Bert ed Ernie di Sesame Street fanno un'apparizione in un numero musicale con Connie Stevens.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rl9hwChBabHFcKRbsarFAtB1ePJ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 24,
+      "title": "Episodio 24",
+      "overview": "In onore della guest star Vincent Price, lo spettacolo è pieno di mostri, fantasmi, vampiri e sketch inquietanti. Nel frattempo, un mostro a tre teste cerca di fare un provino per Kermit.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wavAIJzV2hidngoeGdrLMH3SCqk.jpg",
+      "runtime": 26
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Kermit è assillato dal giornalista del \"Daily Scandal Reporter\" Fleet Scribbler, che si fa strada a suon di ricatti nel backstage del Muppet Show ed è determinato a mettere in cattiva luce tutto ciò che sente. Offre persino a Miss Piggy un servizio fotografico se lei gli darà la vera verità sui Muppet. Ben presto anche lo Chef svedese si rivolge a Fleet, che risponde in finto svedese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zvCrPLoZJBseVorPvgl1HgmUY7p.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Madeline dice a Gonzo che pensa che sia fantastico nello show e Gonzo, affamato di ego, si innamora immediatamente di lei. Si reca nel camerino di Miss Piggy per dirle che non ha più una cotta per lei, cosa che le fa piacere finché non scopre che a lui piace un'altra. L'ossessione di Gonzo lo porta sull'orlo di sposarla, ma i commenti di lei a Kermit, per cui dice di aver perso la testa, gli spezzano il cuore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iwpmZLm16pHMt7h33iHwaIA4WLG.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "L'orso Fozzie è talmente intimidito dal pensiero di incontrare Milton Berle, “il re dei fumetti”, che passa l'intero spettacolo a nascondersi dalla guest star. I suoi travestimenti inconsistenti non ingannano né Kermit né Scooter, ma quando finalmente sente Milton dire che gli piacerebbe cantare e ballare con lui, Fozzie esce dal suo nascondiglio e i due si esibiscono insieme in “Top Banana” in pantaloni larghi e scarpe grandi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kpuNRWoTIbeRJrgOxFevpSNUcW9.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Gonzo prende una palla di cannone a mani nude, allungando il braccio. Fozzie e Floyd scherzano sulla situazione. Gonzo si rivolge a John per chiedere aiuto, ma John finisce per estrarre il resto dei suoi arti per farli combaciare.\n\nNel frattempo, John non è contento di far parte dello show. Viene legato alla sedia prima dello spettacolo, si lamenta del numero di maiali e mostri presenti nello show e viene costretto a fare un numero di chiusura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4iM8Yc12oTKHNTvgi7hkPfRQsyZ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Kermit è a casa malato, quindi Fozzie deve dirigere lo spettacolo e dimostra quanto possa essere cattivo facendo fare a Crazy Harry, tra tutti, lo sketch d'apertura “Target Practice”, per poi far salire contemporaneamente sullo stesso palco “Vets' Hospital” e “At The Dance”, causando un sacco di problemi all'orso e alle sue comparse.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/273XwegXIzts1ZV9hllexbB6DRo.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Gonzo fa un'audizione a delle galline vere per il suo spettacolo di pollo danzante. A causa di una cancellazione dell'ultimo minuto, riesce finalmente a salire sul palco, ma la sua gallina Lolita si muove a malapena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3vzzbzkXPAgc82OP2MxdfTvr8zV.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Ispirato da Edgar e dai suoi pupazzi, Charlie McCarthy e Mortimer Snerd, Fozzie si cimenta in un numero di ventriloquismo. Purtroppo, non capisce bene il principio che sta alla base del numero e si aspetta che il suo pupazzo parli da solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4oWuxJ7T3K6a9tN9RKcPkh8GEJ1.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Robin vuole un posto tutto suo nello show, ma suo zio Kermit non si accorge di lui mentre le star più grandi, come Thog, Sweetums e Timmy, gli girano intorno. Il piccolo ranocchio tenta persino di scappare, ma finisce per rimanere chiuso nella sua stessa valigia. Quando Bernadette Peters lo nota e cerca di tirarlo su di morale, Robin scopre che tutti i Muppet credono in lui. Diventa così sicuro di sé che chiede di cantare “They Call the Wind Maria”, ma Kermit si accontenta di una simpatica canzoncina chiamata “I'm Five”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/peUxECsz1JNt81hMmw0ulkaAoQ4.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Miss Piggy assume Scooter per pagare il pubblico affinché si scateni per lei. Gli fa anche inviare decine di mazzi di fiori e le scrive pile di lettere di ammiratori, nel tentativo di farsi notare di più da Kermit. Piggy e Scooter inscenano una conversazione da far ascoltare a Kermit, in cui lei finge di avere un'offerta da un altro spettacolo, ma Kermit non si lascia ingannare. Dopo aver scoperto da Scooter cosa sta realmente accadendo, dice a Piggy di aver saputo della sua offerta e di aver deciso di lasciarla andare. Quando lei scoppia in lacrime, singhiozzando che non può lasciarlo, Kermit accetta di riprenderla, ma con uno stipendio inferiore. Dopotutto, se può permettersi di far pagare a Scooter il pubblico per lei... Miss Piggy diventa isterica e depressa, ma viene rinfrancata da Dom DeLuise.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tzUqIAG9GyX5knIGetjEqFGITIL.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Miss Piggy sente Kermit dire a Scooter che sta diventando troppo grassa per fare il suo numero di danza classica la prossima settimana, così decide di mettersi a dieta. Rompe una bilancia per pesarsi e crolla dopo essersi allenata per qualche minuto con un programma televisivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gO5cDwGtJbbH64TyNXRClCKbAQR.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Kermit annulla lo spettacolo per fare un'audizione a nuovi attori. La guest star Steve Martin si arrabbia inizialmente, ma poi si esibisce per il cast. Fozzie teme che Kermit abbia intenzione di assumere dei sostituti, soprattutto dopo l'audizione di un comico canino, Baskerville il mastino. Kermit dice a Fozzie che dovrebbe apprezzare il lavoro di un altro artista, fino a quando Lenny la Lucertola non fa un'audizione come nuovo presentatore. Una giovane cantante, chiamata Mary/Terry/Carrie Louise, viene sistematicamente allontanata quando fa un tentativo di audizione con il suo partner gracchiante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxKypdheEHNdpzwekHMQ1arvzHH.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "L'orso Fozzie ha un nuovo numero di pattinaggio a rotelle, ma siccome non sa pattinare, passa l'intero episodio a ciondolare nel backstage. Alla fine riesce a rotolare sul palco per raccontare le sue barzellette, ma quando diventa troppo ambizioso e cerca di pattinare all'indietro su una gamba sola, cade dal palco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dgfqY85w5dKcR1bKlUYGezK5CQV.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "C'è una mucca nel backstage, Kermit e Scooter cercano di capire da dove provenga, mentre Gonzo inizia a desiderarla. Lo Chef svedese progetta di tagliarla e cucinarla, e i Flying Zucchini Brothers la sparano fuori da un cannone. Alla fine, Julie Andrews si lamenta con Kermit che sembra aver perso la sua mucca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q9gGVWMIGnbQzwSRjoiEGPH1rQ3.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "Kermit impazzisce per la follia dello spettacolo, resa ancora peggiore dal Dr. Bunsen Honeydew e Beaker che inventano un dispositivo di teletrasporto che usano per entrare e uscire da lui e teletrasportare cose come una bomba accesa nel camerino di Peter Sellers. Dopo aver cercato di calmarsi cantando \"Bein' Green\" sul palco, affronta Bunsen sul teletrasporto, ma viene trasportato in Africa dove lui e Beaker vengono attaccati da un gorilla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/23KmBtUHlRqT2zkKkDM21g5oQ7U.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "Sam l'aquila è talmente inorridito dalla guest star Elton John, che dice \"si veste come un'auto rubata\".  Quando Kermit gli dice che musicisti famosi come Mozart si sono sempre vestiti in modo stravagante, Sam scommette con sicurezza che non è vero. Sfortunatamente per Sam, viene smentito ed è costretto a presentare il numero di chiusura indossando un vestito che rivaleggia con quello di Elton per la sua vistosità. Quando Scooter chiede a Kermit se può eseguire una canzone che ha scritto per Elton, la rana resiste ma, come al solito, alla fine cede: dopotutto, lo zio del tuttofare è il proprietario del teatro. Ma dopo che Scooter e un coro di Muppet in abiti stravaganti eseguono la canzone, che consiste interamente di \"la-la-las\", Kermit si scusa con la sua guest star, affermando che è probabilmente la canzone peggiore che abbia mai sentito. Sfortunatamente, si scopre che la canzone è stata scritta da Elton: \"Bennie and the Jets\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3IbvEIUfRiWZGtisyqmHXcLIeSa.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "La madre di Fozzie viene a vedere lo spettacolo, quindi Fozzie si insinua in quanti più sketch e brani possibile. Dopo aver infastidito tutti nello spettacolo, alza lo sguardo verso il balcone e nota che sua madre sta dormendo profondamente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xQyUpb5I5PeEubRRTQOC7Q00wJm.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "In preparazione per la guest star e famoso ballerino di danza classica Rudolf Nureyev, Sam l'aquila Eagle obbliga tutti a indossare lo smoking e a comportarsi con dignità. Ma quando Rudolf arriva in abiti civili, Sam pensa che sia un vagabondo e lo butta fuori. Sam è ugualmente scioccata quando Rudolf balla Il Lago dei Cigni con una gigantesca scrofa in tutù. Ma alla fine Rudolf indossa un cilindro e si fa da parte per eseguire un numero di tip tap finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n0h7Zh26Et9erPfsH8NiXGYuLsJ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "Lo zio di Scooter, J.P. Grosse, viene a fargli visita; sta progettando di demolire il teatro e costruire uno sfasciacarrozze -- \"si fanno più soldi con la vera spazzatura di questa spazzatura che hai qui\". Kermit dice a Gonzo che J.P. ha intenzione di demolire il teatro, e Gonzo è emozionato; sembra un gran numero. Scooter cerca di dissuadere lo zio dal suo piano, finché J.P. non gli offre un lavoro come gestore dello sfasciacarrozze. Alla fine, J.P. decide di non demolire il teatro -- cadrà da solo abbastanza presto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5oXGuxJA5g8BuPC211lY2vrN6eO.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "Kermit lascia che Fozzie aiuti a pianificare lo spettacolo e la band è così contenta della programmazione di Fozzie di \"Lullaby of Birdland\" come numero di chiusura che lo eleggono persona onoraria alla moda. Floyd gli regala un paio di occhiali da sole, che fanno sì che Fozzie barcolli nel buio per la maggior parte dell'episodio. Sfortunatamente, Fozzie ha chiesto a Don Knotts di suonare il basso per la chiusura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oV7o5EYWmUu4wAourgZfNBJZjtc.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "I maiali prendono il controllo dello spettacolo, rapendo tutti i non maiali. Miss Piggy è preoccupata per la sua rana, ma \"Kermit il maiale\" (un maiale verde con le pinne) la compra con la promessa che sarà la protagonista del numero di apertura. Kermit, Fozzie Bear e Gonzo sono chiusi nella Boiler Room e Gonzo cerca di scavare un tunnel attraverso il muro di mattoni con un cucchiaio. Nel frattempo, si esibiscono altri sostituti dei maiali, tra cui Fozzie Pig e uno chef svedese suino.\n\nMiss Piggy visita la Boiler Room e dice a Kermit che si è rifiutata di collaborare con gli altri maiali, ma quando sente che un altro maiale prenderà il suo posto in \"Maiali nello Spazio\", scappa via. Alla fine, Cloris organizza una gara di richiamo dei maiali nella stanza accanto, i maiali scappano via e il resto del cast viene liberato. Sfortunatamente, nessuno lo dice a Gonzo, che sfonda il muro con il suo cucchiaio proprio mentre lo spettacolo finisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v1KghZ7zCKFzjgWh9VXuyG8ZsMC.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "Kermit suggerisce ad Animal di dedicarsi a un hobby per calmare i nervi, così ne prova alcuni: lotta con gli alligatori, bowling a mano libera e caccia ai conigli con un mitragliatore.\n\nNel frattempo, il laborioso Bob Hope fa avanti e indietro tra il Muppet Show e una serie di benefit, tra cui quelli per i Flying Zucchini Brothers e il Japanese Pole Vaulters Retirement Fund. Kermit continua a cercare di tenere Hope a teatro abbastanza a lungo da recitare uno dei suoi famosi monologhi, ma quando la guest star è finalmente pronta a soddisfare il suo obbligo nei confronti dei Muppet, Kermit si rifiuta di annullare il pezzo di Gonzo per fare spazio al suo monologo. Invece, offre a Hope un posto nello schifoso sketch del cowboy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uYZz6d3OmjRJGQZFt9TVOPUaMY7.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "Jaye P. Morgan ha difficoltà a gestire la stranezza dello spettacolo, in particolare le continue esplosioni. Le cose prendono una brutta piega quando J.P. Grosse arriva al teatro per un'ispezione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eH7aNDYJb4SnI5i8HYvCDx8SFXh.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 23,
+      "title": "Episodio 23",
+      "overview": "I terribili vecchietti Statler e Waldorf decidono di guardare la TV nel loro box, invece di guardare lo spettacolo.\n\nNel frattempo, Kermit non riesce a pagare gli stipendi, ma il proprietario del Muppet Theatre J. P. Grosse dice che gli darà i soldi se rimetterà \"il buon vecchio intrattenimento\" nello spettacolo, ovvero le lottatrici. Ne si presenta solo una, un'anziana (ma molto dura) signora di nome Granny the Gouger. Qando Miss Piggy si rifiuta di lottare con lei, Kermit è costretto a salire sul ring, travestito da \"The Mysterious Ms. Mask\". Quando Granny lo colpisce con un body slam, tuttavia, una Piggy infuriata la mette KO.\n\nIn mezzo a tutto questo, Sam si impegna più del solito per assicurarsi che ci sia un alto contenuto culturale nello spettacolo; solo per vedere un'esibizione di Chopin rovinata dall'Electric Mayhem, avere a che fare con l'esperimento delle lottatrici e le prese in giro della guest star alle sue spalle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5OXLekINFx6rdq8UT7qOjCaH4Qh.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 24,
+      "title": "Episodio 24",
+      "overview": "Un alce di nome \"Mickey\" provoca scompiglio e pessimi scherzi nel backstage.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tBy5JtwECxM005DX9gr3toefULp.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 25,
+      "title": "Episodio 25",
+      "overview": "Fozzie ha saputo che Roy Clark avrebbe portato il Country nello spettacolo e ha mandato tutti i macchinisti in campagna. Le cose si complicano ulteriormente quando scoppia un incendio nel backstage e Fozzie cerca di mantenere il segreto con Kermit.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u4spSJ7wnj4CnotL0lZf2qofLiz.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 26,
+      "title": "Episodio 26",
+      "overview": "Miss Piggy è furiosa quando Kermit assume una nuova cantante maialina, Annie Sue, soprattutto quando la presenta come \"la deliziosa signorina della canzone dei Muppet\". Per far sentire meglio Piggy, Kermit le da l'opportunità di recitare \"Daffodils\" di William Wordsworth, ma i fiori sul set sono pieni di polvere starnutente. Più tardi, Piggy vede Kermit dare un bacio sulla guancia ad Annie Sue, e gli sferra un violento colpo di karate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8N5NFoMbnh2IRmNPUdawwOv8c7H.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 27,
+      "title": "Episodio 27",
+      "overview": "La guest star Gilda Radner affronta diversi problemi: inizialmente, la sua richiesta di un pappagallo parlante alto due metri viene rovinata da una pessima calligrafia, che la costringe a cantare un'operetta con una carota gigante. In seguito, Bunsen Honeydew prova su di lei la nuova colla super adesiva dei Muppet Labs, ma la colla finisce accidentalmente dappertutto e tutti e tutto si appiccicano insieme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wR6pZ22Xk8xvvtKNHlbDXyEmugs.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 28,
+      "title": "Episodio 28",
+      "overview": "Floyd non è contento del numero di chiusura, la scena della giostra di Camelot, in cui deve interpretare un cavaliere, completo di pesante armatura. Il numero include anche il misterioso Cavaliere Nero, la cui identità potrebbe essere rivelata dalla sua caratteristica maschera dal naso adunco. All'ultimo minuto, scoprono di non potersi permettere i diritti della musica di Camelot, quindi sostituiscono le melodie di West Side Story, Annie Get Your Gun e Hello, Dolly!, per non parlare di My Fair Lady.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4VG5WDjB4rN7BiFIG7xL4tuxZyo.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 29,
+      "title": "Episodio 29",
+      "overview": "Kermit sopporta vari problemi a teatro: Animal mangia i fagioli messicani saltatori addestrati di Gonzo, che lo fanno saltare ogni volta che qualcuno dice \"Arriba\", riceve uno strano panino da Gladys e deve sopportare il carattere di Miss Piggy quando Annie Sue viene scelta al suo posto nello sketch del melodramma. Oltre a tutto questo, Jean Stapleton annuncia chi vorrebbe come suo partner per il numero di chiusura: Crazy Harry.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gSsChPDJHY60VZlDuqcn4AqArCm.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 30,
+      "title": "Episodio 30",
+      "overview": "Il Muppet Theatre viene disinfestato, quindi l'intero spettacolo si sposta in una stazione ferroviaria, e viene interrotto periodicamente dai treni in transito. Fortunatamente, Loretta Lynn dice allegramente a Kermit che \"i cantanti country possono cantare ovunque\".\n\nGonzo allestisce un ufficio nel backstage per Kermit sul vagone di coda di un treno, che parte per Pittsburgh. Mentre lo spettacolo continua, Kermit e Gonzo cercano di tornare indietro su un carrello a mano, ma si imbattono in un treno che va nella direzione opposta. Una volta tornati alla stazione per la chiusura, Gonzo elimina finalmente i treni con un singolo cartello: \"Aeroporto\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tvhps4toi2Zl7nG4GCXiKZ42g9D.jpg",
+      "runtime": 26
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Fozzie va in terapia di gruppo per diventare più posato. Dice che non farà più il suo monologo perché non ha più bisogno di usare l'umorismo per trovare amici. Quando Kermit dice al pubblico che non ci sarà più un monologo, Fozzie interpreta male i loro applausi come un segno che lo amano, e continua comunque. Più tardi, Raquel Welch gli dice che è molto sexy, e gli canta una canzone che aumenta la sua sicurezza al punto che decide di scrivere \"la barzelletta più divertente del mondo\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xx5Qr4Ci9LiGxLoG7ikXlGbgBGi.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Miss Piggy diventa sempre più gelosa quando Kermit sembra prestare attenzione a un giovane maiale performer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/72NNALLuofvpRPbe6MXnsrWTMJI.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Kermit ordina al suo nuovo custode, Beauregard, di pulire il teatro e di usare un po' di olio di gomito. Sfortunatamente, l'incompetente Beauregard, non avendo trovato olio di gomito, usa del grasso per assali, che fa scivolare tutti.\n\nPiù tardi, Beau unge un punto del palco, il che rovina il numero di danza di Fozzie. Kermit dice a Beau di spargere un po' di sabbia intorno alle aree unte, e Beau ricopre il backstage di enormi dune di sabbia. Poi spazza la sabbia sul palco, quindi all'ultimo minuto, Kermit cambia il numero di chiusura in un numero del deserto arabo, in cui Helen balla con Sopwith the Camel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nmgPWZjhF7Behk5OA3fDSIJfnFn.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Sebbene inizialmente ami lo spettacolo, James Coco convince Kermit ad aggiungere un po' di \"razzle-dazzle\" a \"numeri noiosi e lenti\" come lo Chef svedese. Dopo aver rovinato diversi numeri con i suoi concetti, tra cui ballerini spagnoli con lo Chef e ragazze del coro al Veterinarian's Hospital, James decide di ridimensionarsi per il suo numero di chiusura... al punto che è lui il grande uomo sul palco!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wDQEDaMeyHZ2RDE8SvvlCKDp4Sw.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Kermit viene importunato da Lew Zealand, che vuole fare un provino per il suo numero di pesce boomerang: \"Lancio i pesci in aria... loro salpano via... e poi tornano da me!\" Nel frattempo, Miss Piggy pianifica lo sketch comico di chiusura, uno \"sketch\" di matrimonio in cui lei è la sposa e Kermit lo sposo. In segreto, prenota un vero ministro e Scooter inganna Kermit facendogli firmare la licenza di matrimonio.",
+      "thumbnail": null,
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Nella mensa, Gladys e lo Chef svedese servono cibo al cast dei Muppet. Miss Piggy ordina lo speciale Weight Watchers e si irrita quando la rivale Annie Sue ordina un hamburger e una torta di mele. Animal ordina una cena TV, che si rivela essere una vera TV.\n\nNel frattempo, Gonzo cerca di capitalizzare su uno stunt fallito vendendo i suoi autografi. Ora che tutti pensano che sia morto, varranno una fortuna!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hvE39JTNwDx1XZyfJtwjTIWk0zT.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "I terribili vecchietti Statler e Waldorf lasciano il loro palco per sedersi nel vicolo, disgustati dalla guest star di stasera. Danny Kaye li sente nel vicolo dire che l'ospite di stasera è il peggior artista sulla faccia della terra, persino peggio di Clive Cahuenga, il cantautore. Alla fine, Statler e Waldorf sono imbarazzati quando scoprono che la guest star è Danny Kaye, pensavano fosse Manny Kaye, il suonatore di vongole intonato.\n\nDurante lo spettacolo, Floyd Pepper e Janice occupano il palco di Statler e Waldorf.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/FXKdY2Shg2kZzTNWqENPL73bNU.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Nel backstage, Kermit chiacchiera con il Busto di Beethoven, che critica le interpretazioni musicali. Fozzie legge un libro sull'auto-miglioramento e chiede a Kermit di fare una lista dei suoi pregi e difetti. Fozzie guarda l'elenco prima che sia finito e rimane scioccato dal fatto che Kermit abbia scritto dei punti così negativi. Kermit annaspa e spiega che quello è l'elenco dei punti positivi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fAL6spwU6FsLc9no7eT2I2lI731.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Nonostante Kermit insista che tutto nello show debba essere spontaneo, Fozzie decide che servono dei copioni. Prova a scrivere la sceneggiatura mentre è in corso, ma i suoi copioni sono estremamente confusi. Si arrende quando la sua cravatta si impiglia nella macchina da scrivere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p71eJgjMIJyorMkKRhhNxTFPuR8.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Gonzo svela il suo nuovo numero: sale in moto su una rampa e finisce nel palco del teatro di Statler e Waldorf, dopo aver preso la precauzione di incatenarli alle sedie mentre sonnecchiavano. Ovviamente, la moto non scende nemmeno dalla rampa... la prima volta.\n\nNel frattempo, Kermit non si rende conto di aver ingaggiato Lesley Ann Warren; pensava di avere \"Leslie e Warren, il numero del lancio di coltelli\". È emozionato di scoprire che la sua guest star è la poliedrica signorina Warren, ma nel corso dell'episodio si avvicinano altre guest star surrogati, tra cui Lesley e Warren, i Dancing Cucumbers e un trio chiamato Les, Lee e Warren.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hucxxKlzOaFz1Qkow4rXGH6xHJS.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Liberace decide di tenere un intero \"concerto per uccelli\" nella seconda parte dello spettacolo, mentre Gonzo è determinato a coinvolgere le sue galline che ballano il tip tap.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/331idxMwlvNk2fp4bLFWUmKvt5a.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "Leslie Uggams recita insieme a Big Bird of Sesame Street. Gonzo ha un primo appuntamento con Camilla the Chicken, ma lei ha la febbre da fieno e i fiori che Gonzo le porta la fanno starnutire così forte che viene scaraventata in giro per la stanza. Più tardi, Gonzo le fa una serenata con una canzone che ha scritto per lei: \"Camilla... sei di gran lunga più carina di Godzilla...\" A metà della canzone, Big Bird passa di lì e Gonzo si innamora all'istante dell'enorme uccello. Gonzo flirta con Big Bird finché Camilla non gli fa cadere un vaso di fiori sulla testa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qxUTw03FnpDBaA20mwvPysV73st.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "Dopo un incontro fortuito con Beaker (che si era nascosto dall'ultima folle invenzione di Bunsen), Beauregard si fa aiutare a costruire un set per il numero di chiusura sull'antico Egitto. Ma i due finiscono per causare il caos che culmina con Beaker che impazzisce con gli utensili elettrici, Bo che continua sul set durante il numero di chiusura e Kermit che si rende conto dell'idiozia di entrambi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jtua7oZFJYy9pZMBg7nbaucaqUX.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "Il backstage è invaso dalle groupie di Sylvester Stallone, che hanno pagato Scooter per i pass per il backstage. Per calmare un furioso Kermit, Scooter finge che le ragazze siano tutte lì per vederlo, poi le spinge nel camerino di Sylvester.\n\nOtto the Automatic Entertainer cerca di raccontare barzellette e di aiutare Fozzie nel suo numero di mago.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/onglRnjie8cs5DqNNDvHY4tfoPz.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "C'è un'epidemia di \"chiocciola\" nel teatro, una malattia che fa sì che chi ne soffre starnutisca e si trasformi in un pollo. Kermit cerca di nasconderlo a Roger Miller, ma non ci riesce: Robin si trasforma in un pulcino davanti a lui e Roger riconosce il pollo della Lew Zealand e il suo numero di uova boomerang.\n\nAlla fine dello spettacolo, il backstage è ricoperto di nidi e Gonzo (l'unico apparentemente immunizzato contro la chiocciola) è emozionato. Kermit è umiliato, ma Roger è molto comprensivo; spiega che una volta ha avuto la chiocciola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uKNhw4EX8TiDK0q2YZZXR2NTkPE.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "In onore di Roy Rogers e Dale Evans, il tema dello spettacolo sono i cowboy, e le mucche di Roy si aggirano dietro le quinte. Sono pazze per le battute di Fozzie sulle mucche: \"Voi mucche siete una delizia per le mammelle! Non sapete nemmeno come funziona!\" Ma proprio quando sta per partire, vengono spinte sul palco. Kermit dice che questa è una cosa di cui dovevi preoccuparti nel Vecchio West: \"I ladri di bestiame\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AhO0HwBxbFAktjnCfs0JGwftgr.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "Il Muppet Show viene trasmesso in 108 paesi, quindi Kermit pianifica una \"stravaganza internazionale\", con persone provenienti da ciascuna di queste nazioni. Sfortunatamente, le varie persone non vanno necessariamente d'accordo, anche se tutti sembrano capire lo Chef svedese che racconta una barzelletta. Alla fine, tutti si riuniscono per la Parata delle Nazioni, cantando \"It's a Small World\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dW880bl9FpIivtQyCoYmK4oF7A5.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "I Muppet interpretano la classica storia di Robin Hood.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gkrMYp1yhT7g39BbeasJlSjZwP.jpg",
+      "runtime": 26
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dudley Moore ha una sorpresa per Kermit, un robot che può fare il lavoro di tutta la band e naturalmente gli Electric Mayhem si sentono minacciati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7wZQjPoJnJCKK7tP2LAyCE5ceCW.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Il Glee Club dei Cani della Prateria canta molto bene, ma Scooter dice che hanno “sangue di topo di fogna: continuano a rubare tutto!”. I cani della prateria si scatenano, prendendo tutto quello che ha Kermit, compreso il suo collare, che lo lascia nudo sul palco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o0jgrMD6TFoF8o5BL0QeTk4dnp5.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Quando Bobby Benson deve parlare con un agente di polizia, qualcuno deve prendersi cura dei suoi bambini. Sfortunatamente, i bambini si scatenano senza il loro papà e picchiano le persone che non gli piacciono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9BATLiU3QX5HNy2rrRma97tHhKD.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "I maiali sono entusiasti del fatto che la guest star Beverly Sills intenda esibirsi nell'opera “Pigoletto” come numero di chiusura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uptBu0y60jsUPntZbup64qDs7lD.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Ispirato dai mimi Shields & Yarnell, Fozzie lavora a un numero di mimo, tra cui “Orso che cammina controvento”. Kermit suggerisce a Fozzie di trovare un numero più originale, così Fozzie prova “Orso che dà da mangiare gli spaghetti a un elefante” e “Orso che va al cinema con un porcospino”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jOPKEtMzwic1qRQqBDtV9m9p0Ne.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Durante uno sketch Kermit si ferisce e continua a essere spaventato dagli animali della giungla presenti nella sua stanza d'ospedale o ferito ulteriormente da qualche assurdo inconveniente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1rFoxT8OFo3bdtq9nh16Lv4eQEM.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Miss Piggy annuncia che è il compleanno di Kermit e, prima che lui possa reagire, si lancia nel tributo che ha organizzato. Hanno organizzato uno spettacolo in stile This Is Your Life con auguri di compleanno, tra cui quello del signor Dawson, il vecchio insegnante di recitazione di Kermit di Leland, Mississippi. Wayne e Wanda, il duo di cantanti della prima stagione, si presentano e fanno venire a Kermit un tale senso di colpa che li riassume. Quando cantano, Kermit si ricorda perché li ha licenziati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9lsJhWQvy8V1j0puWHf8HIG8rvh.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "John Denver e Kermit hanno una sorpresa per il cast: andranno tutti a casa di Kermit, nella palude! Ma anche Gonzo, nonostante il suo amore per le cose brutte e strane, pensa che sia una cattiva idea e nessuno è disposto ad accettare l'offerta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5eaxWmK3h7tiSt8ZuR0VKyjyulZ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Per la guest star Arlo Guthrie, il palco si trasforma in una fattoria. Lo chef svedese prepara un pasto casalingo, ma il tacchino si rifiuta di essere infilzato, il maiale lo colpisce in faccia e il “manzo” gli si avventa addosso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r17YKsSr4UkW1g9qSdWk1OQPqmP.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "I Muppet presentano un giallo. Kermit è un investigatore privato assunto da Liza O'Shaugnessy, un'attrice la cui produzione è terrorizzata da un killer. Il regista, Fritz, viene ucciso. La polizia assegna il caso a Fozzie, che interroga il cast: “Bene, chi di voi ha ucciso il regista?”. I sospettati vengono a loro volta uccisi uno per uno, finché Kermit e Liza si alleano per smascherare i veri assassini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zCUyDbYzC03lnlGyEpVRgkMzRhd.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "L'ispettore LaBrea del Dipartimento Ambientale della Contea arriva dietro le quinte per controllare il livello di rumore dello spettacolo. LaBrea dice a Kermit che, per contenere il rumore, deve tagliare le trombe per lo spettacolo. Kermit cerca di tenere occupato LaBrea mentre Dizzy si esibisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oDDHRkXjMo1JwK9epIgIl7c2Pkx.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "Phyllis George ospita la prima edizione dei Muppet Awards, che premiano i più grandi interpreti del Muppet Show. Kermit, che odia le premiazioni, non partecipa allo spettacolo, ma Miss Piggy è assolutamente determinata a vincere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zcpDFGAgNAtEIwbyVkYJwhmFzwz.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "Dopo anni di insuccessi, Gonzo viene effettivamente apprezzato per l'attore che è e decide di lasciare il Muppet Show per passare al cinema. Piggy, più gelosa che triste, chiede a Gonzo di presentarla al regista. Questo è uno degli episodi che si muove sul filo della tristezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dKoTYpRzGScOXhffhZt4EnOG6ks.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "Mentre Miss Piggy si prepara per il suo spettacolo, lascia il suo cane Foo-Foo alle cure di Floyd. Piggy dice a Floyd che deve imboccare con il cucchiaio lo straviziato Foo-Foo, così Floyd chiude il cane in un cassetto. Frenetica, Piggy cerca Foo-Foo ovunque.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aoMfuyErH7oaWDd75v0nAaDuVGx.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "Scooter disturba tutti lasciando il suo skateboard in giro. Kermit ci inciampa e distrugge un set. Più tardi, Anne Murray si esibisce mentre i Muppet ballano tutti sullo skateboard.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xgBPDCQBcIMZb1rmsMJehSZ3kBX.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "Jonathan Winters è convinto che una zingara abbia lanciato una maledizione sullo spettacolo e, anche se Kermit si fa beffe dell'idea, nota che tutto sta andando storto. Alcuni numeri devono essere cancellati, ma Kermit si rifiuta di credere che ci sia una maledizione finché un meteorite non cade sulla sua zampa. Nella fase finale della maledizione, tutti iniziano a parlare in finto svedese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xN3HCcjkVSGIcZm9AE55hEwSc4N.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "Tutti hanno il pallino dei supereroi, indossano costumi e si cimentano in numeri per impressionare la star di Superman: Il Film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sX62tWu5hhYTkIxOqnLlxgvxQS6.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "In onore di “Wonder Woman” Lynda Carter, Scooter acquista un corso per corrispondenza su come diventare un supereroe. Ben presto, una folla di Muppet indossa stupidi costumi e legge “L'invincibilità è facile”. Nel frattempo, Miss Piggy si presenta come “Wonder Pig” e combatte contro un pollo gigante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o0qE8jhmsp86t6A2fkg2pX73f7P.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "L'ospite regolarmente previsto (un pessimo cantante) viene spostato quando quattro star di Star Wars appaiono improvvisamente in sala. È naturale per i Maiali nello Spazio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hIEMcNa5rlIXWWvKngSvQ0xazzB.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "Alan Arkin beve accidentalmente la pozione Jekyll-and-Hyde e si trasforma in un mostro scatenato. Corre a perdifiato, mentre i simpaticissimi fratelli Bun-Bun cantano “Zip-A-Dee-Doo-Dah”. Quando Kermit cattura Alan in una rete, questi si trasforma di nuovo in se stesso. Ben presto, Kermit beve lui stesso un sorso della pozione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rPCAeUkJytR6B0Uu4EDGgGwiHak.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "L'orso Fozzie tenta un numero di magia, estraendo un coniglio da un cappello. Invece, ottiene un rabbino e poi un robot. Tocca il cappello troppo forte e ottiene decine di conigli, che lo seguono e lo chiamano “papà”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2BE3lTewbyPaCK9R45XGSX9PdcH.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "Miss Piggy chiede a Andy Williams di cantare “Love Story” per lei e Kermit, che si sono appena fidanzati. Purtroppo Kermit non ha ancora saputo del fidanzamento. La voce si sparge e presto tutti pensano che Kermit e Piggy si sposino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hbPVfryON6THJmwwpi7jV3GE6FC.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 23,
+      "title": "Episodio 23",
+      "overview": "Miss Piggy compra un nuovo paio di scarpe carine, ma sono troppo piccole e non riesce a camminarci. Vuole restituirle, ma Kermit le fa i complimenti e lei deve continuare a indossarle. Si lamenta con Carol, che le dice di farle allungare e le regala al gigantesco Timmy Monster, che lei indossa per tutto l'isolato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uEisEgcu4UDaZw5u7ak6PJNFMdX.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 24,
+      "title": "Episodio 24",
+      "overview": "Il pubblico dello spettacolo è inorridito da tutti i presenti sul palco, tranne che da Diana Ross.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hMkdwaCtRnoizs7gNyPll6X6ToZ.jpg",
+      "runtime": 26
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Kermit chiama i Servizi Segreti per ingaggiare delle vere spie per il numero di chiusura di Roger Moore. (Tuttavia, Roger vuole fare una versione carina e coccolosa di “Parla con gli animali”). Le spie, ansiose di avere l'occasione di eliminare James Bond, si fingono animali di peluche per infiltrarsi nel numero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g21w8HBqeJoBvnqsy1qu3hr0ioa.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Quanto Loretta Swit riuscirà a calarsi nei ruoli di Miss Piggy? Il tutto giunge a un culmine drammatico con la puntata “”Maiali nello spazio“”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zKnIqVwUStWjFuT1ylWJ2X7HLz5.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Animal va d'accordo con il duro James Coburn, ma James decide che Animal non è abbastanza centrato e lo introduce alla meditazione e allo Zen. Animal non prende bene lo Zen.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a13M9mBwOdgJeG1MWwhBVhYZ7Uf.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Temendo che Linda Ronstadt le rubi Kermit, Piggy lo rinchiude in un baule di proprietà di Gonzo quando Scooter lo aiuta a spostare la sua “collezione” di muffa e la nasconde.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c8f0KoC9bLTzdLBIoOfkrAvsCrZ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Sfogliando un vecchio libro di incantesimi, Tony Randall trasforma accidentalmente Miss Piggy in pietra. Prende in considerazione l'idea di portarla da uno scultore per chiedere aiuto. Fozzie, Gonzo e Floyd fanno battute sulla pietra mentre Kermit e Tony cercano di trovare un incantesimo per trasformarla di nuovo. Naturalmente, lo spettacolo deve continuare e la statua di Piggy sale sul palco per “Maiali nello Spazio”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8jP8aatkmlXmZaxrwqAhQvZT2Z9.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Pensando di essere stata scritturata per il “The Muffin Show”, Brooke Shields si ritrova a crescere e rimpicciolire mentre i Muppet mettono in scena Le avventure di Alice nel Paese delle Meraviglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e68JAJgSCyPi7ONfYzs6yiV1fff.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Kermit è tormentato da una notte di crisi nel backstage. Un gruppo di sciatori si fa male durante il numero di apertura e, dopo che Kermit ha detto che il teatro coprirà le spese mediche, Scooter dimentica di incassare l'assegno. I Teeterini sono arrabbiati perché la loro pedana non entra in scena. Lo chef svedese prepara il pollo primavera e il pollo che rimbalza fa impazzire Kermit. E non parliamo poi degli jodelers bendati e in deltaplano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kV43J9yxJPmJY6QEfqkIem2s3lw.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "In onore di Señor Wences e delle sue marionette, Kermit decide di fare qualcosa di nuovo: uno spettacolo di marionette! Fozzie vuole fare un numero di marionette con un clown danzante, ma alla fine la marionetta tira Fozzie sul palco con sé e prende il controllo dei fili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yoBPnPyfwqLuLfGOvyxmsjYVttE.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Miss Piggy viene messa alle strette dal flautista Jean-Pierre Rampal, che vuole parlare in francese con lei. Lei sostiene di avere la laringite e sussurra: “Il mio vocal coach mi ha detto di non parlare francese. Non dovrei nemmeno mangiare le patatine fritte! (Francesi fritte in Inglese)”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u0ZSNef8equYKFWJFIVyunvulLC.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Il teatro è in riparazione, ma gli operai devono prima distruggere per poter ricostruire. Tolgono il tetto, lasciando per questa puntata tutti esposti alle intemperie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xbqfgm6kIPfkOwrpX2eJ0coRKAb.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Rizzo e gli altri topi infastidiscono Kermit per un posto nello show, così Kermit chiede a Beauregard di “prendersi cura di loro”. Naturalmente Bo prende la cosa alla lettera e li tratta come ospiti. I topi fanno di Beau il loro presidente e lo manipolano affinché dia loro del cibo. Alla fine i topi diventano così audaci che decidono di prendere il controllo dello show. Kermit dice a Beau che deve cacciarli via, altrimenti andrà con loro. Beau sceglie di restare con i suoi nuovi amici topi, finché Miss Piggy non lo illumina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m6n9TiNfymGBr9FqXP27RoJqc7g.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "I Muppet presentano la loro versione di \"Le mille e una notte\", con la guest star Marty Feldman che interpreta il ruolo di Scheherazade, raccontando storie a un malvagio Califfo (interpretato dallo Chef svedese).",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bmexqylzL70723NtpEaieeLKmgJ.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "Glenda Jackson si rivela essere Black Jackson, il capitano dei pirati, e si impossessa del Muppet Theater con l'aiuto di Short John Silver (Sweetums) e di Eric, un pappagallo pirata senza cuore (travestito da pinguino). Legano Kermit, trasformano il teatro in una nave e partono alla ricerca di un tesoro sepolto. Lo spettacolo si conclude con una battaglia musicale in mare, con Gonzo e una ciurma di polli che combattono per salvare Kermit e il teatro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fph4B4dfemicHv0rrXoCEy4PvQC.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "Gene Kelly ha l'impressione di essere un “ospite”, cioè di stare seduto a guardare, ma di non esibirsi sul palco. Kermit, in preda alla frenesia, lo costringe a esibirsi chiedendogli di dargli una lezione di ballo sul palco. Kermit progetta un numero di chiusura a sorpresa, “Singin' in the Rain”, ma Gene rifiuta, dicendo che non pensa di poter cantare la canzone così bene come nel film, ma alla fine la canta nel backstage. Nel frattempo, Scooter usa i suoi tarocchi per predire che il mondo sta per finire. Beauregard gli crede e cerca di convincere il resto del cast che l'apocalisse è vicina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oJBkuxMx2IsfFXAlfr7MsqAm5IH.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "I terribili vecchietti Statler e Waldorf hanno la possibilità di fare uno spettacolo migliore di quello di Kermit: fanno da padroni di casa, mentre Kermit e Fozzie disturbano dal balcone. Purtroppo, gli spettacoli di Statler e Waldorf non vanno esattamente come previsto.\n\nLa Compagnia dell'Opera Nazionale di Berlino cancella e viene sostituita dai Cantori dei crauti di Salisburgo. Il numero di Hal per il 4 luglio viene invaso da Gonzo su una slitta che canta canzoni natalizie. Infine, Statler e Waldorf ammettono che lo spettacolo è più difficile da mettere insieme di quanto sembri e tornano felicemente a lamentarsi dal balcone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/80ropCu4QgUA2ECX4aOh2Vx2dri.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "In onore della guest star Wally Boag, i Muppet animano il varietà con un numero di animali con palloncini, un suonatore di cornamusa e un ipnotizzatore. Wally si esibisce in numeri che ha reso famosi al Golden Horseshoe Revue di Disneyland, tra cui lo sketch di Pecos Bill che sputa i denti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7kCrw0dElcTYCIcMNPFrYpWpuxN.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "Il gruppo di rane scout di Robin visita lo spettacolo, intralciando tutti nel backstage. Chiedono aiuto a Debbie Harry per ottenere le loro medaglie al merito e lei insegna loro come fare il pogo. Quando Gonzo annulla il suo spettacolo, le Rane Scout hanno la possibilità di esibirsi in una performance.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kcRR8yJW1Nh4Yz3IueeuH5AMzRq.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "In onore dell'apparizione di Johnny Cash, lo spettacolo viene trasmesso in simulcast dalla stazione radiofonica country WHOG, e la trasmissione radiofonica minaccia di sovrastare lo spettacolo vero e proprio. Il capo di WHOG, Big Tiny Tall Saddle, insiste nel prendere tutte le decisioni. Si rifiuta di far andare in onda Rowlf e mette invece in programma Grampaw McGuire e i suoi mattoni fischianti. Kermit cerca di gestire il proprio show, ma Big Tiny è uno degli uomini più duri del mondo: quando è infastidito, ha l'abitudine di avvolgere le aste dei microfoni al collo delle persone. Fozzie viene sostituito da Wally Whoopie, un comico che si prende gioco dell'orso, il che spinge Kermit a difendere il suo amico e il suo spettacolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bcYjGf4Na4lXbrhwkr7WthEvSUa.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "Oggi non c'è spettacolo... o quasi; il teatro si trasforma in una maratona di ballo condotta da Gonzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6DxXTprBqSKML5a0wiufZy1hD9D.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "Gonzo, che vule mettere il condizionatore nel camerino per la sua collezione di muffa, fa saltare la corrente nel teatro e Beauregard quasi si fulmina nel tentativo di ripararla. Metà degli spettacoli sono costretti a recitare al buio, finché il dottor Bunsen Honeydew non collega un generatore che funziona con l'energia di Beaker. Beaker gira su un'enorme ruota per generare energia e, quando si stanca, Bunsen lo motiva liberando una tigre affamata sulla ruota.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9FmGCF4rL0wewq4NcykSNNMD86p.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "Paul Simon ispira Gonzo a diventare un autore di canzoni. Purtroppo, Gonzo scrive canzoni come “For You”: “Per te... Mi laverei i capelli con la colla puzzolente, mi friggerei le gambe e me le mangerei, mi metterei un ragno nella scarpa... per te!”. Paul è sbalordito. Più tardi, le galline di Gonzo scappano con Paul, così Gonzo sviluppa una nuova ossessione: gli asparagi. Ma alla fine dell'episodio sia i polli che gli asparagi scappano quando Paul chiede del pollo con contorno di asparagi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ifthNvZrPAxxRnQXk7waK0Dkkd.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "Un fattorino porta un messaggio dalla guest star programmata: Benny Brillstein. Benny si rifiuta di essere nello show, quindi Kermit chiede a Chris Langham , il fattorino, di essere l'ospite. Chris conosce una barzelletta, quindi Kermit lo presenta come un comico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bOad4881Hq3pCphSwyAuARe9q36.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 23,
+      "title": "Episodio 23",
+      "overview": "Beaker testa la nuova fotocopiatrice dei Muppet Labs, cadendoci dentro e realizzando sette copie di sé stesso. I vari Beaker si coalizzarono contro Bunsen e il dottore viene costretto a indossare un travestimento e a nascondersi dai suoi assistenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kAaKAuejFSMyVn31dPzx03ao3Tv.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 24,
+      "title": "Episodio 24",
+      "overview": "Kermit prende in prestito cinquanta milioni di dollari in oro per il numero di chiusura di Shirley Bassey, \"Goldfinger\". La guardia di sicurezza Bruno sospetta che Kermit voglia rubare l'oro, ma tenendo d'occhio la rana si accorge di una banda di ladri di maiali, che rubano tutto l'oro mentre Shirley canta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wvU1z7hyP7Yd0BKCIMye42cNBio.jpg",
+      "runtime": 26
+    }
+  ]
+}

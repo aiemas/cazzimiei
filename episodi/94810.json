@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "BMO",
+      "overview": "BMO viaggia in un angolo lontano della galassia per salvare la sua gente da una minaccia mortale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c8RAEwqkdLzpUQyYs8Dj1h6UB20.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Ossidiana",
+      "overview": "Marceline e la Principessa Gommarosa si recano nell'imponente e bellissimo Regno di Vetro e nel profondo del loro tumultuoso passato per evitare una catastrofe sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/elnSRTs1Gv2PETSPZWr5t61LOso.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Ritorno al sicuro",
+      "overview": "Finn e Jake sono di nuovo insieme, per riscoprire il loro legame fraterno e intraprendere l'avventura più importante della loro vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qS04jRYfYrffoXgM0t6olmZMEJh.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "La città dei maghi",
+      "overview": "Maggiormenta ricomincia dall'inizio, come uno studente inesperto della Scuola di Magia. Quando degli eventi misteriosi al campus gettano sospetti su di lui e sul suo passato travagliato, dovrà padroneggiare le arti mistiche in tempo per dimostrare la sua innocenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wcuczVn8OOkxz2D61gRolYr3WTw.jpg",
+      "runtime": 50
+    }
+  ]
+}

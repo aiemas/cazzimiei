@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "I Flagelli",
+      "overview": "Un attacco dei Flagelli spinge la regina Sorsha a chiedere aiuto a un vecchio amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iTK6LHreG5jxgxCA0iRSOJbaLjv.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Il Saggio Aldwyn",
+      "overview": "Gli avventurieri raggiungono il villaggio dei Nelwyn per incontrare il Saggio Aldwyn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/99HTgLOFtZotTtHRwkXQFAOrDjN.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "La battaglia dell'Agnello Sgozzato",
+      "overview": "Dei cavalieri infettati dalla magia nera inseguono i nostri eroi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zCQ44uUqo1t8RtLYVvmnLLNHCHh.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Nockmaar",
+      "overview": "Durante il viaggio, gli avventurieri cercano rifugio nel castello stregato di Nockmaar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aOGdTbrbnejZA917t8l4LyONhXd.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Boscotetro",
+      "overview": "Trovato rifugio a Boscotetro, il gruppo incontra i pericolosi Predatori di Ossa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/90SxyOAoUkd5xTDOj31aul20GQ1.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Prigionieri di Skellin",
+      "overview": "Gli eroi si avventurano nelle Oscure Miniere di Skellin per una missione di salvataggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lHShWKGRHilxTa3BWyQdtPIYc4P.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 7,
+      "title": "Al di là del Mare Infranto",
+      "overview": "I nostri eroi raggiungono il luogo in cui finiscono le mappe. Il Mare Infranto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bKGIo8YNpWnG4kqk7ftLPj3DnUS.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 8,
+      "title": "Figli del Wyrm",
+      "overview": "Oltre i confini del mondo si trova la Città Immemorabile, un luogo in rovina di eterno male. Crone attende i nostri eroi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/94fsjdKiz7qLW5RMDAQ0ZAvHmWY.jpg",
+      "runtime": 52
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Feste",
+      "overview": "I frequentatori delle feste milanesi ricordano gli eventi sfarzosi ed esclusivi di Terrazza Sentimento. Ma nell'ottobre 2020 una serata nell'attico scatena accuse inquietanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j90gt6qNXo83b1jXpF6tlYjQA0N.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Droghe",
+      "overview": "La polizia recupera filmati cancellati e le denunce delle vittime a Milano e Ibiza allargano il caso contro Alberto Genovese, scatenando il clamore mediatico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iZGL5ehAwTBz10aA49F0BEQVAe6.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Colpe",
+      "overview": "Con il verdetto ormai vicino, gli inquirenti scavano nella psiche di Genovese. Un ex compagno di classe riflette sul passato del magnate e un insider domina la scena mediatica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cqM1Uqgnl11UIGNR7oB1kEPAbTk.jpg",
+      "runtime": 39
+    }
+  ]
+}

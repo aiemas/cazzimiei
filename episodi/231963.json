@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La Bellezza",
+      "overview": "Nel 1983, quattro adolescenti, Naomi, Cindy, Linda e Christy, posano per la prima volta di fronte a un obiettivo, innescando una serie di eventi a catena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sb9OoboMi51QmgFrrvg20ScdZf9.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "La Fama",
+      "overview": "Naomi, Cindy, Linda e Christy lavorano con i titani della moda e calcano le passerelle più importanti, finché l'apparizione in un video musicale non cambierà tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nIIk0hoeDJdGAttGcG7fnNWst6j.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Potere",
+      "overview": "Travolte da un enorme successo, le super modelle diventano i volti della cultura degli anni Novanta, ma delle nuove percezioni e una frase controversa porteranno scompiglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1YVIIby4krSO56RWl0CIVEjlHly.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "Il Lascito",
+      "overview": "Le super modelle trovano il potere nella maturità, affrontando cambiamenti di vita e assumendo i nuovi ruoli di imprenditrici, filantrope e madri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qFQPhHv01F9TtDGupO1Ymj4Ufsi.jpg",
+      "runtime": 48
+    }
+  ]
+}

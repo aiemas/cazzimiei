@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Cocaina",
+      "overview": "Dalla coltivazione al contrabbando fino alla vendita: l'ex analista della CIA Amaryllis Fox indaga la filiera tanto redditizia quanto letale della cocaina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/adAVvsMQWTPR4X2FqTGkKZwFe4e.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Droghe sintetiche",
+      "overview": "Nonostante il potenziale terapeutico, l'MDMA resta nel circuito dell'illegalità, dove è diventata una delle droghe ricreative più diffuse insieme agli analoghi sintetici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y0bQb82lJ4Hgdyju8n2PsnrUACf.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 3,
+      "title": "Eroina",
+      "overview": "Fox parte per il Kenya, da dove racconta le vite di chi lavora in prima linea in uno dei corridoi dell'eroina più recenti e redditizi al mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qdnQ2rYjWQn2ZS2oWY1DIDC7xZI.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Metanfetamina",
+      "overview": "La minaccia della metanfetamina dilaga in Myanmar, diventato epicentro produttivo e distributivo del Sud-Est asiatico a causa di complessi intrecci politici e storici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hLZDnCaX9ReDkKP0liPMGcHIrQ6.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Cannabis",
+      "overview": "Nonostante la legalizzazione della cannabis in California, circa l'80% delle vendite all'interno dello stato avviene sul mercato nero. Fox ne analizza le cause.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/srPsmJsU7YuB6lQk4IJYnlyis7V.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Oppioidi",
+      "overview": "Fox esplora gli effetti devastanti dell'ossicodone in America e spiega come la dipendenza da questo farmaco spinga molti verso l'eroina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gFKQvjh7ilFuFDvB3riKzieuyul.jpg",
+      "runtime": 40
+    }
+  ]
+}

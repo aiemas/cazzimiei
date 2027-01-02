@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Tigri",
+      "overview": "Nelle remote foreste pluviali della Malesia, Declan, Vianet e Aldo cercano le tigri più rare del mondo, nella speranza di difenderle da spietati bracconieri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jjY3Y40PBDQvS3nBdU07ezzasHn.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Orsi",
+      "overview": "Nel desolato deserto della Mongolia, la squadra gioca a nascondino nella sua versione più estrema, cercando gli orsi del Gobi prima che scompaiano per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kcLB5HSYplvcbt1h76JjNReDjpG.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 3,
+      "title": "Rinoceronti",
+      "overview": "Sull’isola di Giava, la squadra schiva i coccodrilli mentre cerca i rinoceronti più rari al mondo, nel tentativo di aiutarli a riprodursi di nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jHQv4smtBxwTbhfaYH3mrdiWIau.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 4,
+      "title": "Leopardi",
+      "overview": "Tra le aspre montagne dell’Armenia, il team segue le tracce di uno dei predatori più maestosi e misteriosi: il leopardo del Caucaso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8mGfctG1Fov3raFtClNpcTUVFbt.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 5,
+      "title": "Gorilla",
+      "overview": "Il team salpa verso le fitte giungle del Gabon per rintracciare un intero branco di gorilla selvatici con un piano sorprendente per salvarli dall’estinzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVV7Qu4gJhFlTp9oqJChtylM6b5.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Balene",
+      "overview": "Affrontando le acque dell'Atlantico del Nord, il team sale a bordo di una nave per trovare balene in pericolo con l’aiuto di tecnologie innovative.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h6Pwm6SOYma2gteCg7sxsL1uSj5.jpg",
+      "runtime": 37
+    }
+  ]
+}

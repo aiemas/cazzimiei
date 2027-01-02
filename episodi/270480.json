@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Evan Funke",
+      "overview": "Lo chef di Los Angeles Evan Funke ha scoperto la sua passione per la pasta a Bologna e ora si dedica a preservare le tradizioni culinarie italiane negli Stati Uniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1rNLQf2KeRqXD1aNKQfRBOQWJzi.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Guirong Wei",
+      "overview": "La rinomata chef Guirong Wei porta nuova linfa alla cucina di Xi'an a Londra con il suo amore per la cucina e il grano, aiutando la sua famiglia a realizzare i propri sogni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pHZRzAYhC3zCHW4QCqmKEiPZShm.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Peppe Guida",
+      "overview": "Famiglia e cucina vanno di pari passo per lo chef Peppe Guida, virtuoso della pasta secca che fonde tradizione e innovazione per reinventare i piatti della sua giovinezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgYy5Y2uqhd9YFSSCvJ9Qaq8jqw.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "Nite Yun",
+      "overview": "Un viaggio in Cambogia ispira la chef Nite Yun a presentare i piatti della cucina khmer al mondo, per approfondire il legame con la madre e le sue radici culturali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ac904t8y8ppgngemMW7hqL8yNIW.jpg",
+      "runtime": 46
+    }
+  ]
+}

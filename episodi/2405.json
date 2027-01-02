@@ -1,0 +1,1277 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Johnny Bravo 1ª parte",
+      "overview": "Johnny Bravo ci prova con una ragazza interpretando il ruolo di un supereroe, mentre un gorilla è fuggito dallo zoo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o53s7dW7OiMhtvNUQ8oMDeu7KPu.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 2,
+      "title": "Johnny Bravo 2ª parte",
+      "overview": "Il malvagio re Raymond tenta di incastrare il ragazzo della giungla per rivendicare le lodi che gli altri animali gli danno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxCIDZe3fcaicmcNgd1KsnGZYWO.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 3,
+      "title": "Johnny Bravo 3ª parte",
+      "overview": "In quello che sembra essere un sogno che si avvera per Johnny, cade da una nave e si ritrova su un'isola circondato da bellissime amazzoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8uG5dbfr0G8OZL0DOCaPYYaVeZW.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 4,
+      "title": "Super presto in giro",
+      "overview": "Nel tentativo di impressionare l'insegnante di Suzy, Johnny recita una gag, facendosi passare per \"Bravo-Man\" il suo alter ego supereroico. Dovrà dimostrare il suo valore quando un ladro rapinerà davvero una banca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/XSlEW9Ou1R9PKCWzBUHhcrMRg8.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 5,
+      "title": "Maltrattato nella giungla",
+      "overview": "Johnny viene buttato di fuori da un hostess in aereo e finisce sulla giungla amazzonica dove finisce per fare accidentalmente del male al bimbo della giungla facendo così in modo che gli animali della giungla se la prendano con lui",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r08QO1IO6SK02EEbYIqtPeIUv93.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 6,
+      "title": "Tempo da orsa",
+      "overview": "Johnny si perde nel bosco e finisce per puro caso in una grotta dove un orso parlante di nome Kronos che afferma di essere il padrone del tempo, si sveglia dal letargo e furibondo decide di mangiarsi il ragazzo ma alla fine Johnny dopo molto tentativi riesce a farlo riaddormentare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aPTOCZgYIgcIgg8gTJvJwwuwTH2.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 7,
+      "title": "Il maschio sensibile",
+      "overview": "Johnny incontra un uomo basso e calvo che gli insegna cosa deve fare per far colpo sulle ragazze, anche se alla fine egli stesso si rivelerà un imbroglione",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uYk32BE4jnZblnAG5nljCBRJaZv.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Bravo Scooby Doo",
+      "overview": "Johnny incontra i personaggi di Scooby Doo che lo accompagnano a una visita ad una casa stregata e infestata dai fantasmi dove abita Jesbedissa, la zia di Johnny.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6xF2hbRLF63S0lqaSFaPO1pFOZA.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 9,
+      "title": "Appuntamento con un'antilope",
+      "overview": "Johnny ottiene online un appuntamento con un'antilope che però alla fine gli rivelerà che esce con lui solo perché vuole far ingelosire il suo fidanzato, ovvero un granchio, perché è troppo possessivo verso di lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFq4MixHgZVq1HctaDCkgGlcphe.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 10,
+      "title": "Si è visto un toro da queste parti?",
+      "overview": "Johnny è in Spagna dove si ritrova nel colosseo a fare il torero",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mBMLVs7UIua8Hv1DVLmu4wtiPaZ.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 11,
+      "title": "Crisi culinarie",
+      "overview": "Suzy diventa girl scout e cerca di vendere a Johnny delle scatole di biscotti ma Johnny non volendo rovinare il suo \"bel fisico\" rifiuta e da ciò ne nasce una sottospecie di commedia dove Suzy cerca di far vendere una scatola a Johnny mentre i due parlano frasi in rima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7uWH89j91vsZ29Nhc8NKXctPP61.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 12,
+      "title": "Ero divertente",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nlwVQQMMObDA9dSOCrTNdlDGa1n.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 13,
+      "title": "My Fair Dork",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/azPAcHneDAYqq5hFV2iTGOlbEvt.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 14,
+      "title": "Quella notte...",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/31FmBzezNgJz3z2P4NdrYpDcNfX.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 15,
+      "title": "Fortuna in amore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4fSmgPkW5JgwvLvkX5Vtng9thfY.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 16,
+      "title": "Una vacanza esotica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7fyRR3SkD2wguQodLSJREapDP9L.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 17,
+      "title": "Un'occasione perduta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cdvVCoasuL6BknOuV57P4PkStrr.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 18,
+      "title": "Hip Hop Flop",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1J18VhJ2C8BwNxNA6ZGb3Nbt9bv.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 19,
+      "title": "A scuola di fascino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2YrmRLICt5LPKWZbUy9a9sQiVEV.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 20,
+      "title": "Cara vecchia coperta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r5Ll7WlEwn7SaKhvrkHLAEqnKq9.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 21,
+      "title": "Gara di surf",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7xpf5VhwkcGzl3Ume5tVwWkuqyC.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 22,
+      "title": "The Day the Earth Didn't Move Around Very Much",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sPswbCyzuom3KxIxc6U3nQ8Uek7.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 23,
+      "title": "The Aisle of Mixed-Up Toys",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jTDx1SB4wMEpwJi89GjNYeEp3lO.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 24,
+      "title": "La cintura del triplo drago",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/MFlaUuYiu1GRRWE7Fp0R3CHiGm.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 25,
+      "title": "Appuntamento al buio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9cUkiHUM1Fcl6QMTA3hAqzkShFM.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 26,
+      "title": "Terapia intensiva",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7UF58tnMZaGKAjc4uHjyQBaEwmE.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 27,
+      "title": "Jumbo Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/68pfYsTotXXr9GPhCpoYPBAThfv.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 28,
+      "title": "La festa della mamma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jWtgPBj97XsRD9ckU5uV4S5UHM9.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 29,
+      "title": "L'agente segreto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ytsIe78VJavn26ClT4c6xdqb978.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 30,
+      "title": "Gelosie da vampiri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3JgfBZV1AFFlnLkQK2xnPs8NCrl.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 31,
+      "title": "Il maggiordomo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iVlaDe2mR5ak9mrHFilunOx0XNu.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 32,
+      "title": "Imbarazzo alla casa bianca",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aZCDL1zevnyHuxTAXQzSDY1YJ6U.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 33,
+      "title": "Uno strano compagno di viaggio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8nsLt5KP71y4g2ofu1luEX0IG1h.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 34,
+      "title": "Poteri demoniaci",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h43tVFiKe8sGFNJ3FEkVot7mi1s.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 35,
+      "title": "La bambola parlante",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tt6ogNaeLujsYOayBn7ZpnXKWqC.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 36,
+      "title": "Un amico non tanto prezioso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/urWBMUozrUN06y1pXM0MiWMFLQo.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 37,
+      "title": "Lavaggio del cervello",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r3ElqheVQUzg8KylZNFWOsLJuIz.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 38,
+      "title": "Una tata davvero speciale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A6n7bvmOwY356cB1RyXoWseiwQ1.jpg",
+      "runtime": 7
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Rapito dalle aliene",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 2,
+      "title": "Crociera premio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 3,
+      "title": "In cerca di brillantina",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 4,
+      "title": "Nato per la danza",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 5,
+      "title": "Tentazioni",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 6,
+      "title": "Un amore tra gli alberi",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 7,
+      "title": "No, alle superstizioni",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 8,
+      "title": "Johnny star della tv",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 9,
+      "title": "Scambio di vita",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 10,
+      "title": "L'irriducibile aragosta",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 11,
+      "title": "Modello in passerella",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 12,
+      "title": "Helga andata di ritorno",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 13,
+      "title": "Bullo da spiaggia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 14,
+      "title": "Johnny sotto accusa",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 15,
+      "title": "Bravo 13",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 16,
+      "title": "Compagni di stanza",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 17,
+      "title": "Il telethon di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 18,
+      "title": "Johnny e l'angelo custode",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 30
+    },
+    {
+      "episode_number": 19,
+      "title": "La mosca",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 20,
+      "title": "Vita da esquimesi",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 21,
+      "title": "Lezioni di stile",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 22,
+      "title": "Il capello gigante",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 23,
+      "title": "Uno strano cucciolo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 24,
+      "title": "Amore a prima vista",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 25,
+      "title": "L'ingrediente segreto",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 26,
+      "title": "Messaggio di pace",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 27,
+      "title": "Un affascinante cavaleros",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 28,
+      "title": "Addominali scolpiti",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 29,
+      "title": "Esame di quinta elementare",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 30,
+      "title": "Sostituto in trasmissione",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 31,
+      "title": "Una partita truccata",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 32,
+      "title": "Il campeggio dei Giga",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 33,
+      "title": "Sull'isola deserta",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 34,
+      "title": "Viaggio nel futuro",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 35,
+      "title": "Witless",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 36,
+      "title": "Il grande imbroglio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 37,
+      "title": "L'eroico Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 30
+    },
+    {
+      "episode_number": 38,
+      "title": "Pene d'amore",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 39,
+      "title": "Vita da cavernicoli",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 40,
+      "title": "Avventura nello spazio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 41,
+      "title": "Un giorno di vacanza per Damien",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 42,
+      "title": "L'investigatore privato",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 43,
+      "title": "Abuso di potere",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 44,
+      "title": "Animo nobile",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 45,
+      "title": "La gara",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 46,
+      "title": "Arte moderna",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 47,
+      "title": "Cowboy per un giorno",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 48,
+      "title": "Gara di cucina",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 49,
+      "title": "La pozione di Carl",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 50,
+      "title": "Legge e disordine",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 51,
+      "title": "La fatina dei denti",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 52,
+      "title": "L'innafondabile Johnny Bravo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 53,
+      "title": "Le tre verità",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 54,
+      "title": "Io ti salverò!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 55,
+      "title": "Il buon cavaliere Johnny Bravo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 56,
+      "title": "La battaglia dei palloncini",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 57,
+      "title": "Scuola di karate",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 58,
+      "title": "Una dura conquista",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 59,
+      "title": "Cultura universitaria",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 60,
+      "title": "Un esercito di Johnny",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 61,
+      "title": "Buon appetito Nessie",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 62,
+      "title": "La giornata delle buone azioni",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 63,
+      "title": "La macchina del tempo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 64,
+      "title": "Una cura efficace",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 65,
+      "title": "Il mondo sommerso",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    },
+    {
+      "episode_number": 66,
+      "title": "Johnny il dio del tuono",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 7
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Maestro d'amore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n1o8kVlrdNS6zdP3YeVlknwvh5B.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 2,
+      "title": "La guardia del corpo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gpcbgIeme7QXRWmw8XspTX5ZCuT.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 3,
+      "title": "Johnny il fuggitivo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uLz13ESmV3bZMerCNp6a5nH47gI.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 4,
+      "title": "Guerra virtuale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wuy1Dw5LfIEW97fYra87gZ50zWO.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 5,
+      "title": "Fermate quel fantasma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kMdf72ej7ys5AmUp4EhVXODTbXB.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 6,
+      "title": "Il cacciatore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oGge6yRWYl0URY8clzPyBQUjIOO.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 7,
+      "title": "Il candidato Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/emKIFpdzaaWVbYqVmvba6gkOovj.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 8,
+      "title": "Il nuovo idolo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5qX4FWqhvRgzKz44Be1IhR7uhO3.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 9,
+      "title": "Gioco di squadra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h0phPpyniFTKqpiKdgBppleCaUW.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 10,
+      "title": "La scoop",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/18TUEHhLVvMn4K9kIpufs5UIFx0.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 11,
+      "title": "Johnny in miniatura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qUJ0RIP8Uz5ohKVSH8yKQx6vrvQ.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 12,
+      "title": "Il volontario",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l5EHdylpmbTabCmyxl9m4iqAfyv.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 13,
+      "title": "Il furto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/presYybyX98WEnIWrETqhRjjgtt.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 14,
+      "title": "Progetto biosfera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rbXgpQ5Iieh2ehokKnO1SSLc6px.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 15,
+      "title": "La clinica della salute",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gBWwWRmFioEVxgMnnP9rwsg3N7M.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 16,
+      "title": "Pesce d'aprile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/95zkAm2z8kDo0dRzgSwGpEYVuW3.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 17,
+      "title": "La ragazza giusta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3K5Gd2gHRS0tGvnqmJj8bkBbkqm.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 18,
+      "title": "A qualcuno piace scemo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1lMWfmZ4TaG11iC6OUoNV0rgQDV.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 19,
+      "title": "Dal dentista",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjEpnHROHqvGuT2TDZd5qPZQOj3.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 20,
+      "title": "Johnny e il lupo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j3QimSOJHGph3Ls8sRe4CBmDvjg.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 21,
+      "title": "Un comodo marsupio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jMszwRlxUoCG8h7RuXIZrbcPEoV.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 22,
+      "title": "Il cucciolo jurassico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cSXVjOHRaobUXZ8ToUDktO9jS87.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 23,
+      "title": "Accademia per mascot",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eakKxHWO3XRMmqaw6JCOfUd8pgE.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 24,
+      "title": "Il militare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eVgQI8IKf9VjlpdhTzDoEALCYr8.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 25,
+      "title": "L'uomo delle caverne",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3PQqPO5MMyC4QEETq86CHX1oLlv.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 26,
+      "title": "La sostituta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hwV0bQOkGbFHAkuUjxGE1xsmn9w.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 27,
+      "title": "Salviamo l'oceano",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mcnty2y7kUH6jklsx9pwR338Qwx.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 28,
+      "title": "I desideri di Johnny",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4iMIalrelMIVCcXok8wh0K9orAM.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 29,
+      "title": "Il giurato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cowK5u2pacQSf1VgqfTDT3UF4aV.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 30,
+      "title": "Scappo di casa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zuHcBtWcC2aG6m0X7PdWYfaC2E6.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 31,
+      "title": "La maratona",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8JexMYXSy7T2Eljm0yRkK1qsio1.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 32,
+      "title": "Storie di famiglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ndHyVx2KsnIe7xvFxLPVlIiYoYa.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 33,
+      "title": "Che entri lo scoiattolo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pmridAcP07pQNpbjYJYGZPrGl4j.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 34,
+      "title": "Il libro del coniglio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wUfo20raAxgj1Zj8fEXUqFMShWP.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 35,
+      "title": "Johnny il giocattolo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yiPlxBFEPcdiIlyTuKnr10usuVL.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 36,
+      "title": "FrankenBravo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t11NWh30k4IbV8TYCwQw2jGWjzq.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 37,
+      "title": "La confraternita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y9MfwIv8hrqpf4QvM2BhgEby7DN.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 38,
+      "title": "Fuga dalla prigione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6hVUVsIsmyemeU2JDo6ORJ9rERd.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 39,
+      "title": "Johnny boscaiolo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ivVx0w1VZPYnS9qbSprIgUx0SEz.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 40,
+      "title": "Il signore delle buche",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bFxAAP5Bxnd2uwTNV6Se7XyAfhu.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 41,
+      "title": "I super stivali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xLCeGSmDqi8zVYEcCwUcbcW8gFg.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 42,
+      "title": "Psicanalisi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eCqTgsB4G4qs6qmm7Ry0bf4XKra.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 43,
+      "title": "Johnny regista",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/syt0L8pqk874PzsL2n3GP9FKpSB.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 44,
+      "title": "Il dirottatore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9oWGFKxGjIIzusOmbeqJhI7EOs7.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 45,
+      "title": "A pesca nel fiume",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2btAeDqADn7LerVRs7TuIGI4i0K.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 46,
+      "title": "L'isola degli animali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Wv3G6U091g1AlDio3rSUGaF9cz.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 47,
+      "title": "Storie di città",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yKxU5bI9mKHhJ3GejJOUhQCIwhI.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 48,
+      "title": "Gioco a premi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lrzkjnGAXHqlv9a4P0NnQXBfBwP.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 49,
+      "title": "Progetto Hansel e Gretel",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9RsojCRQ06iOLekltfEEO5hxvmI.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 50,
+      "title": "Genio per un giorno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qnQ2JluktAETaWgxjsMYBPN3Vod.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 51,
+      "title": "L'amica d'infanzia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qd2ZmMXE6dvVmJydBHz8Z6qC4My.jpg",
+      "runtime": 7
+    },
+    {
+      "episode_number": 52,
+      "title": "Un Natale Alla Johnny Bravo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qWPf99ZhehiHlWy9oSVCzP4E54x.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 53,
+      "title": "Buon San Valentino, Johnny Bravo!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nWxZJLSKC7KJ02gAc0yZr8FZubN.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Johnny va a Hollywood",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Z40gIqNGI6keJLUM7TI9eC9hsA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Problemi di traffico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9IDqHDTyjPGIUEJkB2YDIO70DPY.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 3,
+      "title": "Il mio amico buffo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xyh5beLbCjewaMtdjL794uf6PvH.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 4,
+      "title": "Vinci un toro Guapo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3SLXNVC6068FbLzOA8Pmbgip76S.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 5,
+      "title": "Stregato da una donna",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 6,
+      "title": "A casa da solo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8YMaPMsLWmVQUYOWt5G4NgGWUHa.jpg",
+      "runtime": 20
+    },
+    {
+      "episode_number": 7,
+      "title": "Il mini Johnny Bravo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1XWZBUSaR3heLBcewj27AAWHqE5.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 8,
+      "title": "Ritorno dal futuro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4PBpoT4dZJT5b4Yg22L23WGcbHL.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 9,
+      "title": "Johnny alle prese con il francese",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lnfIrNrU1Vsk7Bfdje9UvgEKidd.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 10,
+      "title": "Questo sì che è intrattenimento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ifBMwmpuKI4OilaaUC5H2TLav59.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 11,
+      "title": "Dacci sotto con lo sbadilatore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oW6Vug8R3P74cl6RegSKYvInQcK.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 12,
+      "title": "Invertebrato",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 13,
+      "title": "Il grigio conta",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 14,
+      "title": "Vedo doppio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 15,
+      "title": "Questa è una vita magica",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 16,
+      "title": "Il bel tocco alla fine di questo cartone",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 17,
+      "title": "Il tempo della mia vita",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 18,
+      "title": "Corri Johnny Corri",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 19,
+      "title": "Programma di protezione della natura",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 20,
+      "title": "Una pagina di storia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 21,
+      "title": "Reality Show",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 22,
+      "title": "Il mega appuntamento di Adam West",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 23,
+      "title": "Un nuovo cartone",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    },
+    {
+      "episode_number": 24,
+      "title": "Sulle spalle di Shaq",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 10
+    }
+  ]
+}

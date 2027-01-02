@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Chi sono?",
+      "overview": "Intraprendiamo un incredibile viaggio per scoprire come i bambini formano la propria identità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/stUP6N6MZPe3nc7iblPCVqsVZPR.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 2,
+      "title": "Il movimento",
+      "overview": "Scopriamo come delle creature indifese si trasformino in bambini capaci di muovere il loro corpo come nessun altro animale del pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w3yz2kECrqwIugxIVwhpqpGy1tS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Come si diventa amici",
+      "overview": "Scopriamo come i bambini sviluppano le relazioni, dai primi legami alle vere amicizie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/syb14Krrex9gAsI6SfffZHkEGAR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Le emozioni",
+      "overview": "Cerchiamo di capire con attenzione come i bambini sviluppano le emozioni e la capacità di controllarle fino ai cinque anni di età.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m5SDko54mIA4b8NG1QyckmjfBxe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Le parole",
+      "overview": "Dal primo pianto, col tempo, il neonato impara a indicare, balbettare e parlare. Vediamo come i bambini, anche quelli sordi, imparano a comunicare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mR6uAtoA7vKsKKeYo0PZ9VALM4b.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il pensiero",
+      "overview": "Seguiamo ogni fase del loro percorso: vediamo come il cervello dei bambini impara a risolvere i problemi e inventare mondi fantastici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v0OaDl7xS42xvZesjJJ0Fgl027T.jpg",
+      "runtime": 43
+    }
+  ]
+}

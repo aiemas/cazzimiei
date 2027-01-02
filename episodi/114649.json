@@ -1,0 +1,78 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kfQBBBUgLqj5iPphvy5HtCZ76VJ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3L3ZCQLGdVL34NlmaMv8olda9s8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4amLw6N0wPt2AoZkwLIOnULAcjt.jpg",
+      "runtime": 53
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7782EbgxdX6oPtqkYrV8dpxC7PT.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eTGYBVAtPVZ72ohuK6JKYW29I0X.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dSwYpMAsabiq18xc4uI91Ton7F0.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vuSBJhjQeitLI8Hz6Sy2fLQcqqe.jpg",
+      "runtime": 58
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 52
+    }
+  ]
+}

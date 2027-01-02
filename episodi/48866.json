@@ -1,0 +1,716 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "I cento",
+      "overview": "Novantasette anni dopo una guerra nucleare che ha annientato il pianeta Terra, è rimasta solo una stazione spaziale, l'Arca. Le leggi sono severe e i trasgressori vengono puniti con la morte per espulsione nel vuoto. Il capo dell'Arca, il Cancelliere Jaha, decide di inviare sulla Terra 100 giovani delinquenti. La loro missione sarà scoprire se è possibile una nuova vita sulla Terra per la popolazione dell'Arca, giunta ormai allo stremo e con una autonomia di risorse per pochi mesi. Nel gruppo dei ragazzi c'è Clarke, figlia di un ingegnere fatto giustiziare da Jaha, in isolamento per un anno, e Wells, figlio dello stesso Jaha.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yMB0FqEUmp2rPUPcivJ1XhC005.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Competenze terrestri",
+      "overview": "Sulla Terra, Bellamy è al comando della maggior parte dei ragazzi, che non avendo alcun interesse a comunicare all'Arca che li' si può sopravvivere, iniziano a togliersi i bracciali per far credere che stanno morendo. Clarke, Wells, Finn e Bellamy ritrovano Jasper in condizioni gravi, ma vivo. Nel frattempo, sull'Arca, Abby chiede a Raven di riparare una vecchia navicella spaziale, con la quale vuole raggiungere anche lei la Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lWGRq2T9qy89OZidN1ZVByyDo5J.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "La terra uccide",
+      "overview": "Clarke, Finn e Wells vanno alla ricerca di un'alga con poteri antibiotici per salvare la vita a Jasper ma vengono bloccati da una nebbia tossica. All'accampamento, Murphy decide di uccidere Jasper, che con le sue grida ha portato tutti all'esasperazione. Clarke affronta Wells e lo mette alle strette. Alla fine capisce che le ha mentito per proteggerla e che in realtà la persona che ha tradito suo padre facendolo giustiziare, è sua madre Abby.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zWgS4g1mHsz5RWdduf2U1qLFsMe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La legge di Murphy",
+      "overview": "Bellamy, Clarke e Finn cercano di proteggere Charlotte quando tutti vengono a sapere che ha ucciso Wells. Sull'Arca, Abby rischia di essere fatta galleggiare per dare a Raven la possibilità di lanciare la capsula di salvataggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rItEXhC0srkFqSjT6kTwgYMQqFH.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Ultimi bagliori del crepuscolo",
+      "overview": "Un piano per contattare l'Arca viene messo in moto dopo che Raven si schianta sulla Terra. Nel frattempo, Abby espone il piano di Kane per ridurre la popolazione dell'Arca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ix5QMg2kSznscrjnfeBfDX4G6kh.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Custode di sua sorella",
+      "overview": "Bellamy, Finn e Jasper si dirigono nel territorio dei Grounder per cercare Octavia, mentre i flashback mostrano la difficile infanzia dei fratelli sull'Arca. Nel frattempo, Raven scopre Clarke e Finn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g0S4KnMOeUcP0vzcYZxRm0KEKgZ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "La tempesta",
+      "overview": "Mentre Bellamy tortura il Grounder, Raven e Clarke entrano in contatto con l'Arca e chiedono ad Abby di aiutarli a salvare Finn. Sull'Arca, Kane affronta il suo senso di colpa e Jaha sorprende il consiglio con una rivelazione scioccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7sZOWav4J6XEeMdhEznmhloqx6q.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Lo sballo di un giorno",
+      "overview": "Shumway ordina segretamente a uno dei 100 di uccidere Bellamy. Nel frattempo, le noci allucinogene forniscono a Octavia l'opportunità di aiutare il Grounder a fuggire dal campo, e Bellamy e Clarke indagano su un vicino deposito sotterraneo, dove trovano armi militari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vCM0sW3Zbke8gLMe7Befj4Cg67D.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il giorno dell’unità",
+      "overview": "Finn organizza un incontro con Clarke e il leader dei Grounders per portare la pace, tuttavia uno scettico Clarke avverte Bellamy, che insieme a Jasper e Raven li segue all'incontro con le armi. Sull'Arca, Diana prende il controllo della nave dell'esodo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oxB6THWezq1zxKcYevcwmxddvZG.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Io sono diventato la morte",
+      "overview": "Murphy torna al campo portando un orribile virus creato dai Grounders per indebolire il campo. Dopo aver appreso che i Grounders hanno intenzione di attaccare il giorno successivo, Bellamy, Finn e Raven escogitano un piano per ritardarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2mrZvSGG1gqF0C3gmEhZ8BJVPyR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "La calma",
+      "overview": "Clarke e Finn vengono catturati da Anya, che li costringe a salvare la vita di una vittima dell'esplosione. Nel frattempo, Raven affronta la sua separazione da Finn, e Kane combatte per salvare l'Arca e i suoi superstiti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sI1Sr6oOleCrk4pwaa7zifOCo1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Noi siamo terrestri - Parte 1: Dichiarazioni di guerra",
+      "overview": "Clarke e Finn si trovano faccia a faccia con un nuovo nemico dopo che Lincoln li salva da Anya, mentre Bellamy, Raven, Octavia e Jasper affrontano un Murphy vendicativo. Sull'Arca, Jaha fa un piano per cercare di raggiungere la Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u2TRn2R3D3cFhERtzeMcA8kfaFb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Noi siamo terrestri - Parte 2: Gli uomini della montagna",
+      "overview": "Mentre i restanti membri dei 100 affrontano i Grounders, Jaha compie un nobile sacrificio per assicurare che l'Arca arrivi sulla Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j9Bj0pjUgRLW6MW7j8CJPoGj2Wi.jpg",
+      "runtime": 42
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "I 48",
+      "overview": "Clarke è ancora da sola nella stanza bianca, cercando freneticamente di dare un senso al suo bizzarro ambiente. Il piano di Lincoln e Octavia è rovinato e un nemico ritorna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/io7d2vXzkFQDkuJkvZf7QRPbsWr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Una scoperta agghiacciante",
+      "overview": "Clarke vuole delle risposte dal presidente. Abby esegue un'operazione di emergenza. Octavia farà di tutto per trovare Lincoln.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ke2QIHsaWb5qJI4KugXvGPTK7qu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Oltre la paura",
+      "overview": "Dopo aver scoperto un progetto terrificante nel reparto medico di Mount Weather, Clarke unisce le forze con un alleato inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ahKCwbOOrlxKTU7MPMZrjWe442N.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Verso la città di Luce",
+      "overview": "Clarke finisce per essere tradita da qualcuno di cui si fidava. Bellamy, Finn e Murphy tentano di salvare uno sconosciuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1PO2x0Tc5Qk2vihMHkrewwvk5PS.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Scienza pericolosa",
+      "overview": "Kane prende parte a una missione per fare pace con i Grounders. Jasper decide di prendere parte ad un esperimento rischioso. Lincoln entra in un mondo di dolore e il presidente Dante Wallace lancia un avvertimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ts8QTzD4H6mpCbaH5c5lsgiJqP2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Una scelta per la vita",
+      "overview": "La tensione è alta tra Clarke e Finn. Raven scopre che Mount Weather sta interferendo con i loro sistemi di comunicazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dIN13YP9z4yUl8LfLuVSQp9MBW5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "A lungo in un abisso",
+      "overview": "Bellamy riesce a convincere Clarke ad accettare di accompagnarlo alla nave di lancio. Il dottor Tsing è responsabile di un esperimento mortale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3qqi6dwKyUHqowyfR3lQhSFOphB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il viaggiatore spaziale",
+      "overview": "Clarke torna a Camp Jaha con una notizia scioccante. Finn deve affrontare le conseguenze delle sue azioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vGKaZJ5I6oAyFeWxIMHbXFlj4JA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Ricordati di me",
+      "overview": "Lexa e Clarke riescono a fare un accordo e l'alleanza appena creata è in pericolo. Monty escogita un piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f4njZlqWLYXE7qEZcw0HHMvalbX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "La selezione della razza",
+      "overview": "Delle vite sono in pericolo dopo l'arrivo di una nuova minaccia. Lincoln e Bellamy decidono di fare irruzione a Mount Weather.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/WA2yAVExj3CaKuu7Hrc4V095EL.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "Cambio al vertice",
+      "overview": "Gli sforzi di Lincoln e Bellamy per entrare a Mount Weather hanno delle conseguenze brutali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3UAn0oxAiEuxNfSTpBv0M9iaa8Q.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 12,
+      "title": "Il Rubicone",
+      "overview": "Clarke si trova di fronte a una scelta difficile e Raven aiuta Bellamy a navigare su Mount Weather mentre il dottor Tsing inizia a raccogliere i 47, mentre Jaha e Murphy incontrano uno sconosciuto nel loro viaggio verso la Città della Luce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ndineWrMygrfJE9wip435rnCTr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Resurrezione",
+      "overview": "Clarke inizia a mettere in discussione le decisioni di Lexa come leader e Indra continua a spingere Octavia. Nel frattempo, a Mount Weather, Jasper assume il ruolo di leader e Cage getta Maya in una situazione di pericolo di vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6f5hQYlF1fCWUf4bm7IgxcBk8Rx.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 14,
+      "title": "Una barriera di bugie",
+      "overview": "Lexa e Clarke discutono animatamente durante i preparativi della battaglia; Bellamy corre contro il tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v9nlzQaIC1VcRG6oWNdlg95DcJo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Sangue chiama sangue (1ª parte)",
+      "overview": "Wick e Raven devono affrontare una battuta d'arresto. Maya e Jasper sono testimoni di un atto terribile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sHqZilPG5T0IYlnBDSPg8sWu5Z6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Sangue chiama sangue (2ª parte)",
+      "overview": "Jaha fa una mossa sorprendente. Clarke riceve aiuto da una fonte inaspettata. Lincoln cerca vendetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gpqDCcrRzN8CRGgi3aSO3idcszV.jpg",
+      "runtime": 42
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Wanheda (1ª parte)",
+      "overview": "Sono passati tre mesi dalla tragedia di Mount Weather e i nostri eroi vengono a sapere che una taglia è stata messa sulla testa di Clarke. All'insaputa di Clarke, una squadra guidata da Bellamy e Kane viaggia in profondità nel territorio Grounder per salvarla. Nel frattempo, Murphy trova la sua strada verso la villa e scopre un Jaha molto diverso con una missione molto diversa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lvX5DPGYXGpJs0SHMkXIP4BzE6H.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Wanheda (2ª parte)",
+      "overview": "Bellamy e Kane rischiano la vita per salvare Clarke. Nel tentativo di evitare di preoccuparsi di sua figlia, Abby si concentra sulla possibilità di aprire Mount Weather come struttura medica. Nel frattempo, Murphy trama per tradire il suo ex cancelliere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pma3VaGLIwugRlRs2h9XyJKoEyQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "O voi che qui entrate",
+      "overview": "Clarke lotta con una decisione. Bellamy scopre che qualcosa non è come sembra. Nel frattempo, Murphy trama per tradire il suo ex cancelliere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vafq3iTJTraZGND0EOQxgPISlpq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Diritto al trono",
+      "overview": "Clarke scopre la mente dietro un piano subdolo. Kane lotta per mantenere la pace. Nel frattempo, il dolore di Jasper lo spinge ad un comportamento sconsiderato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1BQWumd9QB11QgfvinpcwuIk63D.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Hakeldama",
+      "overview": "La crociata contorta di Pike minaccia i tentativi di pace di Clarke. Raven diventa un bersaglio, mentre Murphy cerca di cospirare contro Jaha.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/udKcSE3ZcmKiGtMhYO1jAGOTqV4.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Raccolto amaro",
+      "overview": "Clarke è combattuta tra la vendetta e la pietà. Nel frattempo, Kane e Octavia lavorano insieme per evitare un disastro, e Abby continua a preoccuparsi per Raven.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iYp1X35GSyfsp5XWNZiHtD3SGty.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Tredici",
+      "overview": "Lexa cerca di mantenere la pace e l'ordine all'interno dei clan, e Clarke scopre una strana verità che cambia il gioco. Nel frattempo, un flashback ci porta nel capitolo più oscuro del passato dell'umanità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qaBbOG8OmfkiHG1PKQVtO3woyf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Termini e condizioni",
+      "overview": "Kane sta cercando un modo pacifico per gestire le cose, ma presto si rende conto che potrebbe essere costretto a ricorrere a misure drastiche. Nel frattempo, Pike sospetta che ci possa essere una fuga di notizie all'interno delle mura di Arkadia. Infine, Raven ha un piano e chiede aiuto a Jasper.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Cv1axACgYULTySXmKbOkgveAkN.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Rubare il fuoco",
+      "overview": "Clarke scopre una verità scioccante, e Octavia è costretta a prendere una decisione che potrebbe avere conseguenze devastanti. Nel frattempo, Kane e Abby condividono un momento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uUo6FG5WwzDkYgg8lafcujsgaMg.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "La caduta",
+      "overview": "Jaha impiega un nuovo metodo terrificante per convincere Abby a unirsi alla sua causa, Kane è in missione e Bellamy è colpito da una dura verità. Nel frattempo, Monty si trova in una situazione precaria, e Jasper si precipita a salvare uno dei suoi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ljlEysgEddN4IoyfYiCP2IlZq0B.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 11,
+      "title": "Mai più",
+      "overview": "Alie costringe il lato oscuro di Raven a venire fuori, e la rabbia di Jasper continua a crescere. Nel frattempo, Octavia lotta con il suo posto nel mondo, e Monty è costretto a prendere una decisione in una frazione di secondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vIoeTABMZ0mEAhhqifzL1m99n4B.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Demoni",
+      "overview": "Jaha torna a Polis e Murphy ha un incontro a sorpresa. Nel frattempo, Octavia scopre un indizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ykN1FtGGhlIg3BfwOlQgJWo12RJ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Unisciti o muori",
+      "overview": "Clarke è in una missione che potrebbe cambiare tutto. Nel frattempo, Murphy ottiene un'intuizione che potrebbe rivelarsi utile per garantire la sua sopravvivenza. Infine, Kane raggiunge un punto di rottura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mu79Iw0oKXqaSCP2qfEbeptSm3a.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Cielo rosso al mattino",
+      "overview": "Clarke, Bellamy, Octavia e Jasper incontrano un tragico blocco stradale. Nel frattempo, Raven e Monty fanno un'importante scoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/574S0jyVEi244LIbCDW1vA5O2w2.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 15,
+      "title": "Esemplificazione perversa (1ª parte)",
+      "overview": "Clarke trova la speranza nel posto più improbabile. Nel frattempo, il piano generale di Alie si realizza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nipAKX8l7bFgG1AohCs39QiF040.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Esemplificazione perversa (2ª parte)",
+      "overview": "I nostri eroi cominciano ad affrontare la realtà della loro tragica situazione. Tutti si preparano alla resa dei conti finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQ7ayEa7XthcwXA7pttPSKvuI3v.jpg",
+      "runtime": 42
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Echi",
+      "overview": "Clarke e i suoi amici lottano su come procedere dopo che il destino del mondo è stato rivelato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wTSxOuEkLCCsPCSTOhe84GYPLPp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Pesante giace la corona",
+      "overview": "Il peso del comando pesa su Clarke e Bellamy quando diverse sfide li costringono a determinare chi vivrà e chi morirà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6S7HePaErvRUSaluljq9tsDyEN6.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "I quattro cavalieri",
+      "overview": "Jaha conduce Clarke e Bellamy sulla strada della possibile salvezza, mentre le tensioni aumentano in Arkadia e Polis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5EaRbbNkY7kjJCmUCSjqRNRGXVN.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Una bugia custodita",
+      "overview": "Le continue lotte con la leadership e la fiducia in Arkadia e Polis prendono una piega violenta, mentre Abby conduce una squadra in un luogo lontano sperando di trovare delle risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pwM1E2SsvyFUSmh7BmT68dVdhiR.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "La polveriera",
+      "overview": "Clarke fa un appello disperato con una ex forza alleata nel tentativo di evitare una guerra e assicurare la sopravvivenza del suo popolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ljl7hd4RuicnfrNGhUo8lAtBH4b.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Risorgeremo",
+      "overview": "Clarke e Roan sono costretti a lavorare insieme quando sono incaricati di consegnare una risorsa pericolosa ma cruciale ad Abby attraverso i territori nemici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v131MISmWphOckgxKqDHuEMAHK6.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Dammi rifugio",
+      "overview": "L'arrivo di Clarke sull'isola prende rapidamente una brutta piega. Nel frattempo, Bellamy cerca di evitare ulteriori tragedie ad Arkadia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7OVuhckKovYACB4UqTcC9vwmmAl.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Il complesso di Dio",
+      "overview": "Dopo una scoperta deludente, Clarke e Abby si chiedono fino a che punto sono disposte a spingersi. Nel frattempo, Jaha trova una pista per la misteriosa Seconda Alba.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eLvFhMLKcOuWFzDwGeIXU5b7sDH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Ordine di non rianimare",
+      "overview": "Jasper e Bellamy vanno alla ricerca. Nel frattempo, Clarke lotta per mantenere la pace dopo la diffusione della notizia della scoperta di Jaha.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oMmqZKoC6GTDQFTI1u2rBgEfeCL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Morire tutti, morire con gioia",
+      "overview": "Octavia combatte nella battaglia finale per la sopravvivenza del suo popolo, ma non tutti sono disposti a giocare pulito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hvXDwX9gbqC1rXSsr3LcSVDIaIN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "L'altra parte",
+      "overview": "Clarke affronta le conseguenze della sua scelta fatale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9sYlQPfDiszPjjSllll5qtKcY4H.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "I prescelti",
+      "overview": "Jaha e Kane non sono d'accordo su come gestire la loro triste realtà. Nel frattempo, Clarke guida un gruppo per salvare un amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fAgQ0XBGRunNCJVO9uv0QNXhFLx.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Praimfaya",
+      "overview": "È una corsa contro la fine del mondo quando Praimfaya arriva costringendo i nostri eroi a prendere decisioni impossibili per assicurare la loro sopravvivenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6eZMGcdGFD4P0c1vXidTOoNwrrt.jpg",
+      "runtime": 41
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Eden",
+      "overview": "Dopo l'ondata radioattiva, Clarke si ritrova sola e si mette in cerca di cibo e acqua, prima a Polis, poi ad Arkadia, fino ad arrivare alla Valle dell'Eden dove incontra una ragazzina, Madi. Sei anni dopo, le due hanno stabilito un rapporto e si aiutano per cercare di sopravvivere. Nello spazio, Raven, Emori, Monty, Harper, Murphy, Bellamy e Echo scorgono un'astronave diretta sulla Terra e cercano di mettersi in contatto. Clarke assiste all'arrivo di un'astronave e ordina subito a Madi di andare a nascondersi nel suo rifugio segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ahst3NzymbNKYTwshDDyrMiEjKW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "La regina rossa",
+      "overview": "Poco dopo Praimfaya, i delegati del clan discutono la punizione per un ladro. Kane e Abby sentono Clarke che bussa al bunker e quando cercano di aprirlo scoprono che è stato chiuso a causa delle macerie di Polis. Un ribelle Skaikru tentando un colpo di stato blocca diverse persone nella zona agricola, lasciando fuori il resto dei terrestri. Con l'aiuto di Jaha, Indra e Gaia, Octavia risolve la situazione dimostrando di essere un leader capace. Quando molti terrestri mettono in dubbio la sua leadership, li uccide dicendo loro che sono Wonkru o che sono nemici della Wonkru. I rimanenti si inchinano davanti a lei. Dopo aver aperto la porta, Octavia, Kane e Abby si precipitano in aiuto di Jaha, pugnalato da un terrestre. Mentre Kane recita la preghiera del Popolo del Cielo, Jaha muore per le ferite. Come punizione per Kara e i coinvolti nel colpo di stato, Octavia ordina loro di combattere fino alla morte. Kara emerge vittoriosa. Sei anni dopo, Octavia e i suoi consiglieri sorvegliano i guerrieri Wonkru che combattono fino alla morte, come i gladiatori nell'antica Roma. Il gruppo successivo di combattenti viene portato dentro, Kane è tra loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2zSkahpr2DKiXeZAopFSZDsGt50.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Giganti dormienti",
+      "overview": "Clarke e Madi si nascondono dall'equipaggio di Eligius, mentre Diyoza manda McCreary in sopralluogo. L'uomo cattura Clarke e la porta a Diyoza. Per far parlare Clarke, ordina ai suoi di sparare a vista. Clarke promette di dirle tutto. Raven e gli altri cercano un modo per raggiungere la Terra quando Echo trova un laboratorio di prigionieri congelati criogenicamente. Un prigioniero viene da remoto svegliato da Terra e attacca Bellamy, che lo uccide. Al fine di tenere i prigionieri congelati, Raven rimane nello spazio. Bellamy obietta finché Raven gli dice di una capsula di salvataggio che può usare per andare sulla Terra. Bellamy, Echo, Monty, Harper ed Emori tornano sulla Terra per liberare Clarke mentre Murphy rimane indietro con Raven e scopre che non esiste una capsula di salvataggio. Gli uomini Eligius trovano Bellamy e gli altri, ma Madi li uccide e guida i ragazzi da Clarke. Arriva Bellamy, dicendo a Diyoza che 283 persone congelate saranno uccise se non rilasceranno Clarke.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBvOleQMesFd7XYLC6Bj3rnYmmG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il vaso di Pandora",
+      "overview": "Kane e altri tre residenti del bunker si stanno preparando per uno scontro mortale nell'arena. Dopo un discorso di Gaia, i quattro prendono le rispettive armi e lo scontro inizia. Jackson intanto chiede a Miller se sa dove sia Abby.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/68x5ebjUNyWkPRrM6NWYtsdL4rl.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Tempesta di sabbia",
+      "overview": "Octavia ha deciso di far marciare la sua gente per reclamare la Valle. Le provviste scarseggiano e l'unico percorso che possono attraversare è il deserto, ma Clarke glielo sconsiglia a causa dei vari pericoli che esso nasconde, in primis le tempeste di sabbia, optando per un viaggio più lungo e sicuro, ma Octavia è irremovibile. Come previsto una tempesta di sabbia inizia a rallentare la Wonkru e un branco di vermi parassiti li attacca, un terrestre viene ucciso e un verme entra nel braccio di Octavia, fortunatamente Clarke la salva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vnL9EBCBq5l37qzHYhNUdyBkxUA.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Fuori d'uscita",
+      "overview": "Octavia è scioccata nello scoprire che Bellamy e Echo stanno insieme. Bellamy prova a far capire alla sorella che Echo è cambiata, ma Octavia non vuole sentire ragioni e dà ventiquattro ore di tempo alla ragazza per andarsene, altrimenti dovrà affrontare qualcuno nell'arena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fhz3Fq7mkP37Yb1MeF9inKigq0R.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Perdite inaccettabili",
+      "overview": "Clarke e Bellamy fanno una scoperta sorprendente sui piani di battaglia di Wonkru mentre Echo rischia la sua amicizia con Raven per completare la sua missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7M85pUFfGK4D68hnsNR9HjAA8pt.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Come otterremo la pace",
+      "overview": "La determinazione di Clarke a proteggere Madi mette Bellamy in una posizione impossibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ib60yXJAMOn2zlAIPFRyPVNDGop.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "L'ascensione",
+      "overview": "Dopo aver avvelenato Octavia Bellamy informa Indra e Clarke. Gli altri credono che sia soltanto malata, e cercano di guarirla. Nel frattempo, approfittando della mancanza di un leader dei Wonkru, e senza riuscire a conquistare la loro fiducia in altro modo, Indra e Bellamy, con la complicità di Gaia, decidono di far ascendere Madi, ultima Sanguenero, e di farla diventare comandante. Clarke è contraria, ma, prigioniera, non può fare niente per impedirlo. Durante la chiamata all'accensione Octavia si sveglia, ma Indra la costringe a letto e le impedisce di chiedere aiuto. Nel frattempo, tuttavia, Clarke riesce a liberarsi e arriva da Octavia, con la quale si accorda, pur di non far ascendere la bambina. Arrivate da lei, però, non è più possibile separare la fiamma da Madi, senza rischiare che muoia, e per questo motivo lei e Clarke sono allontanate da Octavia. Bellamy, Indra e Gaya vengono arrestati per combattere nell'arena, mentre un uomo di Octavia cerca di uccidere, a tradimento, Clarke e Madi. La bambina però si risveglia e grazie alla fiamma riesce a riconoscerlo e ad ottenere la sua fiducia, salvando la vita di entrambe. Nella Valle, Murphy, insieme agli altri, provoca una rivolta dicendo a McCreary che Diyoza ha una cura e glielo sta nascondendo. Diyoza riesce a scappare, mentre Abby è presa prigioniera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yUPUVgNzVGnYhZkDPdGNEyB7Jcj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Vinceranno i guerrieri",
+      "overview": "Octavia decide di far combattere Indra, Bellamy e Gaia nell'arena, ma confida a Bellamy i punti deboli di Indra. Quest'ultima dice a Octavia che è disposta a sacrificarsi e che chi avrà salva la vita nell'arena sarà Gaia. Madi e Clarke tornano alla Valle per accordarsi con Diyoza. Monty ferma il combattimento nell'arena rivelando a tutti la sua scoperta che servirà ad alimentarli senza il bisogno di combattere una guerra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uc8Tbtha9vHZreKsOLtlsd2eZve.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "L'anno oscuro",
+      "overview": "Clarke riesce ad aiutare Abby a resistere alla crisi di astinenza, mentre Madi continua ad essere in disaccordo con lei nell'aiutare McCreary e i suoi nella guerra contro Octavia e la Wonkru. La ragazzina tenta di ucciderlo per mettere fine al conflitto, ma Clarke la ferma. Nel frattempo Octavia, Bellamy, Indra, Monty, Harper e il resto della Wonkru stanno marciando verso la Valle Profonda. Mentre Kane e Diyoza, che ha capito che McCreary sta usando la strategia militare scritta da lei per sterminare la Wonkru, rimangono nella grotta, il resto del gruppo guidato da Echo raggiunge il fiume ghiacciato, una delle tre vie d'accesso alla valle e, dopo essere stati salvati da Shaw, informano Bellamy dei piani di McCreary e fanno scorta di armi. Questi riferisce i nuovi sviluppi alla sorella e, insieme ad Indra, preparano un nuovo piano d'attacco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hmYvmwSajYG4c4qjl00Lq3ULJo5.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Damocles 1° parte",
+      "overview": "Murphy, Raven, Echo in accordo con Bellamy operano un'imboscata ai guerrieri di McCreary , imboscata che non va a buon fine a causa di una soffiata da parte di Diyoza e Marcus a McCreary , il quale essendo a conoscenza del tutto brama una trappola al clan di Octavia la quale resta ferita insieme al fratello Bellamy. Raven e Shaw sono rapiti e consegnati a McCreary il quale vuole sfruttare le conoscenze di Shaw per lanciare un missile sul clan Wonkru, Madi rende noto a Clarke che le continue visioni che ha sono dei moniti fondamentali per Clarke ai fini di una presa di consapevolezza del fatto che Madi debba comandare i wonkru, ricordando a Clarke che uno degli errori più grandi commessi da Lexa fu proprio quello di abbandonare Clarke a se stessa a Mount Weather stipulando l'accordo con lo stesso clan per tutelare la propria gente lasciando morire , invece, la gente di Clarke, quindi non vuole che questo rimorso attanagli allo stesso modo Clarke , invitandola a non commettere lo stesso errore con Madi e la propria gens. Questa consapevolezza porta Clarke a scontrarsi con gli uomini di McCreary , manda Edo e Madi a salvare Bellamy Indra Octavia e la loro gente , Gaya è in fin di vita e quando Octavia sta per essere uccisa arrivano Murphy e gli altri con il rover alla cui guida vi è proprio Madi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pDa9pNpMkTWBj1QfObo3BECj4J8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Damocles 2° parte",
+      "overview": "Bellamy insieme a Madi, Octavia, Gaia, Indra e Echo ritornano nell'accampamento dei Wonkru. Octavia si sottomette pubblicamente a Madi e quest'ultima consultando i precedenti comandanti con l'aiuto di Gaia escogita una strategia per prendere la gola ed entrare nella Valle. Clarke libera Diyoza e tiene in ostaggio la bambina non ancora nata di lei e di McCreary, non permettendo così l'utilizzo dei missili contro il Wonkru. Grazie al piano di Madi, intanto, il gruppo di Bellamy entra liberamente nella gola tramite il rover ed abbatte le difese nemiche aprendo così la strada all'esercito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/J4FtYgQpMMbvgri0klysNo9jM7.jpg",
+      "runtime": 42
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Il nuovo pianeta",
+      "overview": "Clarke, Bellamy e Jordan risvegliano Raven, Murphy, Emori, Echo, Shaw ed Abby e mostrano loro il video di Monty e il nuovo pianeta. Jordan consegna ad Abby un possibile rimedio per curare Kane e la donna va a svegliare Niylah. Anche Jackson e Miller vengono svegliati e si uniscono alla missione per esplorare il nuovo pianeta, accompagnati da Clarke, Bellamy, Murphy, Emori, Echo e Shaw, mentre Abby, Niylah, Raven e Jordan rimangono nella nave.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rlMqEawRiHQPVdaCGNKcnk59WNt.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "L'eclisse",
+      "overview": "236 anni prima: L'Eligius III è recentemente arrivata nel nuovo pianeta. Una giovane scienziata di nome Josephine torna da suo padre, che le ricorda di concentrarsi sulla missione. Josephine, poi, suggerisce al padre di chiamare quel posto \"Sanctum\". La ragazza torna dal fidanzato e poco dopo si rende conto che qualcosa non torna, dato che gli animali si sono improvvisamente zittiti. Quindi, decide di tornare all'avamposto, ma lì scopre che suo padre è diventato psicotico. Dopodiché, ha iniziato a sparare a tutti, compresa sua figlia Josephine, urlando \"Sanctum è mio!\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yJKTDjnWn6tDFI32ss3DZoNJdE1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "I figli di Gabriel",
+      "overview": "Il gruppo viene raggiunto da uomini e donne provenienti da Sanctum, che dicono ai loro bambini di spostarsi da lì. Murphy, intanto, inizia a soffocare e poi il gruppo viene raggiunto da Russell Lightbourne, il capo di quel posto. Avvicinandosi a Murphy, dichiara che è morto ma che la morte non è la fine. Russell chiama a sé un uomo chiamato Cillian e dice lui che Murphy è stato ucciso da una tossina proveniente dalle alghe. Dopodiché, Cillian prende un serpente e lo lascia mordere Murphy. Il veleno del serpente riesce a neutralizzare gli effetti delle alghe, riportando Murphy in vita. Poi, Russell ordina alle guardie di rinchiudere il gruppo. Russell inizia ad interrogare il gruppo, dicendo poi a Raven di portare la loro nave nel campo di Sanctum, dato che fuori dalla barriera radiottiva c'è troppo pericolo. Bellamy, Echo e Octavia, accompagnati da Raven e Kaylee, decidono di partire per recuperare la nave, mentre Clarke e il resto del gruppo rimangono a Sanctum.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qrk8TdSEXg6jlwcw60e93qH0M7R.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "La faccia dietro il vetro",
+      "overview": "Dopo essere stata bandita da Sanctum, Diyoza è costretta a vivere nei boschi. Però, viene raggiunta dalle guardie di Sanctum, guidate da Jade. Jade le chiede di aiutarla a ritrovare Rose. In cambio, avrebbero lasciato vivere il figlio di Diyoza a Sanctum. La donna accetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wzF7lUcYRJySgsURQr0bhWibcu6.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Immortali",
+      "overview": "Kaylee viene uccisa da Josephine, ancora nel corpo di Clarke, poiché, molto prima, Kaylee l'aveva uccisa e aveva provato a scappare da Sanctum insieme alla sua famiglia. La mattina dopo, Russell chiede a Josephine di spiare il gruppo di Clarke per capire chi altro ha il sangue nero. Josephine, quindi, accetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vIZPo7EZePdoYtUE09msXGEkZr6.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Memento Mori",
+      "overview": "Dopo essersi rivelata a Murphy e avergli offerto l'immortalità, Josephine gli domanda altri dettagli su come Abby ha mutato il sangue di Clarke, rendendola così una Sanguenero. In cambio di risposte, Josephine gli promette alcuni mind drives. La loro discussione viene però interrotta quando sentono Madi urlare. Josephine, fingendosi Clarke, la raggiunge in camera sua e lì trova anche Gaia. Gaia le spiega che Sheidheda, il Comandante Oscuro, sta diventando troppo forte per Madi e devono fare al più presto il rituale di separazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ndZzRY19pYS5XeTFS1KF33S9KP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Non dimenticare",
+      "overview": "Clarke si trova nella prigione dell'Arca. Le mura sono coperte con disegni dei suoi amici. Ogni disegno, in realtà, è un ricordo. Quando la porta della cella si apre e Clarke esce, si ritrova nella casa che condivideva con Madi. Lì, però, trova suo padre. Vedendolo, Clarke pensa di essere morta ma sentendo il suo battito capisce che non lo è. Suo padre le spiega che si trova nel suo subconscio e le dice di proseguire il cammino, per cercare una soluzione su come uscire. Aprendo la porta, si ritrova nella Eligius IV. Entra in una stanza, il suo archivio dei ricordi, e lì trova A.L.I.E. Quest'ultima spiega a Clarke che è in vita solo grazie a lei, ma se Josephine dovesse scoprire il ricordo in cui salvano Raven dal chip della Città della Luce, allora scoprirà come rimuovere anche Clarke. Quindi, A.L.I.E. nasconde il ricordo e lo da a Clarke. Dopodiché, Clarke decide di aprire una porta rossa, ma da lì esce Josephine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kkmvYqXQA4zDBFsstzX1BntQnsZ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Il vecchio e l'anomalia",
+      "overview": "Nei boschi, Octavia, Diyoza e Xavier si fermano nel campo di Gabriel. Qui Diyoza trova una foto di Josephine e poi nota una cicatrice sul collo di Xavier: capisce, allora, che Xavier è Gabriel. Nella strada verso l'anomalia, Xavier spiega che ha un Mind Drive nella testa, ma non ha nessuno che possa rimuoverlo. Quindi ha istruito un bambino chiamato Eduardo, considerato un inetto. Però, quando è nato Xavier, che aveva sangue nero, Eduardo l'ha preso come un segno di far tornare in vita Gabriel. Quando Gabriel è morto, allora, Eduardo l'ha resuscitato nel corpo del giovane Xavier. Dopo aver appreso cos'era successo, Gabriel/Xavier uccise Eduardo in uno scatto d'ira e poi, per vergogna, decise di assumere l'identità di Xavier.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qP9jVlVWI1rXLjZmhYqDuCFREEy.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Ciò che porti con te",
+      "overview": "Dopo essere uscita dall'anomalia, Octavia sembra non ricordarsi nulla di quanto successo lì dentro. Gabriel, quindi, decide di usare la tossina del sole rosso per aiutarla nel ricordare. Dopo avergliene iniettata, Octavia si ritrova nell'arena del bunker. Lì viene raggiunta improvvisamente da Pike: i due si confrontano riguardo le azioni di Octavia e Pike le fa capire che ciò che lei vuole davvero è la redenzione. Dopodiché entra nell'arena Blodreina, pronta a colpire Pike, ma Octavia la ferma e la uccide. Poi si risveglia nel campo di Gabriel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ckYny8nadEeYkTfsEm5oLXbSnOJ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Matryoshka",
+      "overview": "Clarke, nei boschi, si sta dirigendo da Gabriel, ma è costretta a rifugiarsi in un nascondiglio, consigliatole da Josephine, perché viene raggiunta dalle guardie di Sanctum. Una volta al sicuro, però, Clarke inizia a sentirsi male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g5znG4J9D66qq5lfNzqCglug184.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Cenere alla cenere",
+      "overview": "Nel campo di Gabriel, Clarke, Bellamy, Octavia e Gabriel stanno pensando ad un piano per intrufolarsi a Sanctum e riprendere i loro amici, quando vengono accerchiati dai Figli di Gabriel. Gabriel si mostra a loro e rivela la verità dopo un decennio. La sorella di Xavier, Layla, è pronta ad uccidere Gabriel, ma viene fermata da Bellamy, che le spiega il piano: Gabriel può costruire una bomba con la tossina del sole rosso, attraversare lo scudo di Sanctum e rilasciarla, per poi trovare Raven per farle disattivare la barriera e usare il caos dell'evacuazione per uccidere i Prime. Alla fine, accettano il piano e consentono a Bellamy e ad Octavia di cercare la tossina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/efYEcVpBOkoJVQis3d2ViJQqFHW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Protocollo di rettifica",
+      "overview": "Abby decide di rendersi una sangue nero per poter estrarre il suo midollo osseo anziché quello di Madi. Clarke entra nel laboratorio e si rivela a sua madre, Raven e Jackson. Ha bisogno di Raven per abbassare la barriera, ma la ragazza non può seguirla perché deve stare con Madi. Clarke, allora, decide di usare Ryker, ma lo trova morto nella sua officina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5MqBYIoVKgiSXAQy82AET8PDfoq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Il sangue di Sanctum",
+      "overview": "Clarke/Josephine, Russell e Simone, minacciando di sparare ai loro ostaggi, riescono ad entrare nella Eligius IV. Adesso che ha Madi e il quaderno di Becca, Raven può lavorare per salvare la ragazzina dal Comandante Oscuro. La famiglia Lightbourne, insieme ai Prime rimasti, pianifica di raggiungere il Pianeta Beta. Decidono poi di cancellare le menti di tutti i soldati ancora dormienti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eCOBBsR7SXNjRGg4qAgucwHEYEk.jpg",
+      "runtime": 42
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Dalle ceneri",
+      "overview": "Dopo la caduta di Russell, Clarke si torva con i Figli di Gabriel che ne invocano la morte e i suoi fedelissimi che sperano torni tutto come prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oBxyJWUCqrZ9kjcK2yzzRsjehLH.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Il giardino",
+      "overview": "Nel flashback vediamo l'arrivo di Octavia sul nuovo pianeta, in tempo per assistere Diyoza nel parto. Nel periodo successivo, Diyoza e Octavia cresceranno insieme la piccola Hope.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4vIJORH8PE19GIkkw4vUPrCb2Cc.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "False divinità",
+      "overview": "L'atmosfera a Sanctum si fa sempre piu' incandescente man mano che si avvicina l'esecuzione di Russell. Indra e Clarke faticano a mantenere ordine tra le diverse fazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gZGyhRTAHSPn3FjBWzMqMFsMeFe.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Tradimenti",
+      "overview": "Gabriel, Hope e Echo convincono Orlando ad addestrarli per quando sara' il momento di lasciare il Pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1pXGLPRv9MwLZQ7Utle7TJMTHa1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Benvenuti su Bardo",
+      "overview": "Octavia viene sottoposta a delle sedute in cui Levitt scansiona i ricordi nella sua mente. I seguaci di Russell smascherano Murphy, che rischia di essere arso al rogo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qr1hu3MmpUCPZdbhinMDstZ1Xvx.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Nakara",
+      "overview": "Diyoza riesce a fuggire e ritrova Hope, Octavia, Echo e Gabriel. A Nakara, Clarke e il gruppo scoprono che questo pianeta veniva usato come cimitero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wN2jKNIZrDAADXdj6dfF4ert8yh.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Il Gambetto Della Regina",
+      "overview": "Emori si confronta con la sua voglia di essere finalmente amata dal prossimo, Echo e Octavia, prigioniere insieme, hanno occasione di parlare di Bellamy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5CY79ewUpcmK0FewSbv46c8V41M.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Anaconda",
+      "overview": "Con sufficiente sangue nero per 2000 persone, Callie vuole salvare la razza umana sulla terra. Octavia, Diyoza e Echo hanno subi'to il lavaggio del cervello da parte dei Discepoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fZj6iUHQhd1YgCDvhcRdCcVySLJ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Il gregge",
+      "overview": "Echo, Ottavia, Diyoza e Hope vengono addestrate dai Discepoli per integrarsi a Bardo. Echo infligge a Hope la condanna di 5 anni su Penitenza per non essersi allineata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xZUAhZlj9BOIeFo2soDRIWoLcGf.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Un piccolo sacrificio",
+      "overview": "Cadogan mostra dei registri a Jordan il quale e' convinto che siano stati mal tradotti e che quei test non siano altro che un test per determinare il destino del genere umano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kvgpGFaDEJMk05BXRZ4MpXEa80a.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Etherea",
+      "overview": "Levitt scopre che Bellamy e' sopravvissuto e che e' stato risucchiato dallAnomalia. Bellamy e il suo ostaggio Doucette si ritrovano sul pianeta Etherea e stringono un patto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h1AZ4xfLMtqSF7ULCPOaOyyGDPD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "L'estraneo",
+      "overview": "Russheda chiede ai vari Clan di inginocchiarsi a lui e riconoscerlo come unico sovrano di Sanctum. figli di Gabriel si rifiutano di inginocchiarsi e vengono sterminati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hsVZkqirhrw3T0jFvyDuxF9mrw1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "All'ultimo sangue",
+      "overview": "Clarke raggiunge Sanctum insieme a Cadogan alla ricerca della Fiamma e di Madi. Murphy non riesce a credere al cambiamento di Bellamy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r61WmOBHnwLWyuX61HvTOKsRChl.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 14,
+      "title": "Una specie di ritorno a casa",
+      "overview": "Il ponte aperto porta i nostri sulla Terra, tutti si ritrovano nel Bunker della Seconda Alba, fra lo stupore e il dover affrontare la nuova condizione e la morte di Bellamy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bcImqW5fBFCJkAHQmyO0sy8Z6Ix.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "La morte della luce",
+      "overview": "Levitt riesce a far arrivare Clarke e Raven su Bardo, ma e' troppo tardi per Madi, che ha subi'to un fortissimo ictus permettendo a Cadogan di trovare il codice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fzRtic9p1FVJsFdJ4M8LSYzNKcN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "L'ultima guerra",
+      "overview": "E' una lotta contro il tempo: per salvare Emori, per raggiungere Madi, per bloccare Cadogan. Tutti trascenderanno tranne Clarke, che commettera' un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zUZTFrSu7OSq53FVBm99wolZFSa.jpg",
+      "runtime": 43
+    }
+  ]
+}

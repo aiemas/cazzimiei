@@ -1,0 +1,770 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Astinenza",
+      "overview": "Jess LaCroix e la sua squadra d'élite di agenti dell'FBI Fugitive Task Force sono sulle tracce di un medico profondamente coinvolto in un mondo di criminalità organizzata, droga e bugie, il quale è in fuga dopo che una telefonata lo registra mentre spara il colpo fatale a sua moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/taKmfRqnDrJQhUupIeqfAda3Ny5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Istinto materno",
+      "overview": "Una madre single va su tutte le furie mortali nell'ufficio di un difensore civico, prendendo giustizia nelle sue mani dopo che suo figlio è stato condannato a una dura condanna per un piccolo crimine. Inoltre, Jess si preoccupa di come sua figlia Tali stia affrontando la vita senza sua madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3m0MTgMaiwGWtz4BrBJYntbbRXk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Conseguenze di un trauma",
+      "overview": "Quando un giovane è traumatizzato dall'esperienza di essere sopravvissuto a una sparatoria di massa e radicalizzato fino a diventare un terrorista anti-governativo, la squadra deve agire rapidamente per rintracciarlo prima che possa vendicarsi di coloro che crede abbiano fallito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dlk6qSriJtJjqDlrB8ipxrVklO5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Vittima del potere",
+      "overview": "Barnes intraprende una pericolosa missione sotto copertura che coinvolge un ambizioso capobanda che sta tramando guerre per il territorio e massacri in tutto il Bronx nel tentativo di ottenere più potere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mXLUY07qS32eua8SbdzMl55xReq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il cecchino",
+      "overview": "Quando un veterano militare che soffre di PTSS scatta dopo la morte di suo fratello d'armi, le abilità esperte del cecchino decorato spingono la squadra al limite. Inoltre, le lotte personali di Crosby riaffiorano in superficie quando il caso inizia a colpire troppo vicino a casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8EJxTpK6iZEXB1dpQb34QwvqlZU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il profeta",
+      "overview": "Un leader di una setta e i suoi seguaci più fidati si danno alla fuga dopo aver ordinato l'omicidio della sua stessa famiglia. Mentre Jess e la squadra corrono per trovarli, scoprono il passato da truffatore dell'autoproclamato profeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oPaZ67HJ1bHEk5Fp9cFJKYy9uik.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Spiriti del passato",
+      "overview": "Dopo che la scomparsa di sua figlia viene ignorata dalla polizia locale, un nativo americano decide di prendere in mano la situazione. Quando la sua ricerca si trasforma in omicidio, la squadra deve rintracciarlo prima che la sua crociata reclami altre vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8iK1ElnlIlRU1Wn7uYM6woxTpeT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Senza limiti",
+      "overview": "Quando un uomo prepotente e la sua ragazza si imbarcano in una terrificante follia omicida in più stati, la squadra corre per trovare uno schema dietro gli atti di estrema violenza apparentemente casuali della coppia squilibrata. Inoltre, Jess teme di essere escluso dalla vita di Tali quando scopre che sua figlia ha già vinto un premio a scuola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Wlneg9crfWJAJ0Jw3pMhnn3IHm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il risveglio (II)",
+      "overview": "Dopo aver catturato un terrorista, l'FBI e i loro colleghi della Fugitive Task Force rivolgono la loro attenzione alla moglie del terrorista che è fuggita con un milione di dollari ed è determinata a portare a termine il piano mortale di suo marito. Inoltre, la figlia di LaCroix, Tali, viene portata via dall'ICE, ma, mentre la rintraccia, Jess si rende conto che la sua detenzione potrebbe essere più di una semplice coincidenza.\n\nQuesto episodio è la seconda e ultima parte di un crossover che inizia in \"FBI 2x18 - Il sogno americano (I)\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n57fl5iAq7ajkXBspqzcfRXbwzK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il baco da seta",
+      "overview": "Dopo che un ex ufficiale del controspionaggio viene sorpreso a divulgare informazioni riservate a un governo straniero e attacca i suoi ex partner, la squadra deve rintracciarlo prima che fugga dal paese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5MdeimBqllmHuDJpOs0C0r6K8JX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Veritas ante omnia",
+      "overview": "Dopo che un agente di polizia di una piccola città afferma di essere vittima di una cospirazione radicata e inizia a vendicarsi di coloro che crede siano responsabili della sua rovina, Jess e il team scoprono che potrebbe avere ragione, nel primo di due nuovi back-to -episodi indietro",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oO9kFHHPy2Mie4x1e0tdxGh9BPn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "Dopo che uno studente manipolatore commette un omicidio in un impeto di gelosia, la squadra corre per catturarla prima che scappi oltre il confine. Inoltre, Jess insegna a Tali come resistere ai bulli, nel secondo di due nuovi episodi consecutivi",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/78pdPGWTEGibdyED6CDcszjMYVZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "Quando un caso di cyber-stalking si trasforma in omicidi multipli, la squadra deve rintracciare un hacker che non si fermerà davanti a nulla per vendicarsi di coloro che crede gli abbiano fatto un torto. Qualcuno del passato di Hana le offre il suo aiuto per il caso, ma a un prezzo che lei non è disposta a pagare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p29JSxCk7fMbPRqyLvM2blaQ4QO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "Quando un padre e un figlio rapinano una banca scappano da un furgone per il trasporto di una prigione mentre si recano al processo e riprendono da dove avevano lasciato, la squadra deve dar loro la caccia prima che rubino abbastanza soldi per fuggire dal paese. Jess attinge alla sua storia personale per delineare la dinamica padre-figlio del duo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/chtyHh23AZ32RZPAVpeSCz9vKom.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Rabbia cieca",
+      "overview": "Con il COVID-19 che sta devastando il paese, due uomini armati sfogano la loro disperazione e rabbia sulla classe d'élite che percepiscono come opprimerli; Il padre di Jess ritorna e potrebbe non aver abbandonato i suoi vecchi modi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x1FZ2ySFZr9PxZSsMkpI0M1OPvb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il giocatore",
+      "overview": "Quando un hacker innesca un incidente d'auto che uccide una famiglia di tre persone, la squadra corre a dargli la caccia mentre le sue richieste di ransomware aumentano e il suo obiettivo finale diventa evidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1EgBq1XV6Qrc5PcUxVnDK9ORaOd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Sensi di colpa",
+      "overview": "Dopo aver assistito all'omicidio del marito, una donna viene rapita dalla sua casa insieme a una misteriosa scorta di denaro nascosta nel suo pavimento. Quando Jess si rende conto che potrebbe esserci una connessione con uno dei suoi casi passati, la necessità di trovare il rapitore diventa personale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ySVjhC6EERp2bGyoB5W6mQEPQw4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La bilancia della giustizia",
+      "overview": "Il team è alla ricerca di una giovane donna che sta percorrendo un percorso mortale di vendetta, usando i legami con un'organizzazione di cospirazioni radicali online per promuovere la sua causa. Inoltre, Barnes deve prendere una decisione che cambierà la vita, trovando difficile non lasciare che il lato oscuro del suo lavoro la colpisca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fEHKJHYJydULuezViG54qIOmrBn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il confine",
+      "overview": "Dopo che un gruppo di miliziani disonesti apre il fuoco su diversi adolescenti che attraversano il confine canadese verso gli Stati Uniti, la squadra corre per trovare il capobanda e il suo obiettivo finale. Inoltre, il rapporto di Jess con suo padre, Byron, raggiunge un punto di rottura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pbGZ9yDj6KxuzmvG2Fb04ooxTWS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Oltre le apparenze",
+      "overview": "Dopo che una rapina andata male si conclude con un omicidio e un rapimento, la squadra corre per salvare una madre e una figlia i cui rapitori non sono quello che sembrano. Inoltre, Crosby entra in una nuova sistemazione abitativa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ggRT8uS9txsiauuL3B6ZLjkfnZx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Biglietto vincente",
+      "overview": "Dopo che un sospettato è sfuggito al processo e si è messo in una serie di omicidi, la squadra collabora con il suo garante della cauzione, Jackie, per rintracciarlo. Inoltre, Jess continua a lottare per andare avanti nella sua vita amorosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ap2RB7lIwdCkjX6OZTG5iHxjZNr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Scomparso nel nulla",
+      "overview": "La squadra dà il benvenuto a un nuovo membro mentre iniziano la loro caccia a un recidivo e al bambino che ha rapito dopo aver ucciso la madre single del ragazzo. Inoltre, Jess cerca di superare lo scambio imbarazzante che ha avuto con Sarah durante il loro ultimo incontro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nOZmeqVONLyeGJNwi4xw1XV6y3c.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "One-zero",
+      "overview": "La squadra insegue un improbabile serial killer il cui gioco finale prende una piega scioccante. Inoltre, Hana torna dal congedo medico e la relazione tra Jess e Sarah continua ad evolversi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tDXZv9PBk4SyLKuNxnei7ZqUorY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Testa di serpente",
+      "overview": "Dopo che il vecchio compagno dell'esercito di Crosby viene attaccato in un apparente affare di droga andato storto, la ricerca di risposte della squadra scopre una pericolosa rete di cospirazioni. Inoltre, Jess mette in dubbio la sua relazione con Sarah dopo un incontro inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gmFbWSOxP5Pw3Lz794VlGXKRcoD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "L'angelo vendicatore",
+      "overview": "Dopo un duplice omicidio avvenuto in una piccola città, la squadra insegue il vigilante che si affida a investigatori di Internet per vendicarsi dei sospetti in nome della giustizia. Inoltre, la relazione tra Jess e Sarah continua a crescere, ma non tutti approvano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zfMgLXnobbdSXPY1M2nfEt2AEIn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "L'eroe",
+      "overview": "Quando un giovane spara accidentalmente a un poliziotto per legittima difesa e si dà alla fuga, i membri della squadra si trovano di fronte a un dilemma morale sul modo migliore per fare giustizia. Inoltre, Barnes e sua moglie lottano con i loro piani per avere un altro figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b3zVwOTxBJX4IrqYV3eI5kR1crK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Occhio per occhio",
+      "overview": "La squadra segue due fratelli intenti a vendicarsi contro i membri della compagnia che ha causato la distruzione ambientale della loro città. Inoltre, Sarah incontra il resto della famiglia LaCroix, inclusa la sorella di Jess, Louise.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tcDa3VuTlg4ErcWyPTQZpfGW2st.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Festa di matrimonio",
+      "overview": "La squadra si dirige a Washington per proteggere l'ex informatore di Ortiz dopo che un sicario cerca di ucciderla. Inoltre, Sarah aiuta la famiglia di Jess a prepararsi per il matrimonio last minute di Byron e Marie nella fattoria di Jess.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lhoxbQOTzCmlAJenbrJMh8Z15CW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "L'infiltrato",
+      "overview": "Jess e la squadra dei Most Wanted si dirigono in Tennessee per rintracciare un agente della DEA sotto copertura che sembra essere diventato sporco durante un'importante operazione di traffico di droga. Inoltre, Sarah si chiede se sia stato un errore andare a vivere con Jess e Tali così presto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ygdTXJLDdyJtgurge0NK7XILrsL.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Oltre l'apparenza (II)",
+      "overview": "Un caso locale dell'FBI che coinvolge due donne uccise e un mare di uomini potenti si trasforma in una caccia all'uomo per il pericoloso leader di un'impresa criminale di vasta portata.\n\nQuesto episodio è la seconda parte di un crossover che inizia in \"FBI 4x01 - Tutto quel che luccica (I)\" e si conclude in \"FBI: International 1x01 - Operazione Falco Grigio (III)\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lwWj5AGyz5yCzBkXB3sXx1c4AGO.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Patrioti",
+      "overview": "Il nuovo membro della Fugitive Task Force Kristin Gaines si unisce a Jess e al team, mentre si dirigono a Washington per trovare un pericoloso fuggitivo dalla rivolta del Campidoglio del 6 gennaio",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ih8n1SBeh5tRROtCXpXBQXJ18cL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "A fin di bene",
+      "overview": "Quando un giudice noto per aver scontato dure pene nei confronti di minorenni viene assassinato, la squadra esamina il suo lungo elenco di casi alla ricerca del suo assassino. Inoltre, Kristin affronta ostacoli familiari mentre si trasferisce con la figlia adolescente a New York City.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6VisaR9aCh4AUsko2UNvF86NIuO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Atto d'amore",
+      "overview": "La squadra deve determinare se il rapimento di una giovane donna cinese-americana è un crimine d'odio casuale o se è stata specificamente presa di mira, per trovarla. Inoltre, Jess e Sarah lottano con la continua serie di ribellioni di Tali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z9GsYjhFa0hYN0VnBxbBvCrPHtC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Scava due fosse",
+      "overview": "Dopo un incendio mortale in una sala giochi, la squadra scopre che l'incendio è stato solo il primo passo di un intricato piano per vendicarsi di una delle vittime. Inoltre, Hana si unisce alla squadra, trovando nuovi aggiustamenti in tutti gli aspetti della sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e95QcZVg44t0cbUt5ayNqvta6LP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Malato d'amore",
+      "overview": "La squadra tenta di dare la caccia a un annientatore di famiglia prima che continui la sua follia omicida. Inoltre, la madre invadente di Barnes mette sotto pressione il suo matrimonio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vBpIHNuQtsrLasCMOrlJfjO5qjD.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "Oscura follia",
+      "overview": "La squadra indaga sull'omicidio della moglie di un giocatore di basket professionista, che era un famoso guru dello stile di vita. Inoltre, Kristin e il suo ex marito si avvicinano e l'agente speciale in carica Isobel Castille fa il check-in con la squadra sul caso di alto profilo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4GZc2WPhyGAOrFXyj04R9La7HDO.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Lo sport dei re",
+      "overview": "Dopo che un prezioso cavallo da corsa del Kentucky è stato rubato e il suo toelettatore è stato preso in ostaggio, la squadra scopre rapidamente che potrebbero essere gli unici a considerare la sicurezza della giovane donna una priorità rispetto a quella del cavallo. Inoltre, Byron torna per celebrare le vacanze con Jess e la sua famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2UzUGrG23qyd4I9qxS8ntAHCauZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Shopping pericoloso",
+      "overview": "Durante lo shopping natalizio, Barnes e Jess vengono catturati nel mezzo di una sparatoria in un centro commerciale, con le uscite truccate in modo che nessuno possa scappare. Inoltre, Gaines, Hana e Ortiz cercano di aiutare dall'esterno, sapendo che i membri della famiglia della loro squadra sono dentro e sono a rischio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7lFVWEjJf7Ca5SKprFSYPkgksU2.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "L'incendiario",
+      "overview": "La squadra dà la caccia a un uomo che sta usando bombe incendiarie al napalm per colpire i suoi obiettivi. Inoltre, con Tali via, Jess e Sarah iniziano ad adattarsi al loro nido vuoto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pbXxp3WKSW8qJ1FX9GhtuSmT48O.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il cacciatore",
+      "overview": "La Fugitive Task Force insegue un killer che gioca al gatto e al topo con le sue vittime. Inoltre, Hana condivide qualcosa di personale su se stessa con il suo nuovo coinquilino, Ortiz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/93LwBA3RNrmzpIVKibzZGtQ0D1m.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "El Pincho",
+      "overview": "La squadra cerca un famigerato signore della droga colombiano dopo che è scappato da una prigione statunitense. Inoltre, Kristin inizia ad aprirsi al suo ex marito sul suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hB39gR0AQOVXWNZE93IB6railDx.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Il nido vuoto",
+      "overview": "La squadra cerca un uomo d'affari ricercato per omicidio e appropriazione indebita. Inoltre, Jess approfitta del suo nido vuoto per corteggiare adeguatamente Sarah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j2CswxOTJFhlOAnT0jtifQrOlwY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Sogna il tuo sogno",
+      "overview": "La squadra insegue un uomo violento che sta uccidendo numerevoli persone pur di trovare la sua ex ragazza, che sta cercando di fuggire da lui. Inoltre, Jess e Sarah pianificano di fare insieme la vacanza dei loro sogni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8KREKc8hVJz2UtiRzHs4w8Ac6bu.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Incel",
+      "overview": "La squadra deve rintracciare un ragazzo incel che ha rapito una donna dalla quale è ossessionato. Inoltre, Barnes, Hana, Ortiz e Kristin affrontano il loro dolore in seguito alla morte di Jess.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4J5RP4wIgG1oB4mRM5j4VO1Kdzj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Per un pugno di semi",
+      "overview": "La squadra viene chiamata nel Vermont dopo che una coppia sposata che coltiva marijuana illegale massacra i propri dipendenti. Inoltre, Barnes inizia a pentirsi di non essersi presa una pausa per legare con il suo nuovo bambino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d7xFlM4SDmL2naUNuJtzx0SWASB.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "La profezia",
+      "overview": "Il nuovo leader della squadra, l'agente speciale Remy Scott, prende il comando mentre indagano su una serie di omicidi legati a un amore proibito tra una giovane adolescente e il suo fidanzato più grande.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dpxBCqv9WoD6WJV7y9lxj4i7FbD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "La forza dell'odio",
+      "overview": "Remy e la squadra indagano sugli omicidi di due veterani dell'esercito in una follia omicida legata al periodo da loro trascorso in Afghanistan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yHt64yJq0zGY0Q1lb9Qo6hIJi8o.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 19,
+      "title": "Folle amicizia",
+      "overview": "La squadra dà la caccia all'assassino di un uomo sotto protezione testimoni, ma scopre che nel caso c'è di più di quanto sembri. Inoltre, Remy è messo a dura prova da ciò che scopre quando si ricongiunge con sua madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qJTaq2gbY0Zz0IMPQRU6tASoIdc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "L'emulatore",
+      "overview": "La squadra cerca un assassino che sta replicando le agghiaccianti uccisioni di un famigerato mafioso degli anni '80.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4dyOdAophREkJeXJIyJPLN00SBi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Per mancanza d'amore",
+      "overview": "Quando una ricca coppia degli East Hamptons viene uccisa da un'artista della truffa che si spaccia per una personal trainer, la squadra lavora per scoprire la sua vera identità e rintracciarla. Inoltre, Ortiz si trova in una situazione difficile quando il fratello di Hana gli chiede un favore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJ32TttHW8Bdqg1qmIzX8ljY6d5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Un uomo senza patria",
+      "overview": "La squadra insegue un oligarca russo che si scatena in una follia terroristica a New York City nel disperato tentativo di sfuggire alla sua situazione impossibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1mlcdq4DqIeNpAuJZJm9LasvEzO.jpg",
+      "runtime": 40
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Iron Pipeline",
+      "overview": "Quando una famiglia di quattro persone di New York viene trovata morta in una stanza di un motel della Georgia, la Fugitive Task Force indaga su un collegamento tra le vittime e la vendita di armi da fuoco illegali. Barnes, al suo ritorno dal congedo di maternità, ha dei problemi con lo stile di leadership di Remy. Quest'ultimo, nel frattempo, pianifica, d'accordo con la sorella, le cure per la madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gY8DpneBHdQqeW9RAbS4tdCotvi.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "L'esattore",
+      "overview": "L'agente Ray Cannon si unisce ai membri della squadra in sostituzione di Ortiz mentre danno la caccia a un misterioso assassino che prende di mira gli uffici del fisco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7qVmAYE0LRD7nUQsBSnSQbF7L57.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Regali di Natale",
+      "overview": "Dopo che una rapina nel \"Distretto dei Diamanti\" ha causato tre morti, la ricerca dei fuggitivi da parte della squadra rivela un pericoloso legame con il passato sotto copertura di Kristin a Miami.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Tf2a1zg7xsYX2miowzwhAipBhu.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "I cavalieri del cerchio d'oro",
+      "overview": "L'omicidio di una professoressa di geologia porta la squadra a scoprire un'antica leggenda riguardante un tesoro segreto risalente alla guerra civile e incontrano un letale fuggitivo determinato a uccidere per trovare l'oro. Nel frattempo, una vecchia amica del passato di Remy insidia la sua relazione con April.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/haD2jUE52JSHY4kByijfy0kwWl6.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "L'ancora e il martello",
+      "overview": "Dopo che Hana è stata rapita mentre cercava di aiutare una giovane ragazza in pericolo in una stazione di servizio sulla strada per la casa di sua sorella nel Connecticut, Remy e la squadra fanno di tutto per trovarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oqvp3oUCc44DxIZRCwgSl4rEdBm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Effetti psichedelici",
+      "overview": "Dopo che un imprenditore tecnologico è stato rapito da un rave a Brooklyn e trovato ucciso a bastonate nella sua tenuta nel Connecticut, Remy e il team devono tuffarsi nel mondo delle sostanze psichedeliche per trovare il suo assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/N6VNUMf5NpCpjIxZoKog7hPfJb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Karma",
+      "overview": "I piani della squadra per il Ringraziamento vengono sospesi quando vengono chiamati a indagare se la sparatoria in un tempio buddista sia stata un crimine d'odio o qualcosa di più personale. Inoltre, Remy e April prendono una decisione difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/KmAU3FJ29TKYr8ZpPnE14mOUAM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Ambizione mortale",
+      "overview": "Quando tre assistenti del procuratore distrettuale vengono assassinati fuori da un bar nella loro piccola città dell'Arkansas, la squadra viene chiamata per determinare se si tratta di una vendetta personale. Ray si sente obbligato ad aiutare una donna e il suo giovane figlio a combattere un'ingiustizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6SJwH3fJxQDan3iraifiv4DDkaj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Segreti di famiglia",
+      "overview": "Quando una psichiatra infantile viene rapita dal parente di una sua ex paziente, la squadra si affretta a rintracciare l'autore del reato e scopre cosa è realmente accaduto alla paziente della psichiatra. Kristin affronta il suo trauma profondamente radicato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ifM8fScmnrPG7OThaFGJxe3Qya9.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Vittima del dolore",
+      "overview": "La squadra viene sconvolta quando scopre che il rapitore di un detective della polizia di stato caduto in disgrazia è collegato a qualcuno coinvolto in un caso recente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8m0ROEA9j9wSA5Ekv3uSrMWwx0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Guerra di criptovalute",
+      "overview": "Mentre la squadra insegue i sospettati dietro un'esplosione in una centrale energetica dell'Ohio, vengono condotti verso un'importante società di criptovaluta con nemici che cercano di distruggerla; Remy e sua sorella chiudono un capitolo della loro vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uTqeGaMctN3Gb4c0BJbGj34rSW4.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Lo specchio nero",
+      "overview": "Quando due adolescenti del Vermont vengono rapiti mentre tornano a casa da una partita di basket, la squadra si ritrova da un pastore ribelle e da suo fratello. Inoltre, Remy partecipa a un'udienza per l'assassino di suo fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oRFyvWTjcRCGP5FQWXgE3dGNn4S.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "In nome dell'onore",
+      "overview": "La squadra deve superare la sfiducia delle autorità in una comunità somala molto unita nel Minnesota mentre corre per trovare una ragazza di 14 anni rapita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s7qz8y8Tlzd2mhdNnXXKf5NwVxk.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Wanted: America",
+      "overview": "Quando un'atleta nascente viene trovata violentemente assassinata, la squadra insegue uno dei suoi compagni di squadra e la sua ragazza; Remy si riunisce con un vero produttore di programmi polizieschi del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4un4viKSmNAYjIM3ziyywBOdmn5.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 15,
+      "title": "Doppio Fallo",
+      "overview": "La Fugitive Task Force entra in azione per trovare una famosa tennista straniera dopo che è stata rapita da un campo da tennis a Brooklyn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nDrsVLniEQUgajAjEly7D3UB5bW.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Attacco imminente (III)",
+      "overview": "Il tempo scorre mentre le squadre di \"FBI\" e di \"FBI: Most Wanted\" uniscono le forze per dare la caccia ai terroristi fuggitivi mentre si avvicinano alla realizzazione di un complotto per distruggere un importante punto di riferimento di New York City e causare innumerevoli vittime tra i civili.\n\nQuesto episodio è la terza ed ultima parte di un crossover che inizia in \"FBI: International 2x16 - Attacco imminente (I)\" e  prosegue in \"FBI 5x17 - Attacco imminente (II)\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zGxQa1kP1dOtcS5K9XWBnp1AAXh.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Triangolo Pericoloso",
+      "overview": "La squadra entra in azione per trovare due studentesse scomparse dopo che il fratello maggiore della loro coinquilina Carly Cassidy è coinvolto in un omicidio avvenuto nella loro stanza del dormitorio. Inoltre, Hana si distrae quando incontra qualcuno online.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x1bnC7FiUWhSESpmwcySlPoCDlD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Rangeland",
+      "overview": "Dopo che due agenti del Bureau of Land Management scompaiono mentre eseguivano un mandato di sequestro di terreni nel Wyoming, la Fugitive Task Force si dirige a ovest per rintracciarli in una contea inospitale; Hana riceve una minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wD8NzlQGvR8I8qZbWp0W3gFuV5H.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Un nuovo inizio",
+      "overview": "Quando una giornalista viene uccisa in un parcheggio, la task force deve immergersi in una storia su cui lei stava lavorando per rintracciare il suo assassino. Remy discute sulla rivisitazione del caso sull'omicidio di suo fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bH531IWAOXIoGQuZnnEdBFl0YIP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 20,
+      "title": "Merce di scambio",
+      "overview": "Il testimone che Remy e Kristen stanno visitando in prigione viene messo in pericolo quando scoppia una rivolta, lasciando il personale e i visitatori tenuti in ostaggio da due bande assassine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hL5evYkbAE0gad5aiHh1RJxWHmN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Il sogno americano",
+      "overview": "La Fugitive Task Force cerca un'adolescente migrante scomparsa che ritiene sia stata attirata in un lavoro illegale da un uomo pericoloso. Inoltre, Remy viene a sapere di un testimone precedentemente sconosciuto nel caso dell'omicidio di suo fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vcHbgf7GufK8Uc486idd5bzDpej.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 22,
+      "title": "Giustizia è fatta",
+      "overview": "La squadra aiuta Remy a cercare di catturare il vero assassino di suo fratello 25 anni dopo l'omicidio di Mikey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cReVQLHHcuBykWda6ec2Cj3rI0d.jpg",
+      "runtime": 42
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Vittime dell'odio",
+      "overview": "Quando un misterioso affare fallisce, lasciando dietro di sé numerosi cadaveri, la Fugitive Task Force si dirige in Virginia per rimettere insieme i pezzi con l'aiuto di un volto familiare e nuova aggiunta alla squadra, l'agente speciale Nina Chase.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7TwJ8zkN1QG6rc1OZw5pjyW6c7x.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Sete di vendetta",
+      "overview": "La Fugitive Task Force si lancia a pieno regime dopo che diversi attentati sembrano aver preso di mira ufficiali in pensione del NYPD. Inoltre, Ray decide di essere pronto a fare il passo successivo nella sua relazione con Cora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/73nhyiQn86h3iUwHexewQr9KwgN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Intelligenza artificiale",
+      "overview": "Quando la donna il cui volto è quello di un famoso robot intelligente viene trovata brutalmente assassinata in una stanza d'albergo di Brooklyn, la Fugitive Task Force entra in azione per scoprire chi l'ha attirata lì.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vsxBJdYcp2rUj86yPb0v3PUT7E3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "L'uomo vuoto",
+      "overview": "La Fugitive Task Force si dirige verso nord per aiutare nella ricerca di donne indigene scomparse e assassinate e dare la caccia al serial killer responsabile. Nel frattempo, Barnes lotta per trovare il tempo per legare con la moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vNJFdm0qeyT6PXL2ZnW5tXU6ssS.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Genitori disperati",
+      "overview": "Quando una squadra di dibattito di una scuola superiore e il loro insegnante di inglese vengono rapiti nella Pennsylvania rurale, la Fugitive Task Force si precipita sulla scena per scoprire chi li ha rapiti e cosa vogliono prima che sia troppo tardi. Inoltre, Remy aiuta Corey a uscire da un guaio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kXwlo10bR9wbcQXda45b7mQE2ew.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Sogni infranti",
+      "overview": "Dopo che la Fugitive Task Force si mobilita per aiutare ad arrestare uno sparatore attivo in un campus universitario nel Queens, si ritrovano nel mezzo del mondo scintillante del basket universitario. Inoltre, Barnes e Charlotte cercano di lavorare sulla loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3g7ZgjnkIVELnui14Q2VSdexUU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La forza dell'odio",
+      "overview": "La Fugitive Task Force entra in azione dopo che quattro detective vengono uccisi durante uno scambio di prigionieri fuori da un diner nel New Jersey. Nel frattempo, Remy ha difficoltà ad avere Corey come compagno di stanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gyM5Np3fKh9IP9Vz3fpaWISp56E.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Venditori di morte",
+      "overview": "Uno spaccio di droga tra due adolescenti viene interrotto quando una donna di mezza età li rapisce sotto la minaccia di una pistola, mandando la Fugitive Task Force a dar loro la caccia per salvarli. Inoltre, Nina e Scola si scontrano sugli stili genitoriali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j3bbPm9g4Gen4j2v8b0op5dNQTC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Radici",
+      "overview": "Quando due guardie armate vengono uccise a colpi di arma da fuoco mentre trasportano milioni di dollari di manufatti nigeriani in un museo di Brooklyn, la Fugitive Task Force corre per catturare i ladri. Inoltre, Ray parla con suo padre di come portare la sua relazione con Cora al livello successivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rfHcmOSgMdlrQ0tohlICXyG8six.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Colpevole d'innocenza",
+      "overview": "Quando un giudice federale e sua moglie vengono uccisi a New York, la Fugitive Task Force si mette sulle sue tracce e trova un collegamento con un uomo che è a poche ore dall'essere giustiziato in Missouri. Nel frattempo, Remy e Hana sono entrambe alle prese con il fatto di essere single e vivere da sole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/IltVWVKLDctKp9PB9ccNPnyqCZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il coniglietto e il cacciatore",
+      "overview": "Quando due ufficiali della polizia di New York vengono uccisi a colpi di arma da fuoco da un misterioso aggressore mentre rispondono a una rapina, la Fugitive Task Force deve agire rapidamente per catturare il colpevole prima che altri ufficiali vengano presi di mira. Nel frattempo, Barnes è in difficoltà quando Charlotte vuole procedere con un divorzio e minaccia di trasferirsi con i bambini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/utxHDbpnENtHqoNelBpXNCRaTmO.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Partita segreta",
+      "overview": "Quando un informatore della polizia legato alla mafia viene trovato assassinato prima che un importante boss della malavita venga incriminato per accuse federali, la Fugitive Task Force va a caccia degli assassini. Nel frattempo, Hana si avvicina sempre di più a Ethan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4lzBV06k0h4RpmFOjWu4wTos8Vq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "L'insabbiamento",
+      "overview": "La Fugitive Task Force corre per catturare il colpevole che minaccia Manhattan con una bomba sporca. Nel frattempo, Ray si prepara a festeggiare un importante traguardo della sua vita mentre si avvicina il suo matrimonio con Cora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i0i4qVAWZY2EETOzriOVwYWUmwR.jpg",
+      "runtime": 43
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Fantasie pericolose",
+      "overview": "Un poliziotto e una giovane donna vengono trovati uccisi in un appartamento a Brooklyn, perciò Remy e la squadra cominciano a indagare. Un testimone gli fornisce una fotografia del potenziale assassino. La polizia la divulga, e ben presto arriva una segnalazione da parte di un cittadino: si tratta però di una falsa pista orchestrata dall'assassino, che nel frattempo uccide la moglie e la madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hxiEhLdTATx117HWB1DjsIkaTZa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Varsity blues",
+      "overview": "Dopo la scomparsa di un liceale, Zach, la squadra avvia le ricerche. Le indagini rivelano una storia di cyberbullismo nei confronti di Maria, una ragazza che non sopportando la vergogna di un deepfake che la ritraeva nuda, si è suicidata. Seguendo questa pista, Remy e la squadra si mettono sulle tracce di due sue compagne di scuola, Brooke e Catlyn, che potrebbero essere coinvolte nel rapimento di Zach.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8QHtoqCkal0W8cy7MirbfdHhAbn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il bisonte bianco",
+      "overview": "Emma e Trevor, due attivisti per il cambiamento climatico, inscenano una protesta in un museo del Queens, lanciando del sangue di maiale su uno dei quadri esposti. Durante la colluttazione con la sicurezza, Trevor involontariamente uccide un sorvegliante e i due fuggono. Remy e la squadra intervengono e scoprono che un'azienda petrolifera attiva nel fracking ha attivato un progetto di smaltimento della CO2, che viene inserita nei pozzi dismessi tramite un condotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xdEkUd2OL9JqM5Czew8YfGxdkel.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Pig butchering",
+      "overview": "Tornata da poco a New York, dopo la fine del matrimonio con Charlotte, Barnes riceve una telefonata da una ragazza di nome Jessie che sostiene di essere tenuta prigioniera da due persone che la costringono a lavorare in un call center. Barnes chiede a Remy d'intervenire, ma lui le consiglia di rivolgersi a Jubal, che si occupa di casi di sfruttamento del lavoro minorile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tOfJTIgF0k2FwndIeBV0CLMowBA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "L' ultimo colpo",
+      "overview": "Durante una rapina a un deposito bancario, uno dei rapinatori rimane ferito e un altro uccide una guardia. La squadra di Remy viene coinvolta per dare la caccia ai fuggiaschi. Dalle tracce ematiche si scopre che a capo della banda ci sono due fratelli, Mike e Nate Perry. Lo zio che li ha cresciuti e gli ha insegnato \"il mestiere\" è in carcere e collabora alle indagini in cambio di uno sconto di pena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8UAVKcTMnwr7tIMIzhMdPdUILQW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Vortice di bellezza",
+      "overview": "La squadra di Remy viene coinvolta nelle indagini per l'assassinio in diretta TV della vincitrice di un concorso di bellezza internazionale, Miss Honduras. Viene uccisa con il sarin, un gas nervino molto potente, e subirà la stessa sorte anche la seconda classificata, Miss Filippine e uno degli organizzatori dell'evento, un imprenditore vietnamita. Le indagini portano a una killer professionista, Harper, che si finge Miss Venezuela, ma che in realtà è americana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Lh7ITOjmiUyMnXhDQTbr2xR2LN.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jvstQf1WnCIyhXaA3DEQ5Bx6g8m.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/udqZOvdYhaQ248NJaet61IIRghg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xsigvfHdCatSjqqhLVdRPXCgorf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kr7UtJIKMUGiY4K4nAFzBHYGl5A.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6VIDlHeGc02QKbu5QHit5zue0Sj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wLbXGtGfUG5Kg1qOcT4EjVnRjMN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Alpha e omega",
+      "overview": "Quando due sorelle di una confraternita vengono trovate accoltellate a morte, la Fugitive Task Force si dirige in Virginia per dare la caccia al sospettato prima che si verifichino altri omicidi. Hana accetta di incontrare Ethan dopo che lui le chiede aiuto per i suoi ultimi guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qNsz0W38Vgh6ejtJ4DEMDYwsmZc.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "100%",
+      "overview": "Mentre aiuta Ethan a curarsi in un ospedale per veterani, Hana lancia un SOS alla Fugitive Task Force quando si ritrova tra le persone prese in ostaggio da un veterano infuriato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Al8PmsmQ4LimfEYyH7GB6m0h921.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Le 4 b",
+      "overview": "Una serie di omicidi a tarda notte con lo stesso modus operandi spinge la Fugitive Task Force a dare la caccia a un serial killer legato a un gruppo femminista radicale. Nel frattempo, la sorella di Nina le chiede un grande favore, mettendo a dura prova il rapporto tra Scola e Nina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hJb98DE2Nv8PEFSxGdVQZCBVhwY.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "L'avvelenatore",
+      "overview": "La task force sui fuggitivi viene chiamata a collegare una serie di avvelenamenti casuali prima che altre vite vengano perse. Nel frattempo, Remy e Abby intraprendono un nuovo progetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pQ37K83mVjmyMwUdA9P8GUMqbLe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Ristrutturazione completa",
+      "overview": "Una coppia nota per il suo programma televisivo sulla ristrutturazione di case finisce sotto i riflettori dopo che la moglie viene trovata morta e il marito si dà alla fuga. Nel frattempo, Barnes riconsidera la sua vita a New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qgSve89hvYZm8W3r9I6Q00F0u2D.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "È ora di cambiare",
+      "overview": "La Fugitive Task Force viene catapultata nel mondo dei ricchi e dei pervertiti dopo che una donna dell'alta società del Rhode Island viene assassinata nella sua villa. Nel frattempo, Barnes contempla grandi cambiamenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4PO3D1YqVgu7bxB999DWVWcvhM5.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "Starman",
+      "overview": "La Fugitive Task Force indaga sul rapimento di un astronauta di alto profilo in relazione ad altre sparizioni nella zona, catapultandosi nel selvaggio mondo dei creatori di contenuti per adulti. Nel frattempo, Remy e Abby faticano a trovare una soluzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zcJ0shKW6fGd4OTEE3zQ57YmmKP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Giorno di raccolta",
+      "overview": "Dopo il rapimento di un sindaco del New Jersey, la Fugitive Task Force lotta contro il tempo per districare una rete di cospirazioni politiche che potrebbero rivelarsi utili alle indagini. Nel frattempo, la gita in campeggio di Ray con suo padre e Caleb prende una piega inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pJtHI8OcxXW09wEtKRpx16vFyq6.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "Dopo che tre uomini che si spacciano per agenti dell'ICE fanno irruzione in una chiesa nel New Jersey, la Fugitive Task Force deve guadagnarsi la fiducia del reverendo per aiutare a trovare gli uomini rapiti. Nel frattempo, Remy affronta il suo futuro dopo aver appreso che Barnes sta valutando un nuovo lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pefDkgk2iOw4Eb8ioJjmBfk9d6Q.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "La Fugitive Task Force dà la caccia a un agente governativo ribelle che sta pianificando un attacco terroristico interno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zAL34Psd6JJvwdytAIEQMkS1Lkw.jpg",
+      "runtime": 43
+    }
+  ]
+}

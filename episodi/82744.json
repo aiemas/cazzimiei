@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "One",
+      "overview": "Giovani aviatori americani vanno in guerra e scoprono che la burocrazia è più mortale del nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nuPYKizssLDzoJjBlGmm202nsp3.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Two",
+      "overview": "Yossarian tenta di adottare misure disperate pur di tornare a casa, mentre Milo vede la guerra come un settore in espansione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5vq8SvJEvobFhxUotC6IvASTt0.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Three",
+      "overview": "Yossarian spende inutilmente le energie per evitare una spaventosa missione; il disastro lo raggiunge, quando meno se lo aspetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/389caNXqFMTPBOXX90nGkIZEIDT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Four",
+      "overview": "In un viaggio surreale, Yossarian comincia a rendersi conto della grandezza e dell'influenza dell'impero degli affari di Milo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y7pXLyXmfsy4VTYqmjTSLimZkiM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Five",
+      "overview": "Travolto da una tragedia violenta, Yossarian si ritrova a Roma a dover confrontarsi con una scelta impossibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/14zmrOlccd2SZWcAGt7BSpRth96.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Six",
+      "overview": "Sopravvissuto e intatto, Yossarian è ostacolato da un vecchio avversario. Dopo una perdita devastante, Yossarian cambia radicalmente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/310ghGGrpH7Nk1lelsAUCH2tXpb.jpg",
+      "runtime": 45
+    }
+  ]
+}

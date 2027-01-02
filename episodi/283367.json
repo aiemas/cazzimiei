@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un nuovo tipo di nemico",
+      "overview": "Dopo l'11 settembre, gli analisti della CIA attribuiscono gli attentati ad al-Qaida e al suo leader Osama bin Laden e ne pianificano la cattura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/XAwwpL6AqWsGZbY18Ggvjz1a4R.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 2,
+      "title": "Il gioco si fa duro",
+      "overview": "La frustrazione cresce quando la pista si raffredda dopo la battaglia di Tora Bora. Mentre al-Qaida continua i suoi attacchi nel mondo, bin Laden studia la sua prossima mossa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sReXNeh0a83hzpUpTEBlJBuBYLC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Operazione Neptune Spear",
+      "overview": "Dieci anni dopo l'11 settembre, un indizio cruciale emerge in Pakistan. Il presidente ordina un raid dei SEAL altamente segreto e rischioso per eliminare finalmente bin Laden.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/esVQprPwvtjslaCm8d2wSkuV13c.jpg",
+      "runtime": 81
+    }
+  ]
+}

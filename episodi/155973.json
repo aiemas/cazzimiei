@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Comunicazione",
+      "overview": "Se solo potessimo parlare con gli animali! Mentre Bunny sembra aprire la strada alla comunicazione tra specie, i pappagalli sono già maestri dell'espressione vocale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j0ANI3DDJVQoL7ZubTzKTwS0gCQ.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 2,
+      "title": "Intelligenza",
+      "overview": "Un border collie che fa base jumping, un cacatua danzante e alcuni ratti piloti mostrano come un ambiente ricco sia in grado di stimolare l'intelligenza animale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4p4O3DDEyapqbtME3Shqd0xBU7j.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 3,
+      "title": "Atleti",
+      "overview": "La sopravvivenza in natura ha affinato le abilità di questi animali: se i cani di razza Greyster sono nati per correre, la testuggine gigante è campionessa di resistenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gM9Fom2ezbvH3tK7SjPqb3gpRWw.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 4,
+      "title": "Super sensi",
+      "overview": "Cani che rilevano il calore, gatti con il GPS, pesci rossi sportivi che giocano a calcio. I nostri amici del mondo animale nascondono superpoteri incredibili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kswkMJsPmE6INPHT3v4PKOl6gEC.jpg",
+      "runtime": 30
+    }
+  ]
+}

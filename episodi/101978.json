@@ -1,0 +1,85 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La Regia",
+      "overview": "Jon Favreau e i registi della prima stagione alzano il sipario su The Mandalorian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m2rZUnnLhxpE6wKhqywm0IxdlIZ.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 2,
+      "title": "Eredità",
+      "overview": "Il team di The Mandalorian analizza il profondo impatto di STAR WARS di George Lucas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTa8m7OgzWSMcGKCUmLBQwl8nyh.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Cast",
+      "overview": "Pedro Pascal, Gina Carano e Carl Weathers si confrontano sulla produzione di The Mandalorian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/281s2hWNizqZkTGgPqwGPAQGgFs.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 4,
+      "title": "Tecnologia",
+      "overview": "Favreau e il suo team svelano la nuova tecnologia che è stata usata per dar vita a The Mandalorian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qeQAxOmYCG0wqoPPZa69kwx9jtk.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 5,
+      "title": "Effetti pratici",
+      "overview": "Il team premia il talento alla base di modelli, effetti pratici e creature animatroniche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/an3ffE3pEJEtDGAuQDBpTztUzoL.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 6,
+      "title": "Process",
+      "overview": "Il team di The Mandalorian discute il procedimento usato per realizzare la serie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wqxDwxXwPdhRJO80vmp5pkJvTBT.jpg",
+      "runtime": 18
+    },
+    {
+      "episode_number": 7,
+      "title": "Score",
+      "overview": "Ludwig Göransson illustra il processo creativo della colonna sonora di The Mandalorian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3hU2JjdonqXRYT14pLb5SEUhZLl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Connections",
+      "overview": "Il team esamina i personaggi e il materiale scenico di Star Wars riproposti in The Mandalorian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oB0ily8iOSZwB5lmxMlIVzINsme.jpg",
+      "runtime": 37
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "DISNEY GALLERY: STAR WARS: THE MANDALORIAN S2 – Il dietro le quinte Stagione 2",
+      "overview": "Scopri il talento che ha lanciato la seconda stagione di The Mandalorian a livelli ancora più alti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ecGjU5cuIa0gogm3z7M66oQ9FQE.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 2,
+      "title": "Dietro le quinte: Finale della Stagione 2",
+      "overview": "Scopri come il team di The Mandalorian ha realizzato l'emozionante finale della seconda stagione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pmVj3Ia190l4aniXR8Mp6nDZvAY.jpg",
+      "runtime": 41
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Dietro le quinte della Stagione 3",
+      "overview": "Scopri il talento dietro la realizzazione di un'ambiziosa terza stagione di The Mandalorian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xVKHw3wWE1jYJdd22PMjoARRvd3.jpg",
+      "runtime": 59
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "La giornalista investigativa Beth incontra una nuova amica e intervista un prigioniero scontroso. Un malinteso mette il prete locale in una posizione scomoda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nuNPmLgxfs71SQPen08g3suBxdu.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Beth accetta di osservare una delle indagini di Grieff, Mary parla con Janice e i tentativi di Harry di ottenere una confessione da Edgar gli si ritorcono contro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4MBqIv56XBT0oVvkxI2B0iwnIzy.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Grieff riceve notizie allarmanti e mette Beth in contatto con una collaboratrice nel Regno Unito. La polizia e Ben si chiedono cosa stia facendo Harry.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cMnuJL9UY22zb97ERvcmXdCVpQD.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Mary e Harry litigano a causa dell'ospite in cantina. Mentre il tempo passa e Grieff tira fili invisibili, Beth cerca Janice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/raVbhLScPKqH3seFu4H1RkIZ46y.jpg",
+      "runtime": 60
+    }
+  ]
+}

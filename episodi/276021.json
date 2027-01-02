@@ -1,0 +1,55 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Appucundria",
+      "overview": "L'ispettore Vincenzo Palmieri è tornato a Napoli per chiudere i conti con il passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/83SrCyltkyCfxZ3wecoadHW8iId.jpg",
+      "runtime": 81
+    },
+    {
+      "episode_number": 2,
+      "title": "Scuorno",
+      "overview": "Vincenzo e Sonia indagano sulla morte di una ragazza di 17 anni. Nel frattempo, Palmieri conduce un’altra indagine all’insaputa di tutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6c8Xaa1JbsSL0yQelGo0Vfxcah7.jpg",
+      "runtime": 91
+    },
+    {
+      "episode_number": 3,
+      "title": "Oltre il confine",
+      "overview": "Vincenzo e Sonia volano ad Amburgo per seguire le tracce di una droga pericolosa che sta girando a Napoli, ma non tutto va come dovrebbe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tzWdyJVyK8gAlZd3kM642NuMsmX.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 4,
+      "title": "Anema e core",
+      "overview": "Vincenzo e Sonia indagano sulla sparizione di una donna dal passato difficile, ma Palmieri dopo Amburgo non è più lo stesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/svahc2tnpSaITseK62ApM0As6ce.jpg",
+      "runtime": 95
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Scugnizzi",
+      "overview": "Palmieri torna in servizio: indaga sull’omicidio di un’attivista mentre l’ombra di Iodice continua a pesare sul suo percorso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjoffeQa34daHORBEsYfxWDm77K.jpg",
+      "runtime": 93
+    },
+    {
+      "episode_number": 2,
+      "title": "Piezz' e core",
+      "overview": "L’omicidio di un istruttore dell’Accademia Aeronautica trascina Palmieri in un mondo di segreti mentre riemerge il mistero sui suoi genitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kHJiSh2GR3bH0uCx8Ng1lToOMSi.jpg",
+      "runtime": 93
+    },
+    {
+      "episode_number": 3,
+      "title": "Chi tene ‘o mare",
+      "overview": "L’incendio della palestra Wresluvio sconvolge Palmieri. L’indagine svela un nuovo assetto criminale e riapre ferite legate al passato di Vincenzo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4SdllMgYLYi4CA0CM1fvLLigL2T.jpg",
+      "runtime": 79
+    }
+  ]
+}

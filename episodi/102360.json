@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Questa pandemia",
+      "overview": "In che modo il coronavirus è diventato una pandemia globale, cambiando la vita quotidiana? Gli esperti e i dati forniscono una panoramica chiara e completa del COVID-19.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lBGLkN7GOLjqIFiQ8eR8M3eCl6c.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "La corsa al vaccino",
+      "overview": "La corsa per trovare un vaccino contro il COVID-19 a tempo di record è iniziata. Dai primi test alle varie fasi, ecco cosa aspettarci da questo percorso senza precedenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ivq5LGNurr7NBoNa45GLHcSNfAn.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Come gestire lo stress",
+      "overview": "Paura, ansia e insonnia: tutto il mondo sconta lo stress generato da questa pandemia. Scopri da dove nascono queste reazioni e impara utili meccanismi per farvi fronte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sIKuojSDMeYocZTJCtAvDItr45s.jpg",
+      "runtime": 20
+    }
+  ]
+}

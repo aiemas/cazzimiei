@@ -1,0 +1,83 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il caso dei rotoli scomparsi",
+      "overview": "1871. Il giovane e ribelle Sherlock Holmes viene mandato a Oxford perché stia lontano dai guai, ma ben presto si ritrova a essere il principale sospettato in un'indagine della polizia che minaccia il suo intero futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zilQxwuXqt7UOE6whgWyh5vHYY5.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Il caso della fotografia bruciata",
+      "overview": "Sherlock viene sbattuto in prigione. Deve dimostrare la sua innocenza o rischia la forca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fRXi19UrOW3p7c5GWikkAFGFdRU.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Il caso dell'uomo disarmato",
+      "overview": "Il gioco è iniziato. Con un altro omicidio e due professori scomparsi, Sherlock e Moriarty devono correre contro il tempo e trovarli prima che lo faccia l'assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uGV7r8hH3bRPfN8NO37ROw0KIfC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il caso del bottone scomparso",
+      "overview": "Sherlock torna nella casa d'infanzia in cerca di risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9RkTVhNBrQiajtRxyaX54smAXsi.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Il caso del giovane Sherlock Holmes",
+      "overview": "Anni dopo il tragico incidente che ha distrutto la famiglia Holmes, Moriarty e Sherlock arrivano alle mani mentre indagano su quel fatidico giorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cHvko2L80gUGPZonq9b1tUq3cLZ.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "Il caso della fiala letale",
+      "overview": "Mentre approfondisce le indagini sugli omicidi di Oxford, Sherlock scopre un collegamento scioccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iPz06F8ZfEvmmQdnGYCnCGIwVPs.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 7,
+      "title": "Il caso delle Due Punte",
+      "overview": "Un ultimatum impossibile mette alla prova la lealtà di Sherlock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rqvZNU8L4mwfmuffXBBqOmkmeqN.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 8,
+      "title": "Il caso di Beatrice Holmes",
+      "overview": "Legami familiari e amicizie vengono messi alla prova nell'infernale riunione della famiglia Holmes.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7NsxUybDsGlRRca73LEmmvUeP2.jpg",
+      "runtime": 55
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un evento celeste",
+      "overview": "Quando una donna muore cadendo da El Capitan, l'agente speciale Kyle Turner sospetta che non sia stato un incidente... e che la verità si nasconda nel cuore dello Yosemite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pC6zcCBxN7rm8yOuM70QJI7HgnY.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Jane Doe",
+      "overview": "Il mistero che circonda Jane Doe si infittisce mentre Turner e Vasquez indagano su uno strano simbolo e visitano un accampamento isolato nei boschi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9o9DWaEcd6DgZvEWqbDivl9R8yL.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "El-o'-win",
+      "overview": "L'identità di Jane Doe solleva nuove domande sulla vita che ha abbandonato... e si collega a un vecchio caso che tormenta Turner da anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6MDMuqLuCWuZZktgSdAK34YZOuF.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Corsa all'oro",
+      "overview": "Una scoperta inquietante nelle miniere porta Turner a dubitare del ruolo degli abusivi nel caso. Vasquez lotta per proteggere suo figlio quando il padre riappare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/emS46wRHmVS1RUBfkx35VrJQpeU.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Oterges",
+      "overview": "Turner spinge l'indagine oltre ogni limite... con gravi ripercussioni. Jill si ritrova coinvolta nel conflitto tra Vasquez e il suo ex.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sd7UrSbQMgvbyKmyg1ZOO1Evd0E.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Tutti i sentieri portano qui",
+      "overview": "Mentre le indagini volgono al termine, Turner scopre la verità sulla morte di Lucy... e i segreti a lungo sepolti che l'hanno provocata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cZxJjs3dv6CMBtrnR6Wuw1XNrjR.jpg",
+      "runtime": 51
+    }
+  ]
+}

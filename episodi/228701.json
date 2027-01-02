@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nascita del mito",
+      "overview": "Dall'infanzia modesta nel paesino di Zocca al primo concerto in Piazza Maggiore: Vasco dà subito prova del suo talento musicale e spirito ribelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/KAYxBIickOKBj205Sn5Sx1azvu.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Sesso. Droga. Rock'n Roll",
+      "overview": "Negli anni '80 Vasco si fa notare per la rapida ascesa alla notorietà nel panorama rock e lo stile di vita sregolato, finché la situazione non gli sfugge di mano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t1EAOmzHWt6w1iG8lHd8i8id6AV.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Progetto famiglia",
+      "overview": "L'esperienza del carcere fa capire a Vasco che deve imprimere una svolta alla sua vita mettendo famiglia e musica al primo posto, ma le sorprese non sono finite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ctOtSAtp7WW8lYRCRfvb2GfZzBL.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "A un passo dalla morte",
+      "overview": "Nonostante la fama e i fan appassionati tra cui Valentino Rossi, Vasco sperimenta un profondo vuoto quando dolore e tristezza si impossessano della sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cSzwQnYuOmiocUWO8NDHBa5JiL6.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Supervissuto",
+      "overview": "Superati alcuni problemi di salute, Vasco torna alla carica e organizza il concerto record al Modena Park. In cerca di nuove sfide, si trasferisce negli Stati Uniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ijh4X68o8w9aluM8JNoUVBsHFdg.jpg",
+      "runtime": 51
+    }
+  ]
+}

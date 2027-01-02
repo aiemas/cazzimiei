@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Uccisione",
+      "overview": "La storia dell'uccisione di JFK attraverso gli occhi degli agenti dei servizi segreti incaricati di proteggerlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oGR7xbaFiNJ0jsCIlTcA0uDCrJI.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Caccia all'uomo",
+      "overview": "Inizia la corsa per rintracciare chi ha sparato a JFK. Ma prima di essere arrestato, l'assassino uccide ancora, e stavolta è un poliziotto a essere colpito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o1Yya1JKTz11hSlShP8bD2h4j4Y.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Vendetta",
+      "overview": "L'assassino Lee Harvey Oswald è accusato dell'omicidio di JFK, ma il mondo è nuovamente sconvolto quando lo stesso Oswald viene colpito a morte sotto custodia della polizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jWq7HjpggQ6TUKMNHuWkL7i0zaK.jpg",
+      "runtime": 45
+    }
+  ]
+}

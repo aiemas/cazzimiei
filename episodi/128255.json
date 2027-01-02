@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo essere precipitati in luoghi diversi, gli Autobot e i Decepticon incontrano gli abitanti del pianeta e sono scioccati quando scoprono chi sono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3PPInkGWk81WrYpgt8tjPAs6CyP.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Megatron ha un vantaggio nell'individuare l'Allspark, mentre i Maximal organizzano un tentativo di salvataggio quando i Predacon catturano una dei loro compagni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3RHrTHfsR5b2dpZxUt2glLCoY4n.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Quando Autobot e Decepticon si avvicinano, l'Allspark avvia un meccanismo di difesa che altera le percezioni e disturba la loro funzionalità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/FVDtAAlXf458KYpyZrxLM9RskR.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Megatron continua a usare il Disco Dorato per guidare le sue azioni, minacciando così di far fallire il tentativo di Optimus Prime di ottenere l'Allspark.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iO6R1McAqDDPWNLgjjTPbi5xPP2.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Gli Autobot e i Maximal tentano di lanciare l'Arca per tornare a Cybertron, ma incontrano una forte resistenza... finché non accade qualcosa di straordinario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8RX6FBxBCqL7NAb3oKBf66AuvcO.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Passato, presente e futuro entrano in collisione su Cybertron quando inizia la resa dei conti finale per l'Allspark con alcuni partecipanti inattesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/afmnknzduOORLHDei3NxB0u8O8H.jpg",
+      "runtime": 27
+    }
+  ]
+}

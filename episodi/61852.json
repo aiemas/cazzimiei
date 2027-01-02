@@ -1,0 +1,859 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'inizio",
+      "overview": "Dopo aver risposto ad un annuncio di lavoro, Henry si ritrova al cospetto del grande Capitan Man che gli chiede di diventare il suo aiutante segreto! Jasper, il migliore amico di Henry, è preso dall'organizzazione della sua festa, alla quale teme non parteciperà nessuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8CIaWbC1NQnPCtozHCvhnjNENeK.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Effetti collaterali",
+      "overview": "Henry deve gestire il tempo per studiare, dedicarsi alla famiglia e fare il supereroe. A scuola però le cose non vanno bene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7p71pyKtvY6GPv6SGulMZyDHbua.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il segreto svelato",
+      "overview": "Charlotte capisce che Kid Danger in realtà è il suo amico Henry e decide di aiutare il suo amico a fermare il cattivo Squalo del Telefono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rmcLKW3Hs2lY63EamRYNbGEqm4Z.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Le lacrime dell'Allegro Maggiolino",
+      "overview": "Dottor Minyak fa spruzzare su Capitan Man le lacrime dell'Allegro Maggiolino che rendono l'eroe vulnerabile!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bDp8VyD5ASIpoN8H9LIVUvy5iWo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il supplente",
+      "overview": "Henry pensa che il suo nuovo compagno di scuola Ortho stia progettando con suo padre qualcosa contro Capitan Man.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/stS07HzjerUwtdlrtcrpgAhgwsA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Jasper Danger",
+      "overview": "È Halloween e Jasper, innamorato di Monica, vuole farle credere di essere Kid Danger. Avrà a che fare con Jeff, un ladro molto stupido.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aVsmKj3y2g6tcJAvqqXYBK24tY3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Il meteorite",
+      "overview": "Nella Man-Caverna, un meteorite si schiude. Era in realtà un uovo alieno da cui viene fuori una creatura che finisce a casa di Henry!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/21mbf2Fub3Ld7wp4H77XVxTdW9x.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Festeggiata a terra",
+      "overview": "Henry scopre di non essere stato invitato alla festa di compleanno della sua compagna di classe Debbie. Il motivo è un incidente accaduto alla festa dell'anno precedente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zNdrKEYJdPX93IjTEV2sF3x5PNh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Una sfida impossibile",
+      "overview": "L'attrezzatura della Man-Caverna necessita riparazioni e Gooch chiama Schwoz, il tecnico che l'ha progettata. Tra lui e Ray, però, ci sono vecchi rancori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3H7vywu2c3mMipVLdIGDJh3IpKK.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Henry l'uomo-bestia",
+      "overview": "Henry accidentalmente viene colpito dal raggio di una macchina che ha il potere di rendere più virili le persone. Con un piccolo effetto collaterale: le rende fin troppo virili!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qVuK1enYqa1XTftPQAuUKE1elh3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "L'invisibile Brad",
+      "overview": "Invisible Brad è un caro amico di Capitan Man che vorrebbe prendere il posto di Henry, quindi fa di tutto per infastidirlo nella speranza che il ragazzino si licenzi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wdfaI3zVoei9eWG7HiWj1QqzI3h.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Attenzione: finale svelato!",
+      "overview": "Henry e Capitan Man dovranno vedersela con un guastafeste che puntualmente rivela quello che succede nei film e nelle serie televisive prima che vengano trasmessi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/828s76cjA0r26KoUjLGAgEDCbOh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "La ruota della sfortuna",
+      "overview": "Henry è costretto da Capitan Man e Charlotte a partecipare a 'Gira e Vinci', un gioco televisivo, per indagare sui furti avvenuti nelle case dei vincitori del gioco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zUC4yxPapwQUriTMtkecgUKKUBd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Il super vulcano",
+      "overview": "Schwoz prevede che un supervulcano nel sottosuolo di Swellview stia per eruttare, distruggendo il mondo intero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1BYgv1T8AXnFu8zXczkU77dQ9ch.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "La mia strana innamorata",
+      "overview": "Henry riceve un'insufficienza a scuola ma convince Miss Shapen a dargli la possibilità di rimediare. Poi chiede a Bianca di andare con lui al Club Soda per San Valentino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oy3FJlt5iXSej5CT7t61DNOJcVk.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Intrappolati",
+      "overview": "Henry e Charlotte organizzano un weekend di divertimento per Capitan Man. C'è anche Jasper, il quale preme l'interruttore che avvia la chiusura di emergenza intrappolando tutti dentro!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lxyS5kAMB2ukZwWSGobgVmtyvcT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Bacio in ascensore",
+      "overview": "Henry decide di dividere il suo armadietto con Bianca. La ragazza resta bloccata in ascensore e Kid Danger la salva. Si baciano e questo fa ingelosire Henry che si sente tradito!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4JnSR9fmuIbF2pCyy4ALhvMpeXy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "L'uomo di casa",
+      "overview": "Il signor Hart è a Baltimora per lavoro e, mentre è fuori città, la moglie viene scippata della sua borsa. Quando Henry lo viene a sapere, corre nel rifugio di Capitan Man per indagare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYYalvpS6wjGbT5pKjVmiVqEIwe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Demolitori di sogni",
+      "overview": "Henry è intrappolato in un sogno e Capitan Man con i suoi amici cercano la soluzione più rapida per liberarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o8jjoSgBwHtXCCsShoSF9Ic8fJ9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Henry, in punizione!",
+      "overview": "Henry e sua sorella non smettono di litigare e i loro genitori li mettono in punizione. Sarà quindi Charlotte a sostituire Henry al fianco di Capitan Man!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/48qLoYpCecEKMJ0BjC20xaaqREF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Capitan Idiota",
+      "overview": "Capitan Man non è più il supereroe amato da tutti a Swellview e lui ne soffre molto. Con l'aiuto di Charlotte e Henry troverà uno stratagemma per attirare di nuovo l'attenzione su di sé.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nIpsDmZ6CkxRmWNxJA3sKGWbTox.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "La trappola del secchio",
+      "overview": "Ray scommette con i suoi giovani amici sulla capacità di Jasper di mantenere un segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jj9diSbkWvYuzsgrEyzZdkMtEGN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Henry e la cattiva ragazza (prima parte)",
+      "overview": "Ray e Henry sono alle prese con una banda di writers chiamata Wall Dogs.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jh7yH4gVBN5r63sD4DNSygP6F01.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Henry e la cattiva ragazza (seconda parte)",
+      "overview": "La guerra tra i writers e Capitan Man è all'epilogo. Van Del viene punito mentre la banda dei Wall Dogs si scioglie come neve al sole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lSdb03o3uzj3WOZi2lpErlIEnj1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "La vera ragazza di Jasper",
+      "overview": "Nessuno crede che Jasper abbia la ragazza ma Courtney arriva veramente a Swellview. A causa di un malinteso però la ragazza crede che Jasper sia innamorato di Charlotte!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cuncCDAS3p7hX2cWhXkdTRivkfN.jpg",
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Una canzone nella testa",
+      "overview": "Il perfido Dr. Minyak è sulle tracce di Capitan Man e Kid Danger perché vuole eliminarli! Di loro non c'è traccia ma riesce ad intercettare e rapire Charlotte!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jUhRBaoWQpaJxLHkdFxa5OVr0l8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Henry e le tre ragazze (prima parte)",
+      "overview": "Henry è combattuto tra tre ragazze e non riesce a scegliere. Bianca quindi decide di mollarlo, rimproverandogli di non riuscire a impegnarsi con nessuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9miVh35ZunLSUCrNvVLlmJhaMeE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Henry e le tre ragazze (seconda parte)",
+      "overview": "Henry ha finalmente preso una decisione e ha scelto Bianca come sua ragazza! La invita al Ballo della scuola ma lei è ancora gelosa di Chloe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gKBYCma7M7OLnkmwSVmv9Wk2rZe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Henry e i Woodpeckers",
+      "overview": "Piper chiede a Henry di allenare la sua squadra di basket. Inizialmente Henry non ne vuole sapere, ma poi si fa convincere da Carlos, il fattorino del ristorante di sushi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vsVshpjdfS1WjRwD3QigIesdR72.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Capitan Man va in vacanza",
+      "overview": "Capitan Man è in partenza per Cleveland dove parteciperà al matrimonio di suo cugino ma ha paura di lasciare soli Henry, Charlotte e Schwoz per tre giorni a combattere il crimine da soli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3bnl7IZxD3AxpWuLZl0VqtNYTQE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Il viaggio nel tempo",
+      "overview": "Henry inizia la giornata con una serie di incidenti. Viene prima svegliato da Ray, poi aggredito da uno sciame di calabroni, e infine è vittima di uno scherzo di Piper!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cAZ1MACVjGGn8Ddm0bxvQE48DGe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Un invito per due",
+      "overview": "Sono tanti anni che Capitan Man vuole andare a mangiare al ristorante Montego e approfittando di un'intervista televisiva fa un appello al titolare perché lo inviti nel suo locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oWJfLRgNy25L5eSL7UKNt8da6JY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Un supereroe geloso",
+      "overview": "A Swellview è in corso un inseguimento tra la polizia e un criminale in moto! Non sapendo più dove andare, il sospettato fa irruzione con la sua moto nella scuola media di Swellview.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hB6THXzuajQQJR7m5OQW2egAQNe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Natale in prigione",
+      "overview": "È la vigilia di Natale e Capitan Man ha organizzato una colazione di beneficienza. Ma nel momento in cui gli viene chiesto d'indossare la retina per i capelli si rifiuta e viene arrestato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eu5hvfLn7WiDpKMmgt1azQttDsy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "L'indistruttibile Henry (prima parte)",
+      "overview": "Henry rimane ferito durante una missione. Per fortuna le cure di Shwoz funzionano, ma Henry vorrebbe essere indistruttibile come Ray.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fsT6fjpUrcDmaacfkDXqhbINGUF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "L'indistruttibile Henry (seconda parte)",
+      "overview": "Visti gli effetti collaterali subiti da Henry durante la \"trasformazione\" in indistruttibile, Shwoz e Capitan Man trovano il modo di resettare la macchina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/93x3HQFiRhsiigxJ9j5dGgeNOo9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Messaggi, bugie e video",
+      "overview": "Henry vuole girare un video in cui lui e Capitan Man si trasformano. Per sbaglio, però, lo invia a Piper. Henry farà di tutto per per cancellare il video dal telefono della sorella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ktLIM25RmE4BqaEfHdIMWXdf0Yv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Universo inverso",
+      "overview": "Un forte temporale catapulta Henry e Charlotte in un universo inverso, dove tutti i buoni diventano cattivi e viceversa. Henry dovrà salvare Piper da un Capitan Man davvero cattivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBnZAyKIk3sRhhr0joBsRYDitYi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Danger in pericolo",
+      "overview": "Torna in scena l'invisibile Brad, grande nemico di Capitan Man! Ma quando lui e Kid Danger vanno a cercarlo al cimitero di Swellview vengono sepolti vivi da Brad!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uCfh4IoUq6TvnFCyAeKP85z8r8O.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Missione nel passato",
+      "overview": "Schwoz mette per sbaglio dell'impossido di zilene nei biscotti. Piper ne mangia uno e contrae il Torpillo, un morbo antico. L'unica cura si ricava dalle piume del Gallo Mostardo, ormai estinto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2zh0HpPrEczrVU5ZkLSS3mOoUEI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Doppio Henry",
+      "overview": "Henry vuole evitare una cena di famiglia per guardare un'incontro di lotta in TV. Così il mutaforma Gerta prende il suo posto ma poi non vorrà più riassumere le sue sembianze originarie",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fyW7X2zwWzEQPtBiPP2oQt5bBlw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Danger e Thunder",
+      "overview": "Capitan Man e Kid Danger, travestiti da banditi messicani, partecipano a una riunione di malvagi. Capitan Man viene catturato, ma arriva in suo aiuto Phoebe dei Thunderman!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kpNazkClavvOzZvstgmXaE1hWdo.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Conosco il tuo segreto",
+      "overview": "Henry trova un biglietto nel suo armadietto in cui qualcuno dice di conoscere il suo segreto. Preoccupato, cerca di scoprire chi è.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/caAo0EZpLMuPnrxWAuiLlaaEnxj.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Pericolo Jasper",
+      "overview": "Henry e Capitan Man sono molto preoccupati. Jasper conosce il loro segreto! Accettano la sua proposta di collaborare con la squadra, ma la decisione si rivelerà un disastro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bsKkyh4BbrT19z43o5vxKWQwX1e.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Innamorati cotti",
+      "overview": "Gwen cerca d' impedire a Ray e a Henry di combattere i delinquenti facendo loro mangiare dei muffin che contengono un filtro d'amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jnGCqmLKGQXAIyiVY4UwtBNrHUx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Una macchina da urlo",
+      "overview": "Charlotte costruisce un dispositivo particolare per partecipare allo Show dei Marchingegni e vincere il primo premio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3UUWcgoTB3Zw5ZyFjmpqNOiKROJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Il negozio di caramelle",
+      "overview": "Jasper è vittima di un'ingiustizia e Henry e Capitan Man devono accorrere in suo aiuto in un negozio di caramelle. Con l'aiuto di Charlotte, riusciranno a tirare Jasper fuori dai guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wNJewrBAqd0Vk4u5GUK6OmocnNg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Questione di gusti",
+      "overview": "A Swellview viene indetto un contest per diventare il nuovo gusto ufficiale. Questo creerà scompiglio tra Capitan Man e Henry perché i loro gusti sono davvero opposti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lyN4W29F5H3cbLR6q2tvF67ZuHg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "L'ora del potere",
+      "overview": "Un criminale viene accidentalmente rilasciato dalla prigione. Capitan Man scopre che era proprio il suo primo aiutante, Drex. Henry acquista dei poteri da due amici di Schwoz e si mette in cerca di Drex per vendicarsi dell'umiliazione subita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/38D7wrhMijmFhY4k8Q00Drf7qfR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Dodge Danger",
+      "overview": "Jasper vuole Henry nella sua squadra per un torneo di Salta-Schiva. Ma Ray vieta ad Henry di giocare per via dei suoi superpoteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2o4OgzOxJJvrsdGxxeduHXZk0lP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Uscita a quattro con pericolo",
+      "overview": "Henry sta ospitando Noelle, la nipote di Miss Shapen, e se la contende con Jasper per un'uscita galante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fyxRXTjYW3vpZOPF4fTmE48EZ6U.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Invasori spaziali (prima parte)",
+      "overview": "Durante una normale giornata nello spazio, Jim e Neil vengono bloccati e sequestrati nella stazione spaziale da un intruso non identificato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bdIIqhb6NNYonZ5MrdhZYeLpaeR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Invasori spaziali (seconda parte)",
+      "overview": "Arrivati finalmente sulla stazione spaziale internazionale, Capitan Man e Kid Danger scoprono che a tenere in ostaggio gli astronauti in realtà era una bambina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wYtD5tYVyjlauEVw6u2uYLJt4rw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "O il gas, o la vita",
+      "overview": "Un condotto di gas radioattivo scoppia improvvisamente sotto la centrale nucleare energetica di Swellview. Capitan Man si precipita sul posto ma resta intrappolato sotto terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oEamcVSqYPSmLY5O8grlUu2k7pm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Gestire la rabbia",
+      "overview": "Piper riceve una brutta delusione dalle sue amiche e Henry le consiglia di iscriversi a un corso per la gestione della rabbia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w9zIhvoOVwgfy39lnZ7O3k3B0iS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Licenza di volo",
+      "overview": "Henry vuole pilotare a tutti i costi il Man-Cottero, l'elicottero di Capitan Man, ma Ray non ne è sicuro. Alla fine, Henry la spunta e partono per un'avventurosa lezione di volo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3fmCnWTArT4vXpc8U4zJtzykoHR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Le dita verdi",
+      "overview": "Henry è affetto da una strana forma influenzale. Quando Shwoz si rende conto che le dita di Henry stanno diventando verdi, capisce di essere il responsabile di quello che sta succedendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dzNtzMuX7NloYMNaN82wcSX2ajU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Arrivano i rinforzi!",
+      "overview": "Capitan Man e Kid Danger, inseguono Jeff, evaso di prigione, in una videoteca abbandonata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zk3AZUEFoXnNHqurjwdgIYRfHNP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Live & Dangerous (prima parte)",
+      "overview": "Capitan Man e Kid Danger vengono invitati alla festa di Frankini, una nota personalità del web, ma i due si ritrovano in una trappola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ztx9k3SGLCL5lxiFqVVcdS0RKjd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Live & Dangerous (seconda parte)",
+      "overview": "Per raggiungere il suo obiettivo, Frankini inganna Capitan Man e Kid Danger e grazie ad uno strano strumento chiamato Domitron, controlla il loro corpo e la loro mente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zXWnQ1BC3ujuu9Z29kt4CJJXPdO.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Palloncini per il Man Club",
+      "overview": "Il dottor Minyak s'introduce con un pretesto in casa di Henry durante la riunione del \"Man Club\" e prende in ostaggio Piper e gli altri ragazzi del club.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hUkChMfAgL0wubeKyIOXRqrJBr4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Swellview's Got Talent",
+      "overview": "Capitan Man e Kid Danger vengono invitati a fare i giudici del talent show Swellview's Got Talent, a cui parteciperà anche Piper.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8wxDkKqA2GmawrrWSzXFjt2kDsQ.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Malato e spiato",
+      "overview": "Capitan man è convinto che Henry finga di essere malato per non andare a lavorare e scatena Schwoz e Jasper per smascherare la presunta messa in scena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qdTE6GIvpqnRUIXWNxyLsR1g79z.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Sfida nei corridoi",
+      "overview": "Bish, una ragazzina difficile, semina il panico a scuola. Charlotte cerca di affrontarla ma la prepotenza della sua rivale non ha eguali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uJNP5vh8DojXSLzVcBPQlxx89lW.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Riflessi superveloci",
+      "overview": "A causa di una dichiarazione di Capitan Man, tutti credono che Kid Danger sia affetto da una rara malattia letale, l'ipermobilità. Piper avvia una campagna di sensibilizzazione e raccolta fondi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A9cuelTsvla91SpMLbFHXFnebps.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Danger Games",
+      "overview": "Il dottor Minyak è deciso a farsi riconoscere come il più grande cattivo del mondo e, per affermarlo, ha bisogno di un evento spettacolare: decide di sabotare il concerto di beneficenza di un famoso rapper: Double G. Per sconfiggere il dottor Minyak Capitan Man è aiutato da un gruppo di ragazzini cervelloni, i Game Shakers, creatori del suo videogioco preferito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bfkNgDMMhj3Dft8uOWcaxK6Cgd3.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 5,
+      "title": "Il cartone animato",
+      "overview": "Piper organizza a casa sua la prima del nuovo cartone su Capitan Man e Kid Danger. Il super-duo ha l'opportunità di visionare un episodio in anteprima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tx6o7B2kYJtniJBv5cvZssAepj0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Incontri casuali",
+      "overview": "Piper si è innamorata di un ragazzo che è appena arrivato nella sua scuola. Lui però non l'ha ancora notata e lei è decisa a fare come nei film, un incontro-scontro che segnerà l'inizio del loro amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lSgmC5I4FHdKWLF8aQpDQ3fLxz2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Viaggio nel tempo (prima parte)",
+      "overview": "Per un'imprudenza da parte di Drex, acerrimo nemico dei nostri eroi, Henry e Capitan Man sono costretti a viaggiare nel tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8S5hqXQHo5LpOG0aLHLPcMTltQf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Viaggio nel tempo (seconda parte)",
+      "overview": "Il viaggio nel tempo organizzato da Schwoz si fa più complicato del previsto. Contrattempi e varie difficoltà rendono difficile la missione di Hanry e Capitan Man.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ADarW22Ab6A3DTAcOr35zQzebD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Tagli al budget",
+      "overview": "Il vicesindaco Willard, per costruire la linea ferroviaria ad alta velocità, decide di tagliare i costi del comune, e taglia del 90% il budget dei nostri supereroi...che si troveranno in difficoltà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mJv2hIakNQZTBVs4AUyJF1E4fcq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Un diamante è per... Heather",
+      "overview": "Il Museo di Gioielli e Sgabelli di Swellview riceve in prestito una preziosa pietra, il Diamante del Nilo, e il direttore chiede a Capitan Man e Kid Danger di fargli da guardia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ud1ylinVv5xdaKMR56H6oOJjoMX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Viaggio di compleanno",
+      "overview": "Il viaggio per il compleanno di Charlotte per andare a vedere lo show dei Boo Man Group viene deviato da Kid Danger e da Capitan Man, a causa di un'emergenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ay74gbWLezaKYAPNhUaK7e5ra8a.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "L'invasione di Toddler",
+      "overview": "Un cesto regalo si rivela essere una trappola: Toddler si introduce nella Man-Caverna e immobilizza Henry e Capitan Man!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dWh1Y0J0fAQBzGHKA3faQIs6pmQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Captain Man-Kini",
+      "overview": "Capitan Man fa uscire di prigione Frankini e il suo aiutante Goomer. Ha bisogno del suo aiuto per fermare Go-Bro!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/py58tZU3p6b0J11Yu0FvPd9uDbt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Le bugie del sabato sera",
+      "overview": "Lacey, l'ex-ragazza di Ray, si presenta da Junk & Stuff con suo marito Roger, che lavora nei Servizi Segreti Britannici. Capitan Man dice di essere un inventore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lmoPcoExCpXEeBLeaOQU6G4TccF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Un trasloco da evitare",
+      "overview": "Jake, il padre di Henry, sta per ottenere un nuovo lavoro alla fabbrica di patatine Frittle, ma tutta la famiglia dovrà trasferirsi a Bordertown.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w6w3YAbPZvq60lwokyuludPdhou.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Una prova davvero difficile",
+      "overview": "Il dottor Miniak sfida Capitan nella gara annuale di Spelling di Swellview e lui accetta, ignorando la sua totale incapacità nel fare lo spelling. Henry architetta un piano per aiutarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9M8wyv4hNroA85GprCtT1zcRhb5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Su per le scale!",
+      "overview": "Mentre l'ascensore e i tubi della Man Caverna sono spenti per un aggiornamento del sistema, su da Junk-N-Stuff, Jasper riceve l'inaspettata visita di Morgan Maykew, celebre chef televisivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/opnpXJPyxt1Auni0qhunVoIPbc.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Danger Things",
+      "overview": "Durante la notte di Halloween, dieci ragazzini scompaiono, rapiti da un mostro. Quando anche Piper viene rapita dal mostro, Kid Danger e Capitan M. si mettono sulle sue tracce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8QRLesN4tdLuz6gvRgeXgUORANG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Papera di gomma",
+      "overview": "I genitori di Henry partono per un weekend a Toronto, ma lasciano alcune indicazioni al figlio, fra cui non toccare la preziosa macchinina radiocomandata vintage del Sig. Hart e non organizzare feste.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1rciaft8w26uxokK1McM290aZ22.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il gas afflosciante",
+      "overview": "Capitan Man e Kid Danger affrontano Barile, un ladro di asciugamani che sembra seguire gli ordini di un capo molto bizzarro: il Re degli Asciugamani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zFDTBmX5mGCfaGBM3lXGGL8B49W.jpg",
+      "runtime": 22
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il compleanno di Henry",
+      "overview": "Per il suo compleanno Henry riceve in regalo una torta straordinariamente buona. Ma il crimine non conosce festeggiamenti e Capitan Man decide bene di occupare il festeggiato rispondendo a una chiamata d'emergenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bddubVLvVEKIImHxaCBR9cGjz3g.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Notizia bomba",
+      "overview": "Il vicesindaco spedisce una grossa cassa alla Man Caverna. Contiene una bomba atomica risalente alla seconda guerra mondiale, chiamata la \"Fischiante Susie\". Il team dovrà tentare di disinnescarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k7s9nJl0mxHlgXEDLo9EGYEQc9z.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Quelli del pollice",
+      "overview": "La concorrenza per Capitan Man e Kid Danger si fa accanita. Due fratelli che si fanno chiamare \"Quelli del pollice\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nxE95mfsFzHPr8KT0YuuSNvvZJz.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Caos alla Convention",
+      "overview": "A Swellview arriva il Cactus Con, una grande convention sui cactus. Nel corso dell'evento, tutti i partecipanti ricevono uno strano messaggio da una persona misteriosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iC4BONb5qdfnw8dzsJXpVwFWnj8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "A corto di poteri (parte 1)",
+      "overview": "Rick Twitler, fondatore di Twitflash, viene preso in ostaggio dall'Apicoltore. Capitan Man corre a salvarlo, mentre Kid Danger è bloccato in casa dai suoi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xr3jYT1MlfpcG0pfZsRzaapXbv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Una nuova oscura minaccia (parte 2)",
+      "overview": "Henry e Ray riescono a liberarsi dalla trappola di Rick Twitler, ma Henry ha perso i suoi superpoteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5aFIWlI4B1WDXwDJNUU1ynyJ1vT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Un nuovo eroe (parte 3)",
+      "overview": "Swellview è al buio e senza internet a causa del virus di Twitler, cosa che provoca saccheggi nella città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sWsJsh5Bs9FzfkvefihqxORrskJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Braccio rotto e pericoloso",
+      "overview": "Il notiziario annuncia che Mister Pupù-al-Parco ha colpito ancora; Ray è convinto che si tratti di Jasper. Ma c'è un'altra notizia: Kid Danger si è rotto il braccio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Z5ERaoSHfve1lNLzSkW54Au2AT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Knight & Danger",
+      "overview": "A causa di un impulso irrefrenabile, Bill Evil apre nuovamente un varco interdimensionale, così il cavaliere Ryker di Astoria si ritrova a Swellview.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cXqxXdmDGZJVNtpAqdOkbrmRuwf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il grande rapimento",
+      "overview": "Henry deve cercare di non far dire al pappagallo Otto, che ripete tutto, una frase in particolare. Ma purtroppo la situazione si complica!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xf4DaU16NVuAfJYnvFbYYQU30BJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "La famiglia Bilsky",
+      "overview": "Piper invita a cena Billy, il suo ragazzo, con la sua famiglia. Henry scopre che non solo Billy è il fratello di Mitch Bilsky, ma anche del criminale Jeff!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qxuRvAiCYyfnDDVFGLn5dGkwYyf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "La stanza segreta",
+      "overview": "Jasper, Charlotte e Schwoz scoprono che Capitan Man ha una sua stanza segreta. Così decidono di costruirne una tutta per loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vlBetyT1Y5VuyyRC6eGtsxlGzCy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Charlotte nell'aspirapolvere",
+      "overview": "Henry è costretto a pulire casa dopo una festa data dai suoi genitori. Per velocizzare il lavoro, decide di usare il Super Aspiratore inventato da Schwoz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y4YdmnQDMmuLf2M4mEm3SNRIbv6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Charlotte nell'aspirapolvere",
+      "overview": "Henry è costretto a pulire casa dopo una festa data dai suoi genitori. Per velocizzare il lavoro, decide di usare il Super Aspiratore inventato da Schwoz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tgGOyuJzBpfo4oTmKjlkeNATl2y.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Sogni pericolosi",
+      "overview": "Charlotte ha un sogno ricorrente: Henry la salva da un leone in uno zoo e poi finiscono quasi per baciarsi. È così imbarazzata e turbata da questo sogno che si comporta in modo strano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ng3yHV2VeTdig1G2wJLC6skKlkj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Nel regno degli uomini talpa",
+      "overview": "Capitan Man fa realizzare un dipinto che lo ritrae. Per appenderlo al muro, con un colpo di martello apre un varco in una parete scoprendo una rete di tunnel in tutta la città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hWFFMlLxk3Jq6CNxApeSQ1nikI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Amore virtuale",
+      "overview": "Henry, Charlotte e Jasper cercano la patatina fritta di platino per vincere un viaggio a Frittolandia, Ray ha perso la testa per una katana e Schwoz ha programmato il nuovo computer della Man-Caverna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tcxqr0YhWyG9w0h2y9Wyj4iaV9M.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Zero Zero Danger",
+      "overview": "Il vicesindaco incarica Henry e Ray di catturare un boss mafioso che però vive circondato da numerosi sosia, così Schwoz mette a punto un paio di occhiali a scansione del DNA per identificarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/srvldrO4B6AxyNXCueKeDEaOncU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "La poltrona massaggiante",
+      "overview": "Come premio per aver sconfitto Peter Ceffone in un negozio di sedie, Henry e Ray ricevono in regalo dal proprietario una costosissima poltrona massaggio supertecnologica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zGP3WzeaZaI45diPvD5yAsRHkFX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il Musical",
+      "overview": "Frankini ha lanciato una maledizione su Swellview: d'ora in poi, ogni cosa avverrà cantando. La vita diventa un musical, i protagonisti sono costretti a cantare e a ballare, e Capitan Man rivive un trauma giovanile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jX9jTMw50YstIbDLGhE9BJoIq7C.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Piper nel tubo (prima parte) - Glitterati",
+      "overview": "Dopo l'ennesimo furto di pacchi, Ray e Henry decidono di agire per mettere fine alla criminalità che ha invaso Swellview. Ma quando la vicenda sembra ormai essersi risolta si verifica un imprevisto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g7uv2UDZzgruOzj9UxqpR4Zkg3B.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Piper nel tubo (seconda parte) - Lavoro interno",
+      "overview": "Piper scopre che Henry è Kid Danger e, per questo motivo, Capitan Man vuole cancellarle la memoria. Mentre sta per farlo, però, viene colpito dal raggio e la memoria la perde lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sFMSBaS7Blaw39hq3D8w5PfxGm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Le Due Piper",
+      "overview": "Una strana signora anziana compare all'improvviso in cerca di Henry. Afferma di essere la Piper del futuro, tornata nel passato per salvare l'attuale Piper da un robot assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gTpB14olQVQgLcMoOJDQC4VS7dh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "La vasca del racconto",
+      "overview": "Per accaparrarsi delle bistecche, Ray scommette di spaventare Henry. Immergendolo nella Vasca del Racconto di Schwaz, Ray gli fa vivere delle storie spaventose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/puN5G3rs4yqXjQbWM7nTylmI5Yh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Capitan Mamma",
+      "overview": "Capitan Man mangia l'uovo alieno deposto da una creatura che ha creato Schwoz in laboratorio e rimane \"incinto\". Nel frattempo, due ladri stanno rubando l'olio di ogni ristorate di Swellview.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iAb9IxTPpM4QNZRxFThUBYVeCZw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "L'Invisibile Brad",
+      "overview": "Un mago ruba la Dichiarazione d'Indipendenza di Swellview. Per smascherarlo, Ray ed Henry dovranno fingersi maghi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qBhCa50tyZ9gVbI5rZL9t8yjIcv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 27,
+      "title": "L'EnvyGram Wall",
+      "overview": "Ray riesce a farsi ingaggiare come addetto alla sicurezza al Mama Con: la madre di tutte le convention. Evento per lui imperdibile data la sua grande passione per le mamme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cnwRPh2UZlwxMPNgZtY2PTT9BrH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 28,
+      "title": "Pugni di Natale",
+      "overview": "Tutti gli alberi di Natale di Swellview muoiono per colpa di alcune strane falene. Kid Danger e Captain Man partono in missione verso Neighborville per trovare alberi di Natale sani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6QL6tNDso6iHygG6BPqdMfe1JuS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 29,
+      "title": "Il signore bravo ragazzo",
+      "overview": "Uno strano criminale con la maschera da faccina sorridente punisce le persone che si comportano in maniera maleducata. Il team di Capitan Man indaga sulla vicenda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tSOJ1pTXci9Wgy9LHyE5VpMIEbz.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 30,
+      "title": "Lo stivale di Theranos",
+      "overview": "Henry e gli altri tentano di aprire una strana cassa che appartiene a Ray. All'interno c'è lo Stivale di Theranos, un rarissimo cimelio di un famoso film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hue2ZgHMMXDvECimV0PiyHU80Ah.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 31,
+      "title": "Rumblr",
+      "overview": "Ray non ne può più dei soliti nemici da combattere e si sta lasciando andare. Così, Henry e gli altri lo convincono a iscriversi a Rumblr, un'app di incontri fra supereroi e criminali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oJ1Q0hyrNTOR403qISC79nCXOm7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 32,
+      "title": "Appuntamento in caverna",
+      "overview": "Charlotte ha un appuntamento a cena con la celebrità Jack Swagger, ma Capitan Man, Henry e Jasper le hanno incendiato la cucina e non si può cenare fuori perché sarebbe impossibile sfuggire ai fan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fK2421loYGjpLoSDiTl6AgLl19p.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 33,
+      "title": "Escape Room",
+      "overview": "Ray e Henry devono inaugurare la nuova escape room di Swellview. Ma si tratta di una trappola: il signor Frittleman, proprietario della fabbrica di patatine \"Frittle\", è tornato e ha tutta l'intenzione di vendicarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rBZiKEgRZMVcBlLXdajhALk9cD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 34,
+      "title": "La senza-telefono",
+      "overview": "Davanti al Junk n' Stuff si è incatenata una ragazza, convinta che proprio lì si trovi Capitan Man e disposta a restare in protesta finché non ci parlerà. Chapa ha vissuto il dramma della perdita del proprio cellulare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ko2EpRLvW8b1vcIun5cqXRNhjku.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 35,
+      "title": "Remember the crimes",
+      "overview": "Henry e Piper sono bloccati nell'ascendore del Junk N' Stuff e decidono di ricordare tutto quello che è successo nel passato. Quando escono dall'ascensore sentono un rumore. Henry sospetta che siano gli uomini talpa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1OKeWabc0jKwaiH4DlyMLw95xCe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 36,
+      "title": "L'inizio della fine",
+      "overview": "Stanno tutti per diplomarsi - Charlotte, perfino Jasper, perfino Piper -... tranne Henry. Henry ha passato troppo tempo a combattere il crimine per ricordarsi di andare a scuola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fm8dV03u7mJbKp40Lw6VO9xk6Ru.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 37,
+      "title": "Capitan Drex",
+      "overview": "Drex, ibernato e scongelato, è tornato dopo cento milioni di anni con un esercito di cavernicoli per vendicarsi di Capitan Man. Henry si è appena licenziato ma dovrà tornare alla Man Caverna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zuIWx5oMUaENPwnOdG2lDrgYmwP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 38,
+      "title": "Il destino di Danger (prima parte)",
+      "overview": "Charlotte escogita un piano per cercare di togliere a Drex la sua indistruttibilità, e questo grazie all'arma Omega. Henry e i suoi amici faranno quindi il possibile per arrivare a lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g58MgcQ3dMB8JE3IzEgnuRHQych.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 39,
+      "title": "Il destino di Danger (seconda parte)",
+      "overview": "Mentre i ragazzini tentano di liberarsi dalle grinfie di Gronk e Tork e le Man Caverne continuano ad esplodere, Henry e Ray combattono contro Drex sul dirigibile. Riusciranno a sconfiggerlo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kbIQJd5c7KdgkM15mzXYj8vpWz8.jpg",
+      "runtime": 22
+    }
+  ]
+}

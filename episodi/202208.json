@@ -1,0 +1,118 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Lo Yankee Dodge",
+      "overview": "Al ritorno di Fagin, Dodger accetta di tentare un ultimo colpo perché ha un grosso debito di gioco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2sPRo9J4RUWnEQwBcHKYu00cjAY.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Santa Coccige",
+      "overview": "Cercando di rubare 500 sterline d'oro, Dodger e Fagin scoprono una debolezza di Darius.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8NRRGKwxu0i8KEiCjpAaTEV8JA.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "I segreti dei morti",
+      "overview": "Mentre Gaines trama per rovinarli, Dodger e Fagin cercano il denaro scomparso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m6puJIghDCzHPNa7K2eBugwxsiL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "La sutura",
+      "overview": "Fagin si occupa della moglie di Gaines e di Darius. Sneed attacca Dodger a cena dal governatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3eclgrcGQ81K8x0nz8vlFDzeTzz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il duello",
+      "overview": "Fagin vuole scambiare un prezioso barile con un falso. Sneed e Dodger si sfidano a duello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ui9nMYZltsuAWyAUGRpsbMWP5Bt.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Proibizionismo",
+      "overview": "Gaines dichiara guerra al crimine. Red viene catturata e deve essere operata d'urgenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7AvIW5GAqFlkIOwSmhynZDr6w6v.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 7,
+      "title": "Pappamolle",
+      "overview": "Fagin e Dodger tentano un colpo rischioso per prendere l'oro. Belle rivela il suo segreto a Jack.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wzSKUzckDbifz0CItbSTnU9yXfU.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 8,
+      "title": "Potenziale inespresso",
+      "overview": "Jack tenta di salvare Belle, ma viene tradito e arrestato da Gaines.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6mYVRcC69ktlF2QVa2KARIWPKlC.jpg",
+      "runtime": 50
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il boia",
+      "overview": "Jack ha un appuntamento con il cappio. Riusciranno Belle e Fagin a salvarlo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ihIfYAALQT4RZvAKd7g8RS4qENZ.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Riccastro di primo pelo",
+      "overview": "Belle e Jack si ritrovano immersi nei guai fino al collo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dKYEaBZweDgJvBYyB4bSjtv4R5s.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "La Bella del Ballo",
+      "overview": "Con Boxer alle calcagna, Jack si imbuca al ballo in maschera per rubare un ballo a Lady Belle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u3bwPch5BMPiRJEbbAlwQBEOsxu.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Platino",
+      "overview": "Belle è in difficoltà, mentre Fagin e Dodger progettano di rubare qualcosa di inestimabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tzuevwDmrKYaXNdjbzczN2FxZkt.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Ghiaccio sciolto",
+      "overview": "La storia segreta di Belle e Jack è minacciata, e il nemico di Fagin è pronto a colpire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yx5UuGaTRZF9lTNnQWKl0Il4EnS.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 6,
+      "title": "Ombelico",
+      "overview": "Una rivelazione minaccia la storia tra Belle e Jack, ma una strana operazione li riavvicina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ywq6CzQJpw9hWnYHsqlvZx9XurD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Salnitro",
+      "overview": "Un piano esplosivo prende forma, Belle e Jack corrono contro il tempo per curare il colera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/21bD9kEGvTuTHDHkQJAxixspC1N.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Ripensamento",
+      "overview": "Il segreto di Lady Jane sconvolge Belle, e Fagin prende in considerazione una drastica via d'uscita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l0PIOLeFpNtSXVqjE25LiyI360x.jpg",
+      "runtime": 44
+    }
+  ]
+}

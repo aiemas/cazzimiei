@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Chafa",
+      "overview": "Maya scappa dal crimine di NY dopo aver ucciso Kingpin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/edI9rBakjdCoKfV1SxnXcfxrBRe.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Lowak",
+      "overview": "Maya chiede aiuto alla sua famiglia, di cui subiva la disapprovazione, per distruggere l'esercito di Fisk. Nel frattempo, comincia ad avere strane visioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j33mLOqagobNEl3pe1OPvwuwV76.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Tuklo",
+      "overview": "Maya apprende il significato di \"danni collaterali\" quando l'esercito di Fisk arriva a Tamaha, Okalahoma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Vhmfgbbvb4B9Op6G219phQ9l71.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Taloa",
+      "overview": "Maya si trova davanti a un bivio: da un lato le ombre del passato, dall'altro la contemplazione del futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cpRkUWKz53P2TDMt5HM6G7Y2g8X.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Maya",
+      "overview": "La famiglia di Maya vive appesa a un filo, dopo che l'esercito di Fisk invade il Choctaw Nation Powwow.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/45VvSf6PVxvLeVaJM2fwbW4yfAb.jpg",
+      "runtime": 37
+    }
+  ]
+}

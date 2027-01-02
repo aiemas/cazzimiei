@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Carpodacus",
+      "overview": "In Francia, Alice cerca il ragazzo Tom dopo che questo è scomparso da un treno. Aiutata da una giornalista, segue indizi che la portano a scoprire dei segreti nella sua organizzazione benefica, mettendo in dubbio la sua onestà e il loro rapporto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xUpncRJOuLyOiF5KotW8DROw0FL.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Limerenza",
+      "overview": "La ricerca di Alice s'infittisce quando Hélène condivide la sua indagine e i suoi dubbi riguardo a Tom. Dopo un omicidio, Alice capisce che Tom potrebbe essere coinvolto in qualcosa di pericoloso e che non può fidarsi ciecamente di chi ha intorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mICeuTiX8g69rIWJocHzniZyW0c.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il vitello grasso",
+      "overview": "Mentre i dubbi di Alice su Tom crescono, lei e Hélène scoprono i suoi legami segreti al porto. Considerata latitante, Alice si adatta per sopravvivere, seguendo un'inaspettata e inquietante pista che mette entrambe in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ydjeTjmVfpxqNSXLm7X6aHNcTGS.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Scappa, Alice, scappa",
+      "overview": "Alice fugge dalla prigionia con un aiuto inaspettato e si ritrova in una rete di lealtà mutevoli e secondi fini. Mentre lei e Hélène si addentrano nel mistero, Alice deve affrontare inquietanti verità sulle persone a lei più vicine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kzzyYe4N8AVUED7EXrv5H0ky83m.jpg",
+      "runtime": 41
+    }
+  ]
+}

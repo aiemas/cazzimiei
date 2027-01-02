@@ -1,0 +1,74 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Messico",
+      "overview": "Le squadre cucinano tacos prelibati per Julio César Chávez, Martha Higareda e Mariana Camacho. Lo chef Enrique Olvera lancia una sfida a eliminazione piena di spine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9xaAucZhoAKcpdoD42ZCUlHalFy.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Spagna",
+      "overview": "Ana Polvorosa, Miguel Bosé e Borja Beneyto giudicano diverse paellas saporite. Lo chef Andoni Aduriz seleziona un ingrediente scivoloso per la sfida a eliminazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/stzHS4Obpp8HFFBy984PMofgU37.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Regno Unito",
+      "overview": "È l'ora delle salsicce per il breakfast all'inglese ordinato da Cat Deeley, Gary Lineker e Jay Rayner. La chef Clare Smyth decide di mettere in risalto gli umili legumi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sIr2beZm1hQqgJS3iJcsLqPS1y8.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 4,
+      "title": "Brasile",
+      "overview": "Nove squadre affrontano la feijoada per Alessandra Ambrosio, Bebel Gilberto e Josimar Melo. La chef Helena Rizzo vuole evidenziare le radici della sua cucina natìa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3miBvc1do6RhVQZYYKF0vfsPNbZ.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "India",
+      "overview": "Hasan Minhaj, R. Madhavan e Rashmi Uday Singh ordinano pollo al burro, ma con una sorpresa. Lo chef Vineet Bhatia sceglie un ingrediente tropicale da esaltare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bdZQsF2HRwSQj6LDNqWXSRFLa8C.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 6,
+      "title": "Stati Uniti",
+      "overview": "I concorrenti reinventano la cena del Ringraziamento per Dax Shepard, Colin Hanks e Sam Sifton. Lo chef Grant Achatz cerca variazioni creative su un classico autunnale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uiGQ5ZQXb3Yv7AzwFHaxZWBIA5U.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Italia",
+      "overview": "Sei team lottano per stupire Andrea Petrini, Alessandro Del Piero ed Eleonora Cozzella con piatti di pasta. Lo chef Carlo Cracco sceglie un ultimo ingrediente complicato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oD7sweVTWPqET4i0NzaDsWr9bB7.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 8,
+      "title": "Giappone",
+      "overview": "Volano le emozioni mentre i team cucinano in stile kaiseki per Hikari Mori, Yuji Ayabe e Akiko Katayama. Lo chef Yoshihiro Narisawa trae ispirazione dal mare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xxjB6IFD0N5Na6yE672EGjB1pnS.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 9,
+      "title": "Francia",
+      "overview": "Dopo la difficile sfida della lepre à la royale giudicata da François-Régis Gaudry ed Estérelle Payany, la chef Anne-Sophie Pic presenta l'ultima prova di squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/22jL9HZpAkoC8abnlBaH8nv0oy2.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 10,
+      "title": "La finale",
+      "overview": "Ogni finalista prepara da solo un piatto speciale per la giuria composta dai nove chef leggendari, ma uno soltanto vincerà un posto al loro tavolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/um3aNmTChjWdLJCgft3qOVTdnRy.jpg",
+      "runtime": 48
+    }
+  ]
+}

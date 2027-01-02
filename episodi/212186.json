@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "In un'afosa notte di giugno, sparisce l'adolescente di Città del Vaticano Emanuela Orlandi. Poi le parole di Papa Giovanni Paolo II e una strana telefonata complicano le cose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fJxC1O5B5nd3DQL270XK7EYGPbv.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Un promettente indizio in un convento del Lussemburgo risulta essere un vicolo cieco. Dieci anni dopo, emerge uno sconvolgente legame tra il Vaticano e la mafia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v3oiRVjl6ukvEIFTHxfxMz9I0mA.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "Un uomo si fa avanti sostenendo di aver organizzato il rapimento di Emanuela, ma più fatti rivela, più la sua credibilità è messa in dubbio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7jS7PjOcuOBMUJSO7R1nZ2fqD4.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Parte 4",
+      "overview": "Dopo lo scandalo di Vatileaks, un giornalista scopre nuove prove che suggeriscono che il Vaticano abbia nascosto informazioni riguardo alla sorte di Emanuela.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sITeHF0YTraA0JUFvlJumYC3TRO.jpg",
+      "runtime": 58
+    }
+  ]
+}

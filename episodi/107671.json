@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Tootsie Tomanetz",
+      "overview": "Bidella di giorno, chef di notte: l'ottantacinquenne Tootsie Tomanetz è diventata una leggenda in Texas e altrove con il suo barbecue in stile Hill Country.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g9K8irhOdkj9AY8XIJqjKF3jJaT.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Lennox Hastie",
+      "overview": "A Sydney lo chef Lennox Hastie crea sapori straordinari con carne, pesce e verdure usando solo il fuoco a legna e le tecniche perfezionate nei Paesi Baschi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Z3zqyeCh1q3tuJZb4d0Y7Na73n.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Rodney Scott",
+      "overview": "Rodney Scott è cresciuto arrostendo maiali interi nella bottega di famiglia e ora è uno chef premiato con un ristorante di successo a Charleston.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1auriAfQNF1JZiOpuMAVWybBEJV.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Rosalia Chay Chuc",
+      "overview": "Derivata dalla tradizione maya, la cochinita pibil (maiale a cottura lenta) di Rosalia Chay Chuc ha trasformato la sua casa nello Yucatán in una destinazione culinaria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ljuJFLxJnQ23zaWPVTD5Jh6Epmj.jpg",
+      "runtime": 43
+    }
+  ]
+}

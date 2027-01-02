@@ -1,0 +1,605 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Gli artigli di Catwoman (prima parte)",
+      "overview": "Batman è sulle tracce di una misteriosa svaligiatrice vestita da gatto e contemporaneamente Bruce Wayne conosce l'animalista Selina Kyle; la donna è interessata a trasformare un terreno desertico in una riserva protetta, mentre una multinazionale vuole costruirci un centro turistico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/82LWVduKTzMo1NZ2j5UjlIrIKhe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'uomo pipistrello",
+      "overview": "Un enorme pipistrello deruba alcune aziende farmaceutiche: il sindaco Hill accetta la proposta di Bullock, cioè di rintracciare e catturare il responsabile, da molti ritenuto Batman. Il vero uomo pipistrello però indaga su alcuni peli, appartenenti probabilmente ad un pipistrello, e scopre come lo zoologo del Gotham City Zoo, Kirk Langstrom abbia sperimentato su di sé un siero per migliorare le capacità dell'uomo con quelle dei chirotteri. Batman lo ferma, e gli inietta un antidoto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3BHWR7mney46vFhG4lQrsso3p1m.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Cuore di ghiaccio",
+      "overview": "La GothCorp continua a subire furti: il responsabile è l'ex scienziato Victor Fries, che desidera vendicarsi di Ferris Boyle, che anni prima aveva interrotto un esperimento di criogenia con il quale avrebbe potuto salvare la moglie Nora. Quando il criminale irrompe in una festa di beneficenza per eliminare Boyle, Batman interviene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wJwLJLEy4QfvY4B7O18a15i7lRg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "L'uomo d'argilla (parte 1)",
+      "overview": "Bruce Wayne viene incastrato per il tentato omicidio di Lucius Fox; in realtà il colpevole è Matt Hagen, attore con il volto devastato ma tornato alla ribalta grazie alla crema \"Rinnovarsi\", in grado di regalargli nuove sembianze. Hagen è però ormai dipendente da quella crema, prodotta delle industrie del criminale Roland Daggett, che lo ricatta per i suoi loschi traffici, costringendolo ad assumere le fattezze di altre persone, come appunto Wayne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bT33mFGhJ4WzxKQMLAAENTsFacI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "L'uomo d'argilla (parte 2)",
+      "overview": "Ormai ritenuto inutile, gli sgherri di Daggett cercano di eliminarlo facendogli ingerire una grande quantità di quella crema, ma inaspettatamente Hagen si trasforma in un essere d'argilla in grado di mutare forma. Assetato di vendetta, Hagen si fa chiamare con il nome di \"Uomo d'argilla\" e cerca di assassinare Daggett a uno show televisivo di cui è ospite. Batman interviene, e fra i due si scatena un combattimento che termina con l'apparente morte di Hagen, a causa di una scarica elettrica, prima rivelando ai poliziotti il suo potere di cambiare forma e quindi mostrandi che Bruce era innocente. Tuttavia, in seguito, Batman scopre che l'argilla di cui l'ex attore era composta è immune all'elettricità, difatti Hagen è ancora vivo e ha solo inscenato la sua morte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m809dZy3qGZNpsGbHbixqJHvDLV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Non è mai troppo tardi",
+      "overview": "Per il controllo del crimine in città, Rupert Thorne fa saltare in aria il rivale Arnold Stromwell, ma Batman lo salva e gli chiede di cambiare vita, mostrandogli anche il figlio, ricoverato in una clinica per tossicomani. Braccati da Thorne, Stromwell si ravvede veramente solo quando parla con il fratello, un prete che da piccolo gli salvò la vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aWdYhXYHf6AN1JeIFSlO3Z2Pnhj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Un piccolo favore",
+      "overview": "Dopo una brutta giornata, Charlie Collins insulta un automobilista sconosciuto: in realtà quello è il Joker, che lo lascia stare in cambio di un favore. Due anni dopo infatti il Joker chiama Collins per fargli mantenere la promessa: dovrà aiutarlo per far saltare in aria Gordon, in una serata in suo onore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/62Nu7Dvns8CDZ4dzzBTo3vnnz6P.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Gli artigli di Catwoman (seconda parte)",
+      "overview": "Il piano è in realtà è solo una copertura per utilizzare l'area per dare dimostrazione della potenza di virus rubato all'esercito dall'organizzazione terroristica Red Claw. Batman e Catwoman uniscono le loro forze per cercare di fermarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jwtdZ6X4LikyPgbB5s0Srsf5HmM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Amore venefico",
+      "overview": "Il procuratore distrettuale Harvey Dent collassa per avvelenamento e Batman sospetta dalla fidanzata, Pamela Isley. Scopre allora che dietro tutto vi è la donna, e cerca un antidoto per Harvey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7uXIRDZM4ztKmflaiLJxRm6I3u7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Niente da temere",
+      "overview": "Un misterioso e folle criminale che si fa chiamare Spauracchio sta prendendo di mira l'Università di Gotham. Indagando, Batman scopre che l'ex professore Jonathan Crane, cacciato dall'ateneo, sta cercando di vendicarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/byJ7zr8vhxIW3MYYGDbCM7ngIXV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Il mago",
+      "overview": "Durante un comizio, il sindaco Hill paragona Batman al Joker: quest'ultimo, offeso, decide di vendicarsi, recandosi alla festa di compleanno di Jordan, figlio del politico. Travestito dall'animatore \"Gecko il Clown\", il criminale tenta di eliminare gli invitati, ma l'attentato è sventato grazie a Bruce Wayne. Dopo aver litigato con il padre però Jordan scappa di casa, chiedendo a Gecko di diventarne apprendista. Batman li segue, e quando cade in trappola, il piccolo comprende le intenzioni del Joker e lo libera. Batman neutralizza poi il Joker, e Jordan fa ritorno da Hill.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kojigDu7kOWkgMoJUaIdT1SUZX6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Appuntamento con il crimine",
+      "overview": "L'affarista Roland Daggett progetta di creare una nuova area edificabile in Park Row, zona così malfamata da meritare l'appellativo di \"vicolo del crimine\". Batman cerca di eliminare le bombe che l'uomo ha fatto piazzare, e tra l'altro il luogo gli è caro: è dove i suoi genitori furono uccisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a6GXhBw73sOcOjaX0xFCGr26lez.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "La retata",
+      "overview": "Un'azione di polizia coinvolge gli agenti Wilkes, Montoya e il detective Bullock. Ognuno di loro fornisce però una differente ricostruzione dei fatti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yznDzUOs9fhwnmgxemCYeC6cOv9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Il maniaco degli orari",
+      "overview": "L'avvocato Hamylton Hill consiglia al nevrotico Temple Fugate di rilassarsi, ma ascoltandolo, il secondo perde una grossa causa. Sette anni dopo, l'oggi Sindaco Hill viene perseguitato dal Re degli Orologi. Tocca quindi a Batman salvare il primo cittadino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8XhauqaXku5CY5czFcyM1MoXbkl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Pesce d'aprile",
+      "overview": "Il Joker diffonde per le strade gas esilarante e con i suoi uomini inizia a svaligiare la città. Quando anche Alfred viene contagiato, Batman rintraccia il criminale e sventa il suo piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xUtaG3E4p1dX7ZaeqqLmMqfewO8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Eterna giovinezza",
+      "overview": "Alcuni industriali spariscono dalla circolazione, e Batman scopre come siano stati tutti invitati alle \"Terme dell'eterna giovinezza\", centro benessere dove peraltro era stato invitato anche Bruce Wayne, che aveva girato l'invito ad Alfred. Dietro alle terme però vi è Edera Velenosa, tesa a trasformare in piante quegli stessi affaristi che avevano distrutto alcune foreste.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ujtu2EZ66TupXZbXNV6ozmIWnoJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Doppia personalità (prima parte)",
+      "overview": "In piena campagna per la rielezione, il procuratore distrettuale Harvey Dent inizia a manifestare una feroce rabbia repressa, quasi nascondesse una seconda personalità. Il boss criminale Rupert Thorne, le cui attività illegali sono nel mirino della giustizia, viene a conoscenza di questa situazione, e decide di ricattarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/to1wCUQzENjS7UashGyXi30B7JV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Doppia personalità (seconda parte)",
+      "overview": "Un'esplosione in una raffineria devasta il volto del procuratore, che si trasforma in criminale, colpendo duramente gli affari di Thorne. La fidanzata Grace viene usata per arrivare a lui, e quando Thorne ha in pugno Dent, l'intervento di Batman ribalta la situazione, e l'Uomo Pipstrello riesce ad impedire che Dent uccida il boss.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnTUBXCE37mwBHGv0guHVMj8wAf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Paura di vincere",
+      "overview": "Alcuni atleti di Gotham offrono pessime prestazioni, compreso il compagno di stanza di Robin, astro nascente del football. Quando lo stesso Robin resta vittima di fobie, Batman rintraccia un telegramma che accomuna i due giovani: entrambi lo hanno toccato con le mani, ed entrambi hanno subito gli effetti di una polvere che induce paura: Batman si mette così sulle tracce dello Spauracchio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ry0XVegXzFX0oVILRXdqfeDe1M8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "C'è Batman giù in cantina",
+      "overview": "Batman sventa una rapina del Pinguino, intenzionato ad impossessarsi di un Uovo di Fabergé; sfortunatamente l'eroe rimane vittima di un gas, e resta fuori combattimento. Viene così soccorso da Sherman, un ragazzino che vorrebbe diventare detective. Il ragazzino nasconde Batman nel seminterrato di casa sua e lo difende dal criminale e i suoi uomini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3Wkp8PCLQxdFG4bk1QQ7At7jwo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Vendetta",
+      "overview": "Bullock viene incastrato per rapimento ed omicidio. Indagando, Batman scopre come l'ex wrestler Killer Croc fosse stato arrestato dal detective, e ora intende vendicarsi. Sebbene tra l'eroe e Bullock non corra buon sangue, Batman è deciso a scagionarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dmNy79DXWl8eDyQg3cJ6snrIy1M.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Previsioni profetiche",
+      "overview": "Molti facoltosi cittadini sono ormai succubi di Nostromos, veggente che in realtà vuole truffarli. Bruce Wayne finge di unirsi alla sua \"fratellanza\" solo per smascherarlo e fermarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jiZjlFVxw5aK6G1hzw8m1XStkcs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "I dimenticati",
+      "overview": "Per indagare sulla scomparsa di alcuni uomini, Batman si traveste da senzatetto, ma viene rapito e perde la memoria. Si risveglia in un campo di prigionia, dove sono sequestrati gli uomini scomparsi, ora trattati come schiavi in una miniera d'oro illegale. Quando riacquista la memoria e viene raggiunto da Alfred, l'eroe salva la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oZ6gdMHfBTAXYbaKYMeuvomEue8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Matto come un cappellaio",
+      "overview": "Il progettista della WayneTech Jervis Tetch è innamorato della segretaria Alice, e quando il ragazzo la lascia, lui si fa avanti. I giovani però fanno pace, al che impazzisce: travestito dal Cappellaio Matto della sua favola preferita, usa la sua invenzione, un congegno che permette di controllare le menti degli altri, per costringere Alice ad amarlo. Bruce Wayne però scopre i piani del suo dipendente, e con i panni di Batman, interviene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mlih4cXUmpWvpfLkPsX6hI4o1UG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Maschera e mantello",
+      "overview": "Il barone Jozek, furioso con Batman per averlo umiliato con un'intrusione e un interrogatorio mentre era a una cena con i suoi legami con la malavita, assume Josiah Wormwood, un maestro nel piazzare trappole, per dare la caccia a Batman e riportare indietro il mantello e il cappuccio dell'eroe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g8O47CqVP4HjqvUjET3PeVA4mXo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Il sogno",
+      "overview": "Inseguendo alcuni criminali, Batman viene travolto da un misterioso apparecchio e perde conoscenza. La mattina seguente, al suo risveglio, cerca di capire da Alfred come abbia fatto a tornare nella sua villa. Il maggiordomo, però, gli spiega che probabilmente ha fatto solo un brutto sogno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8s4BK31LckEIbiVkAumsorQ5yKF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 27,
+      "title": "Gli abitanti sotterranei",
+      "overview": "Batman nota una serie di furti compiuti da ragazzini. Seguendoli, scopre che sono tenuti in una sorta di prigionia nel sottosuolo della città, ingannati e diretti da un pazzo che si fa chiamare \"Re delle Fogne\", che Batman si appresta a neutralizzare per ridare ai bambini la libertà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tRn0HVWp9twkBktbuoV1XoqTPzF.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 28,
+      "title": "La notte del ninja",
+      "overview": "Un misterioso ninja sta derubando le filiali della Wayne Enterprises e Batman scopre che il ninja è suo pari in combattimento. Il rancore contro Bruce Wayne e le capacità di eguagliarlo portano a ricordare solo una persona: Kyodai Ken.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eKWni6z9aiWyHAurSBOUB8iZxSM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 29,
+      "title": "Lo strano segreto di Bruce Wayne",
+      "overview": "Dopo che un importante giudice è rimasto ferito durante una colluttazione con alcuni delinquenti che lo ricattano, per soldi in cambio di un misterioso nastro, Bruce Wayne decide di fare un viaggio in un resort di Yucca Springs dove il giudice aveva trascorso le vacanze e ha consultato lo psichiatra, il Professor Hugo Strange.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/415F8q7mATKI9HdMz1Dim9cpx7F.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 30,
+      "title": "Tigre, tigre",
+      "overview": "Selina Kyle viene rapita dal malvagio ingegnere genetico, il Dr.Emile Dorian che la trasforma in un ibrido gatta-donna, fornendo un compagno al suo ibrido uomo-pantera chiamato Tygrus. Batman tenta di salvare Selina, ma viene catturato e utilizzato per testare la più grande creazione di Dorian, mentre Tygrus dà la caccia a Batman attraverso le giungle dell'isola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qp6SQzOK8I0LsGRbX7aDMDxwE7o.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 31,
+      "title": "Sogni nel buio",
+      "overview": "Batman viene ricoverato ad Arkham, delirante. È stato infatti sottoposto ad un particolare gas dello Spauracchio, evaso per l'ennesima volta e oltre a liberarsi, l'eroe deve impedire che il criminale avveleni le terme della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vtMTbHOkw3k2nMOoN1WVEmjz07A.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 32,
+      "title": "Attenti al Fantasma Grigio",
+      "overview": "Un criminale che si firma \"il Folle Dinamitardo\" ricatta la città provocando esplosioni; il suo modus operandi ricorda lo stesso di un antagonista di un episodio della vecchia serie televisiva Il Fantasma Grigio, di cui Bruce Wayne era appassionato da piccolo. Batman rintraccia il vecchio interprete, Simon Trent, ora attore ridotto così male che vende spesso al robivecchi i suoi ricordi, e gli chiede di aiutarlo. Dietro a tutto questo infatti vi è quel robivecchi, e la sua cattura regala nuova e meritata fama a Trent.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nSlGbTrDDP0bJORpC8KHXbbkTZG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 33,
+      "title": "Il ritorno di Catwoman",
+      "overview": "Batman deve fermare il piano di Roland Daggett di rilasciare una piaga virale progettata dal Professor Milo che secondo i suoi piani verrà introdotta a Gotham attraverso animali randagi. Il caso diventa di interesse di Catwoman quando la stessa viene infettata dal virus mentre è in cerca del gatto scomparso Isis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3EhvhkJA5Byy24DGp8kWE4QrPUp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 34,
+      "title": "Io sono la notte",
+      "overview": "Nell'anniversario della morte dei genitori di Bruce, Batman esprime dubbi sull'opportunità o meno di continuare la sua guerra individuale contro il crimine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vH2M0c8FPB0z6Yu6N53nazOPCCi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 35,
+      "title": "L'ho quasi ucciso",
+      "overview": "Joker, Killer Croc, Pinguino, Due Facce e Poison Ivy si incontrano a un tavolo da poker, ognuno raccontando una storia della volta in cui hanno quasi sconfitto Batman. Allo stesso tempo, Harley Quinn sta per uccidere Catwoman. Batman riuscirà a salvarla?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qm7f2euQNFrdgvw1GZ5VLT9a46c.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 36,
+      "title": "Notte di luna piena",
+      "overview": "Batman salva il custode di uno zoo dall’attacco di un lupo mannaro e sempre allo zoo di Gotham scompaiono due esemplari di lupo siberiano. Il grande atleta Romulus(amico di Bruce Wayne) ambisce alla forma fisica perfetta e farà di tutto per ottenerla, persino usare steroidi derivanti dai lupi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xx3NWDPjwZjyjQnQeuj0tiD4R3p.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 37,
+      "title": "Terrore nei cieli",
+      "overview": "Quando un pipistrello di dimensioni umane saccheggia il porto di Gotham, Batman sospetta che il dottor Kirk Langstrom, stia assumendo di nuovo la formula Man-Bat. Batman non è l'unico. La moglie di Kirk, Francine, diffidente nei confronti del marito, decide di lasciarlo. Dopo ulteriori indagini, Batman scopre che questo Man-Bat non è Kirk, ma bensì qualcun altro...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rdi5q5ADBwTNhFrY4eZ8qrCYl9i.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 38,
+      "title": "Buon Natale",
+      "overview": "La sera della vigilia di Natale il Joker scappa da Arkham, e trasmette uno speciale televisivo nel quale tiene in ostaggio Gordon, Summer Gleeson e Harvey Bullock: tocca quindi a Batman e Robin salvarli prima della mezzanotte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zfCqrFGxk2vv47KP6gbGO2THnbj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 39,
+      "title": "Cuore d'acciaio (prima parte)",
+      "overview": "Diverse rapine avvengono presso importanti aziende tra cui Wayne Enterprises e Bruce Wayne, nei panni di Batman, scopre che il ladro è una valigetta meccanica ambulante. Bruce incontra il suo vecchio amico Karl Rossum, un esperto di robotica che anni fa ha perso sua figlia in un incidente automobilistico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ooSz0x7DBBNE3YR0Uqjt8RwYIxC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 40,
+      "title": "Cuore d'acciaio (seconda parte)",
+      "overview": "Alcuni importanti esponenti pubblici, iniziano a comportarsi in modo diverso dal solito e essere nettamente più freddi e distanti. Mentre Bruce Wayne è al telefono il sistema di sicurezza della Batcaverna viene hackerato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kbfH9vudPySrDSACILqdAks3eRV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 41,
+      "title": "L'Enigmista",
+      "overview": "Edward Nygma crea il gioco \"Il Labirinto del Minotauro\", facendo guadagnare milioni all'azienda Competitron. Quando viene ingiustamente licenziato dal suo superiore, Daniel Mockridge, Nygma giura vendetta e due anni più tardi, nei panni dell'Enigmista, rapisce ed imprigiona Mockridge all'interno di una versione a grandezza naturale del suo labirinto del Minotauro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wWz42R8bZQUrpoH7kmlKhDfETqQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 42,
+      "title": "La vendetta del Joker",
+      "overview": "Joker viene a sapere che il miliardario Cameron Kaiser ha inaugurato un casinò, chiamato Joker's Wild, sfruttando la sua inconfondibile immagine per far fortuna. Il clown è in collera per questo e intende vendicarsi su Kaiser distruggendo il suo locale: il magnate vuole proprio che Joker faccia questo, in modo da incassare l'assicurazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wfqlBkb3EYZaCMcs6OMOvfE0sbw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 43,
+      "title": "Anima ai siliconi",
+      "overview": "Un robot confuso che crede di essere Batman causa problemi al vero Cavaliere Oscuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vukHsg4TMc7MrjAB1W5fzaJu1Ft.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 44,
+      "title": "Vertigine",
+      "overview": "Batman indaga su un famigerato cartello criminale globale, La Società delle Ombre, che ha iniziato ad operare a Gotham City.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1S7P8FdIme3y4pHSsYUak2fctGs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 45,
+      "title": "Quale realtà?",
+      "overview": "Per dimostrare di avere una mente superiore, l'Enigmista attira Batman in una gara all'interno di un gioco per computer di realtà virtuale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AoWQojeXZUW4oRaiRfLyJN0VcsG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 46,
+      "title": "I pesci che ridono",
+      "overview": "Joker, affiancato da Harley e i suoi scagnozzi, riproduce il suo aspetto su diverse specie di pesci, tutti avvelenati da una tossina di sua invenzione, e intende metterli in commercio. Non accettando il rifiuto di ottenere il copyright sui suoi \"pesci-Joker\" e i profitti, il clown minaccia alcuni burocrati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4LldVmh6PJnTKDg91DclNwPnqn0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 47,
+      "title": "Harley e Pam",
+      "overview": "Harley Quinn ha rotto con il Joker e si allea con Poison Ivy. Insieme devastano Gotham e ora Joker vuole prendere parte all'azione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gO5z91b06szpKxwRC9sJAYgdmQA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 48,
+      "title": "Il meccanico",
+      "overview": "Mentre sono impegnati in un inseguimento ad alta velocità, la banda del Pinguino fugge e la Batmobile viene praticamente demolita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Et3GgK1geKRcWR7CcaJ34fPYug.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 49,
+      "title": "L'uomo che uccise Batman",
+      "overview": "Sidney Debris, un piccolo mafioso, si guadagna l'odio di tutti i nemici di Batman quando afferma di aver ucciso accidentalmente Batman durante una rissa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hKsXCfFNGxySX0tlZ0A25ESdsp6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 50,
+      "title": "Zatanna",
+      "overview": "Quando l'affascinante maga Zatanna viene incastrata per una rapina durante il suo spettacolo, Batman interviene in sua difesa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Xgw0u3imnOEsEMg7Sp4nRXYI0G.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 51,
+      "title": "La resa dei conti (prima parte)",
+      "overview": "Durante uno scontro con alcuni gangster in un cantiere edile, Batman e Robin scoprono il nome del loro capo: Billy Marin. Mentre Robin non vede l'ora di affrontare Marin, Batman si allontana e non permette a Robin di accompagnarlo nella ricerca di Marin, provocando un litigio alla Batcaverna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJuakkPkZWZRkJXbEpLYECEqYjM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 52,
+      "title": "Illusione d'amore",
+      "overview": "Dopo l'ennesimo arresto, Oswald Cobblepot / Il Pinguino ha ottenuto la riabilitazione penale e viene rilasciato per buona condotta. Veronica Vreeland, un'amica di Bruce Wayne, ha bisogno di reintegrarsi nell'alta società e non ha molti invitati alle sue feste di beneficenza; su suggerimento dell'amico Pierce, la donna (per attirare l'attenzione) fa amicizia con Oswald.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/20Y2jXrJXHuCZHbf2i5drostrg8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 53,
+      "title": "La resa dei conti (seconda parte)",
+      "overview": "Robin indaga con il Batcomputer e presto si rende conto che Billy Marin non è il vero nome del capo. Piuttosto, è uno pseudonimo di Tony Zucco , l'uomo che ha ucciso i suoi genitori John e Mary Grayson...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cqMqkHKv6yV7EK1wmtMl40fcSRi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 54,
+      "title": "Cieco come un pipistrello",
+      "overview": "Bruce Wayne viene temporaneamente accecato quando il Pinguino ruba un nuovo elicottero della polizia con armi sviluppate da WayneTech.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aAHjJgwfsvNyF20q8RkrpOXUt8n.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 55,
+      "title": "Il giorno del samurai",
+      "overview": "Kyodai Ken rapisce Kairi, l'allieva migliore di Yoru Sensei, l'istruttore di arti marziali che ha insegnato a Kyodai che a Bruce. Il riscatto che il ninja chiede, è una pergamena che insegna la posizione del leggendario Tocco Mortale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c81BszrEqJYJInz8YThJLJXws3B.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 56,
+      "title": "Un padre invisibile",
+      "overview": "Il divorziato Lloyd \"Eddie\" Ventrix, ad un passo dal perdere la figlia Kimberly, ruba una tuta speciale che gli consenta l'invisibilità e ruba gioielli che poi regala a Kimberly, la quale crede ad un \"amico immaginario\", Mojo. A Batman il duro compito di rintracciare l'inafferrabile criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3IATFjK9RdSCVQ1sG0MCp7tG55Y.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 57,
+      "title": "La ricerca del demone (prima parte)",
+      "overview": "Quando Robin viene misteriosamente rapito, la ricerca di Batman lo porta a incontrare Ra's Al Ghul, leader della Società delle Ombre, la cui figlia, Talia, è stata anche lei rapita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9L8HRcwNfJOKTcgg1wG9eBHksoz.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 58,
+      "title": "La ricerca del demone (seconda parte)",
+      "overview": "Batman scopre il piano di Ra's Al Ghul di inondare la Terra di sostanze chimiche e riportarla ad essere un pianeta lussureggiante e verde, che distruggerà a sua volta tutta la vita che ora esiste!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qvDWhDlJzTWzhPcoX4qIkDIl7VQ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 59,
+      "title": "Il ventriloquo",
+      "overview": "Batman indaga su una serie di crimini sconcertanti e scopre che lo zar del crimine è un manichino di legno, manipolato da un uomo mite chiamato il Ventriloquo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/poulTBQgRUyEP7496NumyaMIRL0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 60,
+      "title": "Fuoco dall'Olimpo",
+      "overview": "Credendo di essere la reincarnazione di Zeus, un pazzo magnate delle spedizioni ruba un cannone elettronico e lo monta in cima al suo attico per sparare \"fulmini\" ai \"malvagi mortali\" sottostanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5wgCV2fdI9p2khMpmzhtOaIHeWN.jpg",
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "L'ombra del pipistrello (prima parte)",
+      "overview": "Si dice che il commissario Gordon prenda tangenti da Rupert Thorne. Sua figlia Barbara vuole dimostrare che è innocente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/34hqno6t69hhd1SppdblKWsFLZH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'ombra del pipistrello (seconda parte)",
+      "overview": "Robin, che scopre che Gil Mason è in combutta con un potente boss del crimine, incontra Batgirl mentre cerca di riabilitare il nome di suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lCaipZkndnSNNOeaOh88GNqHfOJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il ritorno dell'uomo d'argilla",
+      "overview": "Quando il corpo argilloso di Clayface comincia a disintegrarsi, è costretto a rubare per pagare i costosi ingredienti di un possibile rimedio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4O129lYFo7jn7B3PXTs7zS9PqKi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Le bambole scacciapensieri",
+      "overview": "La ricca socialite Veronica Vreeland ritorna dall'America Centrale portando piccole bambole fatte a mano per tutti i suoi amici, ma le bambole sono controllate dal Cappellaio Matto!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pc26bETT1ypFJE8SkarshTuvLL0.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il medico della mala",
+      "overview": "Il boss del crimine Rupert Thorne costringe suo fratello maggiore, un medico, a eseguire un delicato intervento chirurgico su di lui (Rupert) e rapisce la dottoressa Leslie Thompkins per assisterlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5VgDAgLhekhuSZ8gRIwOm7Trolt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Un'innocua casalinga",
+      "overview": "Poison Ivy sembra aver fermato la sua follia criminale quando sposa un medico con due figli da crescere. Tuttavia, i crimini continuano a verificarsi in stile Poison Ivy, lasciando Batman a mettere in dubbio la sua innocenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eHKUPFp7UhG3x0AaxzRaaCWcMIl.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "L'ultimo spettacolo",
+      "overview": "Killer Croc scappa quando viene trasportato in prigione e si nasconde con un gruppo di gente del circo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vCQn7W2elQoeR03urxIHnRBpNJj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "La regina immortale",
+      "overview": "Ra's Al Ghul ruba un sacro rotolo di papiro egiziano che Bruce Wayne ha donato al museo di Gotham.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/89qs9yDJXmxAitKmYUvaU7jB6HD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Il processo",
+      "overview": "Tutti i nemici di Batman si uniscono per mettere Batman sotto processo e mandarlo all'Arkham Asylum.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jzF0T1SvLVmWGMbBDaKiBfTsklH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Arlecchinata",
+      "overview": "Harley Quinn accetta di aiutare Batman e Robin a trovare la posizione di una bomba atomica rubata e piazzata da qualche parte a Gotham dal Joker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eXFesLbBKPjR4spdzZjy1D5OejS.jpg",
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Killer chimico",
+      "overview": "Rupert Thorne assume l'assassino Bane potenziato chimicamente per uccidere Batman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tNtVy22bhU3X07JNn3oYVinPShg.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il rapimento di Due Facce",
+      "overview": "Batman e Robin sono perplessi dall'improvviso rapimento di Duefacce, che stava andando a farsi riparare la faccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/um4X89n5gNI0dWiDVq3N43Vw34B.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "L'Enigmista colpisce ancora",
+      "overview": "L'Enigmista sembra rigare dritto quando sviluppa un nuovo giocattolo di successo basato su puzzle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t20C9Eq4SXaLJdrWXpOa4lYAY1n.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Baby-Doll",
+      "overview": "Baby-Doll, un'ex star bambina, riversa le sue frustrazioni sulla sua famiglia televisiva rapendoli e tenendoli in ostaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xfNxZycvrheeHCwtN49BWBMbBof.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Dispositivo Del Tempo",
+      "overview": "Il Re degli Orologi complotta contro il sindaco Hill dopo aver rubato un'invenzione che gli permette di viaggiare a super velocità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uHk6Ks3RX4t0EbCRsFTTYPx4E87.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Libertà Provvisoria",
+      "overview": "Harley si mette nei guai dopo aver rubato l'auto di Bruce Wayne e rapito la sua ragazza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xGYNpA9DXkwuQy4jDtIBzNOA4Qj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Il Re Della Risata",
+      "overview": "Batman e Robin indagano su una serie di crimini commessi da un gruppo di famosi comici a cui è stato fatto il lavaggio del cervello da parte del Joker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6IlV1znaVaNstjLz8XN4W8sBfLX.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il Ritorno Di Batgirl",
+      "overview": "Batgirl e Catwoman si uniscono per indagare sul furto di una rara statua di gatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3NUbnNJQnZnYl6nB9KSSDQfNdMs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "L'inflessibile Bolton",
+      "overview": "L'ex capo della sicurezza di Lyle Bolton Arkam diventa il vigilante Lock-up e rapisce il commissario Gordon e il sindaco Hill considerandoli la causa della criminalità dilagante a Gotham City.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xHnTgRF69yRgV7y50qcg1dIy3I7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Gelo Profondo",
+      "overview": "L'anziano miliardario Grant Walker fa uscire Mr. Freeze di prigione in modo che possa usare la conoscenza dello scienziato per ottenere l'immortalità e coprire il mondo in una nuova era glaciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fE4sdbQmfCAvXmX8Fzc0c9PyVyC.jpg",
+      "runtime": 22
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Il Terribile Trio",
+      "overview": "Batman segue le tracce di tre ricchi playboy che commettono crimini per noia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gzO4qWdVQrb1ABWCTHvH955sIxu.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Jonah Hex: la resa dei conti",
+      "overview": "Batman e Robin scoprono le gesta di Jonah Hex, un combattente del crimine del Vecchio West che una volta aveva a che fare con l'immortale Ra's Al Ghul.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m3JyIaZNqEfztyVzcqa2w8rk7YA.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Colpo Felino",
+      "overview": "Il tentativo di Catwoman di rigare dritto incontra dei problemi quando viene attirata in un ultimo lavoro dal ventriloquo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pgOS8uCwFavcVmB9eCCtUDWN3er.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Un proiettile per Bullock",
+      "overview": "Il detective Harvey Bullock sembra essere il bersaglio della vendetta di qualcuno. Il poliziotto con riluttanza chiede aiuto a Batman per scoprire l'identità del colpevole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5c5LlZlfR7GEgOMRBYaddrO7uUo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Leone e L'unicorno",
+      "overview": "Alfred, un'ex spia britannica, viene chiamato in servizio e diventa il bersaglio dell'Artiglio Rosso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dar6GdynqqhqvzX8d0cj61RVl4X.jpg",
+      "runtime": 22
+    }
+  ]
+}

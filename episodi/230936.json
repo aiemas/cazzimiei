@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il cucciolo di orso della luna",
+      "overview": "Un cucciolo orfano di orso della luna deve acquisire varie abilità prima di poter tornare a vivere nella giungla indiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dr650tqAz0ef7DhtdN8kZ2df7TN.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 2,
+      "title": "Il cucciolo di elefante",
+      "overview": "Il nuovo arrivato in un orfanotrofio per elefanti dello Zambia deve superare la sua timidezza per avvicinarsi al branco e formare una nuova famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bSc43d7F0xTothPqmTwYgLVuiN.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 3,
+      "title": "Il pulcino di pinguino",
+      "overview": "Un piccolo pulcino di pinguino lotta contro ogni avversità per superare le sfide che lo separano dall'Oceano Atlantico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i6CU05txvPM07R8RMeyjF9i83ar.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 4,
+      "title": "La cucciola di lemure",
+      "overview": "Nella foresta selvaggia del Madagascar, un gruppo disparato di lemuri forma una famiglia improbabile e impara a prendersi cura l'uno dell'altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fkcb8sfJSnmxNQVE7UyrweJpxAc.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 5,
+      "title": "I cuccioli di ghepardo",
+      "overview": "Due giovani fratelli ghepardi imparano l'arte della caccia prima di trasferirsi in una riserva dove la loro specie non si vedeva da 50 anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nka2IWeV0fxrz4XCfchd4uIEBGR.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 6,
+      "title": "La piccola lince",
+      "overview": "Prima di affrontare la vita selvaggia, una cucciola di lince deve dimostrare ai suoi custodi umani di essere pronta a cavarsela da sola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dKCwQNIC2Zi5FkZkOWsmkq61vz5.jpg",
+      "runtime": 34
+    }
+  ]
+}

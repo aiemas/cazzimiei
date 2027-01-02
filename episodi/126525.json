@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Samuel si precipita all'aeroporto nel tentativo di non far prendere a Carla il volo per Londra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oWZejM0Gx7NDf8jJA8a7Is4mQTI.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Carla e Samuel si cimentano in un piccante gioco di domande e risposte che li porta a fare un discorso più serio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/66SEaAWcDghN3TLGMJYWRh6LZgs.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "Una discussione animata porta a uno scambio di messaggi vocali mentre Samuel e Carla decidono sul da farsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dJiiWkU87l5viatQHSpbg7DKusI.jpg",
+      "runtime": 17
+    }
+  ]
+}

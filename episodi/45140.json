@@ -1,0 +1,3198 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un sandwich leggendario",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nqxf6bzysH4hTXWLmSOrLhxZl1.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 2,
+      "title": "Le torte della nonna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hZbCE2dhdw7NKbH9vscgsRBq6wA.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 3,
+      "title": "Esami di guida",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1C7YlIAXe2IXrGoHumIaZITVDb7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Il padre di Corvina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lQAv6r9k4iag9em2mVT0VXKzYGW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Doppi amici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3GtePlvb8k97Am1XdHyjvxmpzwR.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 6,
+      "title": "L'appuntamento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/65BFDkyobiLwRFeeiJZLz9IuNKp.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Parola d'ordine: Relax!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o9BfRAUaQr31XLhT2FjaBxtEG2y.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Giorno di bucato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vgUuvhZXzM4jbIbadv4MFkLucfj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Scherzi da fantasmi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xGeOBUzwTlvWOzqA7NIGV3l6Rq1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Silkie mi amor",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jHINH2sjJ2HIlmjeYdafgVzmyQL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Pizza gratis!",
+      "overview": "In citta' i Titans vorrebbero costruire una piscina mentre Robin vuole fare un centro anziani/Robin e' stressatissimo perche' ha problemi con il suo ruolo di leader",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gbpGSoEmmxClz1Atq3acmwL0WHT.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Il capo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7PP9yq0TJXFFeDIUxBvCNkC9lbQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Follie a confronto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/43OShscHlaOcdKc61TRyPvxYFti.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Sei licenziato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y6I313HhJLQW5swIhlodszQBqXY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Eroi disoccupati",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vdmtY0ftUXUgI1MLKarYdtptRpe.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Tutti connessi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iwMLmFAz7MFiXiDzC4tkcQnfVKf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Ospite a sorpresa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4wVYF1Lzy2wGkeKn8uIG0XuhXPK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Una festa imperdibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/337Rl7PRTRvoMQApRwgPB0mC2b5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Polpetta party",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qomb3pAh1ZbIB9UJXmkVIkAbj00.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Un bastone per amico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2ACifOsOiTH74aaMSYmETHjEIih.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Terr-izzato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rLFXDDEMc3FimSaeRgc5qOQtek0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Il Team Titans",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nCLjwqqiRlqhXisV4fch1p5XUJD.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "A colpi di cibo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hup3hRN2P6KvjDt3dLJDC2bX0TA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "La coppia perfetta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e2oIHmqPyM16EMokVCtV2NEFpdO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "I colori di Corvina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wIIX2NyjoVfwjGDcF2uCTacYx0s.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Il titan robot",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9JK1umYWz2ThKAM5GXEYN7eXFpi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Il libro misterioso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qeAowbpig0i7gQ5jcmg7Fe7BEvk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Domenica pigra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nKIQWMtHBYb24fZFJdPYmpFT8cS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Lunedì motociclistico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/78hMVp2Z4v8wf8ZEs4MGAeBc75k.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Supermosse",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fBiwTgBMU6etwhhnFqazABcgAFZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Essere responsabili",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vHe3cgDO2tVysv25wkJYoj7r2lw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Eroi senza poteri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/igrlxxLTINZtc6tUWoMNKYY8xiI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "La Batcaverna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fnX0pnRHicSYioNuakAPrSffgtk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "L'ascensore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8MwQQyWbjhTsyZ3yKB8rehuTKrO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "La magia del Natale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3c7Z3CmSvu330gsBRLviYnpnVsc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "La lotta nel sonno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iRZgJXDP5FgxdASgeLi7XBQGErP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Lady Gambasus",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5GmCrnRi8URsFU7sGVjWLif7AyS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Raffica di coccole",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uqNuk8qQpcesP1FZgUgZBZU6hWG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Un gioco snervante",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hpGq1Dx0XQK4or2cK9quWI4WeQn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Gli opposti si attraggono",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a3DEqElShNuC5awz88PqKxpD4Jy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Il giorno di San Valentino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pXKCy1JoaCSRDNq7QzAOBDLLabI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Ospiti pennuti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cGF1FYA6nS2j4oChPOI2nhDQVMP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Cibo per il cervello",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zozQQnwqeWRxw0swL98RnOIUa9M.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Ospiti invadenti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b3jWHdSdwiQkqzxYakev3zhXQlY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Piccoli amici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/btufIN8VRn4EcdfwWJA386ACG3w.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Cercasi Silkie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dbR3AAV1wChAf81bMpCIjnkCbNy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Battute da nonno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ct8KMT2X3EHMzKyfiTh2fLziVmt.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Due piccoli supereroi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iRkA2uDjCqMuHrzQAHXDSJo1Qsm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Anche i supereroi sognano",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aGnl71eC4HEVkZiIp6ur1btTa8F.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Nonnetta sprint",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wyQE3yQWDpfk8uCjYESNtJUizO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "Mago Robin",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yOqQKhPCjsCSyG0pvLYAkkdT33U.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "Robin e le marionette",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bRSJw0AU39EihfKI9IHX6dI3wy1.jpg",
+      "runtime": 11
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Sorelle per la pelle",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3mJnHQnQHwdu9q8jfgA7hQJSr9T.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Più duro del tosto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wc3XCLV7V1gLp5NLkoaR3XnqjJK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Il pirata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qTVmAzmqx4IAnke1JKJDrTQIVnJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Nonna dollaro",
+      "overview": "Sì avvicinano le elezioni per eleggere il leader. Robin diventa frenetico e per insegnargli come dovrebbe essere un vero leader Corvina richiama dal passato George Washington che, sfidato da Robin, gareggerà contro di lui per il ruolo di leader dei Titans.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nL6a3P5UxB77cyFqp0dOf305ibS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Io ti vedo",
+      "overview": "Robin decide di fare un finto appostamento per stare da solo con Stella e riuscire finalmente a baciarla. Nel frattempo Cyborg e BB decidono di scoprire un segreto che Corvina sembra nascondere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5C0iLkdLVzi2ZeW8YqEzBlMzoxU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Il cervello di Brian",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n81xh60UX2b0QOpPVJ7ORHCcxGL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Il richiamo della foresta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8gzGkWI8reCn7tAibjoc36yJ42r.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Quei simpatici vecchietti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7evXpicDZtXf2Lyy9tPXFrcqTEc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Sapere è potere",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/275v0aV6ySf2q9AxKuieXzXkPDK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Pigiama party",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fWYJPZuqyDFbFiWOxjBy439yY40.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Baci e abbracci",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iP5A5WArrqHI5LRcdVkgKW1kHhY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Mani da neonato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jHM02UPBkKPsmlKdiqUrV19ZIAl.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Mele caramellate",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zNeYZhbRVcedeZ7iqrUskqELCOa.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Ladro di sandwich",
+      "overview": "Robin si spaventa quando il suo adorato sandwich è andato nel futuro e da la colpa al se stesso del futuro. Il sandwich, però, è fuggito dal Robin del futuro e così Robin e i Titans lo devono fermare in quanto ha acquisito vita propria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yzcMtMWs78uOC05ZdsX3OE8D24V.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Il potere dell'amicizia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k6nfDEgmq8bQ0uuZigclJdBBPcr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "W le verdure",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fRzRdDVgetwVHXoBdorErBfUKfi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "La bellezza di Robin",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1pM9eLdvwM58VYdurKUFYUWva9C.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Faccende serie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/70e8ubAZiwagYLbbX4dvdSLT2yx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Lo spirito di Halloween",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wDGMjd8SFZbIwkd6A8AdyEluOZU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Maschi vs femmine",
+      "overview": "Robin, Cyborg e B.B. sfidano Stella e Corvina a delle sfide per stabilire se i migliori siano i maschi o le femmine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fqTrCQTFJYizoeRAh8bFV5nso6V.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Titans, si è ristretto Robin",
+      "overview": "Cyborg si ammala e Robin decide così di far diventare lui e gli altri piccoli per introdursi nel corpo dell'amico e sconfiggere i virus. Ma l'avventura in un corpo non si rivelerà così fantastica come Robin pensava.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBdjsuDErphEPyYqZM4YLSFpaO2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Viaggio in auto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cHgwkk0bWOMjeO6x0VviI7tVLlo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Il Ringraziamento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hNuX0CALqvWzBGsEaU31acWaIXE.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Il Team Robin",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sV11BluZXAS8FtYjShNTAvjkDW8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "A suon di fischi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c1cjtLGGQ5wqEFhRHQBWIkctPUw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Un mondo di spazzatura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zyxs2eSHWLT63C5VafigpF9gVZI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Robin al contrario",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dou3hN0RmClgI4Cb13OO8dJ2xQc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Il pazzi-pazzi day",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4y5FjzWx406zYcyGVLaL41SHLp7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Essere in linea",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zO5RUMoobBToSnCqqEEh3LUSZjT.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Il ragazzo in carne e ossa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mVFAS63u2u7pLFuAmXJUDc14LiL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Acqua dal tubo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uXBaGZT7lAwP2Z4E6q1mA61zRLg.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Siate seri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zu8ni3vsdqQ9TDZDFA1EvQz5NHr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Vacanze a Tamaran",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wkCDypvoBuURuxe7BexP7VUxbQ5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "La gelosia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9d3FbWSJw8TbUTvqzyDo6mSad4A.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "La sfida",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sYZJM3SLV8sFGJckGpUKAtH5amZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "L'importanza della pizza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Tnq2UnUzkwC05oF24Y7AiHbFtq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Due api ronzanti e una vespa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pyQLFgKrMUa8Cv1qjxGDbIA5AYM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "La scomparsa del telecomando",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rWRg8bgV2nlmLOUG7xQqNQXjAJi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "La stanza dei videogiochi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ynnuKiLkQQawqkEMW1wZVpD1kq3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "I veri amici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AwwiE1ZLuKG0SzXQhLzk0dk9wZ4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Giochiamo a pallone",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AqHMTsQFrUZCnoZ3N5hfZvdUvDB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Il cervello di Bibi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4xnozU1Nq9URwxLaeetER3yooJb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Follia da annuario",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4d17OXOuEr9yPmr3vAmXNeNZGEA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Bibi si trasforma in uomo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cvcy31qpmgvnkYN2uvDoMCeCeBB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Operazione Uomo di Latta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rlunTLIZgthO5GMSIIZwrttdsCx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Brattiva",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/224i7rzdnC3OEsbfGZf3kTNGS5v.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Volume zero",
+      "overview": "Corvina è stanca del chiasso che gli altri Titans fanno. Incontra poi la \"Bisbigliatrice\", uno spiritello che decide di accontentarla eliminando tutti i suoni del mondo. I Titans si ritrovano così in un mondo completamente muto, dove sono costretti a inventare loro stessi i suoni.\n\nStanchi del fastidio dei suoni da loro creati, i Titans si rivolgono alla Bisbigliatrice e la costringono a restituire i suoni del mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8a7taL0A7vrPsofEaiXcaKfb8d2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Storie da paura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mm2AHr6aTgOW0GIwXMtrgERtkQC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Giornata di riposo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hhR3LzA3uNJRFpmAFitviXHHZV4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Il Clown",
+      "overview": "Per festeggiare la definitiva sconfitta di Sladow (il nemico principale nella serie originale) i Titans danno una festa con tanto di clown. Mentre Stella ha il terrore dei clown Cyborg e BB non sono soddisfatti del clown scelto e decidono quindi di modificarlo grazie ad esperimenti scientifici. Involontariamente lo trasformano così in un clown psicopatico che terrorizza i bambini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ivHUqx403K12sz1NoHvdtcdSaLq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "Anno nuovo, vita... solita",
+      "overview": "È Capodanno ed i Titans sono entusiasti. Robin invece è arrabbiato perché è convinto che il veglione di Capodanno sarà un totale fallimento come l'anno scorso e che a causa di ciò trascorreranno un altro anno terribile come quello appena passato. Robin decide quindi di addestrarli affinché tutti i passi fondamentali del veglione siano un successo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xfRc84U1r2BjVHPWDaJ8sZc6DBr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "Il lato migliore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k1S1swrsK7TNCO2RN5r3OUZaPnw.jpg",
+      "runtime": 11
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La gattara",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ebiP5l6etYlxkgRxjkRUkYZ5OW8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Il giorno delle gambe",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xPqUwrTkdpaEcQil78SVWQeWBEJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "La fatina dei denti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vfY8F9AN6Z5GCIVhNzq1sFXqf7g.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "L'aspetto non conta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ozsqxBan8VGXkjKZrhRsTfddLV5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Peperoncini a go go",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zmv36B1ncyvhwcenta4NSMB8UBi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "La danza degli spaghetti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3mA3HwLjYyTLo3flbd0ZkZSC6mV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Ritorno a scuola",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2KJ3X19AIbiXJX03fgHNOLeFKZZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "I biscotti della fortuna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tf1qx1MIZw1cyWpeBAuyRgW9Bf9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "La quarta parete",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nM2S1RUvuaaxeqE6LkZPXw8ymMu.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "La canzone di Cyborg",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jaCodTGOlLYNb8LmY0X3ljbB3P0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Morale della favola",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xJJ55AB02PVBFQN1kl34oFYJBcy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Maestro di eloquenza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pcefhH7qOhQnkVIS5xcBu36V0lF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "La festa di Halloween",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wKewcGmGwICxWecVp6qyUi0gxNx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Teen Titans Zoo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Lk94g62Q3WYTXarPEQft5OJnzI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Il compleanno di Bibi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h4r0GGylyL7BFZuw6Bz8KTNsJS0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Giorno di saldi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u3Md9V84Pgi59DrNhh1KGCA8ch5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Due capitoli (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qE3OVUyUbTAPGtu8ihOEUl4sO1b.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Due capitoli (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rMLdC7fp2VbS2QiDPPUQkUQ1o6p.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Il vero significato del Natale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qFUrvWLlHL2LbigJz3fMTiOjfPh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Lo scoiattolo canaglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yJ7ManK7pwARAxzTpE0Riz5WMzQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "La vendita dei ricordi",
+      "overview": "I Titans trovano in mansarda oggetti risalenti ad episodi passati e Robin, ritenendo inutile tenerli, li vende con un mercatino dell'usato. Subito dopo la vendita lo scorrere del tempo viene però interrotto tutto intorno a loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qxNvxXrDwohcJD2S81XL1TVXAHm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Il giardino segreto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zeKgw8Sy8MM5AHA2mrMoCbiKBK1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Il mistero del Ghoul",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qBDbT271IvMy7XywUudAxLeUzOe.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Il San Valentino di Iella e Cyborg",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/af29464g0bMVVcmTTWi3rlR6b8E.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "I soldi della mummia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mg7964JgyyoJkdfeSxZvlGwLnxJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "La maledizione di San Patrizio",
+      "overview": "È S. Patrizio ed i Titans, dopo aver riempito BB di pizzicotti incappano in una maledizione che sarà risolvibile solo prendendo le monete d'oro dai pentoloni dei folletti situati alla fine dell'arcobaleno, si scoprirà che Robin è un folletto che ha disonorato la sua tribù.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/npMoSa1K9t6pK0fyWmTYf3xcQSK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Babbo Natale contro le uova di Pasqua",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYFWwPGlVdQh3tXFzSPGf9m8PxS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Pesce d'aprile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ffMBuhK0z9TZGEfsFrPiSCttSL0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Flashback in bottiglia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kmv0Gfmx454kzxbIEKPe2RQnjos.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Infine una lezione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2ouYq2KNaLxmdAU4CfCwlN8gt5a.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "La lega delle gambe",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2R5IULwdGHE3ggMcGbSO3LpP3Ov.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "La lingua antica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ulTSWWlyujTvXbOSFqIKLXL5i6o.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Wally T",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kryypRREPeUoNNXWPIxl2w88pMf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Gara di rollerblader",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q93R6JOr9sHtZDJfC8SGjfdWij5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Notte brava tra super ragazze (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zJKvTShJVWBIIRXlItgAE7rXUDw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Notte brava tra super ragazze (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oGk2tzvhVBgmgAc6UEnJcdJCtA0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Lezioni di storia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AzdjiJj3jK6GEzyCRZu52dbSvW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "L'arte del ninjutsu",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k01JUZwNxOyNfLj92PzG7mpyQZT.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Pensate al vostro futuro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ytcTYjZ62n6315ivJ2yqXD1FTrr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Teen Titans Go contro le Superchicche",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sipuiUUpf1b6QzFZklQObsIwNVB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Eroi sull'isola (prima parte) - Naufraghi su un'isola deserta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/csc1ogmbZS35nKC4LRQSokGtUK9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Eroi sull'isola (seconda parte) - Prove di sopravvivenza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wXwfzxBEsrl7h92iB6il1fIjkDx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Eroi sull'isola (terza parte) - Lotta fra dinosauri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/piH7M6683zfGVwp1o1aiOcn106j.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Eroi sull'isola (quarta parte) - Il cespuglio magico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/23mWMfj8Nu4ZKTAzoHE918ymFFr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Eroi sull'isola (quinta parte) - Titans show",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xw1S4P2MfkAebTsoqncd4cs7HjL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "La caccia al tesoro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rQfJBlCCgHrHp9SAgfd9fuaG7j.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Lo spirito animale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dsRHySNrUpgNj9f9RdotoYJWDXc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Il viaggio dei pionieri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cjXuXiUwCgVnZ4OikmW4fJt8i0B.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "I Titans diventano cattivi",
+      "overview": "Non avendo quasi mai un momento di relax i Titans passano al lato oscuro per divertirsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2NaucMewBCZ9bLoCyxO1ZLddM8t.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Wrestling contro lotta greco-romana",
+      "overview": "Cyborg afferma che il wrestling è finto: solo la lotta greco-romana è una vera lotta. Agli altri Titans però non interessa praticarla perché la trovano noiosa e preferiscono il wrestling.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Hrazo785JE6xUIuzbfURW8wAkw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "A cavallo del drago",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mQrqU08zYExQBwYgnmzjHzPaqzq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "Lezioni di ballo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l5Bce9CHrMg6cfmGC7ahEP1ctv3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 53,
+      "title": "Cyborg fuori dalla squadra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4UXEWb39A3eXFgdByx4v6OGQXpu.jpg",
+      "runtime": 11
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Il ritorno dei Teen Titans",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AoGkwIcVBfMRj3N6C1DeEVQYSJF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Halloween contro Natale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/deKeNfjxCWZUx5DQLVpvZVlPDhm.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 3,
+      "title": "Brutti scherzi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ftzadrN21HPaTEf8on6wYQpBwnK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Un pesce rosso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iEOVToYr4rbRSnsxx22sACTgUMp.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "I Titans in TV",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wpTz5BkEljvOU4cZlevW41hDFkw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "I Titans salvano il Natale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zzouP8xp7AgiyVTTYjB4WNPFZ5N.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Il compleanno di Bibi e Stellarubia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jFFVOZAjnFQR6iAPdI6rZiEJo5a.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "La stagione del crimine ha inizio (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cfz9GC9dzYaQPaSqZqfVEzz4nZT.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "La stagione del crimine ha inizio (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tM6DCCCfOwUIpUdUJFSP7dM7CXw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Non cambiare chi sei",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7rVg6PD5h1w9xS7RlYN9npCubYn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Serata film",
+      "overview": "È la serata film e B.B. vuole guardare il suo film. Ma anche gli altri Titans vogliono vedere il proprio film. Così finiscono per rompere la TV e vanno a prendere la vecchia TV, che hanno da quando hanno sconfitto Control Freak.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6HnSAT60AAe2MmBOnORoDvFn52J.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Bibi e Corvina (prima parte)",
+      "overview": "B.B. cerca di fidanzarsi con Corvina ma senza successo così con l'aiuto degli altri Titans inizia a scrivere una canzone dedicata a lei, alla fine i due si fidanzano ma...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ifDJnNfx4EQfuWhgNL4jp3ahtad.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Bibi e Corvina (seconda parte)",
+      "overview": "B.B. dopo aver pubblicato la canzone di Corvina diventa famoso, inizia a ignorare Corvina che si arrabbia e fa un incantesimo alla canzone che sarà B.B. stesso a spezzare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gUBLX2QziXHoIt91ZBZuD4HOPzh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Curriculum scolastico",
+      "overview": "I Titans giocano alla scuola ma nessuno di loro (eccetto Robin) sa insegnare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tiIL1plwyebUbjBwzvHy7d4B8UB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Il cambio dell'ora legale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4bU6z4CBUc7IiV8BUKC8Y2peAJf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Vita da folletto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2zVLtcf1ZOimAO4NReuPYsPze9p.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Alla ricerca degli animali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4VvIh3XnAkkFh6t1iyTxmpPsqOG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Le uova di Pasqua",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hDL4kD3gjFRfwZNsJdMILVlvrE3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Il bacio di Stellarubia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/difdEs4I6pTQ6adCTsAv1sWxqe6.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Formaggio spaziale 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5M6xuTuNCK8mUt1nHzHnXAeFUX2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "L'Avocidolo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/khuFPQuFZCLFnxhL9Hoq32uibag.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Storie confuse",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sCGL85qVY1016sctcZ413Q9iuYh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Robin perde la voce",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sIgupHo6drgJAvQ835cRPLA0t2s.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Trova le immagini nascoste",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AoAEZyPb0Iry1T6S6wAT5ZL1Y7Y.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Lotta ai pirati informatici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fxgY8zb0acQvHaP20LN0GjXIfkU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "I pericoli del tè",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lKFMPIe0srggxC6KDbGYQtZL8S.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Il giorno in cui la notte ha smesso di splendere ed è diventata buia anche se era giorno: Capitolo uno - Ti vedo ballare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pBDK1NuiMfa27CrjcnLpIKm5sip.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Il giorno in cui la notte ha smesso di splendere ed è diventata buia anche se era giorno: Capitolo due: Alla scoperta di sé",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ZxXdaKF2bmH3U8gb4BnO1aUwUz.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Il giorno in cui la notte ha smesso di splendere ed è diventata buia anche se era giorno: Capitolo tre - Il potere della musica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ptqgC9oLKfvbOWl7YUpSb78AFP1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Il giorno in cui la notte ha smesso di splendere ed è diventata buia anche se era giorno: Capitolo quattro - La notte splenderà",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3JcVSUk86LcIavluxu4ksdo5kTZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Lotta contro i robot",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tURYhH881O8gllev1qcV6VaXBs4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "La festa del lavoro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r8HCKgpGP6FQs5uOUJBeXsML40n.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Nostalgia dei vecchi cartoni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vVDK9118SssGZ9ZTg6lRbxFi5c9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Una nuova pizza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e2c8YGw77hEn4fxKChEn1LW1Wgt.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Il giorno del lavoro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qGj5TqHx8v8UOrODMffVWFJZDEV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Serata TV tra amici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g20W6NGbvvkkjaZIqIcAkLfuzm7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "La futura stella della Justice League (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3tzRLxVGifwGqr6rNOZlqdyRPps.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "La futura stella della Justice League (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8yTLKgBwxdKR3Zx4yjxw41VPjX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Il premio dei Teen Titans",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4tQ3tS5HfpKcjX4QbjAQmZd7Naw.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "La notte di Halloween",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/62xFnGU88kIqNP6WaVeHPOXQCO1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "A suon di jazz",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cSxvP8n88cobLcOVDUlWowsPOzj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Il doppio gioco di Trigon",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8CcJnHjE0xhUZIKkpnNZsWqytlk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "La vendetta del tacchino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vjPpzGaTcwscGax2jS9V0y9tXo1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Il 200° spettacolare episodio da narcisisti! (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dNCBPeMilJdUz6E3Dwymv9EbsAi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Il 200° spettacolare episodio da narcisisti! (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yuCTUKAxNeJ7JtuL8RMTOqYE12I.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Il compleanno dell’amicizia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qh04yXzJntTOWtOeJAHWEOHDLje.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Tutti contro Madame Rouge",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2qonfdjhpj0epxAXqQUhH3o1082.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "La formazione dei Teen Titans (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/59hQL2YgNVH3l6a50g8hXGJ8MOT.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "La formazione dei Teen Titans (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fyV2rREqey1RaiPN8bTfaNTvH1O.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "La Fra-pocalisse",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7f9UINu0m0ETsN1DLEpboZNk9Gv.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "Villa Wayne",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Q3mSBgVKwWJSWMtFkwpIVL1FMb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "La fissa per la TV",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lf7Kf0HIaWqphmkUCXLhnra3mkG.jpg",
+      "runtime": 11
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il cucchiaio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/adsAvWHY53gbCJX0Qaixuubh3AN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "I Titans e un bebè",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oHcjpXl9w4ocb22dXG2eqPIUNeJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "I Titans vanno al cinema 1ª parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gf1wgl3eDXyQa4j1lqONmRS0DPI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "I Titans vanno al cinema 2ª parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aJtMPRStLCqyjPhWOWHSzUp7A1e.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "La nuova torre",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wPogIs1lkX3MscNgJMIy02FGZ82.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Nuovi poteri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lz4YFFdYMKvrxu1uLHXklmRb5o.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Il corteggiamento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AlSG2s9cZiAjT4g3amaknUCaJxy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "I costumi di Halloween",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fv4jHda6jiRPEcMLis35pAhajEB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "La vera storia delle origini",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lRNfJTw43LS6jdHiCZyl5eFKFLj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "La vera storia delle origini",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9GPoGaaLrwdbR4vbRrDxlIlzolU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "La vera storia delle origini",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/smNJfnb4qJGEMoPZndfVwUcKr5v.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Il Grand Canyon",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mzth7zIptexgWjX54NdtHmLAjxh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Next top talent idol star: 1ª parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8SEw0ffr93o5Qfqsw0OJ3oozVui.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Next top talent idol star: 2ª parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kPi9oudhMNSVDeLP3PHJyEyCWQM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Avventura nello spazio prima parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hTlrF1xFlew3rUopCDv5lVOdyU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Avventura nello spazio seconda parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdqh8ChDchUCnurdrNPHZNi26wo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Il doppio compleanno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vvUE0NPTjNJDmUavauBOG70Cx6P.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Sculacciare e festeggiare senza motivo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bTBAg6U00V9gCjxERqUa0iG7zdD.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "La scommessa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/knj4QyJoQnaUKcC2ZM290EXrcQU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "L'impero di Stellarubia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b9prPZdGONtFlAPeUGys6oFy3El.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Esprimi un desiderio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4WKT5ezkfkobVmPto7dtViPDBY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Leggende americane",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w2OAXs6wwJZ0dv8q8KH3pjcGNpp.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Alla ricerca dell'indipendenza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zxnrpsQBZGh3IIyj73WLTcCP8eW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "I sistemi di misurazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4C2YoBYbsgeGxENW2dmgy3O0zqY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Niente più fan",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p4cjjQaSUzhCxFPGoQATf35Qjp3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Il montaggio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6CfWZQb04ROL2p82U3IsdTEvzsr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Shazam",
+      "overview": "Un pericoloso alieno tenta di invadere la Terra, ma i Titans non lo prendono sul serio per via del suo aspetto ridicolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qJEl0a7DM1SvcgxElZMmBjOjU6c.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Caccia alle uova",
+      "overview": "Non volendo essere spaventati a Pasqua, i Titans fanno sparire il Coniglietto di Pasqua e prendono in mano la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sYOB6MuRcj1Z9ucpsN9bNAuhKOo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "TV in campeggio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ff4gOI5AGF1jYIUfiTh4Z4zu3Pd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Il concorso di bellezza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iTccoYD6U0e9Rdtp4JmGKOa2TBJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "A lezione di storia greca",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/48mO6gfZ4mgZ3CspieHn62UqCnk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Stockton, California",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Uej6kKRo9kchWcYAvJi7tblSyt.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Titans all'Opera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4TXJCVyjQFBzIRpSPF5xc10q2b7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "La gara di canoe (1)",
+      "overview": "I Titans sono al Campo Estivo per Supereroi per una settimana, e devono aggiungere un altro membro della squadra per vincere la gara di canoe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/20IhqWuDEhEPEmcJMz7a8fkBbxO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Il primo bacio di Robin (2)",
+      "overview": "I Titans consigliano a Robin come comportarsi per riuscire a baciare Wonder Girl.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uM63Tn9shXjbLOfPhbNoeF5E6Lc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Come in un film horror (3)",
+      "overview": "Robin dice ai Titans di non comportarsi come adolescenti imprudenti o il Ricevitore Raccapricciante li acciufferà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/89yRqvThlpsQzZfe4c1JmrHLKMi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Fuoco da campo (4)",
+      "overview": "Robin propone ai Titans di organizzare un fuoco da campo. Dopo un primo momento di confusione, i Titans sono pronti ad aiutare Robin con lo spettacolo della sera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2joX4wPnDfKVKNiUmOpbNPINa9F.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Le medaglie di partecipazione (5)",
+      "overview": "Il Campo Estivo è finito. Birdarang consegna le medaglie di partecipazione a tutti, ma non ai Titans che sono stati troppo impegnati tra vicende sentimentali, pirati e lupi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tLbrAmLakBrpUwUgAnxDSqXlUv4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "La nuova coinquilina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fmxs4RuSdDoaLVQrGOjc06FaqyW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Pappa Reale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4lzWhvdQFpwuZrUMobyWbEYIfkR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "La tuta meccanica di Brain",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ec5zGYoZoX4jhgEqPpJJ8LHywgq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Momenti indimenticabili",
+      "overview": "I Titans decidono di rivivere i loro ricordi preferiti insieme a Bumblebee, nella speranza che in questo modo la nuova arrivata si senta meno esclusa dal gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cEv7tQfpL1fDR7hn47ZLSlaM5Hn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Pigiama party. 1ª parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7M3Ddk9cCsV0JxF0eNExsjaFQp4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Pigiama party. 2ª parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hfc0LG3XLfZ9e5NoMUej60NzGw5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Non siamo bambini!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mDm7Vn2zvvsBsaq3f2natbhlPVP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Arriva Batbee",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgUsuSZp7Uba2hsatujfqv1qNAO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Cartoni avversari",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/47Lk01DUD59caJcJgqelRD9xUXL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Il sederino perso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdIrjgWs9VIeQ68gz7FxfM6beOZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Collezionali tutti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ZyJzJ9aOLFH13EKP4zPwjwEl1q.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "La puzzetta atomica",
+      "overview": "Nonostante l'avvertimento di Robin, i Titans scherzano con le puzzette atomiche e finiscono per causare un'epidemia a livello mondiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pJvuXghOfungsWt6gxN7OmltDPd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "La finta influenza",
+      "overview": "Un'altra puntata sulle strane abitudini televisive di Batman e Alfred.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tItJXl0Ruly6tkwx2HPBVnBHcFb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "La festa di Halloween",
+      "overview": "Robin organizza una festa di Halloween per la Justice League, ma è noiosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mz5doVaPeqxNBKRXD4XJrC1Q3JX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 53,
+      "title": "Teen Titans Turbo - 1ª parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yjJ4EkbDgdVml3C2WbyUFaTbY1X.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 54,
+      "title": "Teen Titans Turbo - 2ª parte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kpw7UCAAPBDB9P7n3Zp8AGFOQq6.jpg",
+      "runtime": 11
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Ritorno in famiglia",
+      "overview": "Bibi va a est del paese per far visita alla sua famiglia, la Doom Patrol, e decidono di organizzare una grigliata di molluschi per festeggiare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3f7YrSXrlkwARxl9IBVNDElAcOf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Bravate da granchi",
+      "overview": "Bibi sta con la sua famiglia, la Doom Patrol, quando lui, Robotman e Negative Girl decidono di andare a fare i ragazzacci e uscire con i granchi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/S60YaLetuQzSrFVBNWfqeoxoxp.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Frabot",
+      "overview": "Robotman conosce l'altro \"migliore amico\" di Bibi, Cyborg, e scopre che hanno molto in comune. Diventano migliori \"Frabot\", ma la loro relazione è dannosa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vLy3Zhoj88mvSn17MYn9bmjzMsb.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 4,
+      "title": "Bibi torna a casa",
+      "overview": "La nuova squadra di Bibi si sforza di lasciarlo tornare a casa. Dopo che l'elaborato piano che prevede l'uso della realtà virtuale per tenerlo bloccato con loro va male, Bibi riuscirà a salvarli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vxRQpGA3LmtWoHhTiwIQ56nqvFS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Bibi la spia",
+      "overview": "Babbo Natale obbliga Bibi a diventare una spia e a riferirgli il comportamento cattivo dei Titans.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eRYd8o1fSVAOs74TWOhv4aN7COj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Carbone a Natale",
+      "overview": "Kris Kringle e il ragazzo meraviglia corrono dai Titans, che appartengono alla lista dei cattivi, quando scoprono che il Minatore sta per rapirli per portarli nelle sue miniere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tBzFhsosY55d2lE1nnqT3vjqClY.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 7,
+      "title": "La premiazione dei supereroi",
+      "overview": "I Titans partecipano alla Premiazione dei Supereroi. Per loro l'importante è soltanto vincere un premio, mentre Corvina pensa che l'importante siano i soldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sVMsDqIETPAVW02XJU1AdDur17t.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 8,
+      "title": "Bat Scout",
+      "overview": "Robin mette alla prova i Titans quando diventano Bat Scout e affrontano alcuni dei piu' grandi cattivi di Gotham.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tCIPM5bl8o0L0ubk4qiEyo54bfk.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 9,
+      "title": "L'auto di seconda mano",
+      "overview": "I Titans stanno per apprendere l'arte dell'acquisto di una nuova auto!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sLqyZ9bAW4Vc1hkeIJoSfilASRu.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Il libro dei record",
+      "overview": "I Titans sono emozionati di avere l'ultimo libro dei primati, ma questo fa sentire Stellarubia inadeguata così dedica la sua vita a farsi crescere le unghie per sentirsi speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k5s5fApGC0GmEqbSunEJn2zEcUL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Bibi il mago",
+      "overview": "Bibi decide di diventare un mago. Chiede a Corvina di insegnargli alcuni incantesimi, ma lei prova a dissuaderlo dicendogli che la magia e' pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/VRam4ua58xRNhtMPxOsvvBXe1J.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Un nuovo abbigliamento",
+      "overview": "Il Consiglio dell'Autorità dei Supereroi richiede un nuovo abbigliamento, che porta i Titans a introdurre il Martedì Casual.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jLQjyDwI7EZt6VmBme2yc4Rz3gp.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Il raggio di pioggia",
+      "overview": "Mentre affrontano Brain, Robin cerca di insegnare ai Titans la definizione corretta di ironia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Sl0Kxj4g5BTHJT5D4mUUhzLU66.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 14,
+      "title": "Teen Titans vs ThunderCats",
+      "overview": "Ai Titans non piace il remake di Thundercats Roar: così, dopo aver scritto una petizione alla Warner Bros. con esito negativo, distruggono loro stessi il nuovo cartone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sGFBxFbOKupgNUZi068TltMHpl1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Pasqua a Gotham",
+      "overview": "Robin rimpiange ancora di non essere riuscito a trovare l'uovo di pasqua che Batman gli ha nascosto da bambino, così i Titans si recano a Gotham per risolvere questo mistero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aCv09KdaIshmsrYOobIQaLYNqC0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Next Top Talent Idol Star: Edizione della Justice League (1)",
+      "overview": "La Justice League organizza un altro talent show, solo che questa volta sono loro ad affrontare i Titans. Robin e Bibi devono lavorare insieme a una performance jazz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jP79uhhsqxHmXXaBcnj5ur8bBk.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 17,
+      "title": "Next Top Talent Idol Star: Edizione della Justice League (2)",
+      "overview": "Nonostante la Justice League sembri avere la meglio nella competizione, Bibi riesce a ribaltare la situazione con la sua canzone jazz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s4DdfAxDSFoFiUPWKKYUc26kaSk.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 18,
+      "title": "La notte splenderà Capitolo 1: Missione per trovare i file audio",
+      "overview": "I Teen Titans, ormai anziani, decidono di ascoltare la canzone dei B.E.R per fare un salto nella dimensione alternativa. Lì troveranno un mondo senza musica a causa di un nuovo nemico, Ultralak.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sore0XkpQY1geEKjtg8MmWj4vrd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "La notte splenderà Capitolo 2: Batteria",
+      "overview": "Aiutati da un Minatore, i Teen Titans riescono a recuperare il file audio dei B.E.R che il Minatore stesso aveva venduto allo Sceriffo, sottoposto di Ultralak.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3yzFilvoEkp0XFzxsABg2MfZdcI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "La notte splenderà Capitolo 3: Chitarra",
+      "overview": "I Titans, durante la ricerca del secondo file audio, si imbattono in una tartaruga rimasta bloccata nella melma di un vecchio lago inquinato dalle canzoni distrutte dalla fabbrica di Ultralak.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fJm2miolYcgT7PFqhQCvyOqP2MW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "La notte splenderà Capitolo 4: Basso",
+      "overview": "Quando sembra che Ultralak abbia distrutto la canzone dei B.E.R, la band appare dal cielo per salvare la terra dalla distruzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gxfe0WDJppQwxA4KQVZM7zM4DbS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "La notte splenderà Capitolo 5: Sei quello giusto",
+      "overview": "La Justice League sembra avere la meglio nella competizione, ma Bibi ribalta la situazione con la sua canzone jazz.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Ed4NkqHUFBPJHLto8xWdGogxUr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Vacanze rovinate (1)",
+      "overview": "I Titans vanno a Los Angeles, ma finiscono a San Pedro, dove Berto racconta loro del malvagio scaricatore di porto, Carl Sanpedro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4hxO6XGughTcmOSc2fD67ZSSVUm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Vacanze rovinate (2)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/loTRrgY0UXxEmaLAl80hmyUwoyT.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 25,
+      "title": "Vacanze rovinate (3)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mSPsKGWSL70Q0G8hS48ehBGD1bZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Vacanze rovinate (4)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bwQdvF0dlPswunINE4nEahBOTPZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Il fantasma con più carisma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/17509zlPLfQYR6OdLfsAwuzpojA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "La lista dei desideri",
+      "overview": "Stellarubia impara a compilare la sua lista dei desideri con alcune entusiasmanti attività che ha ideato la sua squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mbokouS69KfnOAaWOyqGDmQd9f6.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Nuovi programmi",
+      "overview": "Batman e il Commissario Gordon guardano senza sosta la TV al centro commerciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a2ifu0XWzdnBg6tD513p6DsKKeP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Kryptonite",
+      "overview": "I Titans dicono a Stellarubia che tutti i supereroi hanno delle debolezze. Siccome lei non conosce la sua, decide di andare dal Mago della Debolezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cOhluSWa2sfnpBlAHcyVPKYTezC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "La guerra dei pollici",
+      "overview": "I Titans si sfidano alla guerra dei pollici per vedere chi è il piu' sciocco fra loro, nonostante Stellarubia li abbia messi in guardia sulle conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yFhJTj1kucgYrfjhygd4lcGlEHm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "I piccoli Titans",
+      "overview": "I Titans diventano, per colpa di Control Freak, un cartone per età prescolare, ma riusciranno a tornare nella loro realtà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/JGxqjyQ8MmZ8NiI1BpOz08Bj9R.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Un eroe dal passato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/euX0GhF0hVdBFbHuilZny7CfcAr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Lord Baby Bocca",
+      "overview": "Robin fa il test del DNA e viene a sapere di venire dall'isola di Babylon. Lì scopre che i suoi cittadini vogliono trasformare gli abitanti del mondo in neonati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/19DaTWn6k4DSOFCmOQN66oddTu3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Episodio 35",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8MrZsMZR2A2KGGmnbWYQApE1SAW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Sfida tra Supereroi",
+      "overview": "Control Freak organizza un'altra puntata di Family Feud che vede come protagonisti i Teen Titans contro le Super Hero Girls.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kOyhVP0XtZdf4b6MW2SwhcJfRv0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Next top talent idol star (1)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pUhJs2X6Vc65Tfz2rKfKz1DAPNW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Next Top Talent Idol: Gruppi di ballo (2)",
+      "overview": "Robin, aiutato da Vibe, capisce di avere sbagliato a non allenarsi con i suoi amici, così i due tornano indietro agli anni '80.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pyTiPhDWa1Zxc8S5O1FmfMGkHPb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Sotto una buona stella",
+      "overview": "Cyborg non crede nell'oroscopo, suscitando così l'ira dello Zodiaco che decide di affrontarlo. Grazie all'aiuto dei pianeti, Cyborg avrà la meglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n1kz4qJeSFzOCeH1eRzsn6l8FQb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Il torneo di ping pong",
+      "overview": "Cyborg e Robin si recano a Metropolis per il torneo di ping pong. Durante il cammino scopriranno anche il potere dell'amicizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/apzQPcKEjR7OwXkrurE4lzDih4Y.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "I fratelli di Corvina",
+      "overview": "Corvina deve occuparsi dei suoi tre fratelli e non sarà facile mentre sono al parco divertimenti Wacka Doodles. Gli altri Titans l'aiutano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xRmKpiuk94vpb32VJ0UfusTVH8s.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "La muraglia di burro",
+      "overview": "I Titans scoprono che la Terra è un grosso pancake circondato da una muraglia di burro che non fa riversare l'acqua nello spazio. La muraglia si sta sciogliendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3bY2hQ6zCewGth85HiBtgC9kKds.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Bibi, Corvina e il compleanno",
+      "overview": "Corvina e Bibi festeggiano insieme il compleanno, ma Corvina si trasforma in un mostro viziato e Bibi è costretto a usare il suo desiderio magico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/snso0k37rNWp1KYy6nvtUqY8PDE.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Non premere play",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u2tYgadX6U3BINFCwxyxwmpuGZ0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "I quadri rubati",
+      "overview": "I Titans portano Stellarubia al Museo di Jump City per spiegarle meglio la vera arte. Lì si imbattono in Rainbow Raider che sta rubando i quadri del museo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/69edd5JUvEQoqKzOVdb4zSLZyWJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Bisogna avere pazienza",
+      "overview": "I Titans sono impazienti di lottare contro Fratello Blood e non gli danno neanche il tempo di spiegare il suo piano malvagio. è ora di cambiare atteggiamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/drILlXJTs5HT7ZKa7O9ZyLGToRb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Un'uscita tra cattivi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uJphxw7V3rPNwSANAgi8zA7OFv3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Io sono Poltrona",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g8CBnPXQ9wV6g2pLV8pf6AFl7le.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Che fine ha fatto Silkie?",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iAW43tJbdYq44poFnsYHiwgz0R2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Paperotto di Marshmallow",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9k71xMmO4W0heH9MEvMComfRcke.jpg",
+      "runtime": 11
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "La tazza",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ypMvZORdX5h2q8NcqVDhZYzJZW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Gita a Silver Lake",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zVlyHeajQ0uxKOd5nMMv9fQYejS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "L'isola dei caratteri spazzatura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ELY1BaDUVij4VFyelAV5W4VKQH.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "L'artista della truffa",
+      "overview": "I Titans sono preoccupati quando Stellarubia dice loro di avere inviato tutti i suoi risparmi a un principe sconosciuto online, soprattutto se si tratta del Principe Pagliaccio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/98u8h5X4u1yRxSpdJ1uIfTFNC8.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 5,
+      "title": "P.P.",
+      "overview": "Mentre fermano un furto in un museo, i Titans si imbattono in P.P. Goblin, che da vita a ciò che dà piu' fastidio ai Titans trasformandolo in Piccole Pesti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nIYedbepiOzmUMQpf67qY8NdxZe.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Soccorso agli animatori",
+      "overview": "Quando ricevono una richiesta di soccorso da parte degli animatori e degli artisti del cartone, i Titans devono limitarsi ed evitare le grandi avventure.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pxsujJqtaDe0EHmoZsCVZOj5uo0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "I nuovi Teen Titans",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o8LVIwmNNeqMIHsLHbGqv0j8zV1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "La casa nello spazio (1)",
+      "overview": "I Titans partono per un'avventura nello spazio, per scoprire che condivideranno la Casa nello Spazio con le DC Super Hero Girls.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nYy1QKefFsRfG2Tl5riPT8QUpXI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "La casa nello spazio (2)",
+      "overview": "Dopo che Bibi ruba l'anello del potere di Lanterna Verde e salta nel cappello di Zatanna, Lanterna Verde deve affrontare la sua impotenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a3RaojsG22YGdGpy7msRBHGN1rQ.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 10,
+      "title": "La casa nello spazio (3)",
+      "overview": "Una meteora gigante si dirige verso la Casa nello Spazio, così Stellarubia, Wonder Woman, Supergirl e Cyborg fanno a turno nella camera olografica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a6vMGSX50xDrqO7ZbnBhDRgOLny.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "La casa nello spazio (4)",
+      "overview": "La vacanza gratis nello spazio era un piano elaborato di Brainiac per collezionare tutti gli eroi e i cattivi del Multiverso DC. Gli eroi lo aiuteranno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sxh6eeQd5us339m9hF2Haz5hRwA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Il gatto e il topo",
+      "overview": "Cyborg e Bibi, guardando Tom e Jerry, discutono su chi dei due sia il migliore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2ven0sfjXRWNDLpUoRmvYmdb8wM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "T di Titans",
+      "overview": "I Titans vengono cacciati via dalla Torre da un rospo che afferma di esserne il legittimo proprietario. Di chi è davvero la Torre?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eH054QyGPq8z7kw4sXGWxXgNave.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Geni creativi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ivpENtuujWsqo5GQdmqzPfcMsM6.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Il ballo a villa Wayne",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w8fxIZxPGIotVwcRNh0ksCSkRoB.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 16,
+      "title": "I Titans in crociera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/svL9j3kVaZif0NgfxfdFIcLbD0o.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 17,
+      "title": "Operazione pulizia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5bTchvoctqx2SuYS7AmeaWgzxN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "La rivolta dei Gomiti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aGZUJziPipZnVgUISDITlyDECZC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Il regalo di Batman",
+      "overview": "I Titans si uniscono a Robin per consegnare il regalo di compleanno a Batman, ma cambiano programma piu' volte lungo la strada.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jTFyTZmMwixXOInCdHBagA5SapF.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 20,
+      "title": "Il club del libro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mTzEeU2f5yw1nVnr8vsWNvaNyLl.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 21,
+      "title": "L'arrivo di Doomsday",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oOhT1KTvRNNSln9B3fD2lLvh3i1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Ricchi sfondati",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Sl5yQSqS6Ess7LrO8Ihny6VJtv.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Il Roller Derby",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/70b9UCQ0xfyaX2OVDz9cBMVKk9y.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Il compleanno di Wonder Woman",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5yAKHuZRKSMUsMuGsi5DPBZX8K2.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 25,
+      "title": "Pepo il pupazzo di zucca",
+      "overview": "Un cappello magico da' vita a Pepo il pupazzo di zucca, che diventa subito amico dei Titans, ma devono capire come impedirgli di marcire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8dYIIyJ1OWPA2lhs0rcfwlbE09l.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 26,
+      "title": "Troppa colazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bZGa31OPqCLAroNyRqTpQotL5w5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Capitan Tosto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s8DOOWYLVyerdxubTHJk2W4E6Gm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Il Ringraziamento con la Doom Patrol",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bJBM9k23gIDelDD35Darh2huXRx.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 29,
+      "title": "Campioni di nascondino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6GpXryx65vYHfKKsU92130Osx5D.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Il telecomando",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cMwfFyNRL0k7v4pJbHUofObJGsH.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 31,
+      "title": "La banda delle feste",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o2uN3ORqtoroPa2kzWjUNhTrwKf.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 32,
+      "title": "Le scarpe perfette",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lZEZ05IcKoSEwKtYtsqpPz0vfAR.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 33,
+      "title": "Il buon esempio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/30peoajV2YeRMvuwCDqxdi9FqBI.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 34,
+      "title": "La matematica degli addominali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sgl6qY5PLZSq4pejjGbWFKZWXzN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "I Titans assicurati",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gGJkhZV8WiJ0LMIDO1oDkBHZDbo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Il motto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gr8wsnHIde14LDFiAIfGBS5NyJV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Alla ricerca di Aquaman",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cKQzpl3TypbEacyMVuOZEhl7ox7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Il mistero del bagno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wwcjig8iMXBAPQhjpjVlrDxtmd5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Una dolce vendetta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wBk8Yj8XZL4nsHAdTcpQxeZyaNq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "I pirati del portico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iCabkdFZ619VSlR60afO7q3wbKf.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "L'avventura di Sticky Joe",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yvXHLISORrbt70v90vxS6W4kbxB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "L'idea perfetta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6I8QW0aTNMbngZH5mFxKdLTmHC3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Una nuova piscina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pTUKPbFeEtu1JGWTATMYEkSTtgJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Kyle",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1H5SPEZLK0MzyVH2hHCwhEGBwD4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Gotham City 3057",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fgmaOY73sMvaIweYSFAsLY8Arrh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Pubblicità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Xoco9bRmnP333fKhDJQuwV8ZL8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Jump City Rock",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8DJ9YWpY8gxaimGSlvsiu0wmqH8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Gas Naturale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nzg0d1azn5eLG1KFdCuZzazDc8n.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "50% Chad",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3odqIaNpXakwBZ5qj3bdQ1dp0Yj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "La colonna sonora",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b1OaGZ4em08wVEiPnKkJ0lEYPNe.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "Sulle tracce del regista famoso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j48Whd4I0m7MfTeBfP4gZI01XSX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "L'avventura di Halloween",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qVW4lunwJ0zFMTLCIDjsjelCOya.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 53,
+      "title": "Fuga dal carcere",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f7LYY9KsHktlfrJLQeMBxEubB2b.jpg",
+      "runtime": 12
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Alla ricerca di Amore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4hyJVyUSqYQfDa9TUYO10Qnb7W7.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 2,
+      "title": "Teen Titans in azione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rVuSn27jgGry4Sopn6iC5CpxJE8.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Un'altra serata tv",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x6DJeKjsYHS0zAcoTdZxLVOFOsc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Un'altra avventura per Sticky Joe",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wC3wngNHupJtGomXMtz2YzKzg4P.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Il torneo di golf",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kU5fIK0pcWhOmsW3IgffCuTkYEx.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 6,
+      "title": "Il licenziamento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dh9OHmIr9vbE6qSJRudOvdCV6ka.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Pasqua è annullata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o1vkOiRpiipu1rYTDRPw5SRUdvY.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 8,
+      "title": "Il ritorno di Brian",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rIz4JZEbQwzwpKkOotUHbp9UItD.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Arthur",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9UqDBmmw6f3GZTM4lfGwnRNYb7l.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Un cane viziato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fYPicxZq6fM515q1Jqr5SVKcXyb.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 11,
+      "title": "Buchi nella trama",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nzHiu4r3btktlIEnznVein7csQU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "La cintura multiuso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJM3eFtjr9fGW4UKsAHJr8VR1uw.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 13,
+      "title": "Le tre violazioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tus9MTTWD4CFDBvYlJIU2F4ectV.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Il predatore di barbe",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j7BYGDPYGbLwtDa53aQV5Ws90Pc.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oLACY4RlBvR7A9tGcynCxV8AuaB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Sentimenti negativi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4reDpkaAaxbtXQutiow9k3zLadD.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 17,
+      "title": "Un'amicizia estrema",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2lc2cugZn8uwO9liq6gen4IhRpj.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 18,
+      "title": "La sigla iniziale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fChn3aSR0nutZPPPCzHLEQSFNZ9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Fratelli fantasmi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wKVXenovS2z8jVtkPs72xN3w0M3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Warner Bros.-100º anniversario",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/73JCdNaMx81i7MGfGwhr4SK9Bda.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 21,
+      "title": "L'osso dei desideri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zxvla1opSGsitOA8Mq9KwT8jdlH.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ygPNV4Lq9hdWCTmmG67qUjwUlug.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 23,
+      "title": "Missione spaziale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oDuYzqHa7ZX0lU257v4afBzaRcF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Il nuovo capitano",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/97l8kSP5iwfIzNtO8nu1vbP7dtQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "L'equipaggio dimezzato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrfMurRMZ0XaaRCthdXqZ8fX5k9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "5 dollari",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hQJqfaIqBtp1foCGnFpjzkxhNu2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "La corona di fuoco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFHT6eXBBHVe4CabxhWkdTk6U8L.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 28,
+      "title": "Azarath! Metrion! Libreria!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9IANDKhB50UuyJp60Vjggho6nsQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "La grande sfida",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjICnKtvJaPhO4fjFvxYKwqAL4h.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Il libro-mostro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e3uoeQr21DTEzEt47jza8oKmncB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Un pianeta particolare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/duO7nmdc2y29HgPfDHaK7as5UPk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "L'isola dei libri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/FV3VY4oBOjd5rBjCBF82MexdkT.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Attenzione ai dettagli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oMttR2QGlngPLcpNMznLfaZkJbT.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "I nuovi uffici",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dVlCduKJqhl3mGR9Wr2bRAczOfn.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 35,
+      "title": "La TV di scorta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6fZkZIwCFRmScVT3kPVHWYB7wVQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "I Teen Titans contro Superman",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cwbOek8ffnXhneIsM0OzgPU1OMr.jpg",
+      "runtime": 22
+    }
+  ],
+  "9": [
+    {
+      "episode_number": 1,
+      "title": "Lo stivale perduto",
+      "overview": "Sticky Joe perde la sua scarpa e la sua ricerca lo porta in un'altra folle avventura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A98MS8NoLFLQ36USEj7n3IIumLn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "L'O.S.H.A",
+      "overview": "I Titans devono pulire la Torre per un'ispezione a sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yMx3F24RdQIwnowKCDXtUpYgFBH.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Finti teenager",
+      "overview": "Quando le vere età dei Titans vengono rivelate, devono pensare e agire come adolescenti per rimanere dei Teen Titans.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ibpbWt4IR4H4Zhsfo1NVYu76K9U.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 4,
+      "title": "Secondi lavori",
+      "overview": "Ispirati da uno spot pubblicitario, i Titans fanno visita al Dottor Light e al Dottor Moon per imparare come guadagnare qualche soldo extra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1HNFkMvM2Fbvr4HTVz9fJmBTCZz.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Il covo di Control Freak",
+      "overview": "Ispirati da uno spot pubblicitario, i Titans fanno visita al Dottor Light e al Dottor Moon per imparare come guadagnare qualche soldo extra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lMIROUpgaK3odkbgDbSYE18N1tQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Il piatto giusto",
+      "overview": "Cyborg e Beast Boy si rendono conto che ciò che ordinano da mangiare in una tavola calda potrebbe avere conseguenze molto più grandi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h6xm1MTu7kvkGzBFaP6bJ1TJsaY.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 7,
+      "title": "La vasca idromassaggio",
+      "overview": "Mentre fanno acquisti al centro commerciale, i Titans partecipano a un concorso per vincere una vasca idromassaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zHZPazGb6kvFK7kwFcRqI8vTmCi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "La fabbrica di pasqua",
+      "overview": "Una gita alla fabbrica di Pasqua sarà un momento magico per i Titans o si tratterà dell'ennesimo scherzo del Coniglio Pasquale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/plroL8wU7WS6qG8gz3m9QmR9OSb.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 9,
+      "title": "Beni immobili",
+      "overview": "Lex Luthor compra l'isola dei Titans e mostra loro come generare entrate passive attraverso il settore immobiliare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJ20lYeYZ5P97IxrnH3cIOmQD6M.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 10,
+      "title": "I guerrieri alati",
+      "overview": "Dopo aver ricevuto una richiesta di soccorso, Robin, Corvina e Birdarang si precipitano ad aiutare i Guerrieri Alati, una società dedicata agli uccelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kAqbS5VQ0USt6vzTHQ2nBxU1fs0.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 11,
+      "title": "Circuito chiuso",
+      "overview": "Robin installa due telecamere di sicurezza per catturare il ladro che continua a rubargli il porridge d'avena per la colazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2AkMwHieoNqMo9rIj8lkvjeqJzZ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Gara tra mamme",
+      "overview": "È la Festa della Mamma e i Titans gareggiano per stabilire chi di loro sia la mamma migliore e meriti tutti i regali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xOueXAxXBVpgRk7Gk1MuccL3nrF.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Club dei fumetti DC",
+      "overview": "Robin organizza un club del libro sui fumetti DC, ma gli altri Titans potrebbero non aver letto i volumi assegnati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4So6OL6mfH6HoloOwl6QLPKRZYO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Un premio prestigioso",
+      "overview": "Robin trova sospetto che i Titans siano sempre candidati a un premio ma non vincano mai, ed è determinato a scoprirne il motivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i6FRSuGWt26xdDVskxwai8ZSCju.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 15,
+      "title": "Uno squalo fuori controllo",
+      "overview": "La giornata dei Titans in spiaggia viene interrotta da qualcosa di feroce nell'oceano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iYxqNuxOUf0WlOetCcfw861OuF7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "La rivincita dello squalo",
+      "overview": "I Titans incoraggiano King Shark a ricominciare a giocare a biliardo, ma prima deve imparare a fidarsi del proprio istinto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nYifywIQ0u6NV9mX08lmHreoC2h.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 17,
+      "title": "Vita in canotta",
+      "overview": "King Shark indossa una canotta e insegna ai Titans tutto sulla \"vita in canotta\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sSDlApQNTbGe3lZoBdemhr5dgDV.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 18,
+      "title": "La gang dei pesci",
+      "overview": "Mentre si trova al lago, Robin si innamora di un pesce femmina e deve scegliere tra lei e i Titans.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zTY8yroDBvKlf0uDEeXlyRfKIos.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 19,
+      "title": "Megalondonte Jackson",
+      "overview": "I Teen Titans si trovano ad affrontare uno squalo preistorico gigante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pzg95josUXGsMMdHIJCEO3W0uuB.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 20,
+      "title": "Un nuovo capo",
+      "overview": "Robin diventa il leader della squadra del Joker in uno programma di scambio di supereroi DC, e viceversa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tnPyklSsw8oILGchhEnpcaZ3nsi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Silenzio",
+      "overview": "I Titans cercano di trasportare il gorilla grigio addormentato che ha distrutto la Titans Tower al bioparco senza svegliarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fGuD0ttJG1EkmDimE5qFwsYLerh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Allerta crimine",
+      "overview": "Robin è pronto a rispondere a un'allerta crimine, ma gli altri Titans non hanno alcuna fretta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/63ym4yEU7wgXxvHLjXc9mZIfvij.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Il salone di bellezza",
+      "overview": "Dopo aver sconfitto Brother Blood, i Titans si premiano con una visita al salone di bellezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xFA9TDUlpdTF01emqT7dZws6eC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Il pixel mostruoso",
+      "overview": "I Titans decidono di non produrre uno speciale di Halloween quest'anno, ma scoprono presto che potrebbero non avere scelta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/62nAn47MiazxfLBfwCyL6ONFPgi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Una gita a Boston",
+      "overview": "Durante un viaggio a Boston, i Titans chiedono l'aiuto di Deadman per andare alla ricerca di una leggendaria zuppa di vongole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1M8P8Irot05lmtjlU1MVW8cDrrG.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 26,
+      "title": "Una città a secco",
+      "overview": "I Wonder Twins insegnano ai Titans il risparmio idrico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xHZzuULVp79koUb9QC6Nw88IRWH.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "L'accademia di Mr. Freeze",
+      "overview": "Beast Boy e Cyborg si travestono da cattivi del ghiaccio all'Accademia del Freddo per aiutare Capitan Cold.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rVSdCdyigCPnKAX2tUBuZo8VItB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Il desiderio di Cyborg",
+      "overview": "Il desiderio di compleanno di Cyborg va storto e tutto si trasforma in torta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ztwdraKMiyhS9pP4HI9O8aG0SCc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Il documentario",
+      "overview": "Uno sguardo dietro le quinte della storia di Teen Titans Go!.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gbqA9LqNrSmiXOH1Pjwp97tkX06.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Persi nella palude",
+      "overview": "I Titans rimangono bloccati nella palude e scoprono la verità sulla Hall of Doom.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nLKAj8jkrdmrVEPQFR6Adun4a2y.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Alla ricerca della Batmobile",
+      "overview": "Dopo una notte movimentata, Birdarang e Batarang devono ripercorrere i loro passi per ritrovare la Batmobile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3lWv1SixXdQ0RvR2BFSaxuTWBMI.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 32,
+      "title": "L'elefante bianco",
+      "overview": "Per riavere indietro i loro regali di Natale, i Titans sono costretti a giocare a \"L'elefante bianco\" (lo scambio di regali al buio).",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AkVc2ZEass0YSoudAGjWZE6q9Dw.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 33,
+      "title": "Il potere del righello",
+      "overview": "Robin insegna agli altri Titans come usare correttamente un righello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/melpVZqJTHYe0CZu6zcedXtzZZY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Eroi di emergenza",
+      "overview": "Per noia, Stella Cometa e Cyborg chiamano continuamente la Hero Hotline per farsi aiutare con i lavori domestici, ma presto arriva un vero allarme per un crimine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rOERh9c76NuIq1Z1DiAeI7fS1MO.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 35,
+      "title": "Mondi alternativi",
+      "overview": "Quando i Teen Titans vengono esiliati negli Elseworlds, cercano un modo per tornare alla linea temporale principale dell'universo DC.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xP6jQRtLQZ5ljkLgchm9HyvsmwR.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 36,
+      "title": "Usali o li perdi",
+      "overview": "Il Monitor cerca di spingere i Titans a usare i loro poteri in modo appropriato, anziché nei modi stupidi in cui li hanno usati in passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9yRMBf000GX2TRci9hNIhMzWNRt.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 37,
+      "title": "Task Force X",
+      "overview": "Stanchi di combattere contro cattivi di basso livello, i Titans cercano Amanda Waller per potersi unire alla Task Force X.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xz1vjoaG2xXYyY504D1GbgLNWKR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Philadelphia",
+      "overview": "Durante una visita a Philadelphia, i Titans uniscono le forze con i Bacon Brothers per fermare la furia di William Penn sulla città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qcIOBHOZqzHSdJlyiGAyu6iAAFH.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 39,
+      "title": "Sapone per il busto",
+      "overview": "La Lega delle Gambe torna per aiutare a fermare il crimine e spiegare l'importanza di lavarsi le gambe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/31fcs40tTl4NYWLldIbBFR6Vuz.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 40,
+      "title": "Scegli la tua avventura",
+      "overview": "Robin, Cyborg e Corvina vengono catapultati all'interno di un libro e devono affidarsi a Beast Boy e Stella Cometa affinché facciano le scelte giuste per riuscire a scappare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gTLktqFWumtWY1sJU4Qho60UXcE.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Viva la coscia di tacchino",
+      "overview": "A eccezione di Corvina, tutti i nostri amici non vedono l'ora di andare alla Fiera Rinascimentale indossando i loro costumi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uB5Aq0HSjKHAUUkEFZl0sXkTDdR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Il Joker vi si ritorce contro",
+      "overview": "Nel tentativo di sfuggire al Joker, i Titans provano a farlo ridere con vari numeri comici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pjp2yCKYAVEiwmJFGR6nQZSPRm7.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 43,
+      "title": "Cavaliere da TV",
+      "overview": "Batman e il commissario Gordon installano una parabola satellitare per poter guardare un'ampia varietà di programmi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8gR4sqqLrUyrThRZ8fngHOEaiP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Tempo di cucire",
+      "overview": "Dopo che il Filo del Tempo viene danneggiato, i Titans viaggiano nel tempo per correggere gli eventi storici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dRyeEywfQoIGcF2TyYp1bGNp7zY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Teen Titans Go! all'officina (Parte 1)",
+      "overview": "Mentre si trovano a Londra per fermare Mad Mod, le armi dei Titans per combattere il crimine vengono danneggiate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cYaFjCrm2D0s59UlDrJSZHr4oiY.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 46,
+      "title": "Teen Titans Go! all'officina (Parte 2)",
+      "overview": "La squadra dell'officina viene spinta al limite mentre ripara l'equipaggiamento dei Titans, permettendo loro di fermare Mad Mod.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nbYmVSxNR3gNa3wbQESdlgKDfUa.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Pesca sportiva!",
+      "overview": "Robin deve imparare i trucchi degli anime dedicati allo sport per sconfiggere un pescatore rivale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s6UNDeX8vs13wDx9MYdb9Vr0ctr.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 48,
+      "title": "Il motivo per cui le cose cambiano",
+      "overview": "I Titans rimangono sorpresi nel constatare che c'è ancora qualcosa là fuori che semina il panico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6aP4WY5K0nfFthUowQXmYElAQh8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Il gioco dei quadrati",
+      "overview": "È Titans contro Justice League in un'edizione DC del famoso quiz show Hollywood Squares, con \"Weird Al\" Yankovic nella casella centrale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nQDE7IW02F6sp8s7eZZWbNau76X.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 50,
+      "title": "La notte comincia a splendere - Vinyl City (Parte 1)",
+      "overview": "Cyborg riceve una chiamata dai B.E.R. per aiutare a ripristinare la Chiave della Città. Break Beat si offre di dare una mano, ma in segreto ruba la chiave; Cyborg deve quindi riunirsi con i Titans e rintracciarla per riaverla indietro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rkE3nEFsz9cNpBerJc84oR9X9w0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "La notte comincia a splendere - Vinyl City (Parte 2)",
+      "overview": "Cyborg ritrova finalmente i Titans, ma prima di poter elaborare un piano per recuperare la Chiave della Città, vengono trascinati in un'arena dove dovranno lottare per uscire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJxy0N7qRXCFOUx18X7eMaOrGsl.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "La notte comincia a splendere - Vinyl City (Parte 3)",
+      "overview": "Break Beat corrompe la Chiave della Città e, prima che i Titans possano fermarla, la usa per infettare l'intera metropoli. Quando i B.E.R. rimangono feriti nel caos, scatenano un gigantesco robot 3D per distruggere la città. Con tutto che crolla intorno a loro, i Titans devono trovare un modo per fermare il robot, salvare la città e annullare la corruzione prima che sia troppo tardi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1eZtQfR4WEkhEmPLL3aUEvbmM98.jpg",
+      "runtime": 11
+    }
+  ]
+}

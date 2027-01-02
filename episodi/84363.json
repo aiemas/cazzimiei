@@ -1,0 +1,162 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "A causa delle restrizioni dovute a motivi di salute, il personale medico di un ospedale rimane confinato a casa. Un gruppo di specializzandi e' chiamato a sostituirli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lJhon57iGrJXmtSD68xWRhntXs3.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Arben Bascha viene chiamato d'urgenza per coordinare i giovani tirocinanti, mentre si indaga sul germe patogeno che ha costretto i medici alla quarantena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/edblcLj7tUAYUqXp47jinS9ae30.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Wagner trasferisce quattro dei suoi pazienti in terapia intensiva. Una scelta che viene disapprovata da Chloe' e Bascha.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sZ2tid97wYuAXNCL7hSAVCXhQi2.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Mentre i rapporti fra Hugo e Alyson si fanno sempre piu' complicati, Chloe' mette a rischio la propria vita e riceve i rimproveri di Simoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A9Sr0LVDvNlN9TKaKgxYYU2C86F.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "La morte improvvisa di un paziente sconvolge il team medico. I giovani specializzandi saranno indagati per l'accaduto. La direttrice Ferrand assume due nuovi sostituti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2GpuRPnqghPbnWJeQp89P7gFz9G.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Chloe', sempre piu' testarda, spinge se stessa oltre il limite. L'arrivo dei due nuovi sostituti comporta il trasferimento di Arben nel reparto di Medicina Interna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8BYbuZEEpQLeFqILOs48L8bLHpy.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Alyson e Hugo fanno delle scoperte sconcertanti a casa di Chloe'. Arben si sente in colpa per non aver mai sospettato nulla del genere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ib1eSFQgJuUQE1fZa5MftQk7ZS.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "La direttrice convoca il team per mettere i medici al corrente delle indagini sul loro conto. Alyson, Hugo e Arben sono con le spalle al muro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rKLXfru42da3vIxuV9SoviONil7.jpg",
+      "runtime": 53
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Mentre nessuno ha piu' notizie di Arben, il resto del team deve gestire un ospedale sovraffollato. La routine e' resa ancora piu' complicata dall'allagamento del Pronto Soccorso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vTRz9LFqg7q4LsxcBj9yGuLSLpF.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un gruppo di persone avvelenate dal monossido di carbonio arriva in ospedale. Tra loro c'e' anche Arben, in veste di soccorritore, che evita ogni contatto con gli ex colleghi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xE4vUcEJeFw8euux6MX9rH5tVj.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "A causa dell'incidente alla camera iperbarica, Hugo viene assegnato all'ufficio di accoglienza dei pazienti. Chloe', ancora in difficolta', non riesce nemmeno a fare una facile diagnosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jXNQCK1pkBKfOcJht71Q35kgGGG.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La morte di un paziente innesca un'indagine interna. Arben cura clandestinamente un paziente, con la complicita' di Chloe'.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aCK6s5w7LQazDcnOct0BPtsy8V2.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Hugo scopre che la signora Marciano era una paziente di Igor e deve informare Olivier Brun. Quest'ultimo offre ad Arben di lavorare al Pronto Soccorso come riserva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uTkuTIZpfEYn2xjZL6um3QBSgRY.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "In seguito all'incidente con la signora Marciano, Brun riorganizza il funzionamento del Pronto Soccorso. Igor cerca di fare bella figura ma mostra segni di stanchezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yT7dLNR6Eg1ZuhnnwaSfnOzOoyt.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Alyson sorprende Arben e Nathalie nel mezzo di una discussione e pensa di aver compreso le ragioni della partenza dell'uomo. Hugo e' sempre piu' preoccupato per Igor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/duTZkInqS96mMeNkVrRSAbWiJ1D.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Hugo trova Igor, privo di sensi, nella camera iperbarica. e' stato un incidente o un tentativo di suicidio? L'ospedale e' sotto shock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2NRkD4zBk04znBHCZgVh8IGuJJo.jpg",
+      "runtime": 55
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cOhJ0thR3zmgux6ECXNa5l5FaSL.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cwShSC82qz9qTr4NN9W7t3FOANP.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pAGoJaiTTD5KErrP6yJaKgcwtqz.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/olbXaS8g7nLg93ipUnIb5SK1rr7.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/YCC9P9My1R9B9Yv4rQLNVhlw7T.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5cHNsPj017SFnpiOjv7yrjSlCbA.jpg",
+      "runtime": 57
+    }
+  ]
+}

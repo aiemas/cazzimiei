@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo il brutale omicidio di due colleghi, il detective Thomas Berg chiede a malincuore aiuto all'ultima persona che vorrebbe coinvolgere: il padre Alfred, ex poliziotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pmiTwU5EIdAbdH5Ir4g4H8TdEJd.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "In seguito a una nuova chiamata d'emergenza in piena notte, un'unità armata raggiunge la periferia di Stoccolma. La presidente del sindacato di polizia fa un ultimatum a Thomas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/59QQCOChEa11PM5GHst0VKkBLtq.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il risultato di una mossa audace rivela una scomoda verità sulla persona sospettata. Thomas deve affrontare un dilemma etico che potrebbe finalmente sbloccare il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5iN6A9wzInAXAy4h0IGDwQ0crQ7.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Alfred intraprende una pericolosa missione per dimostrare una teoria. Thomas si addentra sempre più in una zona moralmente ambigua per proteggere se stesso, suo padre e il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lyukKw5tseuSyWAS2kLHa17RMp7.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Una macabra scoperta nel bosco riporta a una fatidica notte di due anni prima. L'assassino potrà essere fermato prima che altri agenti di polizia siano uccisi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vBogg6NA1y3oX62l9b04Ptdvup8.jpg",
+      "runtime": 58
+    }
+  ]
+}

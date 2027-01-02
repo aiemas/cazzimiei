@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Modellare il cioccolato",
+      "overview": "Gli chef danno vita a illusioni commestibili, come una fioriera con sapori legati alla terra, e si dividono in squadre per creare strutture architettoniche di cioccolato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/buSeVPqTutSMkFkNotcwuRUwp8S.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Dolci illusioni",
+      "overview": "Dal croque madame al cocco al taco ripieno di popcorn al cioccolato, questi dessert creano illusioni. Gli chef imparano a lucidare il cioccolato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mbO36V6xctOwd4mQaFizFNjLWB3.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Cioccolato che cola",
+      "overview": "In preda alla tensione, la classe vota dopo aver rischiato il disastro con un'enorme scultura di cioccolato. Poi Amaury Guichon assegna un compito con parti che scorrono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/DT6XIbu725sMOVmxzdBb7TIwY7.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 4,
+      "title": "Cioccolato appeso a un filo",
+      "overview": "Dopo una vittoria controversa nella gara di pasticceria, gli studenti si dividono in squadre da due per creare una scultura di cioccolato che sfida la forza di gravità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fIQAlBdEVR5aI8UCC7L3CCYRNaW.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 5,
+      "title": "Sorprese dolciamare",
+      "overview": "Una sfida di pasticceria divide la classe in due dopo che Amaury mostra agli studenti come formare incantevoli petali di fiori e un cardine di cioccolato funzionante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1UHjcjezyYlNjVQsq8NPqkp3whE.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 6,
+      "title": "Cioccolato volante",
+      "overview": "Quando le squadre si superano per creare sculture per bambini, alcuni strumenti sconosciuti mandano all'aria la pazienza... ma anche il cioccolato!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qxryqcxYM3e8PciNF25mafQcdxC.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 7,
+      "title": "Dolce come lo zucchero",
+      "overview": "Amaury crea un'incredibile cupola di zucchero con la pellicola, un secchio e aria. Riusciranno gli chef a usare questa tecnica per le loro dolci opere?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kuu3UBdrizLHpXUCSf7e9Tjm0TZ.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 8,
+      "title": "Il primo della classe è...",
+      "overview": "I due migliori studenti si affrontano per creare la più grande scultura di cioccolato finora. L'ultimo compito? Presentare un'opera da dieci e lode a tema preistorico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gplVCI3H9C45zowqFQQw85VcXYm.jpg",
+      "runtime": 42
+    }
+  ]
+}

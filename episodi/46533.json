@@ -1,0 +1,539 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Missione",
+      "overview": "Phillip ed Elizabeth Jennings sembrano una coppia qualsiasi che vive nella Washington degli anni '80. In realta' sono due addestratissimi agenti del KGB con un compito ben preciso; recuperare un disertore e riportarlo in Russia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ylqUbJv2nyhu0h3Gqbuqtj8wdAy.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 2,
+      "title": "L'orologio",
+      "overview": "Phillip e sua moglie ricevono l'ordine di piantare una microspia nell'ufficio di Caspar Weinberger, il Segretario della Difesa. Stan è vicino a scoprire un membro della Soviet Rezidentura che potrebbe fornirgli l'identità degli agenti del Direttorato S.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m6ZbQxDl6Gdx99H8Roh4HIbvz7y.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Per un amico",
+      "overview": "Elizabeth e Phillip scoprono che il loro collega assassinato, Robert, aveva una moglie di cui loro non erano a conoscenza e cercano di scoprire se la donna sapeva della vera identità di Robert o meno. Stan sta indagando sulla morte di Robert e si avvicina sempre di più ai Jenning.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uUppFPeQMK1mA9w4s9EW4tpbb9x.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Colpo di stato",
+      "overview": "Un tentativo di assassinare il Presidente Reagan va all'aria e Phillip ed Elizabeth cercano di far fronte alle ripercussioni all'interno del KGB. Stan intanto sta facendo pressioni sulla sua fonte per scoprire chi è il responsabile dell'attentato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aNjMfNQs3KEUpDDi2SlUJyk9NaU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Intercettazione",
+      "overview": "Un agente in posizione chiave minaccia di crollare sotto lo stress e rischia di portare allo scoperto la rete di informatori del KGB. Philip e Elizabeth sono incaricati di infiltrarsi all'interno del nuovo sistema di comunicazione dell'FBI, mentre sul fronte privato sono costretti ad affrontare uno degli aspetti più oscuri della vita di una spia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tSBeN9r04a4RwBXUhjZ9xESsK7t.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Gioco di spie",
+      "overview": "Una caccia alla talpa all'interno del KGB crea tensione tra Elizabeth e Philip. Intanto il piano di Stan di mettere al sicuro la sua informatrice non fa che aumentare il pericolo in cui si trova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/upwGgvMvN3R4B62jm0ml7urOQV.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Onore e dovere",
+      "overview": "Il matrimonio di Philip ed Elizabeth è messo ulteriormente alla prova quando una missione per screditare un leader polacco pro-democratico, riunisce Philip a una vecchia fiamma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rd7yvNiILluebRaeZvZgFqU4bg6.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Il sicario",
+      "overview": "Elizabeth e Philip sono incaricati di fermare un assassino che sta prendendo di mira degli scienziati americani. Stan e l'FBI sono a caccia dello stesso killer. Elizabeth rimane scioccata quando Grannie le svela la verità su cosa è successo tra Philip ed Irina a New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sgzK5XXwydL5sIH0tVO1GPgnKRO.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 9,
+      "title": "Occhio per occhio",
+      "overview": "Philip ed Elizabeth sono impegnati in una missione di routine che prende una brutta piega e dovranno usare tutto il loro ingegno e abilità per uscirne fuori. L'FBI e Stan intanto sono al limite della tensione dopo la sparizione di un collega.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c2nDOUPDtHlE7gVC02SJWrRCENE.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 10,
+      "title": "Solo tu",
+      "overview": "Stan sta seguendo una pista che lo porta sulle tracce di uno dei membri del team di Gregory. Le azioni di Stan causano la riaccensione di un antico conflitto tra Elizabeth e Philip.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xtOV9ORtsp3RNJ0pt7TvZgcPnzt.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 11,
+      "title": "Guerra segreta",
+      "overview": "Elizabeth rimane colpita da alcuni eventi che stanno avendo luogo a Mosca, spingendola a farsi carico di una missione molto pericolosa che non può portare a termine senza l'aiuto di Philip. I due si trovano in rotta di collisione con Grannie e l'FBI.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wvf5fVWgbGKVrrNiZOOArwXGJo0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Il giuramento",
+      "overview": "Nina confessa di essere diventata una talpa, mentre sia l'FBI che il KGB scoprono indizi importanti che potrebbero condurli a scoprire segreti gli uni degli altri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7PJoBGW0ZJAUGidpohCid67fyWl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il colonnello",
+      "overview": "Philip ed Elizabeth ricevono l'ordine di partecipare a un incontro che potrebbe essere una trappola e i due si trovano di fronte a verità inaspettate sulla loro relazione. Stan si sta avvicinando sempre di più a Philip ed Elizabeth.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2IiBRLZrcpyxcUaJxXSFz2qQggL.jpg",
+      "runtime": 48
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Compagni",
+      "overview": "Elizabeth si è ripresa dalle sue ferite, e si getta a capofitto in quella che dovrebbe essere una missione di routine con Philip.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9qaR9W29MyMFH3wTJHaU9BMCO3z.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Rischi del mestiere",
+      "overview": "Mentre Philip indaga sulle conseguenze della difficile operazione appena conclusa, Elizabeth rimane casa, preoccupata per la famiglia, fino a che non riceve una misteriosa richiesta di soccorso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yIiMzcJeV9Q0m1sSY9UJMEwVT4w.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Soli",
+      "overview": "Dopo aver completato una missione con diversi problemi, Phillip si pone delle domande sul livello di preparazione di Elizabeth. Anche Paige si interroga su sua madre. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6XHD9n28F0BaU9jLT2U2ZpvDJwy.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "L'oppio dei popoli",
+      "overview": "Proprio quando sono Phillip ed Elizabeth si convincono di poter stare tranquilli, un vecchio amico e compagno torna per complicare le loro vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5p6WVVCQAaAEPWOBno0NIRQvW9f.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "L'accordo",
+      "overview": "Mentre Phillip cerca di rimettere ordine dopo l'ultima missione, lui ed Elizabeth vengono assegnati ad un nuovo responsabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zFy3rUKQvxtPbs9tpui5QsjIBaN.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 6,
+      "title": "Dietro la porta rossa",
+      "overview": "Un ufficiale di Marina diventa il punto focale della nuova missione di Phillip ed Elizabeth, e la principale minaccia alla sicurezza della loro famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nM4sxjUFIyonZNPaL2c6hw1L3gN.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Arpanet",
+      "overview": "Un agente del KGB, Charles Duluth, aiuta Phillip ad accedere alle comunicazioni del Governo americano, grazie alla sua conoscenza di un nuovo strumento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zYpV6XYSZ3ZQaT2bvImVO4yVbe5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "La macchina nuova",
+      "overview": "Elizabeth e Pillip si trovano a dover gestire delle spaventose e inaspettate svolte delle circostanze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ciUwCRMnDr6vR6L9H4b0HDrvVm5.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 9,
+      "title": "Aquila marziale",
+      "overview": "Una missione a lungo studiata da Elizabeth e Pillip prende una piega drammatica: le loro vite verranno sconvolte, in modi differenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jFamZKzs8SI7ZutKIP77Qt83Aur.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 10,
+      "title": "Doppio gioco",
+      "overview": "Durante un'operazione di vasto respiro internazionale, Phillip si trova a dover chiedere aiuto e assistenza ad Annelise.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/djNXFMHEnweE8yBtkjr3v4ZA5SY.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 11,
+      "title": "Possibile tradimento",
+      "overview": "Mentre Elizabeth fa una scoperta scioccante su Kate, Phillip cerca contatti per avere informazioni su una nuova tecnologia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1UouBqM74GuEJCi91mxBfDkwbTi.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 12,
+      "title": "Scelte obbligate",
+      "overview": "Con Larrick che si avvicina, Elizabeth si affretta ad \"esfiltrare\" Jared, mentre Phillip prepara Fred per una missione cruciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3yjXiNiTL8Vo1UPoa0dr3DKsPTs.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "Echo",
+      "overview": "In questo finale della seconda stagione: Il futuro di Nina si trova nelle mani di Stan. Intanto Paige e Henry vengono messi al sicuro, mentre i genitori cercano di portare a compimento la loro missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2736zQ4a0r3PpJtJ3rqCV0UfO0g.jpg",
+      "runtime": 49
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Madre e figlia",
+      "overview": "Philip ed Elizabeth non si trovano d'accordo sul modo di gestire gli ordini del Centro e la tensione fra di loro è latente. Quando Elizabeth perde delle informazioni chiave, Philip arruola Annelise per una missione dall'esito inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qwWgnbuxq9RcEhC8P5RZWmZbWD0.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "La valigia",
+      "overview": "Elizabeth e Philip insieme devono far fronte a una missione non andata a buon fine, ma faticano a conciliare le loro contrapposte ideologie. Stan accoglie in America un disertore sovietico di nome Zinada. Nina si ambienta alle nuove modalità di vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wt7TghhSUbrEjhYHo438ulq4jjx.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Casa in vendita",
+      "overview": "Per Elizabeth e Philip il pericolo aumenta, man mano che si avvicinano alla cerchia ristretta della C.I.A. afgana. Stan controlla Zinaida; l'agente Aderholt sfida l'agente Gaad in un'operazione strategica; Arkady incarica Oleg e Tatiana di raccogliere informazioni di intelligence altamente riservate; Martha propone a Clark di cambiare stile di vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pUVjpUUAxrk7SHbRsPlQ5YlrazJ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Guerra fredda in famiglia",
+      "overview": "Durante la sua attività Philip affronta una questione morale. Cresce l'attrito fra Philip ed Elizabeth. Stan sviluppa una teoria che ha serie ripercussioni sulla sicurezza nazionale. Per il suo compleanno, Paige ha un desiderio sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/VYyO96f2yEwWqhXzntk6P4UtNK.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "La coscienza",
+      "overview": "Philip si destreggia fra le molte donne nella sua vita mentre Elizabeth mette in atto misure drastiche per portare a termine una missione. Stan insiste sul piano di salvare Nina con l'aiuto di un improbabile alleato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gSewMPXUVsKxVStMCAOezS4mRup.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Rinato",
+      "overview": "Gabriel ha informazioni sorprendenti. Elizabeth prende in mano le redini della famiglia. Stan riceve sconvolgenti notizie sul suo passato e cerca conforto in Sandra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nDIvexrzVl5mIdEQBFmVF5dxRRX.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Walter Taffet",
+      "overview": "Un nuovo segreto di famiglia pesa su Philip ed Elizabeth, mentre si occupano degli interessi del KGB in Sud Africa. Stan ha problemi sia al lavoro che a casa. Martha affronta scioccanti sviluppi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hjM2yw9baOmL82vENpFTWhlkrR3.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 8,
+      "title": "Cessione",
+      "overview": "Il matrimonio di Martha e Clark vive la prova più impegnativa di sempre. Mentre si intensificano le pressioni su Philip, Elizabeth si rivolge a Gabriel per una difficile richiesta. Nina riceve un nuovo incarico che la riconcilia col passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yhXqUrw6ImEzaqumJ5BDMJmuPEC.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Il cacciatore di androidi",
+      "overview": "Philip ed Elizabeth vanno incontro ad un effetto collaterale inaspettato. Stan ed Oleg preparano un rischioso piano per contribuire a salvare Nina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eJrHqkVcStlnVDAbQqZhFo5hWOn.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Stoccata",
+      "overview": "Philip ed Elizabeth elaborano un piano riguardante i Mujahideen alla C.I.A. In casa Jennings la tensione è alle stelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hBYPP0mZqVsogLF5kauhAnUdX6U.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 11,
+      "title": "Una giornata di Anton Baklanov",
+      "overview": "Le vite lavorative e personali di Philip ed Elizabeth entrano in collisione in modo nuovo e pericoloso. Nina si sforza di immaginare i suoi prossimi passi. Arkady affida ad Oleg e Tatiana un'operazione dalle possibilità incerte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nV80pBWaSWd9YBIeATi5hanXbKr.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Sono Abassin Zadran",
+      "overview": "Martha ha un ospite inatteso. Philip ed Elizabeth si lavorano un tremendo comandante Mujahideen. Paige agisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a7enLoV7Gec9fsolJQqaQEuitU7.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "8 marzo 1983",
+      "overview": "Elizabeth e Paige fanno un viaggio che le porta in un territorio infido. Reduce da una missione che lo ha molto coinvolto emotivamente, Philip fa fatica a trovare conforto. Il piano di Stan per salvare Nina ha degli sbocchi imprevisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pReXT7If3qnsKeOdCbww15J6NLx.jpg",
+      "runtime": 50
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Armi biologiche",
+      "overview": "Ripartendo dal finale della serie precedente, la prima della stagione 4 di The Americans vede Philip ed Elizabeth impegnati con le conseguenze di tutto ciò che hanno provocato. Cosa succederà quando la polizia verrà a sapere del suicidio di Gene? Come reagirà il Pastore Tim quando scoprirà che sono spie russe? E loro sapranno gestire una nuova e pericolosa missione di armi batteriologiche?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xL96Mx2SUCgyJoj58xFAeLbIF9X.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Il pastore Tim",
+      "overview": "Philip cerca sempre più disperatamente di liberarsi di un pacchetto delicato e pericoloso mentre le tensioni famigliari in casa Jennings raggiungono il culmine quando Paige condivide un suo segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4nV9w2VinBePArosBWDBqNpqe0h.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Contagio",
+      "overview": "Paige affronta i nuovi fardelli legati ai segreti della famiglia, mentre Philip ed Elizabeth lottano per proteggere la loro copertura senza distruggere la propria figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ski5mn8ySPJWUkV2t9pk2phAfzQ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Cloramfenicolo",
+      "overview": "Una falla in una missione costringe Philip, Elizabeth, William e Gabriel a confrontarsi col proprio patriottismo... e la propria mortalità. In Russia, per diventare migliore, Nina rischia la vita?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2MPNy7YTpMDta36NXNhb48ebxo3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Clark, dove sei?",
+      "overview": "Philip deve fare i conti con la sua vita con Martha e fare una scelta terribile senza ritorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c0vBrv5z65A9TcCu9NRwpGTuuTc.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "La talpa",
+      "overview": "Martha deve affrontare la verità che ha sempre negato e la sua vita potrebbe cambiare. Uno sviluppo nel lavoro di William costringe i Jennings a valutare le conseguenze di una guerra batteriologica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pBHZZT4707Q6ypTCT39ZiBAnXmb.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Via per sempre",
+      "overview": "Il KGB e l’FBI gareggiano entrambi per trovare un agente vitale... si stanno giocando tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/btM5mJEqyALHgA8V6uEgH1kHBSL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il magico David Copperfield V - La sparizione della Statua della Libertà",
+      "overview": "I Jennings si avvicinano al punto di rottura quando sia Philip che Elizabeth devono affrontare degli agenti leali. Riusciranno a mantenere intatti il loro patriottismo e la salute mentale?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rt0jllvXxUbcGg4NWyOM30AyXVx.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 9,
+      "title": "Il giorno dopo",
+      "overview": "Va in onda la prima di The day after che mostra i pericoli e le conseguenze della guerra fredda. Con questa consapevolezza, Elizabeth riuscirà a portare in fondo la dolorosa operazione di “Patty”?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/91rsUF2oPl8oa45tMHMM6qI1TLv.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 10,
+      "title": "Nanerottoli",
+      "overview": "Quando l’indiscrezione di Paige minaccia di tornare a galla e distruggere la famiglia, Philip ed Elizabeth sono in difficoltà e Paige si trova a dover rivalutare chi sono davvero i suoi genitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9bfQO613bV7n9rkaeqTloqZryKm.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Cena per sette",
+      "overview": "Elizabeth compie gli ultimi passi di un’operazione molto personale... ma a che prezzo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yLYRGZK9j41QAxhoafCkShZF2DW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Legittima difesa",
+      "overview": "Mentre Paige affronta il trauma dell’ultimo episodio, vede la madre sotto una nuova luce... e scopre di aver ereditato il talento dei suoi genitori. Oleg ha raggiunto il suo punto di rottura con Stan?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d9zBz8f5j0BtwTGwmSgrm5hFQrQ.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 13,
+      "title": "Persona non grata",
+      "overview": "L’esplosivo finale di stagione vede Philip ed Elizabeth impegnati in una rischiosa corsa contro l’FBI per recuperare un pacchetto pericoloso. Ce la faranno? E Paige seguirà l’attività di famiglia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ulq5BNZjSh23v1demjRHpFv2UD8.jpg",
+      "runtime": 53
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Distese ambrate (di grano)",
+      "overview": "Mentre Philip ed Elizabeth lottano per arginare i rischi della relazione di Paige con Matthew Beeman, il Centro li manda in una missione diversa che porterà la famiglia e il matrimonio al limite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2lXu1W6JBspLUmKc9NWB94MblmU.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Contaminazione",
+      "overview": "Stan e Oleg lottano con le dure conseguenze della loro storia complicata, mentre Philip ed Elizabeth devono affrontare una nuova missione dalle implicazioni devastanti per il loro Paese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h9HOb4zsi9kK31B88fmyGGsEUmC.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Insetti",
+      "overview": "Philip ed Elizabeth illustrano meglio a Paige l’attività, ma quando un’operazione prende una piega inaspettata sorgono altre domande. Intanto, un pacchetto delicato mette a rischio Oleg nel suo Paese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j0IHHw679H6r0TzZCdp3za20gyY.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Cos'è che non va con il Kansas",
+      "overview": "Philip ed Elizabeth hanno degli scrupoli su una missione, mentre un fantasma del passato di Philip provoca danni imprevisti. All’FBI, Stan fa un gioco che potrebbe sconvolgergli la carriera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/amU5jXMuzcOa629dbDemL5HYMl4.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Lotus 1-2-3",
+      "overview": "Philip ed Elizabeth scoprono una cosa sorprendente su Henry e qualcosa di terribile su un’operazione passata. Stan forse si sta innamorando, ma Philip si chiede se non ci sia qualcosa di più oscuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hxuTrnL9hrhdZPa8H5HDry3y8iK.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Ibridi",
+      "overview": "Gabriel sorprende i Jennings con un annuncio e una rivelazione sul passato di Philip. Stan e Aderholt attirano una mosca nella tela e Oleg e Ruslan tendono un’imboscata al loro primo sospettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Pt3rBwxBVI9Jd10jttezQY2WF5.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 7,
+      "title": "La commissione per i diritti umani",
+      "overview": "Paige è sempre più invischiata nel mondo dei suoi con gravi tensioni con Matthew. Gli adescamenti di Philip ed Elizabeth prendono una piega sorprendente e Stan fa i conti col suo bluff all’FBI.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4GeUmwfqbqLiQzzWv2QDvLdKhGY.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "Addestramento",
+      "overview": "Un segreto avvicina Elizabeth e Paige, mentre a Mosca i segreti personali di Oleg ne faranno un sospettato del KGB. Una nuova svolta nell’operazione Morozov crea un’opportunità che cambia tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dG9Xa617Yxg4sblyHdvESflz6k6.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 9,
+      "title": "La casa del pancake",
+      "overview": "Philip ed Elizabeth sono destabilizzati dalla piega che prendono le cose con Tuan. Intanto Henry fa una proposta sbalorditiva e Stan ha uno spiacevole incontro con la vedova di Frank Gaad.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lkthej1OgveBuC7swJ4BVKdfxzL.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 10,
+      "title": "Camera oscura",
+      "overview": "La curiosità di Paige porterà Philip ed Elizabeth a fare una scelta che può distruggere per sempre il loro equilibrio. Il reclutamento di Sofia da parte di Stan e Aderholt dà subito i suoi frutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c2FCOhVzN2BzqWbUbFUPq0kbOs2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Il dubbio",
+      "overview": "Una missione a sorpresa del Centro divide Philip ed Elizabeth, precipitandoli in un momento di crisi profonda. Stan fa fare a Henry un giro dell’FBI, ma vedrà forse troppo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kCP9eSri8XBkjmCGP7pleTyQlAK.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Madre Patria",
+      "overview": "Mentre Philip ed Elizabeth sono alle prese con una decisione epocale, Tuan prende le redini dell’operazione Morozov. Tornato in Russia, le ricerche di Oleg collidono con il sistema sovietico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gHDevKNhfYH9JjCvIbvIXI38bLq.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 13,
+      "title": "La divisione sovietica",
+      "overview": "Il finale di stagione mozzafiato di The Americans vede Philip ed Elizabeth impegnati in una corsa contro il tempo per salvare una vita, mentre Stan affronta un futuro incerto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/khGb9rdvRZkmSIEZMTOFHWgiKKW.jpg",
+      "runtime": 58
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Il summit",
+      "overview": "La 6° stagione di The Americans è ambientata nell'autunno del 1987. Si profila un summit per il controllo delle armi ed Elizabeth è spinta al limite di se stessa, come non mai. Nel frattempo, Philip si concentra sulla gestione della nuova agenzia  viaggi – finché un visitatore inatteso fa una richiesta inquietante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/icD0u0tg7EcIKPAFppcMcWtSJMk.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Tchaikovsky",
+      "overview": "Mentre Philip affronta un problema all'agenzia viaggi, Elizabeth deve trovare una sua vecchia fonte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8yQjEy2mzP7UrDCXQKGjJDMFYPk.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Asilo politico",
+      "overview": "All'indomani di un'operazione dall'esito disastroso, Philip ed Elizabeth litigano su come gestire le cose con Paige. Nel frattempo, Stan cerca di limitare i rischi che corre Sofia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xNWdFa5dsphuhf7Ap5FOZPXnvJ5.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Il signore e la signora Teacup",
+      "overview": "Dopo aver preso in carico una nuova missione, Elizabeth deve avvicinarsi quanto possibile a un negoziatore sovietico. Intanto Philip condivide delle sconvolgenti novità con Henry.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v7zdsUJu4u3zXxbQgPXZbsC6mRS.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "La Grande Guerra Patriottica",
+      "overview": "Mentre l'appuntamento con il summit si avvicina velocemente, Elizabeth chiede l'aiuto di Philip per una missione che potrebbe cambiare le carte in tavola nei rapporti tra servizi segreti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gEvgyAaRyxXAojrStngVoYYgnbz.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Rififi",
+      "overview": "Un incarico improvviso allontana Elizabeth dalla famiglia in un momento di importanza cruciale. Intanto, all'FBI, Aderholt è costretto a rivolgersi a Stan per una questione urgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f9Js4cnFIwNRKTgGwI3POyeyeSp.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 7,
+      "title": "Harvest",
+      "overview": "Philip è costretto a raggiungere Elizabeth a Chicago, per aiutarla a completare la missione. Intanto, i sospetti di Stan stanno aumentando...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lmrC9AyZqiQBVr0DIehJ74Ubzcz.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "Un passo indietro",
+      "overview": "Philip rivela ad Elizabeth il suo legame con Burov, e lei usa il giovane per avere informazioni su un importante incontro dopo che il piano originale è fallito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8oK5OfWgBVHtjCDB9kwazAusphT.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 9,
+      "title": "Jennings, Elizabeth",
+      "overview": "Elizabeth fa una scelta di campo, prendendo posizione nello scontro interno al soviet. Nel frattempo i dubbi di Stan riguardo a Elizabeth e Philip sono ormai quasi certezze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zWpf3yWmvSJ1bVr5YY7pNNmegpb.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 10,
+      "title": "START",
+      "overview": "Nell'ultimo episodio della serie, l'intera famiglia Jennings prende una decisione che cambierà la vita di ognuno per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mdapTMpjqll44TfqbH0nRz5KNuF.jpg",
+      "runtime": 71
+    }
+  ]
+}

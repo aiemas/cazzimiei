@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il pilota",
+      "overview": "Il volo MH370 della Malaysia Airlines con destinazione Pechino scompare dai radar poco dopo il decollo. I primi sospetti ricadono sul pilota.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vx9Ylro3BDDzAUBxbFdHgNmtEH7.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Il dirottamento",
+      "overview": "Quando un secondo aereo della Malaysia Airlines è coinvolto in un disastro, il giornalista Jeff Wise cambia idea sul volo MH370 e suggerisce una nuova, controversa teoria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fuWV3F7XNVrurq2lRFJSMrHVS3Y.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "L'intercettazione",
+      "overview": "Il ritrovamento di possibili detriti del volo MH370 non fa altro che sollevare ulteriori interrogativi. Emerge una nuova teoria che coinvolge un carico sospetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fSVpbTb2TbsSx5qoxYJ0VCzyXiv.jpg",
+      "runtime": 56
+    }
+  ]
+}

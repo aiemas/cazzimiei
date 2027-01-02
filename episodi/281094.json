@@ -1,0 +1,62 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nel primo episodio, Alessia Marcuzzi, la boss dell'agenzia di bodyguard, spiega ai 3 team di comici le regole del gioco: ogni team scorterà un VIP lungo il Red Carpet senza fargli mettere un piede fuori dal tappeto. Il primo team dovrà scortare Elettra Lamborghini, uno dei tre bodyguard si ritroverà ad affrontare una delle sue più grandi paure.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fphwXyfUVSAPb2ymm7RkjDUz65H.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Nel secondo episodio toccherà al secondo team scortare un VIP lungo il tappeto rosso. Quello che non sanno è che il VIP da scortare è Cristiano Malgioglio. Riusciranno a superare dinosauri danzanti, palle giganti e haters molesti?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r5IFMQmYpzSBBEAUQ1V8i7HF29D.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Nel terzo episodio l'ultimo team scorterà lungo il Red Carpet una VIP stellare: Valeria Marini. A fine puntata scopriremo i due team che hanno completato il Red Carpet nel minor tempo, al netto delle penalità, e che quindi accederanno alla puntata finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9oSgBb1Xoizkn89n1uj6FBuYFME.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Nella quarta e ultima puntata i due team migliori affronteranno nuovamente il Red Carpet con due VIP diverse: Melissa Satta e Giulia De Lellis. Il percorso sarà lo stesso per entrambi i team. Chi impiegherà il minor tempo possibile, sarà il team vincitore della prima edizione di \"Red Carpet - Vip al tappeto\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z8mvEpBhYASceWRoKQDK8VNKfca.jpg",
+      "runtime": 39
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nel primo episodio di Red Carpet - Vip al tappeto Alessia Marcuzzi, la boss dell'agenzia di bodyguard, accoglie i 3 nuovi team di comici e ricorda le regole del gioco: ogni squadra scorterà una VIP lungo il Red Carpet senza farle mettere un piedi fuori dal tappeto. Il primo team dovrà scortare Flavia Vento affrontando wrestler minacciosi, discese ardite e soprattutto tanta, tanta, tanta acqua!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jLlJ9ibMPBgBjJdZPOMhrKHkEiU.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Nel secondo episodio di Red Carpet sarà un nuovo team a scortare la diva Pamela Prati lungo il tappeto rosso. Fra equilibrismi, arrampicate e haters dispettosi, la diva e i tre bodyguard riusciranno a raggiungere intonsi la limousine che li attende?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8KKe0KlArHSINGBBsr37tkIIzA.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Nel terzo episodio l'ultimo team in gara scorterà lungo il Red Carpet la divina Alba Parietti. Dovranno percorrere tunnel spaventosi, difendersi da bolle minacciose, ma soprattutto affrontare ataviche paure. A fine puntata scopriremo i due team che avranno completato il Red Carpet nel minor tempo, al netto delle penalità, e che accederanno quindi alla puntata finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/szskeVH5Eai1HC1A1tzP7iR1o3W.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Nell'ultima puntata i due migliori team affronteranno ancora il Red Carpet con due nuove VIP: Federica Nargi e Giulia Salemi. Il percorso, diviso in tre manche, sarà lo stesso per entrambi i team, ma ad attenderli ci saranno nuovi ostacoli. La squadra che impiegherà meno tempo sarà la vincitrice della seconda edizione di Red Carpet - Vip al tappeto. Chi conquisterà l'ambito Piccione d'oro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/unCpg5CsN2KEkmKymqAQFPvc3gH.jpg",
+      "runtime": 44
+    }
+  ]
+}

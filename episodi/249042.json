@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "La polizia sfonda la porta della casa dei Miller. L'adolescente Jamie è arrestato e portato in centrale per essere interrogato, ma sostiene di non aver fatto nulla di male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5h4BocxrJG4UVfsX0cdI3QCUyoK.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La polizia cerca risposte e l'arma nella scuola di Jamie, ma non riesce a ottenere alcun indizio dai suoi amici, finché il figlio dell'ispettore Bascombe non si offre di aiutarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uZ8QDoszwxM68WgPgjHfqTCZWZB.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Jamie incontra una psicologa. All'inizio è riluttante a parlare, ma poi confessa i suoi complessi sentimenti nei confronti di Katie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tx6jUngouwZxnVQDmz34bw24IQN.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "I Miller cercano di festeggiare il compleanno di Eddie come se tutto fosse normale. Ma una serie di eventi sconvolgenti minaccia di spingere la famiglia oltre il limite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bVi6fXdsj2GXTJda563OfNJ1axQ.jpg",
+      "runtime": 61
+    }
+  ]
+}

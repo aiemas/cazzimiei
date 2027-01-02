@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Assassinio sulla 42a strada",
+      "overview": "Luci brillanti nella città della paura: a Times Square nel 1979 la polizia trova una \"camera d'albergo uscita dall'inferno\" con all'interno due cadaveri di donne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jphlTd55fqA6ikkJFoZ2vy0e11U.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Il terreno di caccia perfetto",
+      "overview": "Dopo un altro orribile assassinio, i poliziotti parlano con alcune prostitute e controllano i loro clienti. Intanto nel New Jersey avvengono omicidi stranamente simili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vR51mZXklcygVcVCFaMCYYLjOGT.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "La fine di un'era",
+      "overview": "Dopo la fuga di una donna interviene la polizia del New Jersey. Gli agenti di New York collegano i pezzi mentre si rinvengono alcuni trofei. Una figlia cerca risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5i87nxLVAN5OirkrLm9wEze8JaV.jpg",
+      "runtime": 51
+    }
+  ]
+}

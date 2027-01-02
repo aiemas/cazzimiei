@@ -1,0 +1,733 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La macchina della conoscenza",
+      "overview": "Un misterioso milionario Finch, si avvicina a John Reese, un operativo della CIA che è creduto morto e gli offre la possibilità di farlo diventare una sorta di vigilantes sponsorizzato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8MVJ0T87OA4GpiaiqCSE0AyvfGU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Una voce dal passato",
+      "overview": "La Macchina individua un individuo deceduto come possibile persona d'interesse e questo porta Finch a ripercorrere i passi che lo hanno portato a costruire la Macchina e a scoprire come sia possibile che l'errore si sia verificato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vhAYdUkepQuRS2clnS5mjlSRCT8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il reduce",
+      "overview": "Reese va sotto copertura per scoprire la minaccia che circonda la nuova persona sulla lista di Finch : un giovane veterano dell'esercito  di nome Joey Durban.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iRXOTHZwkrP7Q0qtb0hsITPww1p.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Cura te ipsum",
+      "overview": "La Macchina indica la dottoressa Megan Tillman, una promessa nel campo della medicina e Reese comincia a sorvegliarla per scoprire quale pericolo sta correndo. Intanto Fusco sta scappando dal cartello dei Torero che sono alla ricerca dei soldi rubati dal partner di Fusco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fuNRB4L87YUlAxvSLJIzHCG3BfE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il giudizio",
+      "overview": "Reese e Finch devono proteggere il giudice Samuel Gates che non vuole avere niente a che fare con le loro attività extra legali, anche se questo potrebbe costargli la vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/JYScXmS1Gq0henpyHhPDxgUO4u.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Corruzione",
+      "overview": "Reese sta lavorando come autista per il nuovo soggetto, una donna molto affascinante che però fa degli affari poco puliti. Intanto Carter indaga su un omicidio collegato alle prove rubate per il caso Elias.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c6cqjYzddSC8NsGrAgpqNT0d94X.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il testimone",
+      "overview": "Reese e Finch aiutano un insegnante scolastico che è stato preso di mira dalla mafia dopo che ha assistito a un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iH33sF4Tu4tWplkuci2RU8heRb1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Oltre il muro",
+      "overview": "Reese e Finch scoprono che le loro conoscenze tecnologiche non sono di molto aiuto quando si tratta di proteggere la nuova persona, un uomo che ha delle connessioni con spie risalenti alla Guerra Fredda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g4MX2dTWtS9fWj5jdXjUN7ocmvt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Gli occhi su Carter",
+      "overview": "Reese, Finch e Fusco devono proteggere il Detective Carter senza farsi scoprire e senza svelare le loro vere identità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yfOf7Af8EN50Qq6PqFPUc4OdJQG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Quattro numeri",
+      "overview": "Reese e Finch devono fare gli straordinari quando la Macchina elabora i nomi di quattro persone. Carter è ancora alle prese con le conseguenze del recente attentato alla sua vita. Il passato di Reese si rifà vivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s5NO0uTgkzA5bB5LBrracqhdRnh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Super",
+      "overview": "Carter si sta avvicinando sempre di più a Reese e Finch i quali stanno investigando su un nuovo caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mTePkp0VsiH2lyTaZSf5q2FN76B.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il passato alle porte",
+      "overview": "Carter incontra Reese per la prima volta e le chiede di aiutarlo a trovare il loro prossimo obiettivo, una giovane avvocatessa che è finita su una brutta strada e corre il rischio di rimetterci la pelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c3IJzqQNQ4JxoFbEeNNqew7OP3A.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il sistema violato",
+      "overview": "La Macchina da a Reese e Finch il numero di un uomo, un povero disperato che ha raggiunto il limite e per trovarlo devono chiedere aiuto a una persona che hanno aiutato in passato, Zoe Morgan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8VJpN8FeK0jw6D5VSBzhj4gmfHY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Il lupo e l'agnello",
+      "overview": "Reese e Finch si occupano della nuova persona che la Macchina ha predetto, un teenager il cui fratello è stato assassinato da poco. Finch è preoccupato perchè pensa che Will, il figlio del suo partner deceduto, si sta avvicinando troppo alla verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdDCJMdWai2cA7IrRhot5yKypSO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Codice blu",
+      "overview": "Reese si infiltra in una gang di trafficanti in modo da proteggere l'ultima persona indicata dalla Macchina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6drPQk1qphyeuYlTVZAbNEkYubv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Rischio",
+      "overview": "La nuova persona di cui si devono occupare è un giovane che si occupa di transizioni economiche e rimane coinvolto in una truffa da svariati milioni di dollari. Reese deve far finta di essere un ricco investitore per risolvere il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v35br6tfncYCr2BMfLOadk35wm3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "La piccola Leila",
+      "overview": "Reese e Finch si ritrovano a occuparsi di un neonato di sei mesi indicato dalla Macchina come prossimo obiettivo. Carter intanto comincia a mettere in discussione la sua alleanza con loro dopo che Elias si fa vivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ovElRVhpRQZKLTFcImQ8tIVGmgm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Crisi d'identità",
+      "overview": "Reese e Finch scoprono che la loro prossima 'persona' non ha impronte digitali e conduce una doppia vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mI8TFAw6EpIkMnGldzH2aQqJ4bV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "I capifamiglia",
+      "overview": "Finch e Reese scoprono che i prossimi cinque numeri sono corrispondenti ad altrettanti boss del crimine di New York e si rendono conto che Elias sta mettendo a punto un piano per il completo controllo della criminalità organizzata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uPQ5PfryHDQLUQ548RoqCogK7gp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "La legge del più forte",
+      "overview": "La Macchina espelle i nomi dei cinque rappresentanti delle famiglie criminali più influenti di New York e Reese e Finch sospettano che Elias intenda sbarazzarsi della competizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z4iibW5CnngJMuD31lXXN2SzmNN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Il rischio dei ricordi",
+      "overview": "E' il compleanno di Reese e Finch decide di regalargli una giornata di vacanza, specie per evitare che si occupi dell'ultimo caso, che potrebbe risvegliare ricordi dolorosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dinWeTxYPnkthEv2VYOv0bsp7zd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Niente buone azioni",
+      "overview": "La nuova persona che bisogna proteggere è in pericolo a causa della sua eccessiva curiosità, specie quando si ritrova coinvolto in una cospirazione governativa. Reese intanto scopre qualcosa del passato di Finch.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/greH8aLDI3BASbOoO5BC5o7xEQx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Apoteosi finale",
+      "overview": "Reese rimane intrappolato con la persona segnalata dalla Macchina in una parte della città pesantemente sorvegliata e deve affidarsi all'aiuto di Finch, Carter e Fusco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Sqd6gKoIA58ry0o2a1SvzUnjiQ.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il piano di emergenza",
+      "overview": "Reese e la Macchina uniscono le loro forze per rintracciare Finch che è stato rapito dal misterioso Root.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9oiwfvn1jUX654zx3FRrv6pLu7b.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Cattivi geni",
+      "overview": "Reese sta indagando su un vecchio caso e si avvicina sempre di più a Finch e al suo rapitore, Root.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b0uii3y1gVA9NOXAaxQL2OZITHz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "La figlia del console",
+      "overview": "Finch è di nuovo nella Biblioteca mentre Reese ritorna sul campo per affrontare il suo caso più difficile, proteggere la figlia di un diplomatico brasiliano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/62Y158LcTFWkzIZ4Vg4LWDxAngQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il killer",
+      "overview": "Reese e Finch sono presi in un conflitto morale quando la Macchina tira fuori il nome di un mafioso che necessita protezione. Cosa fare? Agire secondo i loro parametri come fatto fin'ora o lasciare che il karma segua il suo corso facendo giustizia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3OJNYFZ8Vxy2oEYedHCRks6hV87.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Prima pagina",
+      "overview": "Reese si sta occupando della protezione di una giornalista, ma gli riesce difficile farlo senza suscitare la sua curiosità e diventare anche lui uno dei suoi reportage.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/st95v0WTg4VKxFT1ciJKL2b8ToG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Un uomo normale",
+      "overview": "Reese sta lavorando sotto copertura in un quartiere apparentemente idilliaco per occuparsi dell'ultima persona indicata dalla Macchina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mzcvXHYcaEbRpQC1DRHTNz1FOFs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Momento critico",
+      "overview": "Reese e Finch si occupano della protezione di un dirigente, che deve sottoporsi a una procedura chirurgica segreta, e della moglie del chirurgo in questione, entrambi in pericolo per via di un ex agente dell'MI6 e di un gruppo di ex agenti dell'SAS.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tV8YWWtzWbH4FDHYWE0ZzGGhTk6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Fino alla morte",
+      "overview": "Il team stavolta avrà molto da fare visto che la Macchina ha indicato non una ma ben due persone, un uomo e sua moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fqGEZIUtdvjScT4Key26XTMN1FY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Taxi driver",
+      "overview": "Finche e Reese sono messi a dura prova nel caso riguardante un tassista di New York, il cui assassino potrebbe essere chiunque dei suoi clienti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ktq1ipee8Dah2Xskz0R3XaEAqX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Fine del gioco",
+      "overview": "L'ultimo caso di Reese si trasforma in una faccenda personale quando scopre che la persona che deve proteggere è la sorella di un soldato caduto sul campo di battaglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bHAtb3ZD9Ojywh3g4uO8empBmOv.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Il giorno fatale",
+      "overview": "Mentre sta lavorando sotto copertura nel ruolo di insegnante supplente, Finch protegge un giovane genio che gli ricorda sè stesso. Carter è alle prese con un pericoloso incarico per l'FBI.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2IuoD5G2iv92UbyuqQHZ1Ec5ubb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il dilemma del prigioniero",
+      "overview": "Carter è impegnato in una guerra di astuzia con l'FBI per far sì che Reese riesca ad evitare l'agente Donnelly. Reese intanto è alle prese con nemici vecchi e nuovi, mentre il detective Fusco è costretto a lavorare da solo mentre cerca di proteggere la top model Karolina Kurkova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lEYOpIRts7bBlu4sFifpp0Gqbw5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Calcolo della mortalità",
+      "overview": "Reese viene rapito da una persona del suo passato che sta organizzando un massiccio e letale attacco nel cyber-spazio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/delGJiGicbtrg33qw8esUD3w1eI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Uno percento",
+      "overview": "Finche Reese sono alle prese con un miliardario esperto di tecnologia che minaccia di esporre la loro operazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iy4KJxg4lOXMczdAmkIyVGbZppO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Tutto prenotato",
+      "overview": "Reese e Finch stanno cercando di salvare la vita di una cameriera d'albergo, ma il numero di sospettati è davvero elevato. Carter intanto riceve un'offerta interessante dall'FBI.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/claRSECynkGbu0HWYPLVqopCZZa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Morte apparente",
+      "overview": "Un'agente governativa che si occupa di neutralizzare minacce terroristiche prima che abbiano luogo si trova in fuga da un pericolo imminente e Reese e Finch decidono di aiutarla. Tuttavia l'impresa è più facile a dirsi che a farsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mL7B4E1oRfOiI8CRwRCgRYKDBvP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Il camaleonte",
+      "overview": "Finch e Reese sono con l'acqua alla gola perché stanno cercando di proteggere sei persone contemporaneamente. Le indagini li portano in una città costiera e durante una tempesta i due sono costretti a rifugiarsi nella stazione di polizia locale con un gruppo di cittadini, con la consapevolezza che tra di loro si nasconde un assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nbgUEEfET2TxMJBECQSUIgJwnj2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "All In",
+      "overview": "Finch e Reese si recano ad Atlantic City per indagare sulla vita dell'ultima Persona indicata dalla Macchina, un anziano scommettitore la cui vita però sembra assolutamente ordinaria. A New York Carter sta portando avanti una battaglia per smacchiare la reputazione di un collega, ma la sua ricerca la porta pericolosamente vicino al dipartimento delle Risorse Umane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vmZchu8DP3YcKYBYQsaDI4COyDa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Cavallo di Troia",
+      "overview": "La Macchina indica una dei principali leader nel settore tecnologico e quando Finch s'infiltra nella sua compagnia per raccogliere informazioni non riesce a determinare se la donna sta lavorando per il successo della società o se intende distruggerla dall'interno. Carter continua a sospettare dell'integrità del Detective Beecher, specialmente dopo che quest'ultimo procura delle prove incriminanti su un collega.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/liyHiAVQvLSALG7u0PunICEf845.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "In Extremis",
+      "overview": "Reese e Carter sono in lotta contro il tempo per salvare la vita di un luminare della medicina che è stato avvelenato con una sostanza che agisce lentamente ma porta a morte certa. Carter intanto decide di prendere in mano la situazione con l'IAB quando Fusco viene accusato dell'uccisione di Stills.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9jlObUvFpcQXomKX6rVK2xEqjC5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Il giorno zero",
+      "overview": "Reese e Finch scoprono che la Macchina è affetta da un virus che ha compromesso la sua capacità di individuare i prossimi obiettivi. Mentre cercano di trovare una soluzione, sono allo stesso tempo a lavoro per rintracciare un ricco genio della tecnologia che ha fama di essere un eremita. Carter è determinata a mettere le mani sull'assassino di Cal Beecher ma l'organizzazione criminale dell'HR sta seguendo ogni sua mossa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7p2fY9A4rqqh32vrShqYbmPjwbj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Fuori tempo massimo",
+      "overview": "La Macchina è offline e non può fornire informazioni di nessun genre, Finch e Reese devono chiedere aiuto ad alleati inaspettati per risolvere la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sYIa3Hm6Ukw65VaX9G3dkKDP2ZL.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Libera uscita",
+      "overview": "Reese e Finch, con l'aiuto di Shaw, Fusco e Carter, si rimettono al lavoro e cercano di salvare un marinaio coinvolto in un traffico illegale di diamanti grezzi. Nel frattempo Root e' alle prese con lo psichiatra che la cura, alla quale fa una rivelazione a dir poco terrificante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8GGoawCjJaK8KiWjdnMus9p6hIi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Niente da nascondere",
+      "overview": "Wayne Kruger è il fondatore di una società specializzata nel trovare le persone e, spesso, utilizza la sua posizione per vendere al miglior offerente i dati personali delle persone che ha ricercato, creandosi molte inimicizie. Reese, Finch e Shaw dovranno impedire che Kruger venga ucciso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tZFXjsjfuwqgDYWFLEwOTO6OA5e.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Lady Killer",
+      "overview": "La squadra al completo, con l'aiuto di Zoe, deve salvare il signor Murphy, un conquistatore di donne. Nel frattempo Root riesce a scappare dall'ospedale in cui Finch l'aveva fatta rinchiudere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yZJ1iVfcBmIy8F6GAXMzGN0Uwc8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Ragionevoli dubbi",
+      "overview": "Vanessa, ex procuratore, viene accusata dell'omicidio del marito, un avvocato legato alla malavita. La donna fugge dalla centrale di polizia dov'era stata portata dopo l'arresto. Finch e Reese sanno che il numero uscito appartiene a Vanessa, ma non sanno se la donna possa essere una vittima o una minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bh7vBiNiRZBtdSY0biKnnvHX7P7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "La conversazione",
+      "overview": "Questa volta il numero uscito appartiene ad una bambina immigrata di nome Gen, appassionata di spionaggio. La curiosità la porta a registrare conversazioni pericolose tra la HR e i Russi per l'immissione sul mercato di una nuova droga sintetica, nota come \"i sali da bagno\" o \"droga dei cannibali\". Nel frattempo Laskey decide di eliminare Carter e le tende una trappola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hfuZIJ1zUS0mZCRyD5rcO3Sv3p.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Mors Praematura",
+      "overview": "Root preleva Shaw dal suo appartamento e la convince ad affiancarla in una missione guidata, a suo dire, dalla Macchina. Mentre Reese si occupa della scomparsa di Shaw, Finch cerca di capire cosa minacci Sloan, un detective immobiliare che indaga sulla morte del fratello adottivo Jason. Le due storie finiranno per incrociarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/maZKn4OYSuf9sXUuxAcFfccWr7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "L'ipnotizzatore",
+      "overview": "Il numero uscito dalla Macchina appartiene ad Hayden, un ipnoterapeuta specializzato nella truffa. La squadra cercherà di salvare Hayden, ma la situazione si farà sempre più drammatica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5QiGFyMTpsDgYLDjktrY7F4uddJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Partita finale",
+      "overview": "Carter continua la sua battaglia solitaria contro la HR, raccogliendo molte prove e tentando di scatenare una guerra tra la HR e la banda dei Russi allo scopo di ottenere qualche prova rilevante. Reese e Finch insistono nel volerla aiutare, ma e' una partita che Carter sente di dover giocare da sola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lxV12J024Po0bdSYB0DrODjP1j5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "L'ultima notte",
+      "overview": "Carter e Reese devono riuscire a portare Quinn nella sede dell'FBI a Federal Plaza, ma la HR ha messo sulle loro tracce tutti i suoi uomini. Nel frattempo Fusco finisce nelle mani di Simmons.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kJgzMrtmxw1eZrBXgS9EuQP9TkI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "La paga del diavolo",
+      "overview": "Dopo la morte di Carter si scatena la caccia a Simmons. Reese, nonostante sia in gravi condizioni, lascia il letto d'ospedale e segue le tracce che portano a Quinn, l'unico che sa dove trovare Simmons. Finch a sua volta vuole trovare l'amico per impedirgli di commettere un omicidio e decide di ricorrere all'aiuto di Root.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bWpxO28cVrG7Ey7iH4PmM6n7zbR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "L'oblio",
+      "overview": "Mentre Reese cerca conforto nei luoghi frequentati una volta dal padre, Fusco cerca di convincerlo a tornare. Shaw e Finch, invece, devono occuparsi di Claypool, un ex compagno di università di Finch, genio dell'informatica. Claypool è minacciato sia da Collier che dall'organizzazione per la quale lavorava un tempo Shaw.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uOd9RIIrX8flmVK7c4hu3ZOlPuA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "La verità",
+      "overview": "Root riesce a liberare Finch e Shaw, ma poi cade nelle mani di Diane. Finch, Claypool e Shaw vanno in una banca per recuperare i drive del Samaritan, ma finiscono tra due fuochi, da una parte Hersh con i suoi uomini, dall'altra gli attivisti guidati da Collier.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zO8WlLX9xPUmWAWvoWFtglNzDk0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Posto 4C",
+      "overview": "Reese viene coinvolto direttamente dalla Macchina nel salvataggio di un insospettabile genio del crimine, creatore di un mercato di stupefacenti online. La Sfinge, cosi' viene chiamato, si trova a bordo di un volo per Roma, insieme a diversi personaggi che lo vogliono morto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8U5hY5GqnTGYU0eUW4c0YwwDyoo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Antiche provenienze",
+      "overview": "L'agente Bouchard dell'Interpol da tempo da' la caccia a una ladra di opere d'arte e oggetti antichi, una certa Kelly Lin. Finch, Reese e Fusco scoprono che Kelly è una ex ginnasta cinese collegata ad banda di estorsori cechi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ySbIVhr6gIJM0VtXErwlx8vySek.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Ultima chiamata",
+      "overview": "Finch, nel ruolo di operatore del 911, segue da vicino Sandra, il numero di cui la squadra si sta occupando. La donna è impiegata alla centrale operativa e assiste in diretta telefonica al rapimento di un bambino. Fusco nel frattempo aiuta una recluta in un caso di omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uryyDp1FFSfvLiDuKLU2yWNIUUc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "RAM",
+      "overview": "L'episodio si svolge nel 2010: a quel tempo Finch aveva come socio il signor Dillinger e Reese era ancora un agente della CIA. Il numero uscito è quello di Daniel Casey, un giovane informatico incaricato dal governo di verificare se la Macchina ideata da Finch e Ingram sia vulnerabile. A dare la caccia a Casey sono in molti, tra cui anche il nostro Reese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b13kCCbu3vmYtHgaew2lsAdxfO5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Il chip",
+      "overview": "Decima vuole recuperare un chip in grado di rendere operativo Samaritan, ma Root fa di tutto perchè questo non accada. Anche Reese, Shaw e Finch vengono coinvolti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9vcwKBYF3kddyP02UjbDv3UtYc6.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Il diplomatico",
+      "overview": "Maria è una dipendente di un società energetica privata che esporta infrastrutture in Medio Oriente. Il suo obiettivo è quello di far uscire di prigione Omar, il suo fidanzato iracheno accusato di terrorismo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fZo0W8eMuGzSlMcV1CFyfzmcjQ9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Ad un passo dal baratro",
+      "overview": "Reese e Shaw vanno fuori città per proteggere un nuovo numero: un avvocato minacciato dai suoi vecchi compagni di scuola. Nel frattempo Finch e Fusco vanno a Washington per recuperare dei documenti sequestrati dai federali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/djYMX6mMm77FVVY9qqB5iyZoe7e.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Beneficio mortale",
+      "overview": "Finch riceve il numero di un deputato del Congresso, Roger McCourt, che apparentemente sembra minacciato dagli uomini di Decima. Nel frattempo Greer prende contatti con Garrison e lo convince a collaborare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mbZeDbD2lXofRbsplpFxWMRaSKX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Beta",
+      "overview": "Finch è sparito, Reese, Shaw e Root sono braccati dagli \"occhi\" di Samaritan, ma la Macchina invia loro un numero: è quello di Grace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5RH9G92TqkPbrMsXezhM0jBfzHO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "La casa divisa",
+      "overview": "Finch è nelle mani di Greer con il quale scambia opinioni riguardo alla Macchina. Nel frattempo Garrison cerca di convincere il governo ad acquistare Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pqmEIypfZumfZjxA4EoF3bVApmp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Deus Ex Machina",
+      "overview": "In questo finale delle terza stagione: Collier ha intenzione di processare le cinque persone che ha sequestrato, tra le quali c'è Finch. Reese e Hersh cercano di scoprire dove si sta svolgendo il processo, mentre Root e Shaw tentano di sabotare Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zj6wrCYzwA5B6IufCL7nJaFZryr.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Un numero nuovo",
+      "overview": "Samaritan e' entrata in funzione e i protagonisti della serie sono costretti a nascondersi dietro false identita' per non venir rintracciati dai loro nemici. Finch si e' arreso e ha deciso di mantenere un basso profilo per non destare sospetti ma Root, in contatto con la Macchina, rintraccia i vari componenti del gruppo decisa a farli tornare in azione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ZsS8mEITUp0qBuCWfjDuvi8m7L.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Nautilus",
+      "overview": "Reese riceve il numero di una studentessa, Claire, che e' impegnata in un pericoloso gioco ideato da Samaritan per reclutare adepti. Reese, Shaw e Root riescono a convincere Finch di dar loro una mano e scoprono che il creatore della Macchina aveva gia' deciso di ributtarsi nella mischia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oF6nvSKTLsQ2gWfHefN8urYoJ8k.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "L'esperto di donne",
+      "overview": "Reese riesce ad entrare nelle grazie del nuovo capitano Moreno risolvendo tre casi in un giorno. Fusco si occupa dell'ultimo numero che corrisponde ad Andre, uno specialista dell'abbordaggio. Root coinvolge Finch nella vendita illegale di un lanciarazzi con lo scopo di racimolare soldi per finanziare l'attivita' della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yUtVnOaWPin4MCCphwPD0kUwvRA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La Fratellanza",
+      "overview": "Due bambini del ghetto si appropriano di una borsa piena di denaro, destinato ad un acquisto di droga. La Fratellanza gli da' la caccia, ma Reese, Shaw e Fusco riescono a fare in modo che i due bambini possano ricominciare una vita normale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g2G23LraH0SycCk03e7hl3hlMex.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "I voti spariti",
+      "overview": "Il nuovo numero arrivato corrisponde a Simon Lee, sondaggista del governatore Murray, nelle elezioni che si stanno per svolgere. Simon, in realtà, è la vittima designata di Samaritan che vuole che diventi governatore Dawson, il vice della rivale di Murray, Michelle Perez. La squadra interviene e in qualche modo riesce a rimettere le cose a posto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vFCke6lLx3YHLuB5l15kFwQZqee.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "L'armiere",
+      "overview": "Il nuovo numero da salvare è Walter Dang, un anonimo impiegato che si finge detective per scoprire chi ha ucciso il fratello di una sua collega della quale è innamorato. Questo scatena una guerra tra Elias e la banda di Dominic. Nel frattempo, Finch è a Honk Kong alle prese con Elisabeth Bridges, un operativo di Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yFCbnGkdL0ZnJY4NVrl3SfSS1vk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "L'onore dei criminali",
+      "overview": "Shaw si unisce a un team di ladri internazionali per tenere d'occhio l'ultima persona di cui si stanno occupando ma un imprevisto la mette in pericolo e rischia di essere rintracciata dal Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zpMSQCQBe9qBcQF4IG4Lm0jxaFc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Punto di origine",
+      "overview": "Reese si offre volontario come istruttore all'accademia di polizia di New York per controllare una giovane recluta le cui azioni suscitano sospetti. Martine intanto, è sulle tracce di uno dei membri del team grazie alle informazioni ricevute da Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2WelJ2fwdnvnyMuKJtvPv1MpHvH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "La cassaforte",
+      "overview": "Reese sta cercando di salvare Elias dalla Brotherhood, ma non riesce ad avere aiuto né da Root né da Shaw, visto che la copertura di quest'ultima è saltata e Root sta cercando di far perdere le sue tracce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/za10c9uRFoeFgRYhJZHR06A9eyR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Guerra fredda",
+      "overview": "Samaritan dimostra il suo vero potere quando prende controllo della città di New York in 48 ore, cancellando ogni crimine dalla Grande Mela con l'intento di attirare la Macchina allo scoperto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aI9x5DWGL8yP0R5FDj4mkknj00Y.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "L'opzione giusta",
+      "overview": "Samaritan lancia un cyber attacco al mercato azionario, costringendo il team a una missione suicida per fermare un disastro economico di proporzioni mondiali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/el49C3XbWLvcyC6p693uaHHpYEd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Control-Alt-Canc",
+      "overview": "Control è nuovamente in gioco e comincia a dubitare dei metodi e delle intenzioni di Samaritan. Inoltre i media riportano una serie di reportage su una coppia di vigilantes che sta impazzando nel nord-est del Paese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uQvZum6yUzyRBxTmB3hENb2SuSi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Scomparsa",
+      "overview": "La caccia a Shaw e Root porta Reese in una piccola città dello stato di New York dove non tutto è così idilliaco come sembra. Fusco lavora insieme a una vecchia conoscenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kSMHwWA8OvNSU8zw4MS1VtWQjQj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Colpevole",
+      "overview": "Mentre si trova a far parte di una giuria in un caso di omicidio, Finch comincia a sospettare di un altro giurato. Reese decide di rivolgersi a un terapeuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gxb7ULERheAMMedZ9AYvRNPUzgp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Domande e risposte",
+      "overview": "Reese cerca di proteggere una programmatrice con una misteriosa seconda vita, ma non è chiaro quale delle sue due vite parallele stia arrivando la minaccia. Intanto Finch viene contattato da una giovane hacker di nome Claire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ub2NDHDxzpgY4Ur5RLPgj7IF5f0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Il dispensario",
+      "overview": "Reese e Finch stanno proteggendo un'artista della truffa il cui ultimo piano per derubare un carico di contanti è fallito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lzibEEgxxDms9qO7CREy6Y6NXRL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Karma",
+      "overview": "Finch e Reese cercano di proteggere uno psicologo i cui metodi poco ortodossi potrebbero costargli la vita. In un flashback vediamo Finch nei giorni successivi alla morte del suo caro amico Nathan Ingram.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rVf8WGifHbdaS91eRqJptQTwMkJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Il piano di Finch",
+      "overview": "Reese sta proteggendo una cacciatrice di taglie che non intende sospendere la sua caccia per una banale minaccia alla sua vita. Finch cerca di avviare il piano che ha messo a punto in Shanghai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rC4dqGATHtKu00mGuVFzwPuX05a.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "L'antivirus",
+      "overview": "Reese e Finch tentano di salvare un CEO preso di mira da un hacker che ha esposto tutti i suoi segreti, rovinandogli la vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k3M0WBvsPJYe4bkkovZSEj8vMmc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Terra incognita",
+      "overview": "Reese cerca di onorare la memoria di Carter risolvendo un vecchio caso che lei non riuscì a chiudere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6kAY3PbjNKcCc4Ke33ClYHocS3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Il manicomio",
+      "overview": "Reese e Fusco rimangono invischiati nella guerra tra Elias e Dominic, mentre Finch e Root stanno seguendo una pista per rintracciare Shaw.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vMOsTYYuP9QrUpkSOaBoX6v3JQf.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "L'ultima sfida",
+      "overview": "Finche e Root sono in gara contro il tempo per salvare la Macchina che è stata localizzata dall'altra Intelligenza Artificiale che vuole la loro distruzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aYUiJCAIz6LjWZIGP6EBmSppRTw.jpg",
+      "runtime": 43
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Morte apparente",
+      "overview": "Lionel è indagato in relazione alla morte di Dominic. Reese e Finch cercano di salvare il codice sorgente della macchina; Root deve salvarsi dagli agenti di Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2nZyv6ha46Rv4NuhDCaDV6ys2Q7.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Informazioni fallaci",
+      "overview": "Root e Finch sono al lavoro per riportare online il rifugio di Northern Lights, la Macchina dopo essere ritornata operativa taglia fuori Finch e Root considerandoli una minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6mdGr5DIgXDWT33O9PSw24YsWwk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "La verità da raccontare",
+      "overview": "La copertura di Reese potrebbe saltare quando si rende conto che l’ultimo nominativo fornito dalla Macchina ha dei legami con Kara Stanton, la sua ex collega della CIA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rrCawvI7DxHEQVduUKw9J7AxmR1.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Simulazione 6 741",
+      "overview": "Shaw subisce un intervento chirurgico da parte dei suoi rapitori di Samaritan, ma appena può coglie l’occasione per fuggire e riunirsi ai suoi amici ma ben presto scopre che in realtà è ancora prigioniera ed è sottoposta a una serie di simulazioni mentali da parte di Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2mulh6pbX64tQCcL5KWeNTEp6ue.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Rilevaspari",
+      "overview": "Reese protegge un’analista della polizia di New York, nel mirino di Samaritan. Nel frattempo, Fusco viene avvicinato da Bruce Moran, socio e amico d'infanzia di Elias che vuole sapere chi ha ucciso il suo partner.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7RAdNPaYuIIIPLvqyNuKMyIcad2.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Doping",
+      "overview": "La Macchina invia Reese e Finch a un matrimonio per proteggere due persone di interesse il giorno del loro matrimonio. Intanto Fusco si arrabbia per essere stato tenuto all'oscuro dalla squadra e comincia a indagare su alcune persone scomparse.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m1jxLavyeeQZyDTl9G8vdktwPJU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Il codice",
+      "overview": "Root va sotto copertura per proteggere il conduttore di un programma radiofonico, teorico della cospirazione, minacciato dagli agenti di Samaritan. Per Shaw è sempre più difficile distinguere la realtà dalle simulazioni a cui la sottopone Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Adw6FzOZw48epyangqhi4ja3RkH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Epidemia",
+      "overview": "Reese e Finch sono intrappolati in un ospedale che diventa il focolaio di un’epidemia virale mortale. Nel frattempo, una nuova recluta di Samaritan ha un ripensamento mentre Shaw continua a lottare con la realtà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5dRes58nWQ2rfyXFEwgp0E2sV7D.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Sotto Voce",
+      "overview": "La misteriosa mente criminale conosciuta come \"The Voice\" ritorna e intrappola Reese e Fusco contro numerosi nemici e alcune persone di interesse. Nel frattempo Root fa una scoperta sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/udWB54n87gbmw2TcLzFmbMutyVf.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Il giorno in cui il mondo sparì",
+      "overview": "La Macchina da' come persona d’interesse il numero di Finch quando un errore fatale fa saltare la sua identità dando il via a una micidiale escalation di scontri con agenti di Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nBnRXKUzKYKTGbTVHWO4uYnqqAr.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Attacco al presidente",
+      "overview": "La squadra è immischiata in una cospirazione quando il presidente degli Stati Uniti diventa per la Macchina una persona di interesse. Finch contempla l'adozione di misure drastiche per combattere Samaritan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c2unwbQ3Ufk7J61iBqtxT8GZG0l.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Sacrificio estremo",
+      "overview": "Mentre Reese e Shaw provano a stare al passo di Finch questi si infiltra in una struttura governativa di massima sicurezza e da il via a una missione disperata che potrebbe significare la fine non solo per Samaritan ma per la Macchina e lo stesso Finch.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mC6AuU32Z1CR994kI3MQOfTTEaI.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Fine programma",
+      "overview": "Finch, Reese, Fusco e Shaw si imbarcano in una ultima definitiva missione per impedire che Samaritan distrugga la Macchina e prenda definitivamente il controllo dell’intero genere umano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lFGW9Q08YiwX4n8xvQDycXcGx5S.jpg",
+      "runtime": 44
+    }
+  ]
+}

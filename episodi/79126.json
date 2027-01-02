@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1: La rapina",
+      "overview": "Una rapina in banca in Pennsylvania finisce con la morte per esplosione di un fattorino delle pizze che potrebbe anche essere stato costretto a commettere il crimine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cDIU99bFdunTo2c0b1vpkXvYKJw.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2: Il cadavere congelato",
+      "overview": "La scoperta di un cadavere in un freezer vicino alla scena del crimine porta la polizia a una donna intelligente, ma con problemi mentali e disturbi della personalità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ov3heAloNzjAWl8KOjxVBdfulCE.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3: I sospetti",
+      "overview": "Due anni dopo la rapina, una delle possibili menti ideatrici è morta, un testimone si fa avanti e la sospetta principale rivela troppo alle compagne di cella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ymrZ2C01yN67pIwrChyHNqY3yUG.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Parte 4: Le confessioni",
+      "overview": "I cospiratori si fanno avanti, si stringono accordi e una giuria pronuncia il verdetto, ma anni dopo che il caso sembrava risolto compare un altro testimone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a8ujr7hmb2XlRyOVU5qVAaBlaz9.jpg",
+      "runtime": 49
+    }
+  ]
+}

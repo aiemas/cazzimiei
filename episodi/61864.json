@@ -1,0 +1,492 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Acj3MBeuYdA6qersSNZqnIEZdm1.jpg",
+      "runtime": 84
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9wQqThwdPKOk3Xs3OGqDJOEorUT.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sdGVcix799rPHCzFpfi75S9AoQY.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uDlWtQ69GTBC6WQQEl1QIZjc8D3.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jlSieGaL40wq02FUU7UUpFhnoIt.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1gY1RucwUrcSgQwzyfgXpMmO6kn.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mWWC73xjb96GN33OaAd4uPUl8AK.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/da5BlJcAsIbnzBzC4I3KQZT71JX.jpg",
+      "runtime": 82
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "La seconda volta",
+      "overview": "Proprio quando Cassie inizia a vedere Sam come qualcosa di più di un amico, Linda cerca una riconciliazione con l'ex marito. Intanto, Grace si prepara all'esame di guida.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kr3vRlMwrX9nzRvLFPY8rtaRFKg.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Lezioni di guida",
+      "overview": "Un vecchio compagno di scuola di Cassie minaccia di rovinare la sua storia con Sam. Linda interviene quando Grace chiede all'ex marito di insegnarle a guidare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tAUpUk6nWDlBJWuYrwBjpONR94f.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Il passato ritorna",
+      "overview": "Linda e Sam iniziano a litigare per Nick. Ryan torna improvvisamente in città, spingendo Cassie a chiedersi se l'amore potrà mai far parte della sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/viE31tP4HXXV2IpgR57mJ32pYu4.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Problemi d'amore",
+      "overview": "Sam aiuta Grace a superare il dolore per il padre. Linda riesce a distrarre Nick, mentre Cassie scopre la verità su John.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3ZE0ExJ58uHS4PV66kJhDEYgkg.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Sorprendimi",
+      "overview": "Cassie sperimenta sentimenti contrastanti per Sam e John. Il tirocinio di Grace va fin troppo bene e Nick trova una sorprendente attività extrascolastica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gTcV6dJuKu8ou7gAyPb8Pni6cRF.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 6,
+      "title": "Il rischio",
+      "overview": "Grace aiuta una collega a ritrovare la fiducia in se stessa. Sam si chiede se sia una buona idea lasciar studiare Nick all'estero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6TTwAxmEn1yIzmoOHfTWqJC7YuP.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "Qual è il tuo segreto?",
+      "overview": "Cassie organizza una festa a sorpresa per Martha, ma i concittadini rendono difficile mantenere il segreto. Intanto, Sam valuta un'offerta di lavoro in ospedale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t7OyFqnYJttxxiDAEWQKS2WQjL1.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "La verità",
+      "overview": "Cassie finisce nei pasticci quando a John giunge voce di una cenetta romantica che gli sta preparando. Intanto, la donna aiuta Sam a prendere un'importante decisione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Xr0ouDtj2u4zSaO7TY2eoYZqCW.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Una coppia perfetta (1ª parte)",
+      "overview": "Durante il Festival delle luci, Sam e Cassie si ritrovano talmente tanto vicini da restarne sorpresi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pvSQoWdT1xssunlGO0o8a8s9VcG.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Una coppia perfetta (2ª parte)",
+      "overview": "Il Festival delle luci richiede l'aiuto di Cassie. Grace assiste a una sorpresa che la mette in una posizione imbarazzante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aP26wncwz8ePd3c3q1KzK0J1IVu.jpg",
+      "runtime": 41
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Un nuovo amore",
+      "overview": "Mentre tutti aspettano che fiorisca, la Merriwick ha un curioso effetto sulle donne della città. Grace avverte che Nick nutre un interesse per lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xBQHNURFH4Dup6RWKKew1GxQMVA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Non c'è più magia",
+      "overview": "Un amico del passato di Abigail arriva a Grey House. Ben avverte il bisogno improvviso di riaprire il vecchio cinema di Middleton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/83zKjRmQlF7wgGZ4A8MWe6XiRYs.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Ogni giorno",
+      "overview": "Cassie opta per la magia quando il rapporto tra due ospiti di Grey House parte con il piede sbagliato. Sam ha difficoltà a organizzare l'appuntamento perfetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fsSnvSfTzxoA67bmxLuwYSrt9NH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Come dire \"Ti amo\"",
+      "overview": "Cassie consiglia a Ben un vecchio film romantico per la riapertura del cinema di Middleton. Martha ha problemi con il bilancio cittadino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sooaTxVx3MRU7LUlk8GJePP89LL.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Un desiderio di compleanno",
+      "overview": "Quando una chef in preda all'ansia arriva in città, Cassie suggerisce una ricetta che la mette a proprio agio. Grace riceve un regalo di compleanno speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wDroZL6dpe1tcR5uM5nEPT6WLj8.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 6,
+      "title": "Con la dolcezza si ottiene tutto",
+      "overview": "Una gelosa Abigail decide di vendere cioccolatini fatti in Venezuela per contrastare la popolarità di Cassie. Nick litiga con Noah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/trdMKX4YY8B6PtsT3xrFq9NbK2Q.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "In salute e in malattia",
+      "overview": "Un nuovo pennello fa molto per un artista itinerante di Middleton. Cassie coinvolge Sam nella sua pianificazione annuale per un evento sulla salute.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aKYgPUpY99R1PuPvSQyX9SIDAIQ.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Piuttosto sorprendente",
+      "overview": "Cassie organizza una sorpresa per festeggiare l'anniversario dell'arrivo di Sam. Gli incontri con Noah organizzati con la magia da Grace non vanno come previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o5BMagtpivbhyBLTenZ0Qjj823i.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Oggi non mi sposo (1ª parte)",
+      "overview": "Cassie trova una ragazzina curiosa nel giardino di Grey House. La sorella di Sam, che è in visita, si comporta in modo strano. Martha fa un annuncio emozionante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a4LcLFP8b0x15WvJLyDlo3r1Bux.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Oggi non mi sposo (2ª parte)",
+      "overview": "Mentre i genitori sono assorbiti dall'organizzazione del grande giorno, Michael e Vanessa raggiungono il limite. Cassie riceve notizie inaspettate da Sam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4guUGqLGw0qkZXwoCsVxg67CvyQ.jpg",
+      "runtime": 42
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Con questo anello",
+      "overview": "Sam è a caccia dell'anello di fidanzamento perfetto per Cassie, anche se lei ha praticamente già accettato la sua proposta di matrimonio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wOLuNrPioJryp5LRmKpavZy2g3i.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "In 4/4 con emozione",
+      "overview": "Lo spartito perduto di un brano di Jacob Heyward, famoso compositore degli anni '30 di Middleton, è ritrovato in una vecchia panca per pianoforte a Grey House.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uf3357o0m96py9hKmN5Ob2aNDqY.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "La casa di papà",
+      "overview": "Il padre di Abigail arriva in città con l’intenzione di scusarsi. Cassie consiglia una coppia in dolce attesa. Grace mette in discussione il suo amore per la matematica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l8pbKevsDMzGWqyWSQXNfs6C5e6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Insieme in famiglia",
+      "overview": "Cassie e Sam incontrano alcuni ostacoli quando portano Grace e Nick in una casa sul lago per un weekend con la loro nuova famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2x7gwyVaUalrNaDhWeiPCSEJGrM.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Come una Merriwick",
+      "overview": "Ispirata da un baule pieno di vecchi abiti appartenuti a Elizabeth Merriwick, antenata di Cassie, Grace scopre di avere una passione per la narrazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vcwX172gQixET3bmsyw2fxpnORG.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Il gioco degli abbinamenti",
+      "overview": "Grace prepara un piano per far mettere insieme Nick e la sua amica Katie in tempo per un ballo, mentre uno sviluppatore di siti d'incontri arriva a Grey House.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aPWdE4qQh1Fi9ipUeZOcjnmdhGt.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Finché morte non ci separi",
+      "overview": "Sam si reca in Colombia per dare una mano dopo un disastro, facendo riflettere Cassie sulla morte. Grace scopre nuove informazioni sulla storia di Middleton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nycG43vlWYa9gU8LibXD2GiPydY.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "L'abito perfetto",
+      "overview": "Quando Grace scopre una lettera che descrive l'abito da sposa di Elizabeth Merriwick, Cassie si prefigge di trovare il bellissimo capo antico della sua antenata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5EM8CAS3lMdUamazvbVMTeNuLgG.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Una trapunta stile Middleton",
+      "overview": "Cassie e Sam partecipano ad addii al celibato e al nubilato rivelatori. Grace riunisce le donne di Middleton per realizzare una trapunta speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tT4Kg9MgZxAUUeBlJ0h0vfm4NLL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Il lancio del bouquet",
+      "overview": "Mentre la sua vita amorosa langue, Abigail ottiene l'incarico di sindaco. Tutti si preparano per il matrimonio di Cassie e Sam che si celebrerà tra sei giorni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6AqEijokFjcZfwVleMtmQAyLvKp.jpg",
+      "runtime": 42
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "L'albero dell'eternità (1ª parte)",
+      "overview": "Sam va alla ricerca dell'albero leggendario dove si sposarono gli antenati di Cassie, mentre Abigail valuta di restituire l'incarico di sindaco a Martha.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/32ngWbgaEXhge63yOBdeKI8SGRT.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "L'albero dell'eternità (2ª parte)",
+      "overview": "Middleton festeggia il matrimonio di Cassie e Sam, Sam e Grace continuano a cercare l'Albero dell'eternità e Abigail stringe un'alleanza inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jLm8P6Gm8oUbKB6zIQBtORMkV3s.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 3,
+      "title": "La luna di miele",
+      "overview": "Cassie e Sam aiutano a salvare un vigneto durante la luna di miele, Martha fa un'audizione per un ruolo in TV e Nick e un amico vanno a caccia di fantasmi a Grey House.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zt2SjnZ1SydtwqYSpbr8SJJjYbZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il Principe",
+      "overview": "A Grey House arriva un ospite nobile, Sam riceve la visita di un amico malato, Grace inizia un tirocinio al municipio e Stephanie valuta le sue opzioni in campo amoroso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iPCrhbNRuOvEJwfWZsmoh6WhDQg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il tè",
+      "overview": "Le ammissioni al college si rivelano una sfida per Grace e Nick, Sam insegna a un tirocinante a trattare meglio i pazienti e Abigail ha un appuntamento con un ex rivale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hfKk7UTIMYSb81Rkns3TpXdIZSH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "In viaggio",
+      "overview": "In visita a un college, Cassie riceve un riconoscimento e Grace parla con la sua nostalgica compagna di stanza, mentre Martha conduce uno show di gossip.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wePYcHeTkTimBtwyVJLM2sYBt3v.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "La Grey-house-canza",
+      "overview": "I Tinsdale vanno in vacanza a Grey House, Abigail incontra la madre di Donovan, che pensa che la coppia sia maledetta, e l'ex fidanzata di Adam arriva in città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pvp6eSDk8mTy6WEomkdYyGtwmkP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Il tesoro",
+      "overview": "Martha trova lo statuto originale della città che nasconde una mappa del tesoro, Grace scopre il piano segreto di Luke e Adam aiuta Stephanie con il food truck.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gPnxYg4FQsVju4lNRlpovyCZcf0.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "La cometa",
+      "overview": "Una cometa fa esprimere desideri ai cittadini, a Sam viene offerto il lavoro dei sogni, Grace prepara il discorso di commiato e Donovan prova a riconquistare Abigail.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/39KAq3MLkdY4lewHy0KmO93K1PF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Il diploma",
+      "overview": "Sam e Martha continuano a cercare il tesoro e fanno una scoperta inaspettata, Grace trova la sua passione nella moda e Nick si prepara per andare al college.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6UC5UCYWRn1kXcnpONRHuUkgYhu.jpg",
+      "runtime": 41
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "L'anniversario",
+      "overview": "Ricorre il primo anniversario di matrimonio fra Sam e Cassie, le nozze di carta, e Sam è alla ricerca di un regalo indimenticabile. Abigail e Donovan combattono contro la maledizione. La società fra Lisa e Stephanie non funziona e Lisa tornerà a fare la food blogger.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ndF1ApOyEZEblYseFQcRQBke9CF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il chili",
+      "overview": "Cassie aiuta Joy a ricordare il compleanno di sua madre piantando un albero e scopre una capsula del tempo sepolta da Grace anni prima, contenente un dono inaspettato ed una rivelazione...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qtLNXPX3jDg3raluWqqYyM0z7Q1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "L'orologio",
+      "overview": "Cassandra Nightingale, una strega, intraprende un magico viaggio nella vita con la figlia adolescente Grace, che condivide gli stessi poteri della madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a9pDaemqChKR7CfIbD0lsEaBf9e.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La cena",
+      "overview": "Nel sostituire la curatrice della rubrica \"Cara Debbie\", Martha riceve una lettera anonima che riempie di mistero la cena itinerante organizzata tra amici...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1NBxCIP6TbhpkW9E3T6SZ3ordba.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Mandala",
+      "overview": "Cassie persegue una cattedra temporanea di storia dell'arte mentre Sam visita Adam...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Aw7M0SZ32Yl7AGKiLjW3mirx94D.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il sogno",
+      "overview": "Sam opera con successo Adam, ma non senza complicazioni. Joy sogna che Abigail e Donovan si lasciano e, contro il consiglio di Cassie, cerca di impedire che accada...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2REekjAvckIz4FQrUR7ioTTqYwW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il tableau",
+      "overview": "In occasione dei festeggiamenti per il 225esimo anniversario di Grey House, Cassie decide di esporre i dipinti di Nathaniel Merriwick. Ispirandosi a uno di essi, Martha mette in scena un tableau vivant che offrirà nuovi indizi per risolvere l'enigma della maledizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wwUEDjihuGBNzMpHvUl6NEsJG3R.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "La ricetta",
+      "overview": "Ospitando una mostra del cioccolato a Grey House, Cassie accoglie Kenny, il re del cioccolato, a Middleton. Adam decide di andare in missione, ma Stephanie non è intenzionata a seguirlo. Donovan continua a lottare per spezzare la maledizione e scopre un nuovo tassello del mistero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hWdwnhzMcfjvwkS5QBf2CMAjXJO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il loft",
+      "overview": "Cassie va a Chicago con le sue amiche per ricordare Olympia e li, tutte si imbattono nello chef Byron \"maestro dell'uovo moderno\". Sam ha uno scambio con Grant riguardo alla gestione dell'ospedale. Adam è in attesa della destinazione per partire in missione. Abigail chiederà scusa a Donna per come si è comportata nei suoi confronti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Eec6nx8VbcgO1OWJHjiMXHl4QF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "La colomba",
+      "overview": "Cassie e Martha purificano col fumo degli smudge stick la nuova casa del sindaco in vista del galà di inaugurazione; Abigail e Donovan decidono di unire le forze per sferrare la battaglia finale contro la maledizione Merriwick-Davenport.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lkRVwByvl4fHbpLaa1AIIzfN9L8.jpg",
+      "runtime": 43
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "La festa",
+      "overview": "A Grey House si festeggia il fidanzamento di Abigail e Donovan, ma la festa è rovinata dall'arrivo del fratello di Donovan e dall'invadenza di sua madre Dotty. Cassie e Sam promettono di ritagliarsi più tempo per stare insieme, ma faticano a mantenere la promessa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7v6OX0ob0pQJ4vLAu2HrSqRRwcw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "La conchiglia",
+      "overview": "Joy spera di sognare di nuovo per capire cosa sia il simbolo fatto con i sassi, trovato sulla spiaggia. Nel frattempo in città si organizza una serata a tema anni 50. Donovan decide, sotto suggerimento di Abigail, di dire le cose apertamente durante la cena di famiglia e smaschera così le bugie del fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Ne6mwqeKpYgwShoUfS0Wqz2GsG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il lievo evento",
+      "overview": "Cassie è emozionata per il ritorno di Grace dalla Spagna, ma Grace le invia un messaggio in cui le dice che non tornerà. Martha vuole organizzare una festa per la nuora in dolce attesa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wkq0o4Y5xARTd17zKXqZ6q116jK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il baratro",
+      "overview": "Joy e Martha decidono di ridare vita a una delle tradizione più amate di Middleton, quella di scambiarsi in dono oggetti significativi, estraendoli a sorte. Giocando a basket con Adam, Sam ha un brutto incidente che lo costringe a un riposo forzato. Abigal e Donovan raggiungono il loro primo compromesso di coppia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ukdWQLkd5sF0y4nE77WXmeL1Bd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "L'aquilone",
+      "overview": "Cassie riceve in regalo l'aquilone che apparteneva ai suoi defunti genitori. Joy continua a sognare i suoi genitori, e riceve dei segnali che le fanno prendere la decisione di partire alla ricerca del padre scomparso, insieme a Cassie ed Abigail. Adam e George intendono salvare la chiesa, e chiedono aiuto a Sam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mP0MfsZ9o85aBqeZxVppyKRuntf.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "I desideri",
+      "overview": "Cassie, Abigail e Joy vanno al pozzo dei desideri in cerca di indizi sul da farsi. Trovando diverse monete mai finite in acqua, decidono di lanciarle nel pozzo, dando così il via a una serie di fatti bizzarri. Nel frattempo, Sam incontra il suo vecchio compagno di band, la rockstar Logan Mann.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jzZZ3gl0qwteG6Z9dpsBlGDqcmj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La magia",
+      "overview": "Stephanie cerca di fare una serie di cose che si era ripromessa da adolescente. Sam e Cassie vanno a casa dei genitori di Sam, per assistere e aiutare Joanne. Lì Cassie scopre una passione dimenticata di Sam, i giochi di prestigio che da bambino faceva con il nonno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wbDepBena11hs8FB2kZNErTqrnZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "La gara",
+      "overview": "C'è l'avvento della luna dall'alone rosso, ma la pietra lunare non aiuta Cassie, Joy e Abigail a trovare l'altro amuleto. Sam torna finalmente al lavoro dopo l'infortunio, ma si fa prendere a tal punto da iniziare a trascurare sua moglie Cassie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mbK33ldahGrQ8WQOG6OxJCc3vJq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "La ricerca",
+      "overview": "Quando la luna dall'alone rosso raggiungerà lo zenith, Cassie, Abigail e Joy perderanno i poteri. Per evitarlo devono trovare l'amuleto di Patience, che pare sia nascosto nella Grey House. Durante la ricerca, vengono a galla alcuni segreti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/evELocYhT6hIe5xZEVzrkOG9vqN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Il matrimonio",
+      "overview": "Cassie, Abigail e Joy riescono, grazie al sogno di quest'ultima, a realizzare l'amuleto necessario per tornare alla normalità. Stephanie e Adam si sposano sorprendendo tutti, e Adam decide di trascorrere sei mesi a Parigi con sua moglie. Abigail e Donovan capiscono invece che per nessuno dei due il matrimonio è una priorità e si separano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c2yBZJOmJ2C348Kl4nsG2Xoweap.jpg",
+      "runtime": 43
+    }
+  ]
+}

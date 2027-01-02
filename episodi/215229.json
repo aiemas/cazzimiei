@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dieci corpi senza vita vengono rinvenuti in una fossa comune sul confine franco-tedesco. Il giudice istruttore Camille Hartmann, affetta da una grave amnesia, indaga sul caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zzhzlMxFfA2zWLfgneuuoEqSb8u.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Corinne conduce l'interrogatorio della sua vecchia amica Jeanne Montal, moglie di Bertrand, una delle vittime. Sarà proprio lei ad imprimere una svolta cruciale alle indagini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dD0fjrYppmJlkhjWEG2N1Fs0D9x.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Birgit decide di tenere sotto sorveglianza Klaus Mach, per cogliere Hanne Katz in flagrante nel tentativo di attentare alla sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/11fsn7CTrOyKnV8R8f6ZmJwgmAj.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La morte di Hanne Katz non ha chiarito chi abbia ucciso la prima vittima della fossa comune, e Erik e Franz continuano ad indagare sotto la direzione di Birgit.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pKPoHSMvwrUJaKhCEHERX0FeN6t.jpg",
+      "runtime": 55
+    }
+  ]
+}

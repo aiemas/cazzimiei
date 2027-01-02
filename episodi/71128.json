@@ -1,0 +1,640 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il nuovo Hunter",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lRm9hTmxqQl1FFfhId3WvizEQvq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Saganash",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/72c41F5XZdRx7oDlTyKCTbV6SEU.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "La stanza segreta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9H3jLivms5kj2tkD3bgSW9HYcXS.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "La professoressa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bXEXkeU9OuV6vS7OQ54g8VEdhoc.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Rinus",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hjAPDL0I579CaT5nNUrF3s5wRrb.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "La chiave",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/28RkoR6sjKybAsbmf7L2f45ntRJ.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Il diamante blu",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s3ypKWS0g9HmNzgbHxCws6U5lUM.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "MGP",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ine5O1p7dxPsKaLxwNaYcEJAQ5x.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Zia Hedwige e zio Eugene",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rqZHe3JLfYVFq50bOCqLaP3uvNW.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Contatto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1AjMNq5nHsHwbAPG7Ye7QU4kJid.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "I parenti",
+      "overview": "Una nuova coppia prende temporaneamente in custodia Anika e Sal. Intanto Max e Tess scoprono qualcosa di nuovo sul diamante blu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sfWyR2LJUiM6VL4ejhRPlH1SIDI.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Il diamante rosso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cKAyfSBCQCFidSZ84gloDekA1x0.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "La mappa di Cassandra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2qaziE2jY1PwLF16NS3GmQHMgX9.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Il compleanno di Anika",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mKSSaDIHnISOUSSMYTW51A2bkVi.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Il tunnel",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zKLjKfBPYUs6TQ5bJmxJQCQvzqk.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "L'incappucciato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fAAy0Loc2b99yTCOMFsBKWCE8hs.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "Sophie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wt3wzKZtpSg0XiIoPdT35T4gaJM.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Bruhl",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1t53zW24cpxE8dVHaviGXzj6Pex.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "Quasi a casa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/riZqFEupJTNaWwHF0LCfwpjbc9C.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "L'atto di proprietà",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h3ckaD0s0ezI0S2k4DNdxspPINf.jpg",
+      "runtime": 23
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il pacco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cm4Z1TMLGOP7kD1rp4A2LOuHF1J.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "L'arresto",
+      "overview": "Erik viene portato alla stazione di polizia, dove Daniel cerca di scovare prove contro di lui. Intanto Max parla con i suoi genitori naturali e la polizia arriva per perquisire la casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oLu2RIInQukxAryb7pfDqNX3b8R.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Max",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oShRfJDeYwjDrHGm98xw06UMTLw.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Evie",
+      "overview": "I ragazzi Hunter incontrano una bambina di nome Evie che indossa una collanina con il simbolo della corona. Nel frattempo, Erik rivela di avere un legame speciale con Evie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/316f1wjkkIoNhurE1HVQ5ZLSvib.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Il museo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/VKt8cZD5l3PU8ZkIYFKJoTqZkr.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Il nuovo amico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6XHkdFNZ5jG13VesahLK6jnJTeJ.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "L'albero genealogico",
+      "overview": "Quando il signore e la signora Hunter scompaiono nel nulla, i loro cinque figli adottivi devono cercare di svelare il mistero e, nel frattempo, cercare di far finta che sia tutto a posto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjjIBg8tcQISPIpKOr1Op7g4a8X.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Il contro-piano",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ny2GvvkK5flk49Lk24E1I0hBB0D.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Il piano",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iva2oMKd44ukHuj5Ho4Tjoeekdj.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Il colpo alla rovescia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uEpHrEl5EI3y1fbgFJDRIpsg2vc.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "La talpa",
+      "overview": "I ragazzi capiscono che uno dei Parenti è una talpa e studiano un piano per smascherarlo. Nel frattempo, Daniel non può più lavorare sul caso adesso che la polizia ha raccolto prove sufficienti per accusare Erik.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jAc7XkuSYIBL0CiZHSLSq70BOZm.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "La maschera verde",
+      "overview": "I ragazzi affrontano Daniel il quale rivela una nuova prova. Ognuno dei ragazzi fa di tutto per trovare la spia, ma è Anika che, in modo inconsapevole, scopre un nuovo tassello del puzzle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/okQpmhq4wEuya3oyuY9koquy9nk.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Il covo dell'hacker",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kidA9jDwllZbd0k22uo8HXF6WwZ.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "La stanza super segreta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNRnq2zyQJw6jYTg286AeBckNf7.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "La corona",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wZNWarVAhGMywOlWwwcT1urJZvv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Nascondino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wmlpykN3AKePa38dfx4gcOg3OPZ.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "La casa galleggiante",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nii82FljvCXpaXJ6dvfYGAsSp6u.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Spionaggio",
+      "overview": "Tess e Sal collaborano per scoprire chi è la talpa. Daniel e Anika spiano Lucia mentre l'hacker capisce di essere stato fregato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tA3yopt668ilSAxhQOjyQsldWrv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "Il rituale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tENwHkUCJRjLUMqaxswcUMEPfS2.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "Hunter per sempre",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4QrWgUZJyi0Nqe0SSydlOguw0Yl.jpg",
+      "runtime": 23
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Il regalo di compleanno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qJQCUNBjg9xfzrIDIRvvRvQXzzV.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Una strana casa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wXgluRoNXJZ5ol331jxbxk47l9P.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Il temporale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ku3QgFbrfkarP7sLO9YqV89y8Kl.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "La maledizione di Jake",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h9SFi0eexZKtrnbCInS15wFJXEJ.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Sperduti nel bosco",
+      "overview": "Quando Sal e Anika trovano una pietra misteriosa nei dintorni della casa, decidono di addentrarsi nel bosco in cerca di indizi. Tuttavia, i due non sanno che potrebbero non essere da soli...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gsJD2mkrOfkW0KRCBKc6iTFA8MY.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Oliver",
+      "overview": "Nella foresta, Sal e Anika incontrano un ragazzo molto agitato. Anika stringe amicizia con questo misterioso ragazzo, mentre Sal è convinto che sia un ladro. In un momento cruciale, tuttavia, viene rivelato un incredibile segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/604nBPO2kHoWjOd2hq4K5VQgWgO.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Il codice",
+      "overview": "Sal decifra finalmente i segni sulla piramide, dopo aver costruito un traliccio del telefono. Dottie è in difficoltà nel rispondere ai quiz di Anika.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pXVLDvlcjgJnilgAmBhjwfCMpBS.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Rimedi e indovinelli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBvrg7plfVEbmWolad0jPFk9N5o.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Maledizione o cura?",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rdWK39ECclkL0xanTvSEERnicB9.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "La seconda pietra",
+      "overview": "Il gruppo trova un secondo indovinello, ma risolverlo questa volta si rivela molto difficile...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AtEMwCmoaTU3AE7xRnnsswiEHx5.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Ritorno a Hunter Street",
+      "overview": "Sal e Anika vanno a trovare Diane e incontrano un viso noto sulla porta di casa sua. Intanto, nella foresta, Oliver e Jasmyn cercano di risolvere un mistero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8LRzXSGwdIHuGJW4vKXnxZOQTfp.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Il signor orso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ootyz2bAZ23HeNQLsTYg0UfrPZk.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Rex in soccorso",
+      "overview": "Anika e Sal continuano a fuggire e capiscono di essere stati abbindolati. Intanto Oliver deve nascondersi a casa degli Hunter e Jasmyn deve nascondere la sua scomparsa, scatenando il caos totale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/PsWZiJsXvBd4BZcWN8A0odoPcV.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Simboli misteriosi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3VOL310Q9GfgXGKVLdzeHtqNwbe.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Evil Narikoa",
+      "overview": "Cinque bambini in affidamento svelano il mistero della scomparsa del signore e della signora Hunter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sIvcyNQZWMUcoIMrKGHwUofSwcY.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Gemelli",
+      "overview": "Anika e Oliver discutono animatamente. Nel frattempo, Sal e Jasmyn devono affrontare una missione pericolosa per trovare il prossimo indovinello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gjmgItarffqrFdXb3PXtyKCwWSS.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "Il tunnel segreto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xrWHb1q4ue5pTbh5NaYXizJCHIR.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Il sole farfalla",
+      "overview": "Il gruppo decide di tornare al planetario per trovare risposte in grado di svelare il nuovo enigma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kUgJKHsN1QMNyxXMULhM6mFRARI.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "Appelli",
+      "overview": "Anika è sconvolta da quello che vede nella foresta. Intanto gli Hunter fanno tutto il possibile per ritrovare gli artefatti rubati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iLPSaBGRiTh1hgHvHg3aWdoW5fc.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "In trappola",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/juSrFG4DI67pMT6j8t79U1BamSb.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 21,
+      "title": "La fuga",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hCUYiozWhBXaHGb30G3J3kiMFK8.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 22,
+      "title": "Mamme",
+      "overview": "Quando il signore e la signora Hunter spariscono, tocca ai loro cinque figli adottivi trovare la soluzione del mistero senza far capire niente a nessuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tDMmuCn6oNFvivYNlXarKVkINIu.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 23,
+      "title": "Impantanati",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bdk9AAXHihoaotL5VlfRA7HYICL.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 24,
+      "title": "Bugie e verità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dVvHWjKAspWpiRvcgk8HMeEIfqq.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 25,
+      "title": "L'enigma finale?",
+      "overview": "Jasmyn e Sal cercano di risolvere in fretta l'ultimo indovinello, mentre Anika e Oliver cercano di ottenere informazioni dalla casa nella foresta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bsttIdPPGHp5xmZqRCfCsTSr78M.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 26,
+      "title": "Rivelazioni",
+      "overview": "Sal e Anika tornano a casa Hunter per lavorare al mistero insieme a Rex, mentre Oliver e Jasmyn scoprono finalmente l'identità del loro nemico segreto!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lzzWnpyHTQJ9Z3o7ubi142ZVzdj.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 27,
+      "title": "L'angelo custode",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wWHLQoFCDpcfbi84zOTNhxAPwMz.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 28,
+      "title": "Tempi difficili",
+      "overview": "L'eclissi è sempre più imminente e i ragazzi devono mettercela tutta per capire come fermare il nemico e arrivare prima al tesoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wayDMAN3xLl5qfXG4aialh3kENc.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 29,
+      "title": "La piramide",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ZWHfuxAqWq2GJK7coZvPe3nwbP.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 30,
+      "title": "L'eclissi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7FqVdCEVsWf65NZ6tizihx61bSq.jpg",
+      "runtime": 23
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Un ospite inatteso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l8cB3WmNgjBy9sGMKdjo4JerG7r.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Neonati, peluche e barbe",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ABnUK3H4Qm5SmvstUB1d48XF72.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Sally Hunter",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Problemi quantistici e vicoli ciechi",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Chiusi in casa",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "L'intruso",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Giochi psicologici",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "L' effrazione",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Super Parenti",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Nemici in casa",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Anika cattiva",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Operazione Fai la Nanna",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Sonnambuli",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Salvare Anika",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Scacco matto",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Ologramma: sbloccato",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "Il pezzo mancante",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Fase 2",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "Lavaggio del cervello",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "La resa dei conti",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 23
+    }
+  ]
+}

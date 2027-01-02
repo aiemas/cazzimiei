@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Straniero in una terra straniera",
+      "overview": "La Chiesa cattolica e le strade violente plasmano il giovane Scorsese, figlio di immigrati, che usa il cinema come via di fuga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pjXqikpHXPXa6DH6ENxlJZkUyha.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Tutte queste riprese non fanno bene",
+      "overview": "Scorsese collabora con Robert De Niro diventando un'importante voce del cinema degli anni ’70, ma le sue lotte personali lo spingono al limite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wzNGO0QUxtylzjr2E78z5pJtx5M.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 3,
+      "title": "Santo/Peccatore",
+      "overview": "Dopo una rinascita con Toro scatenato e il flop di Re per una notte, Scorsese si dedica a un progetto di piccole dimensioni che gli sta a cuore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aaGimQPNp9QAvAUqmkhCtZZ7gWy.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Cinema totale",
+      "overview": "Dopo un turbolento periodo di controversie internazionali, Scorsese offre una nuova visione del cinema con l'enorme successo di Quei bravi ragazzi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k68wDlBndPxxudv6rNJE8cZQBcP.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 5,
+      "title": "Regista di metodo",
+      "overview": "Scorsese continua a reinventarsi come regista e come uomo, mentre la collaborazione con Leonardo DiCaprio porta la sua carriera a nuovi vertici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x9LoeFIt3W2Or6l0dd0RZOLyki2.jpg",
+      "runtime": 61
+    }
+  ]
+}

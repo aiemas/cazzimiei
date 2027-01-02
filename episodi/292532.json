@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Gioca per noi, Pelé",
+      "overview": "Dopo una stagione difficile nel 1966, Pelé esita a tornare in campo, ma l'incessante incoraggiamento dell'allenatore João Saldanha potrebbe fargli cambiare idea.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/euUDbI6gEbZGiBs273m3ZElrlVL.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Gli undici di Zagallo",
+      "overview": "Con Saldanha fuori gioco, la squadra parte per il Messico in vista della coppa... ma né il caldo, né il nuovo superstizioso allenatore sono disposti a concedere sconti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m5T3IPiHElaiN0utaYNLDeX1svC.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 3,
+      "title": "Che re sono?",
+      "overview": "La nazionale brasiliana affronta una squadra forte e compatta e deve mettere da parte le divergenze politiche per restare concentrata sulla partita... e continuare a segnare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mBLxrcLmXldAXlcG2vro8Y4O51t.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 4,
+      "title": "Il fantasma del Maracanazo",
+      "overview": "Sognando la finale la nazionale brasiliana va in crisi, tormentata dal ricordo della storica sconfitta al Maracanã contro l'Uruguay nel 1950.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hSvhxQgSXuI519jfjHalEITKT4I.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 5,
+      "title": "Non sono finito",
+      "overview": "Mentre la finale si avvicina e la pressione sul Brasile cresce affinché porti a casa la coppa, il fuoriclasse non è al massimo della forma... ma di certo non è finito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/27oCk98OT9WPXrqDG2a53L6q47M.jpg",
+      "runtime": 69
+    }
+  ]
+}

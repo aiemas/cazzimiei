@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un mostro è morto",
+      "overview": "Un improvviso incendio in prigione causa la morte di un noto criminale, sconvolgendo la nazione. Il sospetto di un atto doloso fa avviare un'indagine approfondita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w3hrcPHlynQxujZGLe3v0ls06UT.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Inseparabili",
+      "overview": "L'autopsia rivela una verità scioccante sulla sete di libertà di Bester. Gli amici e la famiglia della dottoressa Nandipha temono che sia stata travolta dall'amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1wN32f7RhFbd3FZrwmS5hzguxqc.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Tutto da perdere",
+      "overview": "La caccia ai fuggitivi supera i confini e diventa un inseguimento internazionale. Il coinvolgimento della dottoressa Nandipha è più profondo di quanto suggerisca la storia?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xutE3ByL381gy3eMQ0o5QT4F018.jpg",
+      "runtime": 40
+    }
+  ]
+}

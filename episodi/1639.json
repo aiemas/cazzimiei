@@ -1,0 +1,556 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Genesi",
+      "overview": "Incontriamo Peter Petrelli, un giovane infermiere che sogna di saper volare, e suo fratello Nathan, politico rampante che pensa che Peter stia sprecando la sua vita. Intanto, in diversi angoli del mondo, persone normalissime scoprono gradualmente di possedere poteri straordinari...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bWf9X34rWHAlDLuMNk9U4tj4BLN.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Non voltarti indietro",
+      "overview": "Il poliziotto losangelino Matt Parkman, sulla scena di un delitto, si rende conto di essere l'unico a sentire i lamenti della piccola sopravvissuta, nascosta nella cantina della casa. Intanto Peter è ormai vicino a scoprire la verità sui poteri suoi e di Nathan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7YYpUFrlrOd2Z5m9Z1eux9gVdZs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Un grande passo",
+      "overview": "La storia di Claire con l'aitante quarterback ha un risvolto imprevedibilmente drammatico. Intanto Hiro convince il suo amico Ando che il suo destino è volare negli Stati Uniti per salvare il mondo, e Nathan sfrutta l'incidente di Peter per il suo tornaconto politico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vbSouJd7KxMPYzEYaoi4Vq3MlXX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Collisione",
+      "overview": "Dopo la sua serata con Brody, Claire si risveglia nell'ultimo posto dove avrebbe immaginato di ritrovarsi (e dove nessuno, normalmente, si risveglia). Intanto Matt incontra due persone che sembrano sapere troppe cose su di lui per non destare sospetti, e Mohinder incontra uno degli eroi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hXBjBHifr1JJyI291vGbfd6dK9n.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Hiros",
+      "overview": "Matt usa le sua capacità per il bene del suo matrimonio. Niki, sconvolta dopo l'ennesimo blackout, scopre che suo marito DL è fuggito di prigione. Intanto Claire racconta a suo padre quello che sta passando ultimamente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zgQSkJJK4ofGsbXP6Rf9tlGQI5b.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Anime gemelle",
+      "overview": "Hiro e Ando si fermano brevemente nel loro viaggio verso New York a Las Vegas e, grazia alle capacità di Hiro, vincono un discreto bottino al casinò. Intanto Mr. Bennet organizza un incontro con i genitori naturali di Claire. La ragazza spera in cuor suo di scoprire, attraverso di loro, qualcosa in più sui suoi misteriosi poteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9t8zAqolRBljpk4Cy9F4IlLJg7U.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Niente da nascondere",
+      "overview": "Hiro riesce a superare i suoi dubbi sul suo destino di supereroe. Intanto Nathan e sua moglie studiano una strategia per vincere le elezioni, senza sapere che Peter sta per rappresentare un aiuto prezioso. E in Texas, Claire scopre cosa è successo al suo video...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2w6nZ4BGoqbWSE04Wz8BfBqH7vf.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Sette minuti a mezzanotte",
+      "overview": "Dopo aver partecipato al funerale del padre, Mohinder deve decidere cosa fare della sua vita; strani sogni sembrano volergli venire in aiuto. Hiro e Ando, intanto, incontrano un'adorabile cameriera che ha una memoria soprannaturale - ma sta per cadere vittima di Sylar. Sulle tracce del killer ci sono Matt e Audrey, ma l'ultimo indizio sembra portarli in una direzione inattesa...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8YrwyBsSvN4MEs67vVf4nLCSX53.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Homecoming",
+      "overview": "Si avvicina la sera della partita dell'Homecoming di Claire. Sia suo padre che, dall'altra parte degli USA, Peter Petrelli, conoscono il rischio a cui è esposta: Sylar intende ucciderla per appropriarsi del potere dell'autorigenerazione...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rKpqwWTvX3Lw18HujtO1h9oXXG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Sei mesi fa",
+      "overview": "I fatti di sei mesi prima: Chandra Suresh, il padre di Mohinder, arriva a New York in cerca di persone \"speciali\", e incontra un giovane orologiaio che non aspettava altro che potersi considerare speciale. Peter si diploma alla scuola per infermieri, mentre suo fratello è alle prese con un caso che può procurare notevoli grane alla sua famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ajv4b4fro64GZBeDQk5t9TWQOvT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Ricaduta",
+      "overview": "Peter è in custodia presso una stazione di polizia perché creduto coinvolto nelle brutale aggressione dell'Homecoming. Claire è ormai sul punto di dire la verità a suo padre. Niki decide che, per proteggere la sua famiglia da Jessica, la cosa più saggia è che lei si consegni alla legge. Matt e Audrey continuano la loro indagine su Sylar, ma nel frattempo il killer è caduto nelle mani di Mr. Bennet...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ppMut2CmpPE6C1OTqdEhKZmBjq1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Dono dal cielo",
+      "overview": "Matt confessa il suo dono alla moglie, mentre Hiro studia un piano per ottenere la preziosa spada che è destinato a possedere. Simone e Nathan sono preoccupatissimi per Peter, che ormai è in coma da due settimane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/am7C0xgATaYrwElFL13zAAa3uGe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "La cura",
+      "overview": "Hiro continua a cercare di mettere le mani sulla spada del destino, ma nel frattempo è tallonato da figure misteriose. Peter incontra un uomo invisibile di nome Claude che ha qualcosa da insegnargli. Claire cerca di scoprire la verità sulla sua nascita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dfUxKc1amxu6SCWWAuO96cQDfCZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Distrazioni",
+      "overview": "Hiro si trova a dover spiegare la sua missione di supereroe al padre e all'ambiziosa sorella. Niki ottiene misteriosamente la possibilità di riabbracciare marito e figlio. Claire scova finalmente la sua vera madre, che, come lei, è sopravvissuta all'incendio grazie i suoi poteri...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uLjnm6A3BZiaicC8pZU5ov7fAUs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Corri!",
+      "overview": "Matt, sospeso dalla polizia, s'impiega come guardia del corpo e si vede affidare un cliente molto sospetto. Mentre la sua vita familiare si fa sempre più tesa, Claire cerca di scoprire qualcosa in più sui suoi veri genitori: la madre è in contatto con il padre, un uomo di un certo rilievo. Intanto Niki entra al servizio di Linderman con un incarico che mette in pericolo un altro eroe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/60HboE48ufaHmneXb71XhorfTyd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Inatteso",
+      "overview": "Peter pensa che lui e Claude siano stati traditi. Matt ritrova l'eroe radioattivo Ted Sprague e insieme si alleano con Hana Gitelman, una donna in grado di entrare in contatto mentale con le reti telematiche. Hiro prende una decisione fondamentale per la sua missione...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fpG0TjWSUwv3QmEvTArUPr5UaD6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "L'uomo dell'impresa",
+      "overview": "Matt Parkman e Ted Sprague arrivano in Texas per ottenere delle risposte da Bennet, e prendono in ostaggio la sua famiglia. Così scopriamo nuovi dettagli su Bennet, sull'agenzia per cui lavora, e il modo in cui adottò Claire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aDZcXzF8x0gUVgWWnnoScSlOVfa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Parassita",
+      "overview": "L'inesorabile momento della distruzione di New York si approssima, e Nathan si incontra con Linderman e sembra trovare un accordo con lui. Hiro cerca di rubare la spada dalla collezione di Linderman, mentre Sylar inganna Mohinder e uccide le persone sulla lista che i due rintracciano insieme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b5tT74sZLi4girHAmmcKEtQEZHy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "0,07%",
+      "overview": "Sylar e Peter finalmente si fronteggiano. Linderman rivela i suoi piani a Nathan, e ingaggia un altro eroe. Claire incontra finalmente il suo vero padre, che però le annuncia di non essere pronto a occuparsi di lei, mentre Bennet, Matt e Ted cercano di sfuggire a Thompson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2wXxwOKmLGDRURPBgE2frC47zBR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Tra cinque anni",
+      "overview": "Hiro e Ando si ritrovano cinque anni nel futuro, dopo la distruzione di New York City. Gli essere umani con poteri speciali sono considerati pericolosi e viene data loro la caccia. I due incontrano le versioni del futuro dei vari eroi, incluso l'Hiro del futuro...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQ1e0l1moAbRttTOl6NA40qiDJC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "La parte difficile",
+      "overview": "Jessica e D.L. scoprono che Linderman vuole ottenere qualcos'altro da loro e da Micah. Hiro e Ando seguono Sylar, ma Hiro si blocca di fronte all'enormità dell'atto di uccidere un altro essere umano... Intanto, Angela Petrelli cerca di convincere Nathan ad aderire al piano da lei concepito anni prima insieme a Linderman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lDriwbF1uZFaZS34afR00NVVoU3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Plebiscito",
+      "overview": "Angela Petrelli è costretta a intervenire più di quanto avrebbe voluto nella vita dei figli e della giovane nipote. Nathan deve prendere una decisione delicata quando gli si prospetta un futuro da presidente degli Stati Uniti. Intanto il potere di Micah viene utilizzato per fargli vincere le elezioni al Congresso...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/snSf4xUlmYmO0G6POUA6EA2B8A5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Come si ferma un uomo che esplode",
+      "overview": "Riusciranno gli eroi a fermare Sylar e l'esplosione? E Nathan concretizzerà la visione di Linderman? Quali sacrifici dovrà imporsi Peter per salvare New York? Gli eroi sono ormai prossimi a fronteggiarsi a Kirby Plaza nel momento della verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xBCnxYyWgyBZgBaYhe9hhemgkV3.jpg",
+      "runtime": 45
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Quattro mesi dopo...",
+      "overview": "Quattro mesi dopo la sconfitta di Sylar e il gesto eroico di Peter e Nathan, emergono nel mondo nuovi eroi dotati di straordinari poteri - e spesso spaventosi - poteri. Ad esempio ci sono i due fratelli messicani Alejandro e Maya: quando è emotivamente sconvolta, Maya emana una forza letale per tutti gli esseri umani nei paraggi, e solo il fratello riesce a controllarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iecVRL158OcSHSWxryI2s5Ha2vP.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Lucertole",
+      "overview": "Peter si ritrova vittima di un'amnesia e prigioniero di un gruppo di gangster irlandesi che ne sanno più di lui del suo passato. Hiro cerca di arginare le conseguenze del suo involontario viaggio nel passato. Nel frattempo, i poteri di Kensei sono rivelati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zwu9GlOLoq78DPkibxv6X1xQ5pR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Affini",
+      "overview": "Suresh scopre un nuovo dipinto di Isaac Mendez che mostra la morte di qualcuno; intanto, Maya libera Alejandro da un carcere messicano e Niki e Micah lasciano Las Vegas per cercare di lasciarsi alle spalle il passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mHs1KOtAI0CMPxsy3aZ7LVqfrga.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La cortesia degli stranieri",
+      "overview": "Monica, la cugina di Micah, inizia a scoprire le sue incredibili capacità. Intanto Matt chiede a Molly di localizzare l'uomo che la terrorizza nei suoi incubi e Maya e Alejandro continuano a cercare di varcare il confine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9UCzc9G78zaGSBb0QL0BmmmIhWI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Battersi o battersela",
+      "overview": "Una graziosa e pericolosa bionda di nome Elle si presenta al pub alla ricerca di Peter. Intanto Ando cerca tracce della presenza di Hiro nel passato, e Matt tallona l'uomo protagonista degli incubi di Molly.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cUHVegXAbvQ3RVrPzg0Yjxpg1Fs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "La linea",
+      "overview": "West cerca di convincere Claire a farsi valere con il padre, mentre Hiro lotta contro i popri sentimenti per la bella Yaeko. Suresh affronta ulteriori problemi con la compagnia. Alejandro e Maya proseguono il loro viaggio a fianco di Sylar ma il ragazzo è molto sospettoso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qpJ9wLioi8gKVZJwCnJtdjWIb9H.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Fuori tempo",
+      "overview": "Peter e Caitlin scoprono gli spaventosi effetti futuri del virus che ha iniziato a colpire gli eroi. Intanto diversi tra di loro si alleano per fermare l'Uomo degli incubi. West è sconvolto quando scopre l'identità del padre di Claire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lWclb75UApCawNHnNueVG4Luorn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Quattro mesi fa…",
+      "overview": "Gli eventi trascorsi tra la battaglia con Sylar e l'esplosione della bomba nei cieli di NY sono rivelati, e scopriamo le ragioni della fuga di Maya e Alejandro e come Peter è finito in Irlanda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bqFtLE809Y1IN4vNmKPj6tV3V0b.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Racconti ammonitori",
+      "overview": "Convinto di essere stato localizzato dalla Compagnia, Bennet decide di fare trasferire nuovamente la sua famiglia, ma l'idea a Claire non piace affatto. Hiro, che ha saputo della morte di suo padre, torna nel passato per cercare di impedirla. Intanto Matt impara a gestire le sue nuove abilità mentali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mzgaZvVPYuufjNPOlXdAjm7xBRC.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Verità e conseguenze",
+      "overview": "Dopo aver rintracciato la donna nella foto della Compagnia, Peter decide di andare alla Primatech in Texas per distruggere il virus, ma non tutto è come sembra. Hiro cerca di scoprire chi è l'assassino di suo padre, e, mentre Niki e Micah sono di nuovo insieme, Claire affronta lo shock della morte di suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c0btPKlTu08n2mZHbZb4JOgf5wu.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "Senza poteri",
+      "overview": "In Texas, Peter, ingannato da Adam, combatte contro i suoi amici; intanto Mich chiede l'aiuto della madre per salvare Monica, finita in mano a dei delinquenti, e Maya scopre la verità su Sylar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5cYgWeMbQa6p1ETetYIVwCx7KON.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Il secondo avvento",
+      "overview": "La ragione per cui la conferenza stampa di Nathan Petrelli è stata interrotta viene rivelata, e Peter e Matt si trovano costretti ad agire subito. Intanto Sylar, che ha di nuovo i suoi poteri, decide di tornare all'attacco di Claire Bennt, la cheerleader indistruttibile. A Tokyo, un segreto delicatissimo viene affidato a Hiro e Ando, che scoprono che il ruolo di una certa Daphne nell'innescare la futura distruzione è cruciale. A New York Suresh, grazie a Maya, fa una straordinaria scoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yEwL5OaixGKaVQ1pd2mBMSTUAzC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "L'effetto farfalla",
+      "overview": "Angela ha uno scontro con suo figlio Peter, un uomo ormai irrimediabilmente cambiato, riguardo alla catastrofe che sembra ormai inevitabile. Intanto Sylar dichiara guerra alla Compagnia attaccando la sua sede principale, e, al Livello 5, trova pane per i suoi denti. Durante una selvaggia battaglia con Elle, dodici pericolosissimi criminali/ mutanti riescono a fuggire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lbKMf7KDrb75JjUVajAbIaMRwDA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Uno di noi, uno di loro",
+      "overview": "Il padre di Claire ha un nuovo partner, mentre Hiro ed Ando seguono Daphne fino in Germania e Tracy Strauss si mette alla ricerca di risposte su Niki. Entrano in scena quattro nuovi nemici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hXNGDWMKCLqBN9ffSN5MZi8TPiB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Io sono diventato la morte",
+      "overview": "Nel futuro Peter prende una decisione rischiosa per salvare il mondo usando un potere pericoloso mentre gli eroi sono divisi in due schieramenti e ancora non è possibile sapere chi sono i buoni e chi i cattivi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ntWLugDk53SrlAYKQSG8wp3wfe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Angeli e mostri",
+      "overview": "Mohinder scivola sempre di più nell'abisso della sua mutazione e gli eroi continuano a dividersi schierandosi su due fronti mentre la Compagnia deve affrontare un nuovo nemico che sta reclutando persone dotate di abilità speciali al fine di formare un temibile esercito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lXqFvZm2C7yBKpwsPjGzUcYNTrA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Luce morente",
+      "overview": "Mentre Hiro, reclutato da Daphne, va in Africa per cercare il veggente che ha aiutato Matt Parkman, Claire e Sandra Bennet corrono in aiuto di Meredith prigioniera del terribile Eric Doyle. Mohinder intanto prosegue i suoi esperimenti e questa volta ha a disposizione due cavie d'eccezione, ma i destini degli eroi continuano ad intrecciarsi e sullo sfondo si staglia la cupa figura del nuovo avversario: Arthur Petrelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/65brhe7fCIOoHpNPKxzUQtnnpXI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Sarai ciò che sono",
+      "overview": "Tracy e Nathan cercano di salvarsi da Mohinder che non ha più il controllo di sé stesso. Sylar riceve l'incarico di salvare Peter dalla compagnia rivale, mentre Daphne è obbligata ad uccidere o essere uccisa. Nel frattempo Hiro è ancora alla ricerca di risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ku1Wr29Rj08ayxxT18JTd3Inoop.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Criminali",
+      "overview": "Hiro cerca di indagare sul passato di Arthur Petrelli per scoprire i motivi che l'hanno spinto a creare una compagnia rivale, la Pinehearst, ed a sviluppare un odio nei confronti di Angela. Sylar in preda ai sensi di colpa cerca di fermare i suoi metodi violenti. L'addestramento di Meredith va in fumo all'arrivo di suo fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9sjSNEzemTfFHn7rs3o8pH5X3zF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Sta arrivando",
+      "overview": "Nathan scopre i piani del padre, mentre Flint e Knox attaccano Hiro, Ando, Peter e Claire. Nel frattempo, Matt cerca di resuscitare Angela, Sylar si incontra con Elle e Mohinder inizia a testare la sua nuova formula per i superpoteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mlYFswt9VMKXZ2hd0aP4GwOjzT0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "L'eclissi (Parte 1)",
+      "overview": "L'eclisse fa una strage dei poteri degli eroi. Arthur ordina ad Elle e Syler di portargli Claire, mentre Hiro, Ando e Matt seguono Daphne nella sua città natale per scoprire che cosa sa Arthur di lei. Peter e Nathan viaggiano al paese natale dell'Haitiano per reclutarlo per la guerra contro Pinehearst.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrRzkTHYk2KUUAzgI3IALrkdH1a.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "L'eclissi (Parte 2)",
+      "overview": "L'eclisse continua a creare caos. Sylar ed Elle affrontano la collera del padre di Claire, mentre Peter, Nathan e l'Haitiano fronteggiano Baron Samedi. Ando e Frack cercano di aiutare Hiro con la sua perdita di memoria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kxYMn5a5QvhBj0dRtxW6RNu2D57.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Nostro padre",
+      "overview": "Hiro e Claire si uniscono per fermare Arthur e viaggiano indietro nel tempo. Peter e l'Haitiano devono affrontare Sylar per arrivare ad Arthur.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vLfd1RMKZtA0Ei2OKHORdHEd8y9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Dualità",
+      "overview": "Nathan e Peter si affrontano e Nathan fa un passo di conseguenze devastanti. Sylar prende delle provvedimenti disperati alla Primatech ed i destini di molti eroi restano in bilico. Ando, Matt e Daphne continuano la loro missione per salvare Hiro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hDWsEiTkZ8cgEcyjbpnMuyCi0wI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Fuggitivi",
+      "overview": "Tre settimane dopo la caduta della Primatech e della Pinehearst, Nathan convince il presidente che tutti quelli con abilità speciali devono essere catturati ed imprigionati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sjRmjNJh3yEcCHfqDan0fI95LRy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Fiducia e sangue",
+      "overview": "Gli eroi diventano dei veri e propri fuggitivi, impegnati a scappare da uno di loro. Sylar si mette alla ricerca del padre ed i dipinti di Matt rivelano un oscuro destino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g3xnMsne1cA4UfcTFYg99wOcB0l.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Edificio 26",
+      "overview": "Mentre il presidente inizia ad indagare sulle attività di Nathan, Sylar si prepara a trovare suo padre. Hiro, Ando e Matt viaggiano verso l'India per trovare un nuovo alleato e Claire affronta l'ira del padre per proteggere un nuovo amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lgg0j51SpVuSMfTOWLMj0UjayeL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Guerre fredde",
+      "overview": "Il padre di Claire e Matt sono impegnati in una serie di rompicapo per scoprire la verità a proposito del piani di Nathan. Peter riesce ad incontrare The Hunter in persona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iU6WFOmiN4HBfqrKRfRBqIihuAL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Smascherato",
+      "overview": "Matt e Peter si affrettano a recuperare Daphne e scoprono delle prove che possono rivelare i piani del governo per catturare quelli che hanno dei poteri. Sylar scopre la verità riguardo la madre da vecchie memorie del padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oScl9LFds8mt8sVTB9ZkV2uoPkW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Vite incrociate",
+      "overview": "Sylar finalmente trova suo padre e Claire deve decidere se aiutare il suo nemico giurato. Danko intanto scava tra i segreti della famiglia Petrelli e Matt deve trovare una via d'uscita da una situazione esplosiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gE7HOFPoQvQfSMEEo3UtrhRADkj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Tormenta",
+      "overview": "L'identità del Ribelle viene rivelata. Noah vuole che Danko lasci andare Tracy nella speranza che lei li conduca al ribelle. Hiro ed Ando continuano la missione che è stata affidata loro per tenere il salvo il nuovo eroe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qiRKstIlgi7aiAAC8weWNa1Ixyw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Nel rifugio",
+      "overview": "Gli eroi cercando di ricucire i loro rapporti incrinati mentre Nathan e Claire cercano rifugio in Messico e Peter ed Angela si nascondono in una chiesa. I tentativi di Danko di spazzar via quelli con superpoteri si intensificano quando si unisce ad un nuovo alleato a sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s7XNZfiYHsu6bRHayWxWDeQbEHK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "A viso aperto",
+      "overview": "Qualcuno vicino a Danko è preso di mira quando questi comanda l'operazione contro i superuomini. Nel frattempo il matrimonio di Noah continua a crollare, mentre Hiro ed Ando continuano il loro viaggio per salvare Matt. Angela affronta dei demoni dal suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/33lwE9mjFsptE1Xmc87D9l2zt7a.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "1961",
+      "overview": "Angela porta allo scoperto gli oscuri segreti del suo passato, mentre Mohinder viene a conoscenza del coinvolgimento del padre in una dimenticata operazione governativa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ssOOVOYqMwfNNmBjiDO3LKc7vC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 24,
+      "title": "Sono Sylar",
+      "overview": "Sylar, ancora impegnato in una improbabile alleanza, affronta una crisi d'identità mentre il suo nuovo potere comincia ad influenzarlo in strani modi. Hiro ed Ando cercano di abbattere l'edificio 26 mentre Matt lotta con la paternità. Nathan inizia a mettere insieme un piano per sistemare le cose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dfIdEk7yVa1JgT4yInaFTFxMFNx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 25,
+      "title": "Il filo invisibile",
+      "overview": "Nathan cerca di impedire che Sylar incontri il presidente, mentre lo stesso Sylar ha intenzioni ben precise riguardo il suo partner. Hiro scopre che il ritorno dei suoi poteri non è senza conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c6OrAzJ0BP1oTYygPJsVtskqKxA.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Orientamento",
+      "overview": "Una morte misteriosa spinge Claire sotto i riflettori. Angela si preoccupa che Nathan possa scoprire la sua vera identità, mentre un visitatore inaspettato ossessiona Matt. Nel frattempo H.R.G. e Tracy uniscono le loro forze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ekAD6ODb2xQVMP5N7prlqeKlKIT.jpg",
+      "runtime": 86
+    },
+    {
+      "episode_number": 2,
+      "title": "Salta, spingi, cadi",
+      "overview": "Claire scopre che la sua compagna di stanza è stata uccisa. Il padre di Claire chiede a Peter di aiutarlo e finisce in una situazione difficile. Hiro cerca di disfare quanto di sbagliato fatto in passato e Matt finalmente decide di usare nuovamente il suo potere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/phKI1B5SivxqR90ucFPflUkBDme.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Inchiostro",
+      "overview": "Peter deve affrontare le conseguenze delle sue azioni ed anche incontrare una nuova eroina. Claire deve gestire il fatto che gli altri conoscano la sua abilità, mentre Samuel lotta per ritrovare i ricordi di suo fratello Joseph. Il ritorno di Sylar fa sì che Matt debba combattere i suoi demoni interiori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k9QOmyqGIat6UIkTPJm051WykFe.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Accettazione",
+      "overview": "La salute di Hiro continua a deteriorare ma lui continua ad andare in missione per salvare la vita di un suo collega. Ando riesce a convincerlo a parlare con sua sorella per dirle che è gravemente ammalato. Tracy continua ad allenarsi per controllare i suoi poteri, cercando al tempo stesso di trovare la sua strada nella vita. Nathan-Sylar cerca di ritrovare la memoria insieme all'aiuto di sua madre Angela.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d4ff8h2JFHJ5vjrocmdjMVIJDdJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Cecità isterica",
+      "overview": "Lydia ricorda a Samuel i pericoli e i rischi che corrono nel portare nuovi membri nel clan. Peter cerca di stabilire un legame con Emma, ma lei non vuole avere niente a che fare con lui. Sylar cerca di ricordare e ritrovare la persona che era una volta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1mZ2wn65HIWO7WtiyVZcgYVRjVI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Tabula rasa",
+      "overview": "Sylar comincia a ritrovare la sua vera identità. Peter e HRG sono alla ricerca di qualcuno che possa salvare Hiro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yT5xG0GYFj95Hs70FkrHHjkZp6Q.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Strani attrattori",
+      "overview": "Sylar continua a tormentare Matt, HRG e Tracy aiutano un ragazzo che ha subito molte traversie durante la sua giovane vita. Claire e Gretchen sono alle prese con le prove umilianti da superare per entrare nella confraternita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1BMru9MZHemCOFffMWBoS4ADF5c.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "C'era una volta in Texas",
+      "overview": "Un altro viaggio nel passato potrebbe dare a Hiro l'opportunità di salvare l'amore della sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vXAG5izvxEUzx9jwCaAiyJJJ7dm.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Combattimento a vuoto",
+      "overview": "Claire cerca di scoprire chi è il responsabile dell'aggressione a Gretchen e Annie. Sylar continua a controllare Matt, mentre Peter usa il suo nuovo potere per aiutare Emma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9UflEYepOzlvq8k9at7oOHX4dD9.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Guardiano di mio fratello",
+      "overview": "Matt continua la sua battaglia per resistere al controllo mentale di Sylar mentre Tracy cerca di controllare i suoi poteri. Sam invece riesce finalmente ad avere il pieno controllo delle sue abilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bc5Vzz3e3957ztfPLhrlBKpDyL7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Ringraziamento",
+      "overview": "Noah organizza la cena per la festa del Ringraziamento, i Petrelli ricevono un ospite inatteso, mentre Lydia cerca di svelare un segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5RQy0DJHzREHNAAFHeNOc8zA5KL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "La quinta fase",
+      "overview": "Noah confessa la verità a Lauren sul passato della loro relazione, Peter usa i poteri dell'Haitiano per liberarsi di Sylar e salvare Nathan, ma deve fare i conti con una scelta inaspettata di quest'ultimo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yLCJZCvqxFvORRkkzhSBUBXQFRs.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Su questa pietra",
+      "overview": "Claire comincia ad avere dei sospetti su Samuel ed è convinta che stia perseguendo degli scopi personali, Bennet convince Matt ad aiutarlo nella sua battaglia contro Samuel, mentre Hiro presta soccorso ad un amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rUgpYSQDFXfoApqmawOR5htFWlG.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 14,
+      "title": "Lascia che sanguini",
+      "overview": "Sylar è tornato quello di sempre ed è alla ricerca del circo per rubare dei nuovi poteri, ma in realtà scopre un nuovo punto debole. Claire e Peter cercano di affrontare il loro dolore durante la veglia di Nathan, mentre Noah e Lauren catturano Edgar per scoprire che cosa sa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jw7RcNkGgabqexR74kJw82U5Ysg.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 15,
+      "title": "Accanto a te",
+      "overview": "Hiro e Ando cercano di salvare Suresh, Bennet tenta di portare allo scoperto il punto debole di Samuel per sconfiggere il leader del circo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2giwHyUV8nXr7RfOxOCPN9qQ8o2.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Promosso/bocciato",
+      "overview": "Sylar s'incontra con Claire mentre Hiro ha dei problemi collegati al suo tumore al cervello. Samuel cerca di far colpo su Vanessa, il suo amore perduto, ma le cose non vanno esattamente come previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8pWu5G6fpFgzRSbo9IYSMsydHUu.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "L'arte dell'inganno",
+      "overview": "La nuova versione di Sylar fa una visita a Matt, mentre Peter cerca di avvisare Emma che Samuel non è quello che sembra essere. Intanto Noah mette in atto il suo piano di infiltrarsi nel circo e rapire Samuel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c8PaJHgcUkCI76gdFkbd4u9bCS0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Il muro",
+      "overview": "Basandosi sulle visioni di Emma, Peter cerca di salvare Sylar mentre Lauren è decisa ad affrontare Samuel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3ABTT0580v3tsPy5Pdjw8EB0dYw.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "Il mondo nuovo",
+      "overview": "La vita di Noah è in pericolo e Samuel è pronto a uccidere migliaia di persone; Peter e gli altri devono riunire le forze per fermarlo e salvare Emma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kt0KLw66wr822MhPiEy61VXpQ92.jpg",
+      "runtime": 43
+    }
+  ]
+}

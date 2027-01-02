@@ -1,0 +1,632 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Squadra d'assalto",
+      "overview": "Un capitano del Dipartimento di Polizia di Los Angeles politicamente ambizioso si imbatte in uno scaltro detective pronto a infrangere le regole per combattere il crimine e arricchire lui e i suoi uomini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fIm98wC5HscpOv2lrsbCVrDd6kO.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Terzo grado",
+      "overview": "Indagando sull'uccisione di un informatore del dipartimento di polizia, Aceveda infiamma l'indagine su Mackey e la sua Squadra d'Assalto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gADXUgpcnRecHLvj9ZB4XyIxeXN.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Indiziato di stupro",
+      "overview": "Vic tiene segregato una star della pallacanestro per determinare il risultato di una partita da giocare; Dutch e Claudette beccano un egocentrico stupratore che tenta di mettere incinte più donne possibili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3NMwB21r36YW1Jaypcb2nBlwcT9.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Guerra tra bande",
+      "overview": "Una discussione sul successo di una cantante in ascesa finisce in una guerra tra bande che rischia di tirare giù anche Vic: un caso che potrebbe aiutare il futuro politico di Aceveda porta Dutch e Claudette a cercare un lavoratore scomparso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1FXcvl7wYxtM63IWyw7HgeOPSPe.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Obiettivo: recuperare la cocaina!",
+      "overview": "Mackey deve recuperare la prova rubata di una retata antidroga prima che Aceveda possa accusarlo di averla rubata lui stesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yxHMzqNJGpYlQ1qtu9HQCCMFLdp.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "Il killer delle prostitute",
+      "overview": "Siccome la teoria di Dutch su un serial killer di prostitute si rivela esatta, convince Aceveda a lanciare una mobilitazione generale per trovarlo prima che colpisca di nuovo; Julien decide di incastrare Vic per furto di droga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m1ROVxmCDqU3W7xrTmkqIhJzW3e.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 7,
+      "title": "Dente per dente",
+      "overview": "L'omicidio di sette membri di una banda vede Vic in squadra con un detective latino, a cui è stato dato il compito di risolvere il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nMkSQRxPyuPjU6X6smZ7UaF54td.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 8,
+      "title": "Amore e droga",
+      "overview": "Mentre la Squadra d'Assalto è riassegnata a causa dell'indagine sul furto di prove, Vic è in coppia con Claudette per tenere delle droghe letali lontano dalle strade.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8dqYOBs7cy17rOeGObY3KeQ5mxF.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 9,
+      "title": "Una faccenda da sistemare",
+      "overview": "Lemonhead cerca di sistemare le cose dopo aver ucciso un uomo disarmato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/91BXMc371uZF9A4Kzi3Cjttg5jY.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 10,
+      "title": "Una scomoda giornalista",
+      "overview": "Mentre Dutch scopre una pista che lo porta al serial killer, le domande di una giornalista spingono Aceveda a riportare a galla questioni che pensava sepolte nel passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/90OMRjGfXCuTL5BZhhW3duz6nRF.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 11,
+      "title": "Tentato suicidio",
+      "overview": "Un confronto tra uno spacciatore locale e dei musulmani mette Vic a rischio di essere esposto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sXB9sI7VfoxiWCHQNMd1A07p51f.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 12,
+      "title": "Combattimento mortale",
+      "overview": "Mentre una politica di diffusione porta a un doppio omicidio che mette Aceveda in una posizione difficile con i potenziali votanti, Vic è costretto ad aiutare Gilroy per evitare che sia coinvolto in un incidente con omissione di soccorso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kNe0DURzs4q3tlBlB44RnTDV3zB.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 13,
+      "title": "Corruzione al dipartimento",
+      "overview": "Mentre le uccisioni di poliziotti colpiscono Farmington, Aceveda è incastrato tra due poliziotti corrotti che cercano di salvarsi la pelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v6e6PtFU4Ci8tFITcZFOCkLo2xZ.jpg",
+      "runtime": 46
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Oltre il confine",
+      "overview": "Mentre il Capitano Aceveda prova a respingere un'indagine sull'amministrazione, Vic cerca di impedire che due feroci signori della droga arrivino a Farmington.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qhjKlAzm76UzoBZOJmTyowhZQiF.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "La resa dei conti",
+      "overview": "Un incendio doloso ad uno spacciatore locale minaccia di far venire a galla il racket di protezione di Vic.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hHvaPUAnzdT8xp541Y3vSsgP1gA.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Un vecchio collega",
+      "overview": "Un braccio amputato recapitato a Dutch lo spinge alla ricerca di un killer sadomasochista; Vic aiuta il suo vecchio mentore a vendicarsi del malvivente, la cui denuncia lo ha costretto al pensionamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jAODYKkjchYUJ6MldMKs3I646PA.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Il treno dei soldi",
+      "overview": "L'indagine di un omicidio porta Vic alla scoperta di un enorme sistema di riciclaggio di soldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pzyxjJ002lA8n1stMokx3syKR9B.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Luce verde",
+      "overview": "Lo spaccio di droga a scuola spinge Vic ad aumentare i suoi sforzi per far arrestare un nuovo spietato distributore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bOc4k3a1EOKFafd52fVs4HVgg7l.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "Nemico delle donne",
+      "overview": "Il Distretto si mobilita per indagare su una furia omicida in una casa d'accoglienza per donne maltrattate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8UrtILhJNYSFHQLnMKOYiCurppm.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 7,
+      "title": "La vendetta di Armadillo",
+      "overview": "Mentre una nuova indagine di omicidio comporta una crisi di fiducia di Dutch, Vic cerca di salvare la sua vicina dal fidanzato violento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w9k9gUVTJdaZxuS3C1iuRx0LJoK.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "Sfregio per sfregio",
+      "overview": "Vic e la Squadra d'Assalto concentrano le loro forze per togliere Armadillo dalle strade una volta per sempre",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q92rajWhIZOwIEZl3xIilX4gji.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 9,
+      "title": "Uno sguardo al passato",
+      "overview": "In uno sguardo ai primi giorni del Distretto, Vic ha difficoltà a tenere la presa sul comando della Squadra d'Assalto, mentre Dutch deve scegliere tra un detective veterano e Claudette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1nua1Qe7s2qvF4U62VeT2wU0G20.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 10,
+      "title": "La spia",
+      "overview": "La diffusione del rapporto del revisore mette a rischio il futuro di tutti al Distretto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gECfCbQM1B7EZhzsnbvMiFZmMij.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 11,
+      "title": "Caccia grossa",
+      "overview": "Vic mobilita la Squadra d'Assalto per aiutare la campagna elettorale di Aceveda; Dutch e Claudette sospettano che una teenager stia mentendo sull'accusa di stupro fatta al suo datore di lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a7c3HQSppI5iHWKVwY9mAbfa46d.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 12,
+      "title": "Problemi per Vic",
+      "overview": "Mentre la sua vita va a pezzi, Vic dà una mano a Dutch nella ricerca di un pericoloso pedofilo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c6PEOJp8xrYcfZNonCWrbvbmDSY.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 13,
+      "title": "Il giorno cruciale",
+      "overview": "Mentre fatica a tenersi il lavoro, Vic va avanti con un nuovo piano per dirottare un carico di soldi della mafia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/azCNsl6sUQBMAHQHSjo11tNMBWK.jpg",
+      "runtime": 49
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Basso profilo",
+      "overview": "Vic decide di intercettare delle armi rubate destinate ad una guerra tra bande, senza sapere che ciò rischia di smascherarlo in quanto artefice del furto dei soldi riciclati della mafia armena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aUWI3XnriAI5uHmctdtV86LLMW1.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "A caccia delle armi",
+      "overview": "Vic promette una grossa ricompensa al tenente di una banda per incastrarne il capo; l'indagine di Dutch e Claudette su una sparatoria tra bande porta ad un inaspettato assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eOUsqOB3zmhTf792gPFQ8AYwK9l.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Raid anti-prostituzione",
+      "overview": "Una prostituta vuole che Vic punisca il suo ex protettore; Dutch arresta un maniaco sessuale responsabile dello stupro di una donna anziana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aZKj1yfEY8JNMwuyBNJOGFQdZzc.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "La disputa",
+      "overview": "La rivalità tra la Squadra d'Assalto e la Squadra Civetta si infiamma nel momento in cui entrambe sono alla ricerca di un sospettato di omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7UsqyFEfTivvNwXP9bMOhT5YOCT.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Stupro",
+      "overview": "Mentre Dutch e Claudette continuano a dare la caccia allo stupratore di anziane, l'arresto del membro di una banda locale minaccia di far venire fuori il loro coinvolgimento nella rapina sul treno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kmuG1L4d0YXvwLhnYmxEWUKi7cD.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Una cassaforte pericolosa",
+      "overview": "L'agente Tommy Hisk diventa il primo sospettato per l'uccisione della ex moglie e del figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5U1YRQErN6n7V4UssBf9Ipx9sMx.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 7,
+      "title": "Canzoni di morte",
+      "overview": "Un'indagine su persone scomparse porta alla luce un cimitero per immigrati clandestini che lavoravano in un laboratorio illegale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9jf5N44ggoLD6u32cvrV7pt8Kj2.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "L'ammanco",
+      "overview": "Vic viene ingaggiato per impedire che l'operazione sotto copertura dei suoi rivali della Squadra Civetta salti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3iante5FrjnlpDBXgpTsIeecw9K.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 9,
+      "title": "Confessioni",
+      "overview": "Un linciaggio minaccia di innescare una guerra razziale tra i neri di Farmington e le bande latine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/44S1zjBvJb3JLFrTl9GgoC0YwMV.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 10,
+      "title": "Il coraggio di non uccidere",
+      "overview": "Il capitano Aceveda è impegnato nella sua ricerca del gangster che l'ha molestato sessualmente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8iQpH6v14HG6xLP6ArGvUQCyls9.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 11,
+      "title": "Impulsi omicidi",
+      "overview": "Mentre Dutch cerca di capire lo stupratore, \"'The Cuddler'\", Vic ingaggia Danny per un'importante operazione sotto copertura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tEGsEBMgk4SKeOxAsl5koNhi7zK.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 12,
+      "title": "Missione a Koreatown",
+      "overview": "L'obiettivo del sicario di una banda mette la reticente comunità coreana contro la polizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6YkWNNNUSDpBFrh58EGVZjY30hq.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 13,
+      "title": "Nel mirino degli armeni",
+      "overview": "Mentre Vic cerca di insabbiare le indagini della rapina al treno, Claudette cerca sotto copertura di smascherare un giro pedo-pornografico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/400pOezYTgrQY9EEcDPtZIrlZ5g.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 14,
+      "title": "Soldi bruciati",
+      "overview": "Mentre la Squadra d'Assalto rischia di essere smascherata per il colpo al treno, Claudette lavora da sola per raccogliere le prove della tossicodipendenza di un avvocato d'ufficio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wn7XL2DZMVnOakQzqw1kOwjStjX.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 15,
+      "title": "Fine dell'amicizia",
+      "overview": "Mentre Vic dà la caccia a Margos, Claudette rischia la carriera per far uscire un innocente di prigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yEWSkWpkJHRvHIwoVFPS6Cwvu89.jpg",
+      "runtime": 50
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Il nuovo capitano",
+      "overview": "Un nuovo comandante arriva giusto in tempo per aiutare con le indagini sull'omicidio di una famiglia di immigrati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aZKMzwzMWpUB1JJ9qpqVtKfLNld.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Eroina sporca",
+      "overview": "Vic decide di rintracciare un adolescente con problemi di droga, prima di venire a sapere del suo ruolo in una rapina a mano armata mortale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vkZmNM3QiWJQCMbHRmUCLf7cZ2Z.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Senza pietà",
+      "overview": "Quando il suo arrivo ufficiale al Distretto è accolto dallo scoppio di una spietata guerra tra bande, Monica affida a Vic il compito di risolvere la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1urRbADazqDsPR7ohDvtkRSIICX.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Di nuovo insieme",
+      "overview": "Mentre Vic dà la caccia a uno stupratore in fuga, il vice procuratore distrettuale Encardi manda Dutch e Claudette ad occuparsi di un narcotrafficante di poco conto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3EXzqz8a4kpmPa7xHcCSs2WucDZ.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Spalle al muro",
+      "overview": "Mentre Monica è costretta a difendere le sue tattiche anti-crimine, la caccia di Vic a un killer crea problemi a Antwon. Il patto segreto di Dutch con l'ufficio del procuratore distrettuale fa sì che a lui e Claudette venga assegnata l'indagine di un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dHHkLAEQ2Ywme56IGiUMOWVdGE1.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "Fermate Shane",
+      "overview": "Una retata in una chiesa usata come piazza di spaccio mette Monica nei guai con la comunità e con i suoi stessi poliziotti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q1WG2YvJ5SSKBGIx6nPxOhtq5jR.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 7,
+      "title": "Cadavere con cadavere",
+      "overview": "Mentre Aceveda usa un video abilmente montato per costringerla a ridimensionare l'operato di Vic, Monica si scontra con un assistente sociale la cui negligenza ha portato all'ospedalizzazione di un bambino in affido di sette anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lp7JOWHeLtad1dW2l78gpikFjqO.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "Faccia a faccia",
+      "overview": "Mentre Shane ha ricevuto l'ordine da Antwon di eliminare Vic, Monica si occupa della fuga di notizie che ha portato all'uccisione di alcuni informatori nei dintorni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/17Ynrzyvfvlyf6u52wYWO0w0xm8.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 9,
+      "title": "Doppio gioco",
+      "overview": "Mentre Shane ingaggia Vic e i suoi uomini per la ricerca del corpo di un giovane informatore, la scomparsa di due poliziotti in pattuglia inizia a sembrare una risposta alle dure direttive di Monica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zAVJPBUDg5cAbc7nclnc4dJIALu.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 10,
+      "title": "Sotto torchio",
+      "overview": "Mentre Vic decide di dire a Monica tutta la verità su Shane, Dutch e Claudette sospettano di un presunto serial killer dell'omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5aCzchKR5AMNA4nSl8DFbOpNs4W.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 11,
+      "title": "Testimone di un omicidio",
+      "overview": "Vic mette gli scagnozzi di Antwon l'uno contro l'altro nel tentativo di trovare gli assassini dei poliziotti; Dutch e Claudette sospettano che il Detective Billings abbia fallito a fermare un furto d'auto con morto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/X4QLWLcEL8lfv1757iHEWdC9w.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Tradimento",
+      "overview": "Vic e Monica lavorano per collegare Antwon all'uccisione dei poliziotti, per poi essere venduti da Aceveda nel tentativo di impedire che la verità sulla sua violenza sessuale venga resa pubblica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yQb6ubNTVMARl1GQTK9ot34X6fq.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 13,
+      "title": "Sospesa dal servizio",
+      "overview": "Monica chiede a Vic di trovare un modo per addossare a Antwon Mitchell la responsabilità dell'omicidio dei due poliziotti di Farmington.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sgvZ6JhGNASAS5JuK00op6SNCFw.jpg",
+      "runtime": 47
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Ore contate",
+      "overview": "Mentre il dipartimento lancia un'indagine segreta per metterlo dietro le sbarre, Vic viene a sapere che una gang di latini in prigione ha ordinato l'omicidio di due neri fuori per rappresaglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k6FpSCjPp1RMCTW8xcNGS6xdsNT.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Il dubbio di Lem",
+      "overview": "A Lem è chiesto di indossare un microfono per l'indagine degli Affari Interni; nel frattempo Vic e la Squadra d'Assalto entrano in conflitto con un violento estorsore salvadoregno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3zYKdq84wAj5i8GIHjBSceRe8KN.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Mercanti di sesso",
+      "overview": "Mentre Vic vuole impedire un'indagine degli Affari Interni, uno stupro efferato smaschera un giro di schiave sessuali minorenni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nXk7zwjTd1ayleLixW6qubpp2Zf.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Con il fiato sul collo",
+      "overview": "Mentre il Distretto si mobilita per trovare il bambino prelevato dal corpo di una vittima di omicidio incinta, Vic ingaggia un avvocato per farsi aiutare a contrastare l'indagine degli Affari Interni nei suoi confronti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/akYxPTqcUgqWeBO9yoHnUGbQkJC.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "La trappola",
+      "overview": "Mentre Kavanaugh usa un'indagine nella vendita di farmaci rubati per tendere un'imboscata a Vic e alla sua squadra, un immigrato clandestino conduce Dutch al corpo di una vittima di omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cQYAfpnIFnioo40kJognDLfEyqI.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Rivelazioni pericolose",
+      "overview": "Mentre Kavanaugh fa pressione su Corinne, e la Squadra d'Assalto sospetta che un narcotrafficante bianco sia coinvolto in una disputa territoriale tra bande, Claudette e Dutch si prendono una pausa dalla caccia a un serial killer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37AcUu0QwPdBfWYyk6iH6KgFXQi.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "In ansia per Claudette",
+      "overview": "Mentre Kavanaugh traccia una pista dei soldi della mafia armena che porta fino a Vic, Claudette combatte la sua malattia in modo da chiudere il caso contro il serial killer Kleavon Gardner.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fGj6LXVHReGltoZ9mdo8TBB5avT.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "Arresto improvviso",
+      "overview": "Mentre lui e Vic collaborano per scongiurare una lotta per il territorio tra bande, Kavanaugh indaga sullo stupro della moglie da cui è separato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/roHI0pTUoBxYd7ciOVngO2OIKcp.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 9,
+      "title": "A caccia di soldi",
+      "overview": "Vic si offre di aiutare un narcotrafficante a recuperare del denaro rubato, così da procurarsi dei soldi per pagare la cauzione a Lemonhead.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wXfc1rDdARN3E8oZ51pQLk3au23.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 10,
+      "title": "La promozione",
+      "overview": "Mentre i suoi sforzi di proteggere Lem dietro le sbarre trascinano Vic in una trappola tesa dalla banda con a capo Antwon Mitchell, la caccia all'aggressore di omosessuali è minata dalla crescente sfiducia tra Claudette e Dutch.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/77MAXc6Ouxqtt91ji4yzifRCnQ1.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Feroce condanna",
+      "overview": "Mentre Vic pensa a portare Lemonhead al sicuro, Kavanaugh intuisce tutto e apre un caso contro la Squadra d'Assalto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vtgvqJIE0PackSQeYLecdzkRqDZ.jpg",
+      "runtime": 69
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Corruzione",
+      "overview": "Con il suo caso che sfuma, Kavanaugh decide di falsificare le prove per addossare la colpa dell'omicidio di Lem a Vic.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uuz4FCbFtAiY5VCsulIXHck3WAM.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Confessione obbligata",
+      "overview": "Mentre Vic trama un pericoloso piano per attirare Guardo a Los Angeles e rispondere dell'omicidio di Lem, Kavanaugh vede il caso montato nei suoi confronti cadere a pezzi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pfzM7EMcdvoLNAx84rc1HVMdtL9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Un'erronea verità",
+      "overview": "Mentre l'implacabile, anche se sbagliata, ricerca di Vic finalmente gli procura la possibilità di vendicarsi dell'omicidio di Lem, l'indagine di Dutch su un omicidio durante una rapina lo porta a scoprire uno spietato giro di metamfetamine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3bUqbflG4CL7Fa81St699px81oh.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Il nuovo arrivato",
+      "overview": "Portato a credere che c'è ancora una speranza per salvare il suo lavoro, Vic si butta a capofitto nell'addestramento del suo sostituto mentre conducono delle indagini su una mortale guerra interna tra bande locali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/BViG3ZMRNyvr8PGSdi9PtIIfwa.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Una dura punizione",
+      "overview": "Mentre Vic entra in contatto con un agente federale che gli dice di essersi completamente sbagliato sull'assassino di Lem, la caccia di Dutch e Billings al responsabile di stupro e mutilazione di alcune adolescenti scappate di casa porta ad una persona inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nJhgmRKIJAzImrkTdIkSVkAf4Ja.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "Costretto a parlare",
+      "overview": "Mentre Vic inizia a sospettare che ci sia Shane dietro la morte di Lem, l'omicidio della figlia di un funzionario comunale costringe la Squadra d'Assalto a rivelare la verità sulla sua tossicodipendenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ve6nsj1ddR0LMTf8hGeJ39wnhq.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "L'avvertimento",
+      "overview": "Mentre Shane attua un piano per proteggere lui e la sua famiglia da qualsiasi ritorsione, Vic e Hiatt elaborano un rischioso accordo per fermare la guerriglia tra messicani e salvadoregni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xFJhDzubNfgZdTAfZNRCq9c79jo.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "La figlia del boss",
+      "overview": "Mentre Shane mette in luce la lotta di potere all'interno della mafia armena e la Squadra d'Assalto lavora per proteggere un agente all'interno della gang salvadoregna, Dutch si imbatte in un giro di borse firmate contraffatte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eThDK3PXIbdEhwF5MHaCf7UBacP.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 9,
+      "title": "Una foto compromettente",
+      "overview": "Con il suo futuro a rischio, Vic cerca qualcosa su cui far leva per poter salvare il suo lavoro, mentre Shane ha altri problemi di cui occuparsi in quanto prova ad affiliarsi alla mafia armena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ZToNlm9qHbbQmUFaq2gdHKTmm9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 10,
+      "title": "Famiglia in pericolo",
+      "overview": "Mentre Shane tenta di scongiurare il pericoloso piano della mafia armena per vendicare la rapina al treno, Vic cerca di salvare il suo lavoro ingaggiando Aceveda nel tentativo di scoprire i piani di Cruz Pezuela per Farmington.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o07xwmmQNQ2Vu7X4XKBxZT7wZP5.jpg",
+      "runtime": 64
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Linea di sangue",
+      "overview": "Vic vuole salvare il suo lavoro ricattando un magnate dell'immobiliare locale, mentre progetta una faida tra le bande criminali messicane e quelle armene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Aa6NGhnnk0DCYTIe97uZmftVesN.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "L'informatore",
+      "overview": "Un'indagine della Sicurezza Nazionale su un presunto collegamento tra Al Qaeda e una banda locale rischia di interferire con i piani di Vic di innescare una guerra tra messicani e armeni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fWqDPnoXtMGhkzs2Xr4jDnzYXYU.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Armi sporche",
+      "overview": "Mentre Dutch e Danny investigano su un rapimento sospetto, Vic si rifiuta di rinnovare la sua fiducia a Shane, anche quando decidono si usare dei file federali rubati per far cadere Pezuela, Rezian e le loro organizzazioni criminali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tyvGUpyzenzRWdzJOikhVEpiUae.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "La scatola",
+      "overview": "L'omicidio di un funzionario comunale compromette il piano di Vic di fomentare una guerra che porterebbe alla caduta sia della banda messicana che di quella armena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/766AXTbYagae1gCIN5qJDBwS99f.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Dentro fino al collo",
+      "overview": "Mentre Vic e Aceveda lavorano per nascondere la loro complicità nell'omicidio del Consigliere Comunale, il processo di un serial killer minaccia di svelare la verità sulla cattiva salute di Claudette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4zPybBbV9dD20d4sgwH8oPO4Khv.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Il sonnambulo",
+      "overview": "Dopo aver guadagnato del tempo per continuare la sua caccia a Pezuela, Vic trama un piano letale per eliminare la banda criminale armena e finalmente vendicarsi dell'omicidio di Lem.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i4VD3IWzLLvUF0KViVuySKkGrSQ.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 7,
+      "title": "L'accordo",
+      "overview": "Mentre Shane decide di mettere fine alle minacce dopo aver capito che era stato condannato a morte da Vic, Dutch interroga un avido ex poliziotto su una serie di furti nel quartiere di Claudette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hryGBRncbSrmELTFOQ3HOrKxwyp.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 8,
+      "title": "La fuga",
+      "overview": "Mentre Shane e la sua famiglia sono costretti a scappare a seguito del fallito tentativo di uccidere il suo vecchio socio, Vic cerca di sfruttare il suo rapporto con Pezuela per avere un lavoro nell'unità operativa federale che sta indagando sui cartelli della droga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9AgjZx5oVJYkID17UTRplRPr3kj.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Senza distintivo",
+      "overview": "Mentre Shane e Mara sono un passo avanti a Vic e alla polizia, Aceveda collabora con Pezuela per aiutare i federali. Dutch nel frattempo manipola Rita Denton nella sua indagine sul figlio adolescente, Lloyd.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cGr6LQQmb8NZGesUeaf4UkT2W4a.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Una taglia su Shane",
+      "overview": "Mentre mette una taglia sulla testa di Shane, a Vic viene chiesto di provare la sua fedeltà a Beltran uccidendo Pezuela.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ltg7ep2Crc56DBCDpalxjhj9rS5.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Soldi facili",
+      "overview": "Mentre Claudette e Dutch si danno da fare per ottenere la collaborazione di Mara e Corinne, e Vic si offre di negoziare un affare di droga tra Beltran e le bande della città, Shane minaccia di svelare il passato criminale della Squadra d'Assalto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k9KwYhY9a7h1znPkiLZu3OyblUm.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 12,
+      "title": "Tutta la verità",
+      "overview": "Mentre Mara uccide per non farsi prendere insieme a Shane, la confessione che Vic fa in cambio dell'immunità e per salvare la sua carriera sbalordisce i suoi responsabili federali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dFXXtzniKV1spkh1HpS6AGfCTxS.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 13,
+      "title": "Degradato",
+      "overview": "Mentre Vic spera che il suo patto per l'immunità riesca a tenere la sua famiglia unita, e Shane prende misure estreme per evitare che la moglie incinta venga accusata di omicidio, Dutch scopre che è un sospettato nella sparizione della madre di un giovane serial killer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rLp4A301UOx5mdsokQRgxHxiHb1.jpg",
+      "runtime": 75
+    }
+  ]
+}

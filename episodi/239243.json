@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "A ridosso del Campionato mondiale 2023 la nazionale americana di calcio femminile pensa all'ennesima vittoria, tra volti nuovi e giocatrici che si contendono un posto in rosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vo5DUITITwxzAqDH42jCf6Isobx.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Le esordienti realizzano un sogno d'infanzia, mentre la squadra deve trovare nuovi modi per reinventarsi. Una fuoriclasse condivide un annuncio speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wnZCYvjM7jhigjuU42WdfelbCAA.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il campionato è iniziato e la squadra incontra Olanda e Portogallo nella fase a gironi, dove affronta paure personali e degni avversari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v5S8f48O6HkinB7d3gBJjIQwy3U.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La nazionale americana si prepara per un'epica sfida contro la Svezia, ma il suo Mondiale subisce una brusca battuta d'arresto ai rigori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t2bs0CA7zDl4Xa98k4urZrQ3qRM.jpg",
+      "runtime": 42
+    }
+  ]
+}

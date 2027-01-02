@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Uno",
+      "overview": "Le gemelle Mantle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iYXC8uPa53cRswen2RoeUSCoWW4.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 2,
+      "title": "Due",
+      "overview": "Rebecca e Susan Parker invitano le gemelle fuori città a cena e per una presentazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kUeGWynOLMYwYyEM00IfdjUqmHt.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Tre",
+      "overview": "È la festa di inaugurazione e le gemelle sono entusiaste, finché un cambiamento nella vita di Beverly non innesca in Elliot uno stato depressivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r8gYZpJoySeOi1duEqShE4jr2PJ.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 4,
+      "title": "Quattro",
+      "overview": "È il compleanno delle gemelle e i loro genitori sono in città per una festa stressante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2jQXyTaZmNmY6U1DYdpWWLvEsQK.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 5,
+      "title": "Cinque",
+      "overview": "Le gemelle fanno un viaggio per aprire il secondo Centro nascite e passano la serata con la sorprendente famiglia di Susan Parker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8xfFl1lVu65OExrSsOe6JXGyTaq.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Sei",
+      "overview": "Il Centro riscuote successo e così, apparentemente, anche Beverly. Ma per quanto tempo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/be3TacDCAzwAWFvaSxAFJ4nuBxc.jpg",
+      "runtime": 61
+    }
+  ]
+}

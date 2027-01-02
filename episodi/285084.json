@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Long Island, 2010. Le ricerche di una donna scomparsa conducono alla scoperta di numerosi cadaveri non identificati, tutti collegati da un filo comune inquietante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dPVkwhFYhuRDnrxp58ZkoZnoQyC.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Mentre il potenziale serial killer è ancora libero, le ricerche di Shannan riprendono, ma le indagini si bloccano quando uno scandalo di corruzione coinvolge la polizia locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pyx2MjNBSYx5z9KfhtzUCL4ZkQn.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "Un indizio cruciale trascurato da troppo tempo porta a un arresto. Emergono dettagli inquietanti che collegano il killer a ulteriori omicidi nell'arco di vent'anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aWHzlyCpRkiTm2J7cBguvnMU9ds.jpg",
+      "runtime": 53
+    }
+  ]
+}

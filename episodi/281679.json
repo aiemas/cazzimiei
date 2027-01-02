@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Fausto",
+      "overview": "Prima di morire, Fausto prepara la sua famiglia anticonformista alla vita senza di lui. Nel 2011, incontra Sarah e i loro mondi cambiano per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mwsonUqaUOjwDfRAuNaHLMUTY41.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Lucia",
+      "overview": "La famiglia affronta il lutto e gli ultimi desideri di Fausto per il futuro dei bambini. Nel 2012, Sarah ha difficoltà ad affrontare le prime tappe importanti del loro rapporto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/154ijh02Kevo479CsCIoWjCsmcC.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Demetrio",
+      "overview": "Le registrazioni di Fausto aiutano la famiglia a restare unita per i bambini e motivano Demetrio, che nel 2012 si è ripreso da un momento difficile con il sostegno dell'amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b7x9AVaRTuaWYkGFT1QlIero6rn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Valerio",
+      "overview": "Un nuovo amico si unisce alla famiglia, mentre Libero si comporta in modo sospetto. Nel 2018, Fausto e Sarah sono in crisi e Valerio peggiora solo le cose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hhJTqxwZfN9yiEE2cVSi08M8sVP.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Maria",
+      "overview": "Sarah si avvicina alla famiglia prima del saggio di musica dei bambini. Nel 2022, Fausto e Maria riallacciano i rapporti proprio quando lui ne ha più bisogno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ihmCOGzIgLb5cWTi3KbV37OzwRx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "La nostra vita",
+      "overview": "La famiglia fa una gita in mezzo alla natura mentre aspetta la decisione del giudice sulla custodia dei bambini. Nel 2023, Fausto chiede una tregua a Sarah.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sqSodKNWNiDEpYzoIhduw4IpeL1.jpg",
+      "runtime": 51
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Valerio",
+      "overview": "A un anno dalla morte di Fausto, la famiglia non è riuscita a tenere uniti Ercole e Libero. L'arrivo dell'eccentrico nonno sconvolge tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1yKAJ2ycND1NQ0JR9JGpZJ461gv.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Lucia",
+      "overview": "Mentre Lucia cerca di riportare Libero in famiglia, la presenza di Gaetano allontana Valerio dai suoi cari. Demetrio cerca un proprio posto nella nuova vita di Maria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e4yFMLpmHhVe7mKGV9vWPk16KXQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Maria",
+      "overview": "La famiglia va nella vecchia casa, dove i ricordi di Fausto velano la giornata di tristezza. Maria e Pau danno una grande notizia che coglie Demetrio alla sprovvista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fps62Xfv3jefLhUXG8qYVQuGSTL.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 4,
+      "title": "Demetrio",
+      "overview": "La danza avvicina Valeria a Valerio. Gaetano cerca di aiutare i bambini, ma le sue buone intenzioni finiscono per creare ancora più confusione. Demetrio attende risultati cruciali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hPolYw9rWEoCbkPQeL6BWAhcnmD.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 5,
+      "title": "Gaetano",
+      "overview": "Libero chiede aiuto a Gaetano, mentre il triangolo sentimentale di Maria si complica. Valerio si lancia verso l'amore con grande sicurezza, ma tralascia la cautela.",
+      "thumbnail": null,
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Tutti",
+      "overview": "Un incidente riporta i familiari in ospedale e a notti insonni al capezzale di un loro caro. La gara di ballo di Valerio e Valeria si avvicina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uaFiDpRHtrcmPHbfpyz8In1FWgX.jpg",
+      "runtime": 45
+    }
+  ]
+}

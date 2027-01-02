@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Capitolo 1: Le regole della vita",
+      "overview": "Evoluzione, concorrenza, estinzione di massa: da oltre quattro miliardi di anni queste tre regole fondamentali determinano l'ascesa e il declino della vita sulla Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q4ncSKSZ7odNgOduZzLclwa2mM5.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Capitolo 2: La prima frontiera",
+      "overview": "Per miliardi di anni la terraferma sul nostro pianeta è stata inabitabile, ma nei mari la predazione ha permesso alle specie di prosperare prima e dopo due estinzioni di massa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vAWy4YQ76kpvpnNATP9QvxEvDc0.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Capitolo 3: I conquistatori della terraferma",
+      "overview": "Estensioni di muschi, alberi giganti, insetti volanti, anfibi dotati di arti: le prime specie hanno lottato per la supremazia, mentre la terraferma diventava da ostile a ospitale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q0RP6RqkEMjWEaD00nlzdHdO7ea.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 4,
+      "title": "Capitolo 4: A sangue freddo",
+      "overview": "Dopo la terza estinzione di massa sulla Terra, gli antenati sopravvissuti dei mammiferi dominavano la Pangea, ma presto le lucertole hanno dato inizio all'era dei rettili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2D8At9iRjCHiHGuZ2Xu9b03zOKM.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Capitolo 5: All'ombra dei giganti",
+      "overview": "La formazione di continenti con ambienti differenziati ha consentito un'esplosione della biodiversità e ha dato una spinta all'evoluzione di possenti dinosauri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wwDQTnIFm4E7nWAGCCPm0iZ725m.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "Capitolo 6: Paradiso perduto",
+      "overview": "I dinosauri si sono estinti in seguito all'impatto catastrofico di un asteroide. Risorsi dalle ceneri, gli uccelli si sono reinventati in una dinastia composta da diecimila specie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8vPQS7dBgxd0U4xkqsPkUNXIaFp.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 7,
+      "title": "Capitolo 7: Ereditare la Terra",
+      "overview": "Emersi dall'ombra dei dinosauri, i mammiferi si sono trasformati da sfavoriti a potenza globale con adattamenti rivoluzionari fondamentali per la conquista di terra, cieli e mari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ghEoccNbXDPHiMR3qZHbu9VostT.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "Capitolo 8: L'era del ghiaccio e del fuoco",
+      "overview": "Dopo la fine dell'era glaciale gli esseri umani superano le altre specie, ma la possibilità di una sesta estinzione di massa incombe: è stato il nostro ingegno a causare la nostra rovina?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uW4W3sDUDqYbivYTuhJE6y4dqOl.jpg",
+      "runtime": 50
+    }
+  ]
+}

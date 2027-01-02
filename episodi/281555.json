@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Hilda",
+      "overview": "Il nuovo pastore arriva a Kengis. Una giovane pastorella scompare e il pastore inizia le ricerche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A5d2jLSSjcF1QVmawy7qfnUzD8z.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Il ballo",
+      "overview": "Il pastore sospetta che Hilda sia stata uccisa. Jussi partecipa al ballo del villaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nag9dTuKOCB0wSQlcbcterSWP2C.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Jolina",
+      "overview": "Jolina viene ritrovata, è stata assalita da un uomo non da un orso. Un assassino è piede libero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFFDBy9VTdoYyXEKJW55ogy6691.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Jussi torna alla sua terra d'orgine",
+      "overview": "Jolina è morta: l'assassino ha colpito ancora. Jussi lascia Kengis per trovare la sua famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3qxTU27Nhe3AD8D3TV5weJoeDWm.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Pastore è sotto accusa",
+      "overview": "Il pastore e Jussi si riuniscono e un nuovo omicidio scuote il villaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/DIN0SwHX0aNDFpFdeV8oiVZZDU.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Nuova vita",
+      "overview": "Jussi viene arrestato e l'identità dell'assassino viene rivelata, portando a una resa dei conti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qo1mtTHlvzXrT6vF0w0XQbAZP5H.jpg",
+      "runtime": 50
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Elisa Claps scompare nella Chiesa della Trinità a Potenza in una domenica di settembre del 1993. Il primo sospettato è Danilo Restivo, il ragazzo con cui aveva appuntamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e3HYER7AE4ByzbIJbVyqTg4g3cd.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Dopo la scomparsa di Elisa Daniele Restivo si trasferisce a Bournemouth, in Gran Bretagna. Appena arriva, una vicina di casa, Heather Barnett, viene ritrovata morta.",
+      "thumbnail": null,
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "17 anni dopo la scomparsa di Elisa, un gruppo di operai scopre il suo corpo nel sottotetto della Chiesa della Trinita' di Potenza. Il caso sembra a una svolta",
+      "thumbnail": null,
+      "runtime": 35
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Con il ritrovamento del corpo di Elisa viene sempre piu' fuori il ruolo ambiguo della chiesa di Potenza e del suo parroco, don Mimì Sabia",
+      "thumbnail": null,
+      "runtime": 37
+    }
+  ]
+}

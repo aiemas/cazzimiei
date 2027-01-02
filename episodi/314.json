@@ -1,0 +1,689 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Prima missione",
+      "overview": "L'Enterprise sta per imbarcarsi in una prima missione pericolosa: riportare sul suo pianeta natale un Klingon inseguito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kSt9qWkOsLGfTlAHUlSrAc6a3cM.jpg",
+      "runtime": 86
+    },
+    {
+      "episode_number": 3,
+      "title": "Vincere la paura",
+      "overview": "L'Enterprise si imbatte in una nave axanar alla deriva nello spazio. Non ottenendo alcuna risposta, Archer decide, contro il parere di T'Pol, di abbordare la nave; a bordo sono presenti però solo quindici umanoidi uccisi, che sembrano essere stati parte di un esperimento scientifico; la scena sconvolge la guardiamarina Sato (l'interprete di bordo) al punto da indurla a voler chiedere ad Archer di riportarla sulla Terra. Il capitano insiste per continuare la missione e scoprire cosa si nasconde dietro la carneficina, ma la situazione si complica quando un'altra nave axanar e una nave della specie che li ha uccisi arrivano sul posto, costringendo la guardiamarina Sato a impegnarsi per evitare la distruzione della nave.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7z8mZ53bUgDJRZHlTXB5A8aLbfG.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Strani, nuovi mondi",
+      "overview": "La curiosità umana ha più peso della logica vulcaniana: nonostante le obiezioni di T'Pol, Archer invia una squadra su un pianeta prima di conoscerne le caratteristiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ZmzB11hahFiihVs9fuVj0SI86b.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Inatteso",
+      "overview": "Dopo aver aiutato a riparare una nave xyrilliana con problemi al motore, Trip nota uno strano rigonfiamento sul braccio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mHoZ2EndKQWLW5FkBTDMibrgoSk.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Terra Nova",
+      "overview": "L'Enterprise tenta di capire che cosa sia successo su Terra Nova con il primo tentativo di colonizzazione fuori dal sistema solare terrestre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lQQqfcNvWfjkRKc01oEcNGQ9KYR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Il caso andoriano",
+      "overview": "Durante la visita a un santuario vulcaniano, Archer, Trip e T'Pol sono catturati dagli Andoriani, convinti che il luogo sia utilizzato per spiarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bSt5rbYVIy5VpdZXiXNTiKmcmU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Rompere il ghiaccio",
+      "overview": "L'Enterprise trova una cometa che contiene un elemento raro. Il capitano Vanik alla guida di una nave vulcaniana chiede di poter osservare il comportamento umano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dzaXurkuouyPjykmmrN3xZs3de0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Una questione di civiltà",
+      "overview": "T'Pol scopre insoliti valori di neutrini su un pianeta con una società preindustriale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ueF8G6OOzkV5dQxJllgCpfqcR1F.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "I figli dello spazio",
+      "overview": "L'Enterprise è inviata ad aiutare la nave mercantile Fortunate dopo un attacco, ma il suo primo ufficiale nasconde qualcosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pvbchZuvGUurZuuhPNxOFWBKpmw.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Guerra temporale",
+      "overview": "Un gruppo di alieni osserva un fenomeno stellare a bordo dell'Enterprise. La nave è in pericolo, ma viene salvata e Daniels ha un messaggio per Archer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dmHucOog1LiWb3Tp6govyictYIl.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Nemico silenzioso",
+      "overview": "Dopo aver subito un attacco da una nave misteriosa, Archer ordina il ritorno dell'Enterprise alla stazione Jupiter per installare a bordo alcuni cannoni a fase.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gAwGlbId6yt7YxKwLfx4WvPxW8f.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Caro dottore",
+      "overview": "Il dottor Phlox deve salvare i Valakiani dall'estinzione, ma scopre qualcosa d'interessante su un'altra razza umanoide che vive sullo stesso pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uZMUn0LsIkNHTc57Im9YYBQUgJX.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Una nave alla deriva",
+      "overview": "L'Enterprise tenta di salvare una nave klingon che sta per essere risucchiata in un gigante gassoso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qick3RGQX5weixVaaA2UUuUdcUE.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Le ombre di P'Jem",
+      "overview": "Archer e T'Pol sono rapiti da un gruppo militante antivulcaniano e l'Enterprise organizza il salvataggio, nonostante le resistenze vulcaniane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uo1KtkWb1D13L54MurbAguDv58n.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Navetta uno",
+      "overview": "Tucker e Reed si dirigono a bordo della navetta di ricognizione al punto d'incontro con l'Enterprise, ma scoprono prove che indicano che l'astronave è stata distrutta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hwfkIqtywXObvg4anIDMZFxXf57.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "La fusione",
+      "overview": "L'Enterprise sta andando a esplorare la gigantesca nebulosa del Ragno, quando incontra una nave vulcaniana rimasta nello spazio per più di otto anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t9iTgkJeRrOT5DLOykdwpcbadZx.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "La caccia",
+      "overview": "Il tenente Reed scopre un pianeta errante, uscito dalla sua orbita e immerso nell'oscurità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cihc4tni6IInLpbUCfZJgn53blO.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Acquisizione",
+      "overview": "Quattro avidi Ferengi sono penetrati nell'Enterprise dopo aver stordito l'equipaggio. Hanno già trafugato provviste di valore e non intendono fermarsi qui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4JrImkT0XJizuG5oKO7JpWSlI5v.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "Oasi",
+      "overview": "L'equipaggio dell'Enterprise incontra il commerciante D'Marr. Sfortunatamente non ha i minerali grezzi che stanno cercando, ma sa come procurarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m3WOV48SxaviDEj8tIYaoPlA1DI.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Prigionieri",
+      "overview": "Il capitano Archer e Mayweather indagano sugli strani valori energetici che caratterizzano l'altra parte di una luna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zVgO6MuFsxVcZFqWUUz3TTrPHbj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Vox Sola",
+      "overview": "Alcuni Kreetassani salgono a bordo dell'Enterprise per un incontro amichevole, ma se ne vanno inaspettatamente e sembrano offesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wEKGloDAIp18hpeglOFuxnIgLrN.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 23,
+      "title": "La caduta di un eroe",
+      "overview": "L'Enterprise sta organizzando un viaggio di piacere sul pianeta Risa quando riceve una richiesta urgente da parte dell'alto comando vulcaniano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7rbum6UkJh6G6DNSYQZLmGkL2SJ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 24,
+      "title": "Attraverso il deserto",
+      "overview": "L'Enterprise sta per arrivare su Risa quando viene distratta da un'altra emergenza: una richiesta di soccorso proveniente da una navicella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6hByIMBLkW3v7uG3HKcKpsNhC7r.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 25,
+      "title": "Due giorni e due notti",
+      "overview": "Dopo molti contrattempi, l'equipaggio dell'Enterprise ottiene il meritato riposo con una licenza sul rilassante pianeta Risa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/brECUMLHblfAdIuYJ4LmOx49cXh.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 26,
+      "title": "Onda d'urto - Parte 1",
+      "overview": "L'Enterprise trova una colonia di minatori. L'equipaggio è invitato a un incontro con i locali e una navetta tenta di aprirsi un varco nell'atmosfera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2TkSclIk5dyFmwzYER9IM8w1y3t.jpg",
+      "runtime": 44
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Onda d'urto - Seconda parte",
+      "overview": "Il capitano Archer e l'agente temporale Daniels sono allo sbando nel XXXI secolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w1GhsWpmapx9EjNfkycOyuzL0OU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Carbon Creek",
+      "overview": "Per festeggiare l'anniversario del primo anno di T'Pol come membro dell'equipaggio dell'Enterprise, Archer e Trip la invitano a cena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xi51ULn1HdRTxpA7B0b1TKEAxoR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Campo minato",
+      "overview": "L'Enterprise entra per errore in un campo minato spaziale e un ordigno attivo rimane agganciato allo scafo della nave.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zzicvT4XWOxj7Rs1WU4vQwR6YY8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Sosta forzata",
+      "overview": "L'Enterprise è danneggiata da un campo minato romulano e Tucker teme il peggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/drJy5npGSygzomw0IR08rRGRJgR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Una notte in infermeria",
+      "overview": "Dopo aver offeso in passato i Kreetassani, l'Enterprise questa volta vuole fare una bella impressione. Le cose, però, non vanno come previsto...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g5Up6WAfvqwWiIKPypnnxIrhwaV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "I predoni",
+      "overview": "L'Enterprise visita una colonia con miniere di deuterio. I suoi abitanti sembrano però poco intenzionati a venderlo. Cosa stanno nascondendo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/395SCFCINSTk1PkIyLV487NuzUv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Il settimo",
+      "overview": "T'Pol chiede al capitano Archer di aiutarla a catturare un criminale vulcaniano che le era sfuggito anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6hDRuDDNUJ9EtM1rM0dOLuGeVq1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il comunicatore",
+      "overview": "Dopo essere rientrato da una missione d'osservazione di una cultura precurvatura, Reed si accorge di aver smarrito sul pianeta il suo comunicatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3vsY4DjmiOR3DCab4PUZ6jaulZk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "La singolarità",
+      "overview": "Mentre l'Enterprise si avvicina a un buco nero, l'equipaggio perde conoscenza, tranne T'Pol, che rimane l'unica in grado di salvare la nave.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fhvxqu3ABBeMmRQrhIvW7LipzQI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Punto di non ritorno",
+      "overview": "Dopo aver usato il teletrasporto per evitare una tempesta, Hoshi incomincia a provare strane sensazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qtnlXZVWyvkMjWD6BaYqtRT3v9M.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Un carico prezioso",
+      "overview": "Tucker è in un mercantile retelliano e sta riparando un guscio di stasi, quando la donna al suo interno si risveglia; la nave riparte di colpo e Tucker cerca di fuggire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ems6fAE0hhBQqneYACAmjOc2vQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "La passerella",
+      "overview": "L'equipaggio di una nave aliena avvisa l'Enterprise dell'arrivo di un'onda radioattiva letale e chiede ospitalità per potersi salvare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/NQuE0n9OlemZ1fBAufg72on45z.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il mio nemico",
+      "overview": "La navetta di Tucker viene attaccata. Lui e il suo aggressore sono costretti a fare un atterraggio di fortuna su una luna, dove presto diventerà impossibile sopravvivere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1yUhTb1s6tZfPWDNpSnAAYxrB26.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "La sindrome",
+      "overview": "L'Enterprise raggiunge un pianeta dove si sta svolgendo una conferenza medica interspecie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vrN4l9iXrRlEUeWGTBsTO5tKhdR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "La tregua",
+      "overview": "Andoriani e Vulcaniani reclamano con forza un piccolo pianeta. Il capitano Archer, invece, si trova a fare da negoziatore tra le due razze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/amngmkcUFvKz7iUp1Md42eXCVYK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Il mistero della navetta",
+      "overview": "L'Enterprise trova una navetta contenente il corpo di un essere umano rivendicato sia dai Sulibani che dai Tholiani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/84KLEJVjWnJODnSoz1PYtuyyjRn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Canamar",
+      "overview": "Archer e Tucker vengono condannati per contrabbando e deportati nella colonia penale di Canamar. Mentre l'Enterprise cerca di liberarli, ha luogo un ammutinamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4qlmoAZrGAuoGx8ZP8PZrHxN96G.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Lo scambio",
+      "overview": "L'Enterprise viene catturata da creature senza corpo che sostengono di essere degli esploratori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mXAybJOjRQewVWMwY2Xjlo1tNxv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Il processo",
+      "overview": "L'Enterprise corre in aiuto di un gruppo di ribelli. Per questo il capitano Archer viene trascinato in tribunale con l'accusa di aver cospirato contro l'Impero klingon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uUxKhQBp1k2zBIAMgnR0XoL1xqu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "La Horizon",
+      "overview": "L'Enterprise incrocia il cargo Horizon e Mayweather ne approfitta per visitare la nave dove è nato e cresciuto. La riunione di famiglia prende però una piega agrodolce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pP5xy0PmsyiElRXgZbu2ZEM2DBC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Il recupero",
+      "overview": "Su richiesta di Phlox, l'Enterprise cerca di recuperare tre scienziati dal pianeta Xantoras, dove chi non è indigeno è obbligato ad andarsene entro tre giorni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xKj33QMpjTDdWUzqxpe4qCTHZIn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Il cogenitore",
+      "overview": "L'Enterprise ha la possibilità unica di studiare da vicino una stella ipergigante. Poi contatta i Vissiani, una raffinata razza con tre sessi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Kl7snmPukxM4YHgVXJdgZsbNyl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Rigenerazione",
+      "overview": "Una squadra di ricercatori riporta in vita alcuni Borg, disattivati un secolo prima. L'Enterprise riceve l'ordine di intercettarli prima che si diano alla fuga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9I78L9QazIWqYoD7PBJrbLZwvht.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 24,
+      "title": "Il primo volo",
+      "overview": "Il capitano Archer racconta a T'Pol la storia del test di un motore a curvatura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cWW5it1EeZA1x4stcmxRzgSKhi4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 25,
+      "title": "La taglia",
+      "overview": "Durante l'esplorazione di un pianeta disabitato, il capitano Archer viene rapito da un Tellarite che spera di incassare una taglia dai Klingon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kEKzrDjj79bxbjq04Zg4VuP2lDe.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 26,
+      "title": "Attacco alla Terra",
+      "overview": "Una sonda aliena sconosciuta attacca la Terra, distruggendo tutto quanto tra la Florida e il Venezuela. Le vittime sono sette milioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gqzHpV5j2feUj8Z3Wlume3iMvYs.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Gli Xindi",
+      "overview": "L'Enterprise è ormai da sei settimane nella Distesa delfica e non è ancora riuscita a ottenere alcuna informazione sugli Xindi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4SMC3iSAFhSUtsHbSMqBnbNtMn0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "L'anomalia",
+      "overview": "Dopo essere stata attaccata dai pirati osaariani, l'Enterprise segue i predatori fino a giungere nei pressi di una sfera misteriosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jQVOUJfejOwPCJ899pTQNfdgrQ9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Estinzione",
+      "overview": "Mentre esplorano un pianeta, Archer, Reed e Sato si trasformano in alieni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxJebkOvCdOAD7217y3TPGTA3vy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Rajiin",
+      "overview": "L'equipaggio aiuta una schiava prostituta. Una volta a bordo, l'aliena usa le proprie capacità per raccogliere dati biometrici sugli esseri umani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vHt6PmutODfASlHr1qlnmChhMz2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Effetti deleteri",
+      "overview": "L'Enterprise interviene per rispondere a una richiesta automatizzata di soccorso proveniente dalla nave vulcaniana Seleya, smarrita nello spazio da nove mesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bNrj7YEfhxQi8abhvFWkE7VdBAq.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Esilio",
+      "overview": "Hoshi Sato è contattata da un alieno telepatico di 400 anni, mandato in esilio su un pianeta della Distesa a causa delle proprie abilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ahnyDrKgsZeIzmt9Q86DX30SuAi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La kemocite",
+      "overview": "L'Enterprise scopre un laboratorio xindi dove viene raffinata la kemocite, l'ingrediente base dell'arma che sarà usata per distruggere la Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u2r72yZNzVA3strcSCBRMoRSfnQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il crepuscolo del tempo",
+      "overview": "Rifiutando di abbandonare T'Pol, il capitano Archer finisce infettato da parassiti che gli impediscono di sviluppare nuovi ricordi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/waq0aN2528cyrXMLwtMqAilgp5A.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Cowboy dello spazio",
+      "overview": "L'Enterprise indaga sulle origini di una colonia sconosciuta di umani che vive come ai tempi del Far West, sopprimendo una razza aliena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jhyLKUnDVmr5X0B8Y5Xjj0WWbnp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Similitudini",
+      "overview": "Il capitano Archer autorizza la creazione di un clone di Tucker per salvargli la vita, mentre l'Enterprise è bloccata in un campo di particelle nucleoniche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Q54bDCwtgiqBAZKHtecnvUNT2x.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Carpenter Street",
+      "overview": "Il capitano Archer e T'Pol tornano sulla Terra nel 2004 per fermare tre rettili xindi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u68vQ35sXH2G8S0B86VEOJkOmor.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il dominio prescelto",
+      "overview": "Un gruppo di fanatici religiosi cattura l'Enterprise per usarla contro una fazione nemica di eretici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/73ZYTLvplRtfcP7iVoXXhKkmCFN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il test",
+      "overview": "L'Enterprise individua il luogo in cui gli Xindi stanno per testare la loro arma e riceve un aiuto inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1pF4grfhgxaequ93Awe6XhFF7RK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Lo stratagemma",
+      "overview": "Sfruttando la perdita di memoria dello xindi Degra, il capitano Archer lo convince che sono fuggiti di prigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cHTep9AcCPPgfXgEuRgJVyhVgPQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Il messaggero",
+      "overview": "Mentre Reed e Hayes litigano e Trip suscita la gelosia di T'Pol, l'equipaggio s'imbatte in un alieno in fin di vita e alla deriva in una capsula.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nQE9Hvp4Pbs8hQTCC0fpLdEyq4r.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Ordini del medico",
+      "overview": "Al comando dell'Enterprise perché l'intero equipaggio è in uno stato comatoso, il dottor Phlox comincia a sentire strani rumori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m70rYWBY7ZhcTjK79qZ9069kGlP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Il nido",
+      "overview": "Il capitano Archer ordina all'equipaggio dell'Enterprise di portare in salvo alcune uova di insettoidi xindi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iaE8dgpJrSbBKWcJW3iBehcWKzy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Azati primo",
+      "overview": "Il capitano Archer decide di mettersi alla guida di una navetta kamikaze per distruggere l'arma xindi, ma Daniels lo induce a riflettere sulla questione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/86rduHGk3LV5PAWXvaGkWgdA1V9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Danni alla nave",
+      "overview": "Il consiglio degli Xindi riporta il capitano Archer sull'Enterprise ma la nave, gravemente danneggiata in un attacco, deve procedere senza la propulsione a curvatura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qcmwWAkdDoY7L1Jvr2xmrOJEiYI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "I dimenticati",
+      "overview": "Il capitano Archer prova a convincere Degra e Jannar che la distruzione della Terra rientra nel piano di conquista dell'universo dei costruttori delle sfere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7vdMSKIxfIPYps5lhuuPhapoQ4Q.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Un tuffo nel futuro",
+      "overview": "Mentre la nave si prepara a entrare in un corridoio subspaziale, viene fermata da un suo clone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uKqXCFucIjPaPpv6hDSiCLxC7tm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Il consiglio degli Xindi",
+      "overview": "L'Enterprise raggiunge la sede del Consiglio degli Xindi, dove il capitano Archer rivolge un appello alle cinque specie che lo compongono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zhHeIspudtQfBO0VpCrb1VvJyEG.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Conto alla rovescia",
+      "overview": "Mentre i Rettili costringono Hoshi a decriptare il codice di protezione, Archer cerca di bloccare l'arma xindi insieme a Primati e Arboricoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1xuf7glHcm2UqknW77peHTTlZEW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 24,
+      "title": "Ora zero",
+      "overview": "Archer riceve un aiuto inaspettato guidando la nave di Degra e cercando di impedire la distruzione della Terra. Intanto l'Enterprise prova a far esplodere la Sfera 41.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8R6mmKvXcH773QvZGK1bHhqZj0j.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Nuovo fronte temporale - Prima parte",
+      "overview": "L'Enterprise si ritrova ai tempi della Seconda guerra mondiale, ma la realtà non corrisponde agli avvenimenti storici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jg2uE3OkURrjKywB0Bys5h9r5Nu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Nuovo fronte temporale - Seconda parte",
+      "overview": "Vosk propone al capitano Archer la fornitura di quanto necessita per ultimare la macchina del tempo in cambio di un passaggio nel XXII secolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/77AzoFIR8xW7ie5Rf7qsCT3QVsW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Ritorno a casa",
+      "overview": "Mentre Archer ritrova una vecchia conoscenza, T'Pol si reca su Vulcano con Trip, dove l'attende una sorpresa, e il dottor Phlox è aggredito da umani xenofobi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sFpWwimrV9XAC26MGcIJnrV8C1V.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Terra di confine",
+      "overview": "L'equipaggio dell'Enterprise scopre che l'attacco alla nave klingon è opera degli umani geneticamente potenziati del dottor Soong.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e66oZWwpGwPoecTfTdp4oS0w9M2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Stazione 12",
+      "overview": "I potenziati si dirigono verso Stazione 12 dove sono conservati altri embrioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/baDg83U5qG8OyTCTI9H8qXAWx91.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "I potenziati",
+      "overview": "I potenziati fuggono nuovamente. Mentre il dottor Soong vuole nascondere gli embrioni, Malik ha un piano diverso e decisamente più cruento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ziTaFZZP4tp4t4XLsrGXaztj8X0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La fornace",
+      "overview": "L'ambasciata terrestre su Vulcano è distrutta da una bomba e le indagini indicano che l'attentato è opera dei Syranniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9wBKvORqHHMH0bhdHlbwkczcjdj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Risvegli",
+      "overview": "Superati il deserto e le tempeste di sabbia, T'Pol e Archer affrontano i Syranniti nella Fornace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/382UEO9RDwL7M2gvxCDHZiwzAqn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il kir'shara",
+      "overview": "Mentre l'Enterprise raggiunge Andoria per informare la popolazione di un attacco imminente, Archer cerca di portare il Kir'Shara nella capitale di Vulcano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6S9xhP664GriwjzV3gJYws0RgJD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Dedalo",
+      "overview": "Emory Erickson arriva a bordo dell'Enterprise ufficialmente per condurre test sul teletrasporto, ma in realtà con altri piani in mente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wCBKaKeEI0Rdd22vM9vLSkSGm89.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Gli osservatori",
+      "overview": "Entità incorporee aliene occupano i corpi di alcuni membri dell'equipaggio dell'Enterprise per studiarne la reazione a un virus mortale che ha colpito Trip e Hoshi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1wlvbseo5oZwgjAk8zdt6MOw5ee.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Babel",
+      "overview": "L'equipaggio accompagna i delegati tellariti ai colloqui di pace. Durante il viaggio, l'Enterprise soccorre una nave andoriana attaccata da un vascello tellarite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kWCMDMm2F7Iy6mshVoWcn1nclC0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Fragile alleanza",
+      "overview": "Il capitano Archer deve convincere Vulcaniani, Tellariti e Andoriani a unire le forze per ritrovare una nave romulana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQIZqCSnTR3UolWghOsXb8Whdee.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Gli Aenar",
+      "overview": "Sull'Enterprise si scopre che la nave romulana era pilotata telepaticamente da un Aenar, membro di una sottospecie degli andoriani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tjxxsY70ILRI9n8wKglTmHGLdxh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Virus letale",
+      "overview": "Phlox viene rapito dai klingon e costretto a trovare una cura contro il virus che sta mettendo in pericolo la loro specie. A Reed viene ordinato di tradire Archer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j13HyqmBHFdbjHHtNCQ7VKQ8bNK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Divergenze",
+      "overview": "Mentre Trip Tucker sale a bordo per riparare i danni operati dai klingon, Phlox e Antaak trovano una cura per il virus che non piacerà al generale K'Vagh.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cqhFGDsggsMNxH9gAKjBudiyHFB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Le schiave di Orione",
+      "overview": "Gli uomini dell'Enterprise cedono ai poteri seduttivi di tre schiave orioniane. Trip Tucker è l'unico maschio dell'equipaggio immune al loro fascino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/18ABm7O0VNwqS5ucKNFx6WEgIMC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "In uno specchio oscuro - Prima parte",
+      "overview": "L'equipaggio nell'universo dello Specchio, in guerra contro i ribelli dell'Impero, scopre che i Tholiani hanno catturato una nave proveniente dal futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xiNUlVsmnGSVOEUGgwD80TteQLa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "In uno specchio oscuro - Seconda parte",
+      "overview": "Dopo aver catturato una nave stellare di classe Constitution proveniente dal futuro, il malvagio capitano Archer dell'universo dello Specchio vuole diventare Imperatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gQlZdrxlcFDMO1Si9JVC8bf9GH7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Demoni",
+      "overview": "Una donna dà a T'Pol la prova dell'esistenza di una figlia sua e di Trip Tucker. I due scoprono che la donna era un membro dell'organizzazione xenofoba Terra Primo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rJkkG79rK6JqujJjhFpi94pR921.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Lotta per la Terra",
+      "overview": "Paxton minaccia di distruggere la sede della Flotta Stellare se gli alieni non abbandonano la Terra. L'Enterprise deve spegnere il superprotetto raggio verteron su Marte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/net4A6vOGfh1ps6Whd1JLTmSezz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Federazione prossima frontiera",
+      "overview": "Per chiarirsi le idee, il comandante William Riker visiona una simulazione olografica dell'ultima missione della prima nave stellare Enterprise.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hF5fwKvh9YdAEW1lx1hU3FXFR6e.jpg",
+      "runtime": 43
+    }
+  ]
+}

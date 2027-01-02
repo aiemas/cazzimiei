@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Leo e Clive sono vicini di casa da 14 anni. Tra di loro nasce una faida che degenera rapidamente dopo che un'avventura di una notte finisce male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mwabAKtLFyq1vDnpRMigCXYZu3Z.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Leo sospetta che qualcuno sia entrato in casa sua. Clive porta suo figlio Saul a lavorare nel bar di Leo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2aLcvNoyDGLXqMPQePCU3mSnBhm.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Clive incontra Diane e confessa dei segreti custoditi da tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/89nXJlxULAVaKvQAHzOBBBTxhQ4.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Leo e Clive si affrontano faccia a faccia nello scontro finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i7aggpIcyQ4zvtFj7FGqtOAzQGn.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "La guerra tra Leo e Clive raggiunge un climax scioccante mentre la violenza esplode su Calico Road.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Qgi3mRM847G76L0P8H6jMvL89L.jpg",
+      "runtime": 44
+    }
+  ]
+}

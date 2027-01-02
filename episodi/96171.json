@@ -1,0 +1,957 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Milano: Miglior ristorante post-etnico di Milano",
+      "overview": "A Milano si elegge il migliore nella cucina \"post-etnica\".",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Romagna: Miglior ristorante della Romagna",
+      "overview": "Scopriamo la cucina \"di casa\" della riviera romagnola. Chi vincerà il titolo di miglior ristorante?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Matera: Miglior ristorante granitico di Matera",
+      "overview": "Scopriamo Matera e la \"granitica\" tradizione lucana.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Puglia: Miglior ristorante a conduzione familiare della Puglia",
+      "overview": "Scopriamo il miglior ristorante a conduzione familiare della Puglia.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Roma: Miglior ristorante stravagante di Roma",
+      "overview": "Chi conquisterà il titolo di miglior ristorante \"diverso\" di Roma?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Trentino-Alto Adige: Miglior ristorante in alta quota del Trentino",
+      "overview": "Scopriamo il miglior ristorante in alta quota del Trentino.",
+      "thumbnail": null,
+      "runtime": 55
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Promontorio dell'Argentario: Miglior ristorante con vista sull'Argentario",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Marche: Miglior ristorante delle Marche gestito da marito e moglie",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Ferrara: Miglior ristorante di cucina sperimentale di Ferrara",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Riviera delle Palme: Miglior ristorante al femminile della Riviera delle Palme",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Cuneo: Miglior ristorante carnivoro di Cuneo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Aosta: Miglior ristorante con cena di Natale della Valle d'Aosta",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Milano: Miglior ristorante sano, buono ed ecosostenibile di Milano",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Napoli: Miglior pizzeria innovativa di Napoli",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Etruria: Miglior trattoria di confine",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Catania: Miglior ristorante under 30 di Catania",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Emilia: Miglior ristorante di pasta fresca della via Emilia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Lago di Garda: Miglior ristorante di cucina di lago",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Salento: Miglior masseria al femminile del Salento",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Trentino: Miglior ristorante con cenone di Natale più curioso del Trentino",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Londra: Miglior ristorante italiano del terzo millennio a Londra",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Trieste: Miglior ristorante di frontiera di Trieste",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Milano: Miglior griglieria di carne di Milano",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Novara, Vercelli e Pavia: Miglior ristorante di riso del triangolo del riso",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Alta Valtellina: Miglior ristorante di cucina di bosco della Valtellina",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Torino: Miglior trattoria urbana di Torino",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Genova: Miglior ristorante dei Caruggi genovesi",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Pescara e Costa dei Trabocchi:\tMiglior ristorante nel mare d'Abruzzo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Bologna: Miglior osteria di Bologna",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Langhe e Roero: Miglior ristorante under 30 di Langhe e Roero",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Monaco di Baviera: Miglior ristorante di cucina italiana regionale a Monaco",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Friuli: Miglior ristorante con cantina del Friuli",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Acqualagna: Miglior ristorante di tartufo di Acqualagna",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Bergamo: Miglior ristorante di cucina bergamasca contemporanea",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Molise:\tMiglior ristorante di cucina autentica del Molise",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 10,
+      "title": "Milano: Miglior pizzeria gourmet di Milano",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Milano: Miglior cenone di Capodanno in un ristorante straniero",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Delta del Po veneto: Miglior ristorante di cucina di laguna del Delta del Po veneto",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Cagliari: Miglior ristorante di nuova generazione di Cagliari",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Monferrato: Miglior ristorante con menù degustazione del Monferrato",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Castelli Romani: Miglior osteria dei Castelli Romani",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Riviera dei Fiori: Miglior ristorante a conduzione familiare della Riviera dei Fiori",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Provincia di Cremona: Miglior ristorante di cucina di campagna",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Hong Kong: Miglior ristorante italiano a Hong Kong",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Gargano: Miglior ristorante di pesce di Gargano",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Franciacorta: Miglior ristorante con degustazione bollicine",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 11,
+      "title": "Parco regionale Riviera di Ulisse: Miglior ristorante gestito da marito e moglie",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Palermo: Miglior ristorante street food della città",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 13,
+      "title": "Isola d'Elba: Miglior ristorante in una baia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 14,
+      "title": "Firenze: Miglior ristorante storico di Firenze",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Venezia: Miglior ristorante sui canali di Venezia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Valle d'Aosta: Miglior ristorante in alta quota della Valle d'Aosta",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Roma: Miglior home restaurant di Roma",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Riviera del Conero: Miglior ristorante vista mare della riviera del Conero",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Arezzo: Miglior ristorante di cucina medioevale di Arezzo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Val Badia: Miglior ristorante di cucina ladina della Val Badia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Milano: Miglior brunch di Milano",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Carnia: Miglior ristorante di cucina carnica del Friuli Venezia Giulia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Cilento: Miglior ristorante con azienda agricola del Cilento",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Lunigiana: Miglior ristorante in un borgo della Lunigiana",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 11,
+      "title": "Milano: Miglior ristorante con delivery di Milano",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Ciociaria: Miglior ristorante per bikers della Ciociaria",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 13,
+      "title": "Val di Chiana e Val d'Orcia: Miglior ristorante con vigneto della Val d'Orcia e della Val di Chiana",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 14,
+      "title": "Riviera romagnola: Miglior ristorante gourmet di uno stabilimento balneare della Riviera romagnola",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 55
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Basilicata - Via Herculea: Miglior ristorante di cucina autentica della Basilicata",
+      "overview": "Cosa si cucina lungo la Via dei Sapori della Basilicata? Tocca ad Antonio, Michele, Paola e Antonio presentare a Chef Alessandro un pranzo dal gusto autentico.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Bari: Miglior ristorante di crudo",
+      "overview": "Alessandro Borghese raggiunge i ristoranti di Mimmo, Anna Rita, Tina e Diego per gustare il mare nel piatto. Chi sarà eletto miglior ristorante di crudo di Bari?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Parma e provincia: Miglior ristorante-bottega di Parma e provincia",
+      "overview": "Alessandro Borghese va alla scoperta dei ristoranti con bottega. Giselda, Achille, Elio e Monica sono i protagonisti di questa puntata: chi vincerà l'ambito titolo?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Milano: Miglior ristorante di cucina regionale di Milano",
+      "overview": "Alessandro scopre se Sandra, Rosario, Markus e Roberto hanno adattato la loro cucina allo spirito cosmopolita di Milano o sono rimasti ancorati alle origini!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Trentino: Miglior ristorante ecogreen del Trentino",
+      "overview": "Alessandro arriva in Trentino. Giada, Alessandra, Alice e Alessio offrono esperienze di qualità rispettando l’ambiente. Chi vincerà il titolo di miglior ristorante ecogreen?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Astigiano: Miglior ristorante in un bricco dell'Astigiano",
+      "overview": "Alessandro Borghese è tra i bricchi, le colline dell’astigiano. Fabio, Daniela, Gregorio e Manuela devono esaltare la cucina del territorio con ricche esperienze di gusto.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Siena: Miglior ristorante di Selvaggina di Siena",
+      "overview": "Chef Borghese è alla ricerca del miglior ristorante di selvaggina di Siena. Niccolò, Raffaella, Ghigo e Marco proporranno la tradizione o si spingeranno verso una cucina più curiosa?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Pantelleria: Miglior ristorante di cucina Pantesca",
+      "overview": "Alessandro Borghese arriva a Pantelleria, la Perla nera del Mediterraneo! Nino, Marianna, Davide ed Eva si giocano il titolo di miglior ristorante di cucina pantesca in un'isola magnetica.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Valpolicella: Miglior ristorante in una dimora storica della Valpolicella",
+      "overview": "In Valpolicella, Alessandro scopre 4 ristoranti che raccontano il passato di dimore storiche che li ospitano. Marcantonio, Martina, Judy e Michele: chi vincerà il titolo di ristorante migliore della zona?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Barbagia: Miglior ristorante delle vie dei pastori della Barbagia",
+      "overview": "In Barbagia, nel cuore della Sardegna, Alessandro Borghese incontrerà Lino, Mauro, Nanni e Federico. Chi conquisterà il titolo di miglior ristorante sulle vie dei pastori?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 11,
+      "title": "Torino: Miglior ristopub di Torino",
+      "overview": "Alessandro è alla ricerca del miglior ristopub di Torino. Irlandesi, inglesi, scozzesi: ce n’è per tutti i gusti. Chi tra Massimo, Pierpaolo, Luciano e Luca sarà il migliore?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Alghero: Miglior ristorante di cucina sardo-catalana",
+      "overview": "Borghese arriva ad Alghero, dove l’influenza spagnola dura dal 1300. Roberta, Danilo, Andrea e Daniele si contendono il titolo di miglior ristorante di cucina sardo-catalana.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 13,
+      "title": "Grado: Miglior ristorante di cucina lagunare",
+      "overview": "A Grado, Alessandro Borghese cercherà il miglior ristorante di cucina lagunare. Michela, Cristiano, Ben e Danilo saranno fedeli alle antiche ricette o decisi ad arricchirle?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 14,
+      "title": "Termoli: Miglior ristorante sulla costa del Molise",
+      "overview": "In Molise, i prodotti della campagna si mescolano con quelli del mare. Da Giacomo, Gianfranca, Miriana e Solly, Alessandro Borghese troverà piacevoli sorprese gastronomiche.",
+      "thumbnail": null,
+      "runtime": 55
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Verona: Miglior ristorante romantico di Verona",
+      "overview": "Nella città dell'amore, Alessandro è alla ricerca del miglior ristorante romantico. Chi tra Gianni, Micol, Barbara e Vittorio conquisterà il palato degli sfidanti?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Gubbio: Miglior ristorante di cucina eugubina",
+      "overview": "Alessandro Borghese scopre la proposta culinaria di Gubbio. Riccardo, Paolo, Silvia e Gaetano difenderanno la tradizione o si spingeranno oltre le mura della cittadella?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Milano: Miglior ristorante di pesce di Milano",
+      "overview": "Alessandro è alla ricerca del miglior ristorante di pesce a Milano: la città del mercato ittico più grande d'Italia! Filippo, Giulia, Nicolas e Danilo portano il mare sulla tavola.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Fuerteventura: Miglior ristorante italiano",
+      "overview": "A Fuerteventura vive una comunità nostrana di quasi 10mila persone! Alessandro, Nicoletta, Massimo e Giovanni si contendono il titolo di miglior ristorante italiano.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Livorno: Miglior ristorante del quartiere Venezia di Livorno",
+      "overview": "Il van di 4 ristoranti è nel quartiere Venezia, a Livorno! Luca, Camilla, Irene e Andrea dimostreranno cosa significa essere un ristoratore in una zona così ricca di storia.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Colli Bolognesi: Miglior ristorante per una fuga sui Colli Bolognesi",
+      "overview": "Ma quant'è bello andare al ristorante nei colli bolognesi? Lo sa bene Alessandro, che oggi scopre le proposte di Alex, Margherita, Daniela e Antonio. Chi vincerà la sfida?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Edimburgo: Miglior ristorante italiano a Edimburgo",
+      "overview": "È Natale e Alessandro è volato ad Edimburgo, la capitale della Scozia! Giuliano, Ilaria, Pasquale e Rosario devono tenere alto il nome della cucina italiana in terra britannica.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Napoli: Miglior ristorante sul lungomare di Napoli",
+      "overview": "Alessandro è tornato a Napoli per cercare il miglior ristorante sul lungomare della città. Chi tra Alessia, Marianna, Ivano e Giulio si aggiudicherà l'ambito titolo?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Cinque Terre: Miglior ristorante nel Parco nazionale delle Cinque Terre",
+      "overview": "18 Km di litorale famosi anche per la cucina! Alessandro cerca il miglior ristorante del Parco nazionale delle Cinque Terre. Chi vincerà tra Luca, Manuel, Eliana e Bacco?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Udine: Miglior ristorante in una dimora storica di Udine e dintorni",
+      "overview": "Ogni chilometro di Udine e provincia parla di passato: Alessandro cerca il miglior ristorante in una dimora storica. Chi tra Marco, Valentino, Federica e Giuseppe vincerà la sfida?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 11,
+      "title": "Siracusa: Miglior ristorante tra innovazione e tradizione di Ortigia",
+      "overview": "Spirito antico, animo multiculturale. Nel cuore di Siracusa, Alessandro cerca sapori tra innovazione e tradizione. A Igor, Maurizio, Angela e Mirko il compito di stupirlo.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Lecce: Miglior ristorante nel centro storico di Lecce",
+      "overview": "Il van di 4 Ristoranti circola nel centro storico di Lecce. A Luigi, Christian, Antonella e Daniele il compito di stupire Alessandro tra piatti salentini e specialità innovative.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 13,
+      "title": "Roma: Miglior ristorante del Pigneto",
+      "overview": "Al Pigneto, lo spirito romano incontra la fervente modernità. Alessandro torna nella capitale: parte la sfida tra Luca, Gioia, Romina e Diego!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 14,
+      "title": "Milano: Miglior trattoria di Milano",
+      "overview": "Eugenio, Fabio, Daniele e Gianni sono i custodi della tradizione gastronomica meneghina! Tra cotolette, risotti e ossibuchi, quale sarà la migliore trattoria di Milano?",
+      "thumbnail": null,
+      "runtime": 55
+    }
+  ],
+  "9": [
+    {
+      "episode_number": 1,
+      "title": "Bassano del Grappa: Miglior ristorante storico di Bassano del Grappa",
+      "overview": "Giorgia, Edoardo, Antonio e Andrea si danno battaglia a suon di piatti per aggiudicarsi il titolo di miglior ristorante tradizionale di Bassano del Grappa.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Umbria: Miglior ristorante sulla via dell'olio umbra",
+      "overview": "Alessandro Borghese, lo Chef giramondo, approda nel cuore dell'Umbria, lungo la via che attraversa le sue verdi colline, dove si produce un gioiello gastronomico rinomato in tutto il mondo: l’olio extravergine d’oliva. Qui a cogliere la sfida sono i ristoratori Luigi, Giorgiana, Donatella e Elisa. Chi si aggiudicherà il titolo di miglior ristorante lungo la Via dell’olio umbra?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Vibo Valentia: Miglior ristorante lungo la costa degli Dei",
+      "overview": "Il van di 4 Ristoranti, e Alessandro Borghese, fanno tappa a Tropea: nella splendida Costa degli Dei Carmen, Pasquale, Anna e Pino cercheranno di dimostrare la loro abilità nell'abbinare alla perfezione le pregiate cipolle rosse.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Ascoli Piceno: Miglior ristorante moderno di Ascoli Piceno",
+      "overview": "Il van di 4 Ristoranti, il programma sulla ristorazione condotto da Chef Alessandro Borghese arriva a Ascoli Piceno! Chi si aggiudicherà il titolo di miglior ristorante moderno della città tra i ristoratori Stefano, Eleonora, Emanuele e Giorgio?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Irpinia: Miglior ristorante di cucina irpina",
+      "overview": "Il van di 4 Ristoranti raggiunge l'Irpinia, terra fatta da natura lussureggiante e borghi storici. I ristoratori Jenny, Daniela, Michele e Francesco si sfideranno a colpi di tradizioni gastronomiche e delizie culinarie della zona. Chi vincerà la sfida di 4 Ristoranti in Irpinia e, soprattutto, il voto di Chef Alessandro Borghese confermerà o ribalterà il risultato?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Costa Azzurra: Miglior ristorante italiano sulla Costa Azzurra",
+      "overview": "Chi tra Salvatore, Tina, Vincent e Francesco si aggiudicherà il titolo di miglior ristoratore di cucina italiana della Côte d’Azur, meta turistica esclusiva per eccellenza?",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Oltrepò Pavese: Miglior ristorante dell'Oltrepò Pavese",
+      "overview": "Nella provincia di Pavia, attraversato il fiume Po, ci si trova in una terra ricca di natura e con una tradizione culinaria fortemente contaminata dalle regioni limitrofe. Il van di 4 Ristoranti con Chef Borghese raggiunge l'Oltrepò pavese per assegnare il titolo di \"Miglior Ristorante\" della zona.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Lisbona: Miglior ristorante italiano nel centro di Lisbona",
+      "overview": "Alessandro Borghese e il van di \"4 ristoranti\" arriva a Lisbona, città intensa e seducente, ma anche concentrato di storia, arte, vita popolare e naturalmente ottima cucina. Nella capitale portoghese non mancano i ristoranti di cucina italiana!",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Ravenna: Miglior ristorante nel centro storico di Ravenna",
+      "overview": "A due passi dalla movida Romagnola sorge l’antica capitale bizantina: Ravenna. In questa città ricca di storia, arte e cultura, la tradizione culinaria è importantissima.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Sardegna: Miglior ristorante della costa dell'Ogliastra",
+      "overview": "Zona della Sardegna con una storia millenaria che affonda le radici tanto in montagna quanto lungo la sua costa meravigliosa, Ogliastra è il terreno di una sfida tutta al femminile.",
+      "thumbnail": null,
+      "runtime": 55
+    },
+    {
+      "episode_number": 11,
+      "title": "Gorizia",
+      "overview": "Gorizia è una città che da sempre attinge dalle numerose culture che la influenzano, da quella austroungarica a quella veneziana, da quella slava a quella friulana.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 12,
+      "title": "Lucca",
+      "overview": "Alessandro Borghese è alla ricerca della migliore osteria di Lucca. Tra tradizione e modernità, la città custodisce un ricco patrimonio artistico, culturale e naturalmente gastronomico.",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 13,
+      "title": "Monza",
+      "overview": "Da secoli luogo di villeggiatura dei reali, Monza ha un’anima elegante che si ritrova nelle vie del centro storico e nella proposta culinaria. Quale sarà il migliore ristorante chic?",
+      "thumbnail": null,
+      "runtime": 60
+    },
+    {
+      "episode_number": 14,
+      "title": "Mantova",
+      "overview": "Alessandro Borghese è alla ricerca del miglior ristorante contemporaneo di Mantova. Vera e propria città museo, è una dei principali centri del Rinascimento italiano ed europeo.",
+      "thumbnail": null,
+      "runtime": 60
+    }
+  ],
+  "10": [
+    {
+      "episode_number": 1,
+      "title": "Migliore pizzeria contemporanea d'Italia",
+      "overview": "Per la prima volta nella storia di 4 Ristoranti, Alessandro Borghese ci accompagna in un viaggio da sud a nord per decretare quale sia la miglior pizzeria contemporanea d’Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5APQnIWW7xUeX5LzzjquiGcd9fm.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 2,
+      "title": "Lampedusa",
+      "overview": "Lampedusa è il palcoscenico di una sfida tutta al femminile. Rossella, Angela, Rossella e Concetta si contenderanno il titolo di miglior ristorante dell’isola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fnA37pkMDKPJ6YEst1UJBCF0Aab.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 3,
+      "title": "Carrara",
+      "overview": "Alessandro è alla ricerca del miglior ristorante tipico di Carrara. Chi tra Ernesto, Francesca, Lorena e Silvia si aggiudicherà questa sfida?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tKt4MjJUkZ6Hv0vykav5F17eCkr.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 4,
+      "title": "Canavese",
+      "overview": "Il van di Alessandro Borghese - 4 Ristoranti sta per ripartire, e si accinge a festeggiare i dieci anni dello show con nuovi imperdibili episodi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hF5HbYM31KyPQUlnflHzmyLyh62.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 5,
+      "title": "Senigallia",
+      "overview": "Alessandro Borghese è a Senigallia alla ricerca del miglior ristorante del suo lungomare: a sfidarsi saranno Arianna, Petra, Annalisa e Christian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7MFpuRT23m9jUV49NL24aNVW7W0.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 6,
+      "title": "Viterbo",
+      "overview": "Nel cuore della Tuscia sorge Viterbo, meravigliosa città medievale in cui Luca, Valentina, Eleonora e Bruno si sfideranno per il titolo di miglior osteria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gwuO86FP5rSYB0vzAmSDzRejaMK.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 7,
+      "title": "Trani",
+      "overview": "Affacciata sul mar Adriatico con una splendida cattedrale romanica e il Castello Svevo: è Trani, dove si sfideranno i ristoranti di Maurizio, Deborah, Carlo e Domenico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8giDTK4UyNSGirjOxFaCtk0IodX.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 8,
+      "title": "Treviso",
+      "overview": "Treviso fa da cornice alla sfida per decretare il miglior ristorante under 40 della città. Tommaso, Alberto, Michele e Simone si metteranno in gioco per conquistare il titolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rAAycUjIKyFouZycTXXmoAjd48J.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 9,
+      "title": "Garda Trentino",
+      "overview": "Il Garda Trentino sorge tra il lago di Garda e una suggestiva cornice montana. Chi tra David, Luca, Gildo e Albina si aggiudicherà il titolo di miglior ristoratore del posto?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/59BLYkTxKEsNK1MbgJBQEYS6z4z.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 10,
+      "title": "Cremona",
+      "overview": "Sergio, Maria, Lorenzo e Taka si sfideranno per vincere il titolo di miglior ristorante di cucina contemporanea di Cremona e provincia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dFh2eIsKJS1AOtq2nivwuYySRxp.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 11,
+      "title": "Roma: puntata speciale VIP",
+      "overview": "Alessandro è alla ricerca della migliore trattoria di cucina verace di Roma est e avrà un compagno di viaggio d'eccezione, che è di casa in questa zona della capitale: Lillo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kvu6dt9GYL8Hn2v8M7REp8MTVuw.jpg",
+      "runtime": 79
+    },
+    {
+      "episode_number": 12,
+      "title": "Puntata speciale pasta",
+      "overview": "Alessandro ci accompagna in un viaggio da nord a sud per decretare quale sia il miglior ristorante con laboratorio di pasta fresca d'Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4NC93Ee14Qdx1vKtBo2V4ozAEnP.jpg",
+      "runtime": 78
+    }
+  ],
+  "11": [
+    {
+      "episode_number": 1,
+      "title": "Colli Piacentini",
+      "overview": "Alessandro Borghese parte alla ricerca del miglior ristorante dei Colli Piacentini, stavolta in compagnia di un'ospite speciale: Katia Follesa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vY2tpYF8zcIImmNOUame5nXKNx7.jpg",
+      "runtime": 75
+    },
+    {
+      "episode_number": 2,
+      "title": "Chioggia",
+      "overview": "Chioggia, città lagunare, ha da offrire una squisita proposta culinaria. Alessandro Borghese è alla ricerca del miglior ristorante di pesce della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1IRQQv0piUelIN9SZwHpYv1060J.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 3,
+      "title": "Cefalù",
+      "overview": "Cefalù propone una gastronomia ricca di prodotti d’eccellenza offerti dal suo territorio. Qui Alessandro è alla ricerca del migliore ristorante di terra e di mare della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mwdsWxgbkFv4HKeDzGLzSYi8BL5.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 4,
+      "title": "Macerata e provincia",
+      "overview": "Macerata e la sua provincia sono un connubio di natura, arte, cultura e tradizione. Questo è il teatro della sfida per il migliore ristorante di cucina contadina del maceratese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A4SXK9v043fBa2brMkkeSXeDost.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 5,
+      "title": "Litorale romano",
+      "overview": "Il vivacissimo Litorale Romano tra Passoscuro, Ladispoli e Fregene propone una cucina prelibata. Alessandro Borghese è alla ricerca del miglior ristorante con stabilimento balneare della zona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xRSn6nlPMz5sF1m2516MdfRcsce.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 6,
+      "title": "Le pendici dell'Etna",
+      "overview": "L’Etna, con la sua forza e i suoi paesaggi unici, domina borghi suggestivi. Questo è lo scenario della sfida per il miglior ristorante a km zero della zona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aWSkZNsqxZA9rnPdQyweZOXcJlT.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 7,
+      "title": "Pisa",
+      "overview": "Pisa, famosa meta turistica, offre tradizione e sapori autentici. Qui Alessandro è alla ricerca del miglior ristorante di cucina tipica della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5T7v7sX6xft2M2RAVT6o4oETUJi.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 8,
+      "title": "Gran Sasso",
+      "overview": "Il Parco Nazionale del Gran Sasso, tra montagne maestose, borghi senza tempo e antiche tradizioni, fa da cornice alla sfida per il miglior ristorante della zona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jmRrbhq88FTyee1bGSmBI2PIXYk.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 9,
+      "title": "Taranto",
+      "overview": "Tra vicoli affacciati sul mare e secoli di storia, Taranto Vecchia custodisce l'anima più autentica della città. Qui si svolge la sfida per il miglior ristorante del borgo antico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oqvpex0AXiXcFO9ozhiBH42jjDd.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 10,
+      "title": "Modenese",
+      "overview": "Modena e la sua provincia sono la culla della cucina emiliana. Questo e' il teatro della sfida per il miglior ristorante di cucina tradizionale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/biFbbZddGMhbVnW18b7CE0BeEhC.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 11,
+      "title": "Reggio Calabria",
+      "overview": "Affacciata sullo Stretto, tra mare e storia, Reggio Calabria esprime una cucina ricca di carattere. Nel centro città va in scena la sfida per il miglior ristorante della zona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTQEnxbtLQSYRBE487tXCOQbrap.jpg",
+      "runtime": 69
+    },
+    {
+      "episode_number": 12,
+      "title": "Torino",
+      "overview": "Tra portici eleganti e tovaglie a quadretti, Torino unisce rigore sabaudo e spirito popolare. Qui si sfidano le migliori piole, le storiche trattorie torinesi. Scopriamo chi vincerà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2vjAalgdReUcrHXzDbCSO57p0kf.jpg",
+      "runtime": 69
+    }
+  ],
+  "12": [
+    {
+      "episode_number": 1,
+      "title": "Favignana",
+      "overview": "Tra acque cristalline, scorci mozzafiato e sapori dell'isola, Alessandro Borghese esplora Favignana alla ricerca del miglior ristorante, nel cuore delle splendide Isole Egadi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2yk9PWVmoCOYYKLrQvBkLb9m5TZ.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 2,
+      "title": "Maremma",
+      "overview": "Nella Maremma Selvaggia, patria dei butteri, natura e tradizioni incontrano i sapori del territorio in una sfida alla ricerca del miglior ristorante tra paesaggi unici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4k9PUnfARKLcmcmouBM3Ovo9hL.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 3,
+      "title": "Autostrada A7 Fuori Casello",
+      "overview": "Lungo I'A7 Milano-Genova, tra Liguria e Lombardia, la sfida va alla scoperta dei migliori ristoranti fuori casello, tra cucina locale, tradizioni e sapori del territorio.",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

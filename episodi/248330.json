@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Navigazione stimata",
+      "overview": "Un piccolo aereo in volo dal Guatemala verso gli Stati Uniti precipita in una remota giungla messicana. I sopravvissuti, però, dovranno fare i conti con qualcuno che vuole ucciderli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cBTiz8lOhzAE7TtwRiTCeKyWNtK.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Gli angeli della morte",
+      "overview": "Mentre i sopravvissuti cercano cibo e acqua, iniziano a formarsi le prime alleanze e nascono i primi scontri tra i diversi gruppi. Quando un altro passeggero muore, tutti si rendono conto di essere in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cCq9eeTCA0bAiOP37ZlJVYEa0Y7.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "El Rapido",
+      "overview": "I sopravvissuti cercano un modo per chiedere aiuto, ma affrontano ostacoli insormontabili. Quando anche un'altra persona viene uccisa, alcuni di loro iniziano a non reggere la pressione e si rendono conto di avere poco tempo a disposizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/95xJCHgkziiqLexNm8ouAfyTX7l.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Il cerchio si stringe",
+      "overview": "Nonostante il segreto del volo CBZ517 sia stato svelato, ciò non spiega gli omicidi che sono avvenuti. I passeggeri sono convinti di aver trovato il traditore del gruppo, ma la verità potrebbe essere ben diversa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kNDCPH7RVvQQcztaGTrkQJPR3Dz.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Ultimo segnale",
+      "overview": "Le autorità cercano disperatamente i passeggeri del volo e le agenzie federali lavorano incessantemente per raggiungere l'obiettivo. Il gruppo diminuisce sempre di più e i sopravvissuti si ritrovano a dover lottare per la propria vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lNMuF9VE2Zy7UpalS34KFvYARdV.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "Sacchi per cadaveri",
+      "overview": "Un terribile scontro senza esclusione di colpi tra il killer e una delle presunte vittime potrebbe finalmente rivelare tutti i segreti legati al volo CBZ51 e a quanto è accaduto al gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tJxNEGsqoSVAuTu8gcT1MdYGGIH.jpg",
+      "runtime": 49
+    }
+  ]
+}

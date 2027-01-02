@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il ragazzo invisibile",
+      "overview": "Un terribile incidente provoca a Capi un grave trauma e gli conferisce il dono dell’invisibilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vtLuOgqeWiVW6uwKE6SMn6OHc0O.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "La ragazza dei 100 braccialetti",
+      "overview": "Kiri fa fatica ad andare a trovare Capi, che inizia a parlare dei suoi problemi al liceo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xjEV9jR8tRWj8Q1KEmijgmtrcYG.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Il ragazzo delle vespe",
+      "overview": "Capi racconta di aver ottenuto il dono dell’invisibilità alla festa di MM: le Olimpiadi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hLPs0zfIOJn7ilnYTPfC6rdLprI.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Il ragazzo con la cicatrice sul sopracciglio",
+      "overview": "Con il dono dell’invisibilità, Capi si allontana dai suoi amici, specialmente da Zaro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kuTI3ZkOtw7Qapofk2bk5UQXGML.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Il ragazzo con la ferita sul petto",
+      "overview": "Divorato dal senso di colpa, MM si isola, mentre la scuola inizia a indagare sull’incidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pqkuAnOemoots0BW4aIzz5T8kNP.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "La ragazza con il drago sulla schiena",
+      "overview": "Capi racconta la verità sull’incidente. L’insegnante svela il mistero del drago sulla sua schiena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wt7gTUWYGpwp7y0zvFnlW3564LK.jpg",
+      "runtime": 61
+    }
+  ]
+}

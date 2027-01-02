@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Isabel",
+      "overview": "Quando i detective interrogano Isabel, la donna parla di amore, sesso e del suo dalmata, spingendo l'ispettrice capo María a correre un rischio per risolvere un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8f61appKqJI72mJt2qGiF7LpluU.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Carmen",
+      "overview": "Quando Luisa, María e Rai interrogano Carmen, la cui sorella minore è stata trovata affogata nella vasca da bagno, cominciano a sospettare che la donna nasconda qualcosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nqXDmWq8LxVQVH7FSATqDWdDn2o.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 3,
+      "title": "Carmelo",
+      "overview": "Le tensioni esplodono tra i detective quando un interrogatorio si avventura in un territorio moralmente ambiguo che riguarda un sospetto a cui María è legata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wuWkNwNROPFrYI5h8mfG31yJToc.jpg",
+      "runtime": 41
+    }
+  ]
+}

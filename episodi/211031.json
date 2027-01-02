@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Da Roma e da Genova arrivano due gruppi e conquistano Milano con le loro stravaganti regole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nf0QRptrZHFY2TlmiiqyrZgRMG8.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Due ragazzi della periferia milanese con una storia complicata diventano gli artisti più venduti in Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1hFOBi89SXmLR4RahQGATyJOhSc.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Marracash, Guè e i rapper della generazione precedente rispondono ai nuovi artisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zmheqILc2M9jh98qWhrpxxJOo5r.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Charlie Charles e Sick Luke trasformano il producer da nerd a nuova star della musica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xAduksmo16vdho0cXZLqKubAkOI.jpg",
+      "runtime": 36
+    }
+  ]
+}

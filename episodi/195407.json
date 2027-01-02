@@ -1,0 +1,555 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il mistero del Monsoon Express",
+      "overview": "I detective animali Sam e Kit raccolgono tutti gli indizi mentre cercano un sospetto strisciante che ha morso la macchinista di un treno espresso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8VrhztNv4CwmktTqY35MN6fQ8iS.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gtnaMpfq2jtb5Ya3eMnTpVKufcX.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a4mscUFs4X7PsQdeWPuT6MNiEKc.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4yntveD2480690aGCxkReDz8M3h.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5byU2ExSqrp43uZjgsGgu8oO9vq.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aPX4GbvovWLuorMf43nMmhjIXxz.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/az4UEJKErrNi5275sepudbN5DWl.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBdVu5b3jKHjfP0D0s3UyZKSmxT.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/63KESgPgsekNW0khp9Fku50a4sh.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ywPEqvptv4nB7NfjR426HZks1M8.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fGaDc2Dvtti0aDyqHDyoZkKuE0M.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xpHT7MzgEPi42wJwVmXCtjnWSLf.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gQZEVmnTpQeHjEUrV60mPD56TRr.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cS3JonOdLwPi7z4VVqMmKT92pdl.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8xQuZwoDgPsshXhY8PCSrp9HKKq.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fQjBwJVkTidw0P6acalW3uN0XBt.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fcO3ZAXYwKGJKFvUgtnFWtpf88P.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8G9eRXS41BBJ2bQKBKmUiSZQweZ.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/TThdaQiDZzszRZmG29Ws2oltHh.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3joz82YeXk985ZxCr6McKBu2uq6.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 21,
+      "title": "Episodio 21",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j7ldjeO2MF6PCGM1z3bMu89Fr71.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 22,
+      "title": "Episodio 22",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hPZ9bblud1uuSKoOm1iiLXwGg4d.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 23,
+      "title": "Episodio 23",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cDaCdbgArSRVgf55tEVbmsX0ZAo.jpg",
+      "runtime": 13
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il mammut scomparso: Un mistero per le feste",
+      "overview": "All'ADAES tutto è pronto per il Natale, ma Sam e Kit finiscono per essere trasportati indietro nel tempo fino all'era glaciale, dove incontrano alcuni lanosi amici!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2e9Md60yPNkyA2OOelNeWGNOJSt.jpg",
+      "runtime": 27
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rpNxW2VST1T9GvxMsvn6fyrNWIO.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4yAtdcZ9EeTAPWxeZRFcYinOQz.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/unVXHSLVzgDaYpHsiyRxeWJt3EA.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/332Qno7vBb0alBO5eh4rk8BvOQd.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/83KdBKVv5UZf8B5AapGlIn8o07a.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h98q5RLd6QsDdZwAhxwgVHTk156.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iopeHWeAcee89osMgYaYi1k98jp.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k7lepdqiSJGGmtKLOI4pF9I3khU.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i12Km8Va0DdOQMepuLa4u0WhAVg.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nOlDNvoHEkGrgqcFmOAZDAXkdow.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iN2NofNABOnDYLBGtweoXdWd536.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ubuLtDSNioVShKiLmBMCPQeN2Rs.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bzcTQlsjIlykkttsfBayx50CYYr.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hi3ikngnFu49iSzjD9b34emVaPx.jpg",
+      "runtime": 14
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "La tela rubata",
+      "overview": "Qualcuno sta rubando le ragnatele \"très magnifique\" di Pierre. Tocca a Sam e Kit seguire gli indizi e risolvere il caso del loro minuscolo amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4RYw9qWxZPcYGczzDBO7JivFAXR.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 2,
+      "title": "Mistero nel labirinto di neve",
+      "overview": "Kit e Sam sono affiancati dall'amico scoiattolo volante Wally Pasticcione per rintracciare una volpe artica scomparsa nel mezzo di una gelida bufera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1UU472S2nF4RoJDkl08UhigoTXJ.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 3,
+      "title": "Il caso della palude puzzolente",
+      "overview": "C'è qualcosa che puzza e per una volta non sono le puzzole! Sam e Kit vanno in Sud America per scoprire la causa di un odore disgustoso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oXlJgE9Qs0NOyHWSZfzkXuh2St8.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 4,
+      "title": "Il caso dell'albero parlante",
+      "overview": "Tre lupi appena arrivati nella foresta sentono una voce spettrale che ordina loro di andarsene. Riusciranno Sam e Kit a scoprire chi c'è dietro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ebB9JylVEBor9oT9snydWpS4X6A.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 5,
+      "title": "Sulle tracce del tuatara",
+      "overview": "Tony il tuatara ha davvero mangiato l'uovo di un uccello marino? Lui è il principale sospettato, ma forse c'è un'altra spiegazione per il suo strano comportamento...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tm9rCs8MnjUOyPAc4BvYzNb4rZV.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 6,
+      "title": "Un bagno di sabbia troppo bagnato",
+      "overview": "Quando l'acqua minaccia di inondare le terme di sabbia dei cincillà, Kit e Sam vanno nel deserto per far sì che i pelosi animaletti restino al sicuro e all'asciutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wY4yQ97FdQCv3FDEixEd3GpBYxz.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 7,
+      "title": "I misteriosi ratti di palude",
+      "overview": "Gli animali delle zone umide del Nord America sono nel panico, affermando che la loro casa è stata invasa dai ratti. Ma Kit e Sam non ne sono così sicuri...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/YaIdX6gEOZSMk029RF4yiQ5C9q.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 8,
+      "title": "La sparizione",
+      "overview": "Dopo che due uccelli hanno costruito il nido perfetto, uno di loro scompare misteriosamente. Sarà colpa di un predatore... o la verità è più vicina?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/exSwnPd0P1mKoV6IPHpKCgefSXW.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 9,
+      "title": "Il pipistrello smemorato",
+      "overview": "Quando una pipistrellina arancione smemorata atterra misteriosamente nella giungla africana, Sam e Kit si offrono di aiutarla a ricordare chi è e da dove viene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/79cNBiBvDGnhbpof65gP5nKvpH8.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 10,
+      "title": "L'autostoppista nascosto",
+      "overview": "Dopo che un onicoforo incolla insieme Sam e Kit, i due amici devono collaborare per liberarsi e aiutare il loro nuovo amico a tornare a casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4dpm6jOL4M7UwpJjN1qDY2NkibA.jpg",
+      "runtime": 16
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il mistero del latte scomparso",
+      "overview": "In una giornata di sole sulla spiaggia, un ladro subdolo si appropria di tutto il latte destinato a un gruppo di piccoli elefanti marini. Per fortuna Sam e Kit entrano in azione!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mW6joJJpysyF8w5R5qTUwNrpC7L.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 2,
+      "title": "L'enigma del canguro rosa",
+      "overview": "Sam e Kit provano i nuovi occhiali per i raggi ultravioletti per trovare una creatura dai colori sgargianti che provoca il caos a una festa da ballo nelle praterie africane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tu0eq8PIGiUjGnV8YMxF3bModfr.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 3,
+      "title": "L'innamorato svanito",
+      "overview": "Dopo essersi scambiati dolci biglietti d'auguri per San Valentino, gli amici dell'ADAES aiutano il panda rosso Judy a ritrovare la sua persona speciale prima che sia troppo tardi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgUmdl3AHrJlAVtqQrBfGm75zK1.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 4,
+      "title": "Il segreto del bozzolo rotto",
+      "overview": "Il pesce polmonato Leonard deve tornare in acqua... in fretta. Per fortuna gli agenti dell'ADAES sono pronti a portarlo in salvo!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g9JBuju4Zt3WiM6Qyavqn6XhBaZ.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 5,
+      "title": "L'enigma dell'irritazione",
+      "overview": "Dopo un'irritazione cutanea pruriginosa sul Monsoon Express, un pitoui testanera aiuta Kit e Sam a interrogare i sospetti nella giungla e a trovare il colpevole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7JJ65w8yDo1Gf8cMQeCdjMYaXHl.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 6,
+      "title": "Il mistero nella montagna dello yeti",
+      "overview": "Wally Pasticcione vola in aiuto di Kit e Sam per trovare una misteriosa creatura che sta divorando tutti i raccolti sulle montagne. Sarà forse il mitico yeti?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kYafLcepJjQUWjFz3Y8dItf3lFi.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 7,
+      "title": "Il caso dell'uovo smarrito",
+      "overview": "Quando una famiglia di scarabei stercorari scopre un uovo caduto dal nido, la squadra deve trovare la madre prima che un varano affamato lo divori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eMiXeFhqqnFf0KGqjWTL6tK0vD7.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 8,
+      "title": "Il losco ladro di rametti",
+      "overview": "La scimmia notturna Philip arriva con il figlio per aiutare Sam e Kit a risolvere una situazione difficile quando un'astuta creatura distrugge i nidi di uno stormo di uccelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tSvURZXr1Te3sXnKAB1Tiw1qWEf.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 9,
+      "title": "L'assurdo caso del tasso",
+      "overview": "Wally Pasticcione invita Sam e Kit al suo talk show nel seminterrato per parlare del loro primo caso e di come hanno imparato a collaborare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7QoLDuWfYVweFaH50bBw5Yul1ju.jpg",
+      "runtime": 27
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Il ladro degli alveari",
+      "overview": "Il tasso del miele Sweetie si ritrova in una situazione delicata dopo che le api lo accusano di aver saccheggiato il loro alveare. Sam e Kit troveranno il vero colpevole?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5vViuuIh0BJcBot2Sa8NvZbg0TG.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "L'ombra dei pirati dei cieli",
+      "overview": "Per recuperare le vongole trafugate da una banda di pirati volanti, Kit e Sam convincono il loro amico guardia forestale Wally Pasticcione a travestirsi in un modo curioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hPvWP18AKgS4RJrKCm6RORufdsD.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "La leggenda di Lemminglandia",
+      "overview": "Un'orda di lemming smarriti in cerca di un luogo sicuro invade un villaggio innevato di lepri artiche. Tocca a Sam e Kit aiutare i piccoli esploratori a trovare una nuova casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jEdtsUVHwLk1eUH8tRSfd8kkuep.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "L'enigma del ruggito del leone",
+      "overview": "Il ruggito di un leone spaventa l'agente Cubby e la spinge a dileguarsi durante un corso di hoverboard. Per ritrovarla, Kit e Sam chiedono aiuto al bucorvo Harry.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1gfH0FoLuTApG7G5VOdFNXSd9CT.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "La tana del sedere spazzatutto",
+      "overview": "Nella prateria Sam e Kit cercano di rintracciare una grossa creatura pelosa che ha fatto scappare i membri di una famiglia di dingo dalla loro nuova tana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z4K5FnyzbfOlGOFePoLgpTBhEpl.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Il membro del branco scomparso",
+      "overview": "Un incendio allontana una licaone africana dal suo branco. Per questa missione Kit e Sam hanno bisogno di una mano, così tutta la squadra dell'ADAES corre in aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b7kfUCfq7spuetWNGX2PEG65qfL.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "La rana invisibile",
+      "overview": "Kit porta accidentalmente una rana invisibile dalla giungla fino al quartier generale dell'ADAES e gli agenti si affrettano a trovare l'anfibio prima dei bot pulitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v2KDJDBstEtDdnzrEtpCRU27pl7.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 8,
+      "title": "L'isola dei conigli sperduti",
+      "overview": "Su un'isola deserta senza alcun tipo di attrezzatura, Sam e Kit ricorrono alla Guida alla natura selvaggia dell'ADAES per salvare dei cuccioli di coniglio da un serpente famelico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gCOcWB0YbSz2Juxo8VPwz933ecU.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nWeK6hctOYWXGbnaWTS0Mj1ysNk.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 10,
+      "title": "Il ladro assetato",
+      "overview": "In un torrido deserto qualcuno ha rubato la valvola di una botte dell'acqua! Per risolvere il caso e dissetare tutti, Kit e Sam interrogano alcuni sospettati striscianti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aF3Av38M0B2JGP1nF2sNsVnhgKz.jpg",
+      "runtime": null
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Il caso dei condor smarriti",
+      "overview": "Tre piccoli di condor scompaiono su un vulcano, così Sam e Kit affrontano frane, forti venti e lava incandescente per salvarli prima di una gigantesca eruzione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h64Ba2ix8OMJ4IGKCejZOPfCdYo.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 2,
+      "title": "Il pericolo nella tana dei leoni",
+      "overview": "Due cuccioli si sono scambiati! La squadra dell'ADAES deve fare silenzio mentre entra nella tana di un leone per salvare un giovane leopardo... senza svegliare il re della giungla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a6qzTTrsWZVRaQiFggOCJZbpqzS.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 3,
+      "title": "Il segreto del frutto puzzolente",
+      "overview": "Un gruppo di scimmie rimane sbalordito quando il loro delizioso ma puzzolente durian scompare. Per ritrovarlo, Sam e Kit si rivolgono a un amico fidato: Wally Pasticcione!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xATQCqHReS6JgRr1AGLP1CKIIHG.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 4,
+      "title": "L'enigma dei pinguini nel panico",
+      "overview": "I serpenti marini non esistono... o forse sì? Una figura strisciante spaventa una colonia di pinguini blu, così Sam e Kit cercano risposte da alcuni sospettati squamosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/25NnNgZjE862JtMVc4GO8ybDBpc.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 5,
+      "title": "La caccia delle sorgenti termali",
+      "overview": "Sam e Kit visitano la tundra asiatica per aiutare alcuni macachi scontrosi a trovare un nuovo posto dove rilassarsi dopo che la loro sorgente calda preferita si è raffreddata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sDkBHKNrmOd7ofOKigJ3BjF2YfV.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 6,
+      "title": "La creatura nella caverna",
+      "overview": "Sam e Kit rimangono intrappolati in una grotta e tocca alla Squadra Topi trasformarsi in detective per cercare una figura oscura che ha rubato la loro attrezzatura musicale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/58QgF1RjP43YdUZJexCggCTpaEO.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 7,
+      "title": "Il furto del mais dell'ADAES",
+      "overview": "Il regalo di compleanno della detective Scratch è scomparso e l'intera squadra dell'ADAES è in massima allerta. Riusciranno a ritrovarlo prima della grande festa a sorpresa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eAlOtOK4Pvc7QmHPxUQpf0Ms3mk.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 8,
+      "title": "La ricerca del serpente gigantesco",
+      "overview": "Un serpente gigantesco rovina a tutti la serata film, così Sam e Kit si alleano con una lince rossa di nome Robert, capace di seguire le tracce degli animali. Ma potranno fidarsi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zctOujrwdvnV4ZxkDd2TCURwf0k.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 9,
+      "title": "Il mostro melmoso della palude",
+      "overview": "Un inquietante mostro della palude getta nel panico tutti gli animali dello stagno, così la squadra si precipita nella giungla sudamericana per risolvere il viscido mistero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i7dolmJ6p7Q33lcPYAe04QCRHbf.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 10,
+      "title": "Il caso dei rametti erranti",
+      "overview": "Dopo che strani suoni fanno stonare la Band della quercia, la Squadra Topi indaga... e scopre una famiglia di bizzarre creature che emettono rumori curiosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5F0US0gzY0S1v7AxTKT3IlDmzdp.jpg",
+      "runtime": 16
+    }
+  ]
+}

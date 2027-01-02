@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Manhattan",
+      "overview": "Negli anni '70 Trump esce dall'ombra del padre e gestisce un enorme affare immobiliare. Poi punta a costruire il grattacielo che porta il suo nome.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cdx0dbFsDFUVu0e5IMeW83zAjsi.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 2,
+      "title": "Il giocatore d'azzardo",
+      "overview": "Trump diventa sempre più edonista negli anni '80, quando entra nel campo dei casinò ed espande le attività con il suo marchio, ma la sua vita personale va in crisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bhN6KZyp5mSf7GadpsUcjfYJxfZ.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Cittadino Trump",
+      "overview": "Trump è sull'orlo del fallimento, mentre i media parlano del suo divorzio e dell'amante. Lui allora, per rimettersi in pista, si rivolge al mercato azionario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b0Y5LP377vMWuV3lEFFhAmfsdlL.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Politica",
+      "overview": "Nel XXI secolo la stella di Trump torna a brillare con la TV dei reality. Dopodiché si concentra sulla sede suprema del potere: la Casa Bianca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dj2enhy91WFJ4Rul9ehZr6oEBCt.jpg",
+      "runtime": 58
+    }
+  ]
+}

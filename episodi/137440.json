@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Amore",
+      "overview": "Martin Scorsese, Jane Goodall e altri personaggi riflettono sul potere dell'amore e sui legami profondi che hanno plasmato la loro vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fBsXeZqyrOIaz96r4TrO1B15AW8.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Sogni",
+      "overview": "Cosa vuol dire avere dei sogni? Una donna che ripensa ai suoi antenati, una paracadutista di 88 anni e un pioniere della climatologia illustrano i loro punti di vista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ZrAs7wBXUhFpwZaVbT4lBQW8BC.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Lotta",
+      "overview": "La perseveranza aiuta un fotografo sudafricano, un pioniere del surf e la madre di una donna che ha lottato per la libertà a realizzare lo scopo della loro vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g5INSXZAKu6KaV0u613afczHUKj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Lavoro",
+      "overview": "Un calzolaio vietnamita novantenne, un'artista nigeriana e un famoso chef di Gerusalemme mostrano la dignità e le ricompense del duro lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yBBbxz3J8hLiWWHDntf07Ws7Q0W.jpg",
+      "runtime": 45
+    }
+  ]
+}

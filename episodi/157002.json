@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "JuneBug",
+      "overview": "Tutti gli occhi sono puntati su un giovane fenomeno del basket di Lansing, Michigan, soprannominato \"Magic\", la prima scelta assoluta del draft NBA del 1979.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/S7t7xJiiVpFvMXM57MnzMZUG4Q.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 2,
+      "title": "Buck",
+      "overview": "Dopo aver vinto il campionato NBA del 1980, la popolarità di Magic cresce. Ma la sua vita privata è travagliata ed emergono nuovi rivali in NBA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jHcR0amfIcIqoTQcmZz5cPrzvJc.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Earvin",
+      "overview": "Proprio quando la sua vita procede a gonfie vele grazie al matrimonio e con un figlio in arrivo, Magic riceve una diagnosi sconvolgente: ha contratto l'HIV.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bGQso6c4A5Yc5szK9A2T0rBNqKW.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Magic",
+      "overview": "Reduce dalla storica vittoria del Dream Team, Magic torna alla ribalta mentre diventa un uomo d’affari di successo e si prende cura di una famiglia in crescita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k4b7NsacmHMcVWdQXNsRAPfvxJ8.jpg",
+      "runtime": 60
+    }
+  ]
+}

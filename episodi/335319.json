@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'esperimento ha inizio",
+      "overview": "Trenta partecipanti arrivano nella struttura carceraria, pronti a scoprire il proprio destino. Otto sono scelti come guardie, mentre gli altri finiscono dietro le sbarre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5NY36T4LpyBQpBxe1ltOK5BktfG.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "La ribellione",
+      "overview": "Le guardie diurne e quelle notturne non riescono a mostrarsi unite e due detenuti in sintonia colgono l'occasione per sconvolgere gli equilibri di potere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4ghjkWV3FfbjTnURvJbYxaGJGFb.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Abuso di potere",
+      "overview": "L'esperimento raggiunge il punto critico dello studio del 1971. Intanto un detenuto che ha appena ottenuto un incarico provoca il malcontento e riceve una punizione controversa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b3pemdPK2NpLygLvbqjMc68x9YI.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Un nuovo ordine",
+      "overview": "La terza fase porta cambiamenti che mettono tutta la sezione in allerta: il turno diurno prende il controllo e le ex guardie si adattano ai loro nuovi ruoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tjNG9lAC0sEyzSoWHSl6uR4YJjM.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Crisi d'identità",
+      "overview": "Si crea un vuoto di potere quando gli ex detenuti del nuovo turno notturno faticano a imporsi. Un'ex guardia fomenta la ribellione, minacciando la gerarchia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yGVDkfmR641W0Yc5U02Q6AqnUXT.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Il potere è nostro",
+      "overview": "L'esperimento volge al termine. Le guardie tornano a casa e i detenuti prendono il controllo, ma la nuova autorità scatena uno scontro su cosa succederà dopo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i3NflrnHB6grg0LBYXunXwNiIqk.jpg",
+      "runtime": 42
+    }
+  ]
+}

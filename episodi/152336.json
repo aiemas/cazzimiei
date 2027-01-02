@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Che succede, Doc?",
+      "overview": "Volti del passato di Doc Antle raccontano come ha affinato la sua personalità carismatica e prevaricante all'inizio degli anni '80 in un ashram nella Virginia rurale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xfMUOzjjJRy3w9eedqU5mrh6MW9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "La grande fuga",
+      "overview": "L'ex moglie Radha Hirsch ricorda l'inizio del rapporto con Antle a 14 anni. Un tentativo di fingersi famosi mette in luce presunti imbrogli finanziari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nMORinO8Biuxm0ASNl9gap2ZOR4.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Non fidarti di Bhagavan",
+      "overview": "I presunti trascorsi di Antle nel traffico di droghe e altri affari equivoci sollevano sospetti sulla sua reazione alla morte del dipendente Mark Topping nel 1989.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g9WuxkmWDJXvHGRi5oCotvPqsq2.jpg",
+      "runtime": 42
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il presunto omicidio di Sheena Bora scatena una bufera mediatica in cui emergono registrazioni di telefonate segrete. Vidhie Mukerjea ricorda l'arresto della madre Indrani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hE7l4jrvjAbeLNdozh5Z4oPs89E.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Le rivelazioni di Indrani Mukerjea sul suo passato assumono una piega inquietante. Mentre si indaga sul ruolo di Peter Mukerjea, crescono le ipotesi d'insabbiamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fm8addkg4nTkrmqPyD3uPwRMkMG.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "I media si occupano dell'ascesa e del declino dell'impero dei Mukerjea. La storia d'amore tra Rahul e Sheena scatena tensioni. Mekhail Bora rivela la sua storia straziante.",
+      "thumbnail": null,
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Messaggi ed email attribuiti a Sheena confondono le carte di uno strano caso. Rahul Mukerjea è chiamato a testimoniare, mentre i giornalisti cercano la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fTL6yRTgy5IXLdKowH8aQe2CUK1.jpg",
+      "runtime": 50
+    }
+  ]
+}

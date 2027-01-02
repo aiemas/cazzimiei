@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dalla strada alla pista. Quando un talent scout nota il potenziale atletico di Bolt, gli offre una borsa di studio che cambierà per sempre la direzione della sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4JPfki9Z91SaNUxqmHvP5oWUb07.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Costretto a fuggire dopo aver commesso un errore terribile la notte prima, Bolt ha un inizio più complicato del previsto alla nuova scuola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rvkY4kuYXfXmVnUPqWl7GuQFD5W.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il futuro di Bolt è appeso a un filo. Mentre lo stress a scuola aumenta, il senso di colpa verso il suo migliore amico Mandla inizia a divorarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p7JYAPTnlSKUBLqGp9x6MiOimB4.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Dopo un'accoglienza poco calorosa da parte di Gabi, la tensione sale mentre Bolt si prepara per la sua prima gara interscolastica, decisiva per garantirsi un posto nella squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A6nOCD5yIh9VYJsEWC7cjb11Knt.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Incalzato a confessare ciò che è realmente accaduto quella fatidica notte, Shuffle si assicura che la verità non venga a galla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5AIDvX9O6Y7huk2MEE3jSGVoZ99.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "I due mondi di Bolt si scontrano tra rivelazioni, ambizione e tradimenti. Il traguardo non è lontano, ma riuscirà a lasciarsi il passato alle spalle?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vjBtmiu10u6trdvlnPdWoA3QWfO.jpg",
+      "runtime": 32
+    }
+  ]
+}

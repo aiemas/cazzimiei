@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "All'arrembaggio!",
+      "overview": "La Guerra di secessione spagnola lascia senza lavoro migliaia di corsari dei Caraibi. Il naufragio di una flotta di tesori crea nuove opportunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/biBod3UGXipsJXtGiigbIKM1kle.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "La Repubblica dei pirati",
+      "overview": "La tensione sale tra Benjamin Hornigold e Henry Jennings. La loro rivalità prende una nuova direzione quando Hornigold proclama Nassau repubblica dei pirati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qv1HmwMzzWtkjbkefhD9fsgBLIQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Il prezzo della lealtà",
+      "overview": "La ciurma destituisce Hornigold per il mancato attacco agli inglesi, ma Edward Thatch gli resta fedele. Le incursioni contro gli schiavisti britannici causano sdegno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9dHH63EBSvYjDwdKaSpgcJ4DMx4.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "L'impero colpisce ancora",
+      "overview": "Le autorità inglesi ingaggiano Woodes Rogers per mettere fine agli attacchi dei pirati. Un destino crudele colpisce Black Sam Bellamy quando è al culmine del successo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nw6huHKyFWGw7Zf519rWDTMvZ0k.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Affare fatto?",
+      "overview": "La campagna di Rogers comincia offrendo la grazia ai pirati, che Hornigold e Jennings accettano. Ma non tutti i corsari di Nassau sono d'accordo. Thatch si trasforma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x1qIvuELNl45mBgPJHD5qimlWv8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Vivi o morti",
+      "overview": "Nassau cade sotto il controllo di Rogers e l'era del regno dei pirati si chiude nel sangue.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v7vBSiRhGXxbMLaXWIqilTbDwJV.jpg",
+      "runtime": 44
+    }
+  ]
+}

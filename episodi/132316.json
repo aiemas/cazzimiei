@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Poco dopo l'omicidio di Palme, Engström cerca notorietà ponendosi come testimone del crimine. L'indagine è rallentata da divisioni all'interno della polizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1EOXAKJGuRxrTqT45JNtvhUvPpU.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Irvell mette Engström ai ferri corti, quando nota che la sua storia non sta in piedi. Un giornalista ricomincia a indagare sul caso diversi decenni dopo l'omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrfLFE7Z2P40TYJxjRbjrSuaGC9.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "I metodi minuziosi di Irvell portano alla luce indizi che incriminano Engström, ma la visione limitata di Holmér fa finire gli investigatori in un vicolo cieco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tffYBZbYCwF0wPy9yMPwF1YE0xv.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La polizia mette alle strette un altro sospettato. Engström continua a farsi sentire, sperando in nuova notorietà. Thomas cerca un collegamento tra Engström e l'arma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yE16QY7ZNVK12nTthu8ZpG5FmeI.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "La vita di Engström va a pezzi quando la sua salute mentale peggiora. Diversi anni dopo, un procuratore fa un annuncio importante dopo aver analizzato il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uJZjlHqAwulWgifkn7oOUm306Ah.jpg",
+      "runtime": 47
+    }
+  ]
+}

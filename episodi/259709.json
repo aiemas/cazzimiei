@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Problemi a Tombstone",
+      "overview": "Arizona, 1881. La rapina a una diligenza con conseguenze internazionali porta a uno scontro tra i fratelli Earp e i Cowboys di Clanton e McLaury.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wJrQVn85FWmZatQZ0fEIpSZMxEu.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "La sparatoria",
+      "overview": "Sulla scia della sparatoria, Ike Clanton è caduto in disgrazia e tenta di influenzare l'opinione pubblica definendo i fratelli Earp e Doc Holliday come killer a sangue freddo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jVM7y3nuPwuwedM4oiJuafWElrk.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 3,
+      "title": "Il processo del secolo",
+      "overview": "Accusati di omicidio, i fratelli Earp e Doc Holliday lavorano con un avvocato per dimostrare la propria innocenza. Quando si sparge la notizia del caso, il paese prende posizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rJBXw37Njp3XTSaLK2yHR9BUSiV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "La rivincita dei Cowboys",
+      "overview": "Dopo una pesante sconfitta in tribunale, i Cowboys escogitano un piano per tendere un'imboscata a Tombstone e riconquistare il potere. Uno scioccante omicidio mette in crisi Wyatt.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xYfKaMPQKS8GZ4yD9PjydcA3hLJ.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 5,
+      "title": "La cavalcata della vendetta",
+      "overview": "Non fidandosi del sistema legale in Arizona, Wyatt vuole pareggiare i conti e fa scalpore quando intraprende una crociata come giustiziere prendendo di mira Ike Clanton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uoIQTcHCrPHJgy0XgkD1bXgr6Iu.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 6,
+      "title": "Lo scontro finale",
+      "overview": "Mentre il tasso di omicidi a Tombstone aumenta a dismisura, Wyatt e Ike serrano i ranghi per prepararsi a uno scontro finale. La Casa Bianca cerca di ristabilire la pace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zhrG1JMM3vFn4pPWW7OQbL1iH2V.jpg",
+      "runtime": 36
+    }
+  ]
+}

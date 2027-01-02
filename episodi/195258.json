@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un mondo di meraviglie",
+      "overview": "I riflettori si accendono sulla bellezza selvaggia del mondo naturale, dalle spiagge dell'Africa alle isole del Giappone fino alla Grande barriera corallina australiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xd6tL57Qr166GEUeh9VhXlNMmT5.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Patagonia cilena",
+      "overview": "La magnifica Patagonia cilena comprende ventiquattro straordinari parchi nazionali e sta rapidamente diventando uno dei luoghi più protetti del pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hq3jwO0NxhOsDuwm8h5dSV6uySo.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Tsavo, Kenya",
+      "overview": "Nel Parco nazionale dello Tsavo in Kenya, migliaia di elefanti vagano nello sconfinato paesaggio mozzafiato insieme a ippopotami, rinoceronti, buceri e altri animali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7qS6TWfVP3gJeNlCWHc0j7fUhwQ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Monterey Bay National Marine Sanctuary, USA",
+      "overview": "La vivace costa della California è messa in primo piano, con un'attenzione particolare al delicato equilibrio tra la fauna selvatica e gli esseri umani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ayURRIIcczA13ZBX3flc4xOtXgb.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 5,
+      "title": "Gunung Leuser, Indonesia",
+      "overview": "Prossima tappa: il Parco nazionale di Gunung Leuser in Indonesia, dove vivono alcune delle specie più a rischio di estinzione, tra cui la rara tigre di Sumatra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2gvuuTmngdP8WbfA6Q8fieh4yIC.jpg",
+      "runtime": 52
+    }
+  ]
+}

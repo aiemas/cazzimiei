@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Quando le foto intime e informazioni della figlia sono diffuse online, una madre in cerca di giustizia si batte per fermare il sito Internet e il suo famoso proprietario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kmzLqBD8vxEAA4dRi8iyEv9ENva.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Charlotte Laws contatta una giornalista, mentre l'intervista di Hunter Moore a un'emittente nazionale attira l'attenzione dell'FBI e di un imprenditore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iPdAvIIJhi1bnsuzEE35QvK0Rha.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "L'FBI tenta di confermare un complotto e Charlotte trova aiuto tra un gruppo di hacker. Dopo un arresto, una vittima decide di raccontare la sua storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9CjtQhBXIsudZgDJQN4t7iYOtcs.jpg",
+      "runtime": 43
+    }
+  ]
+}

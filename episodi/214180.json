@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nessuno ha visto nulla",
+      "overview": "In una zona nota per la scomparsa di alcune donne fin dagli anni '70 sono ritrovati degli scheletri. Una comunità del Texas teme di trovarsi di fronte a un serial killer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2YXJ7MkugI2OzV9Ek9hjFiT7lMj.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "La cultura del sospetto",
+      "overview": "Il caso di una dodicenne scomparsa attira l'attenzione dei media mentre altri corpi sono ritrovati. Gli investigatori tracciano un profilo dell'assassino ed emergono sospetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5L2qQ8R5t4DE4PIrC4iZGUfgj3H.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "La resa dei conti",
+      "overview": "I tasselli del puzzle si ricompongono quando una donna rapita salta da un veicolo in movimento e nuove prove di un vecchio caso conducono a un indiziato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d7lcumhD5BLjV5sCYwqF93MMJDH.jpg",
+      "runtime": 47
+    }
+  ]
+}

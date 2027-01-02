@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "26 palloni",
+      "overview": "Su un umile campo da calcio in Argentina, il sogno del giovane Ángel Di María di diventare un professionista si avvera... cambiando per sempre il destino della famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j7lWW3MOanjGRq5GAxa3hxO618n.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Nessuno è profeta in patria",
+      "overview": "Mentre Di María muove i primi passi nel Real Madrid, le battaglie personali minacciano di sopraffarlo. Un trasferimento al Manchester United porta ricchezza e tensione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oJiog9mJEKR1nQgHCvfh1OlTKtr.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Dal carbone all'oro",
+      "overview": "Di María mette in dubbio il proprio futuro. Trentasei anni dopo che l'Argentina ha vinto la Coppa del mondo di calcio, la nazionale ha un'altra occasione per la gloria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/akHz9XyG9qQtcLd7vI1CucuwqlS.jpg",
+      "runtime": 55
+    }
+  ]
+}

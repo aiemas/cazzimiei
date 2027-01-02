@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Quimera",
+      "overview": "Lázaro incontra gli amici a un concerto di Quimera dopo il lavoro, dove la tragedia lascia il posto a un'opportunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7X2bWkPQRHS8ytvnuocFvttxLhx.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "In carne e ossa",
+      "overview": "Lázaro sfrutta al massimo la sua somiglianza con Quimera e s'imbuca a una festa sulla spiaggia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mHjms2aGBdqpHOKlfTue9nvtfka.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Un gioiellino",
+      "overview": "Héctor fa una proposta a Lázaro, che decide di adottare un nuovo stile di vita. La ragazza di Salva nutre dubbi sul loro piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dL7nBCdNaf99cmRF4xiXWr8IriS.jpg",
+      "runtime": 19
+    },
+    {
+      "episode_number": 4,
+      "title": "L'arte degli affari",
+      "overview": "Il team presenta il suo concept all'etichetta discografica di Quimera. Il debutto in TV di Lázaro è uno scandalo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eXsqSXEN1juHrxqlRYwAwEFX6rZ.jpg",
+      "runtime": 16
+    },
+    {
+      "episode_number": 5,
+      "title": "Lázaro",
+      "overview": "Lázaro non riceve l'accoglienza sperata a casa. Mentre si prepara per la sua prima apparizione come Quimera, deve decidere che strada intraprendere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9gYia22nyDrxbvIsHokkyI9KrUL.jpg",
+      "runtime": 15
+    }
+  ]
+}

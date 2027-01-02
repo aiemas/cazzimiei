@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "1:23:45",
+      "overview": "26 aprile 1986, Repubblica Socialista Sovietica Ucraina. I lavoratori delle centrali e i vigili del fuoco mettono in gioco la loro vita per arginare una catastrofica esplosione in una centrale nucleare sovietica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/thaMHLz5l6TVL8R4EzaBkjn2EZA.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Per favore, rimanete calmi",
+      "overview": "Con milioni di persone a rischio dopo l'esplosione di Chernobyl, il fisico nucleare Ulana Khomyuk tenta disperatamente di raggiungere Valery Legasov, un importante fisico nucleare sovietico per avvertirlo della minaccia di una seconda esplosione che potrebbe devastare il continente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kVsUEtOOYeLRmABVuZztl4k9onO.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 3,
+      "title": "Spalancati, o Terra",
+      "overview": "Lyudmilla Ignatenko, residente a Pripyat, ignora l'avvertimento sulla contaminazione da parte del marito pompiere; Valery Legasov elabora un piano di decontaminazione, che prevede rischi per l'uomo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Eje4lD5MWkTdbFdtlHnrHT2kA2.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 4,
+      "title": "La felicità di tutta l'umanità",
+      "overview": "Valery Legasov e il vice primo ministro sovietico Boris Shcherbina pensano di utilizzare rover lunari per rimuovere i detriti radioattivi, mentre Ulana Khomyuk affronta ostacoli governativi nel determinare la verità sulle cause dell'esplosione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xV2eVT4ejGhVn9OIMCo4uBOhmCC.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 5,
+      "title": "Memoria eterna",
+      "overview": "Valery Legasov, Boris Shcherbina e Ulana Khomyuk rischiano la vita e la reputazione per rivelare la verità su Chernobyl.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mgXm2Y6SOFDHtD5thi2LmS7uQBj.jpg",
+      "runtime": 72
+    }
+  ]
+}

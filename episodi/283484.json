@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Un incubo ricorrente catapulta Greta all'evento che quindici anni prima le ha cambiato la vita. Ma quando si sveglia scopre che la realtà non è tanto diversa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rqjXcbAgG20qORRRHLVcoWtTrlM.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un ex procuratore in cerca di risposte sulla figlia assassinata rintraccia Greta, coinvolgendo suo marito Jacek in un groviglio di mezze verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/77610vTNOwjH2phqchwGs76SEMV.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La curiosità si trasforma in paura quando Kamila inizia a notare strani comportamenti nella casa di fronte e decide di prendere in mano la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1vStTSpgyXyParAyr9IKfHQXRuM.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Sulla scia di nuove minacce e dopo aver affrontato Jimmy per la prima volta dall'incidente, Greta è talmente scossa da richiedere l'intervento di Karol Wespa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w37MqxW7RvbxceYxGRa4KnDhlyO.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Greta comincia a ricordare e si trova improvvisamente vulnerabile e in una situazione pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y1N9jhOFJXShr7WuMRZ3GGCd6GH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "La verità finalmente è svelata dopo che Jimmy condivide un vecchio video con Greta, scuotendo le fondamenta di tutto ciò che lei credeva di sapere su suo marito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gbtA9erQ3kjhRNexG0F8j9QTCVL.jpg",
+      "runtime": 49
+    }
+  ]
+}

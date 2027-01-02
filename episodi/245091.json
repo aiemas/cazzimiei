@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il mistero della palma verde",
+      "overview": "Il comandante Saint-Barthélémy è tornato sull’isola paradisiaca della sua infanzia. E appena arrivato, ha già un crimine da risolvere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h34T3UBmCmPjKOzDDgU7Ko2AXha.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Il mistero del gorilla arancione",
+      "overview": "Un corpo viene ritrovato accanto a una piscina. Per indagare, Saint-Barth deve infiltrarsi nel prestigioso tennis club dell’isola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fQ3qH29FPcPvxux7b6Js0p0ciZt.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Il mistero della gabbia arrugginita",
+      "overview": "Un’oceanografa muore in una gabbia per squali. Saint-Barth indaga tra misteri, una perla maledetta e rivelazioni sconvolgenti dal passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iTWKPJuktNhQWXJ76pIcbqtwc7.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Il mistero della cabriolet rossa",
+      "overview": "Saint-Barth accusa il colpo delle recenti rivelazioni sul suo passato, quando viene chiamato su una nuova scena del crimine: dovrà indagare nel mondo della vita notturna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vhwuimioPjqi4C4hO4kA9krNzxI.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Il mistero del paracadute dorato",
+      "overview": "Saint-Barth e il commissario assistono a un ricevimento dal prefetto, quando un paracadutista si schianta piovendo dal cielo in mezzo al buffet.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVzGx2hX9ls67tkjI2XAsceBkZa.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Il mistero del surfista infilzato",
+      "overview": "Un corpo viene ritrovato su una spiaggia, trafitto da un pesce spada! Il problema è che il pesce era morto prima del surfista. Saint Barth indaga sull’omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9GlQBbCdzXTbbzfEx2gHTlDj5Ts.jpg",
+      "runtime": 47
+    }
+  ]
+}

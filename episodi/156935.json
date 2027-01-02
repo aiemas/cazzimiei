@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Ollie si è perso",
+      "overview": "Il coniglio di pezza Ollie si risveglia in una scatola di cianfrusaglie in un negozio dell'usato e progetta una fuga audace per ritrovare Billy, il bambino che lo ha perso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/78Dvnrpl3OUS2yWsUxiF4MjYyTg.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "L'impresa",
+      "overview": "Ollie, Zozo e Rosy galleggiano lungo il Fiume Nero e cercano la prossima meta sulla mappa di Ollie, che ricorda qualcosa di importante sulla mamma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ijF3casYYFB89nnk4jAx84Rv7lm.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Bali Hai",
+      "overview": "L'impresa degli amici prende una brutta piega quando un flashback straziante rivela come Zozo abbia incontrato e poi perso Nina, ma un bel ricordo riaccende la speranza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AkBN1p83O7WkOv8ZFOytglmOb6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "A casa",
+      "overview": "Ollie ricorda cosa è successo l'ultimo giorno in cui ha visto il suo migliore amico. Riuscirà a trovare la strada per tornare da Billy o è già troppo tardi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zr5I8SNQgqAMBbW3E8QGCQVyttq.jpg",
+      "runtime": 47
+    }
+  ]
+}

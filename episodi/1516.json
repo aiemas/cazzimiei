@@ -1,0 +1,670 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La città di San Rio Blanco",
+      "overview": "La giornalista Amy Allen vuole dimostrare l'esistenza del fantomatico A-Team. Quando il suo collega, Al Massey, scompare in territorio messicano, Amy rintraccia i membri dell'A-Team e chiede di aiutarla a trovare l'uomo, insistendo per andare con loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/GAuYUQSeFyX84G5CfYDfe6WCZQ.jpg",
+      "runtime": 95
+    },
+    {
+      "episode_number": 2,
+      "title": "Figli di Jamestown",
+      "overview": "La figlia di un uomo d'affari è rimasta invischiata con una pericolosa setta religiosa. L'A-Team salva la ragazza, ma Hannibal, Sberla, Amy e P.E. vengono catturati e Martin James, leader della comunità, li condanna a morte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bqpjL3avru23SW2q1Ox1Cgh0jZt.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Pro e contro",
+      "overview": "Per aiutare un amico rinchiuso nella prigione di Strykersville, P.E. si fa arrestare insieme a Hannibal e Murdock per infiltrarsi. Il direttore della prigione, infatti, costringe i detenuti a sfidarsi in incontri all'ultimo sangue, per poi lasciar fuggire il vincitore e farlo uccidere dai secondini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tl4TilVsrVrn2rYcZqij95sRRPa.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Una piccola guerra mortale",
+      "overview": "L'A-Team aiuta un poliziotto che ha scoperto che i membri di un'unità SWAT prestano i propri servigi come assassini. L'A-Team si ritrova a fronteggiare un gruppo addestrato quanto loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wWZ1uDrHv0U9alD0t5wPfbitR5b.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Giornata infernale a Bad Rock",
+      "overview": "L'A-Team si rifugia in una piccola città in seguito al ferimento di P.E. La dottoressa che lo cura lo scambia per un membro di una pericolosa gang di biker, e fa arrestare Hannibal e Sberla dallo sceriffo locale, mentre Amy va all'ospedale dei veterani per recuperare Murdock, l'unico ad avere lo stesso raro gruppo sanguigno di cui ha bisogno P.E.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ZWscShAKZAQzfxflHCkESkw4UB.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 6,
+      "title": "L'uomo che sbancò Las Vegas",
+      "overview": "Dopo aver salvato un professore universitario, creatore di un geniale metodo di gioco che ha sperimentato nei casinò di Las Vegas, l'A-Team viene accusato dell'omicidio del rapitore, il mafioso Gianni Christian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8c0tIng23gxukMOTTv1IMAOwUWl.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "La banda di Charlie",
+      "overview": "L'A-Team accorre in aiuto di un gruppo di negozianti di New York perseguitati da malviventi che chiedono loro di pagare in cambio di protezione. Hannibal si spaccia per il proprietario di un negozio di riparazione di televisori e viene subito minacciato dagli estorsori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1GdlXZo59Ms2oz7Ks0SktW2SDtU.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 8,
+      "title": "Vacanza in montagna",
+      "overview": "La fobia del volo di P.E si rivela fondata quando l'aereo dell'A-Team si schianta tra le selve remote del Sud Carolina. L'A-Team salva un ufficiale di un paesello locale che i concittadini hanno messo al rogo, ma si ritrovano attaccati e senza munizioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBZwgWigXrQpsModGoY03qc7zqg.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 9,
+      "title": "All'ultimo secondo",
+      "overview": "Un latifondista senza scrupoli vuole impadronirsi dei campi di un piccolo proprietario terriero. Per riuscirvi gli basta impedire che i cocomeri che costituiscono il raccolto stagionale dell'uomo non raggiunga il mercato. L'A-Team cerca di consegnare la frutta prima che vada a male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d4mn0zDAxZBZlI8R9tL9kBju5gd.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 10,
+      "title": "Ancora una volta",
+      "overview": "I sogni di gloria del colonnello Lynch sfumano quando, dopo aver finalmente catturato l'A-Team, se lo vede sfilare da sotto al naso dalle autorità militari, che inviano Hannibal e gli altri in Borneo per liberare il generale Ludlum, loro ex comandante, e sua figlia da un dittatore che li tiene in ostaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ntrQbSQ5MYsDNYbiXvenvAYnk8.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Finché morte non ci separi",
+      "overview": "Il socio in affari del defunto padre di una giovane donna cerca di sposarla contro la sua volontà per ottenere i capitali paterni. L'A-Team interviene, fornendo una sposa sostitutiva e facendo fuggire la ragazza, ma si ritrova alle costole mezza contea.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eoN5RnLIgkaVyFOWzmqXkdijINt.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 12,
+      "title": "Volo 2-6-7 rispondete",
+      "overview": "Hannibal e Sberla si travestono da mediatori per soccorrere i clienti di un aereo dirottato da un gruppo di terroristi, ma vengono catturati. P.E. e Murdock salgono a bordo di nascosto, ma quando l'aereo decolla, P.E. diventa catatonico, e Murdock viene ferito agli occhi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mA0Fjzz459CXgLaB0fGG9Ukcsv6.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 13,
+      "title": "Funerale a sorpresa",
+      "overview": "Un ex commilitone dell'A-Team viene ucciso da una famiglia di criminali che terrorizza un'intera cittadina e impedisce a chiunque che non sia la vedova di presenziare al funerale. L'A-Team resta subito coinvolto nella faida con il clan, che attacca il loro furgone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e4MI7ECuJoBOrHei7fxY3o1yivC.jpg",
+      "runtime": 47
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Una pioggia di diamanti",
+      "overview": "Un uomo senza scrupoli uccide il proprietario di una miniera di diamanti in Sudafrica nell'intento di appropriarsene. L'A-Team interviene per aiutare la figlia della vittima, la quale chiede loro di trasportare un carico di dinamite fino alla miniera. L'esplosivo servirà per aprire un condotto di ventilazione che permetta ai minatori di non soffocare all'interno dei tunnel più profondi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lm6UZu0SQuxmiCs01nz9qnsqGxP.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Ma che strani panini imbottiti",
+      "overview": "Il cuoco di campo che aiutò i membri dell'A-Team a fuggire dalla prigionia in Vietnam vive ora a Los Angeles, dove fa lo chef in un bel ristorante. Tocca all'A-Team aiutare l'amico, quando l'ex comandante del campo, ora trafficante di droga proveniente dal Sudest asiatico, decide di vendicarsi dell'affronto subìto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q9DdbFRQem23KgmzZQJfKs2iG1e.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Il grande amore di Sberla",
+      "overview": "Dopo 15 anni di silenzio, Sberla riceve dall'Ecuador un messaggio della sua ex Leslie, che chiede il suo aiuto. Per convincerli a seguirlo, Sberla è costretto ad assumere l'A-Team e, una volta giunti a destinazione, scopre che la sua amata si è fatta suora, e il suo convento è stato assalito da un gruppo di criminali che ha preso tutti in ostaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vZVHWpxeA1oUmuzYQLlwHEBAAVj.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Incidente di confine",
+      "overview": "P.E., duro fuori ma morbido dentro, si commuove alla storia di una giovane vittima dell'immigrazione clandestina. La madre malata è scomparsa vittima di un gruppo di malfattori che trasporta gli immigrati oltre il confine per venderli come schiavi. Hannibal decide di spacciarsi per un cliente per infiltrarsi nell'organizzazione ma finisce rinchiuso in una gabbia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rcyqhm5i6MccMlTdhelUApgO19B.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Il ritorno del ranger a cavallo",
+      "overview": "I pochi cavalli selvaggi che ancora pascolano liberi nel Midwest sono una razza protetta, ma il perfido Carter vuole imbarcarli per il Messico per venderli come carne da macello. L'A-Team, costretto a lasciare Los Angeles perché inseguiti dal colonnello Decker, aiuta il nativo americano David Orso-che-corre a impedire la strage.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eOzPoaFpvhLD20qu6al3Nsq3kPL.jpg",
+      "runtime": 90
+    },
+    {
+      "episode_number": 6,
+      "title": "La guerra dei taxi",
+      "overview": "Crane, il proprietario di una compagnia di taxi in espansione, con l'aiuto di Ryder è disposto a ogni nefandezza per liberarsi della concorrenza. In cambio di una percentuale sulla proprietà della compagnia di cui Crane si vuole liberare, Cal assume l'A-Team, che scopre una serie infinita di illegalità commesse dagli avversari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vXK3P2iU8z1ZFnAh8OmfetwsSfx.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Il lavoro mobilita l'uomo",
+      "overview": "Con il colonnello Decker di nuovo alle calcagna, l'A-Team è costretto a rifugiarsi un una piccola cittadina dove un gruppo di braccianti viene costretto dallo spietato proprietario della fattoria locale, Jarrett, a mietere il raccolto in condizioni di schiavitù. L'A-Team cerca di convincere i contadini a farsi valere riunendosi in sindacati, ma Jarrett minaccia di fare la festa a chiunque ci provi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s1JyaiNuszp9oWIgRElFmqE4zJz.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "Chi si accontenta gode",
+      "overview": "L'A-Team viene accolto in un villaggio di pescatori minacciati da un avido sfruttatore e i suoi scagnozzi, i quali li costringono a consegnare la metà del pescato impoverendo le risorse ittiche locali. L'A-Team interviene per aiutare le famiglie le cui barche sono state ribaltate dai malfattori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjzQS4jpGuyeoXxiVRMqLGULs3V.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 9,
+      "title": "Acqua nel deserto",
+      "overview": "Murdock riceve la visita di tre reduci del Vietnam, venendo a sapere che i tre sono stati malmenati dai tirapiedi di Frank Gaines, che vuole ottenere l'appezzamento terriero su cui questi stanno ristrutturando un piccolo hotel. La causa di tanto accanimento risiede nel fatto che la zona è desertica, e l'unica risorsa idrica si trova sul terreno dei reduci.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mwDpH5x4PL6yZSaU2xQWTpspVhH.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 10,
+      "title": "Acciaio",
+      "overview": "L'impresa edile di Mickey Stern è stata presa di mira da Carl Denham, il quale vuole impedire che il blocco di cemento armato in cui ha seppellito il partner anni addietro venga distrutto durante l'abbattimento di un edificio, rivelandone il cadavere. L'A-Team è assunto per sventare i sabotaggi, ma Sberla viene catturato dagli uomini di Carl.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bYVyNj9vTQ9oEfEGoDRDVze85xv.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 11,
+      "title": "Un candidato scomodo",
+      "overview": "Dawson, il corrotto sceriffo in carica in una piccola cittadina, elimina chiunque abbia il coraggio di presentarsi alle elezioni contro di lui. Un giornalista collega di Amy reclama il soccorso dell'A-Team, che candida il proprio uomo, Sberla, eroe di guerra. Malauguratamente, le foto del candidato finiscono su un giornale che va dritto nelle mani del colonnello Decker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yoRrS2gmvoAhfFHD7LQ9KjSQH2i.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 12,
+      "title": "Il mistero della mucca maltese",
+      "overview": "L'A-Team accorre in soccorso degli Yeng, i proprietari del ristorante cinese finanziato da Hannibal stesso. Il mafioso Lung Chin estorce denaro agli esercizi locali in cambio di protezione, minacciando chiunque si rifiuti di pagare. L'A-Team non si lascia intimorire, anche quando scopre che Lung Chin intende far tornare negli Stati Uniti un connazionale molto pericoloso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wmGutwLJtTcVe6Be2wHCcWAREJD.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 13,
+      "title": "P.E. l'elefantino volante",
+      "overview": "Un ex soldato decorato, ora pilota di aerei da carico, viene incarcerato dopo che il suo veicolo, sopravvissuto a un atterraggio di fortuna nella foresta sudamericana, viene trovato pieno di droga. Hannibal escogita un nuovo originale metodo per far volare P.E. fino in Sudamerica, dove scopre che il pilota è stato incastrato e l'identità del vero trafficante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qyyyrcQQ1L4AN3YjmmEYLeKHADA.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 14,
+      "title": "La battaglia di Bel-Air",
+      "overview": "La reporter Tawnia Baker si infiltra in un'agenzia di sicurezza che ha in programma di perpetrare l'omicidio di un diplomatico mediorientale. Baker viene a sapere che il colonnello Decker ha trovato l'A-Team e ne avverte i membri prima che vengano catturati. L'A-Team la integra e ricambia il favore difendendola dai capi dell'agenzia che temono abbia scoperto i loro intenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Ou4OhJYUCZ5J5oZ1oD6xdesJnO.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 15,
+      "title": "Naturalmente... su tele Murdock",
+      "overview": "Il caporale maggiore Charlotte Brown assume l'A-Team per scoprire chi ha ucciso il fratello Paul, anch'egli militare, coinvolto in una traffico di armi all'interno di una base militare. Per difendersi dall'incombente arrivo del colonnello Decker, Hannibal organizza una complessa trappola che mette nel sacco il colonnello e i suoi uomini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cDElpBIcPVPFYHOpgsflIszQW4U.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 16,
+      "title": "Una bibita micidiale",
+      "overview": "Il reverendo Taylor scopre che i giovani della sua parrocchia rischiano la vita bevendo il micidiale whiskey prodotto illegalmente da un certo Charlie Drew. Il reverendo invoca l'intervento dell'A-Team, di cui conosce Sberla (il quale, durante la guerra a Saigon, si spacciava per cappellano militare), ma impone la richiesta che venga impiegata meno violenza possibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4P9s5JLYJiPdwcNNKDpNP3rKx0d.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 17,
+      "title": "Il pentito",
+      "overview": "La gang dei pericolosi Scorpions si è specializzata nell'assaltare e derubare gli scommettitori di un casinò in mezzo al deserto. La loro tattica insospettisce l'A-Team, che scopre il modo in cui i criminali ottengono aiuto dall'interno. Con l'aiuto di Tawnia Baker, Hannibal viene a sapere che la gang, armata fino ai denti, programma di liberare Driscoll, ex capo della banda ora in galera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ehynkstEtwSgoNq84SQqg2QxMRL.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 18,
+      "title": "Furti d'auto",
+      "overview": "Per smantellare la rivendita di auto rubate da parte del solito losco figuro, l'A-Team utilizza come esca la corvette di Sberla e il furgone di P.E. Quando l'adorato mezzo di trasporto di P.E. prende il volo, qualcosa va storto e l'A-Team ne perde le tracce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fFi5YmNigqZV8flz2ApTse724VT.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 19,
+      "title": "Un gioco da ragazzi",
+      "overview": "L'A-Team viene incaricato di mediare un rapimento. Il salvataggio della vittima prende una piega inaspettata quando, alla consegna del riscatto, appare evidente che questa si è innamorata di uno dei rapitori e non intende assolutamente separarsene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tQNEkSJ1BF9WLkVr2LouYktqryC.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 20,
+      "title": "Hanno rapito l'A-Team",
+      "overview": "Il maggiore Kyle viene assunto dai criminali gabbati da Hannibal per mettere insieme una sorta di nemesi dell'A-Team formato da quattro mercenari che rapiscono a uno a uno i membri del gruppo. Mentre Sberla viene adescato grazie al suo debole per le belle figliole e Murdock per i cani, P.E. viene abbindolato con del latte drogato. A Hannibal tocca escogitare una soluzione prima di dover assistere all'esecuzione degli amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Al74fPJqzlAXsD2DHDdrzw1otw.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 21,
+      "title": "Con le buone o con le cattive",
+      "overview": "Eric, giovane adepto di una comunità pacifica residente nella cittadina di Kellisburg, chiede aiuto all'A-Team per difendersi da Kale Sykes che non vede di buon occhio la congrega. Hannibal deve elaborare un piano che impedisca a Sykes di cacciare Eric e gli altri rispettando la richiesta del leader della loro leader Karl di non ricorrere alla violenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oJmkEL378cb9KzRRJCVCe5LoXKN.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 22,
+      "title": "Tutti per uno",
+      "overview": "Decker è di nuovo sulle tracce dell'A-Team, assunto per contrastare il ladro di bestiame Clayton. Per salvare Hannibal, Murdock è stato colpito da una pallottola, e gli amici lottano per trovare un medico che la estragga e per non farsi catturare dal colonnello. Mentre ognuno ricorda le azioni eroiche e bizzarre che hanno visto protagonista Murdock, Decker raggiunge l'A-Team.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/moyrpnU2H37NoYjRuUeZggPW9su.jpg",
+      "runtime": 48
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Pallottole e bikini",
+      "overview": "Due ragazze sono proprietarie di un hotel sulla spiaggia di Miami. Quando il cattivo di turno le terrorizza per costringerle a vendere l'impresa, le due si rivolgono all'A-Team, che vola fino a Miami e assume la gestione dell'hotel per qualche giorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iinr21quchooG3QJ4noZkOUJ1hN.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Viaggio misterioso",
+      "overview": "Brian, fidanzato archeologo di Tawnia Baker, scompare nella giungla amazzonica del Perù e la donna chiede ai suoi amici dell'A-Team di cercarlo. Il team scopre che la spedizione a cui partecipava Brian è stata attaccata da un pirata dei fiumi al servizio del losco Doyle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j4DcnePcPBpl6rh3QBeOBPkesit.jpg",
+      "runtime": 88
+    },
+    {
+      "episode_number": 3,
+      "title": "Al fuoco! Al fuoco!",
+      "overview": "L'A-Team accetta di aiutare Annie Sanders, responsabile del dipartimento locale dei pompieri di una piccola città. L'unità rischia di perdere il lavoro a favore della compagnia privata Tristar, i cui membri provocano incendi e aggrediscono i dipendenti di Annie per assecondare i loro scopi. L'A-Team scopre che il piano c'entra con il processo al criminale Vince Rogan, e ora devono fare i conti con il colonnello Briggs, il nuovo incaricato dalla polizia militare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdcKQnG3kD0iEnP1ZrxdFKyANhd.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Occhio! Taglialegna taglieggiati",
+      "overview": "Il corrotto Bull McEwan, a capo del sindacato dei taglialegna locali, sabota i camion che trasportano i tronchi d'albero. I fratelli Samantha e John chiedono aiuto all'A-Team, rendendo molto felice Murdock, estasiato dall'opportunità di potersi lanciare alla ricerca di Bigfoot, e di P.E., che si affeziona al figlio di Samantha, Billy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aRd6BdLJOF0vtohqhmiHqts6lKj.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Un inviato tutto speciale",
+      "overview": "George Olson, contabile del mafioso Tommy Largo, richiede l'intervento dell'A-Team per salvare sua figlia Jenny, che si presume sottratta dal criminale. L'A-Team scopre che l'autore del rapimento è invece il rivale in affari di Tommy, Eddie Devane. La missione prende una piega imprevista quando i due boss, gabbati dall'A-Team, mettono da parte i rancori personali e fanno fronte comune per contrastare il nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wy6nIJcMDeqJJJ4EDl77FB8Oxt2.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Terrore in fabbrica",
+      "overview": "Rudy Garcia, caporeparto di uno fabbrica di automobili, scopre un contrabbando di macchine rubate e chiede l'intervento dell'A-Team. Hannibal e Sberla si spacciano per un ladro e un contrabbandiere di parti di ricambio per poter individuare il magazzino dove operano i malfattori, ma le cose si fanno più pericolose del previsto e Hannibal deve escogitare un piano che costringe P.E. a collaborare con Murdock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9TQ8jAi4efqTiExl2rNrYA7Clhm.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 7,
+      "title": "L'isola",
+      "overview": "P.E. riceve la visita di un ragazzino che gli chiede di recarsi al più presto sull'isoletta tropicale dove ha aperto una clinica il dottor Fallone, il medico che gli salvò la vita in Vietnam. L'A-Team trova un modo per liberarsi da Decker e far volare P.E. fino all'isola dove un gruppo di malviventi, in numero maggiore di membri e armi, spadroneggia terrorizzando i locali e si dedica ad attività criminali. Murdock fa amicizia con un cucciolo di coccodrillo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6oZhGXks9AFNbdq01AUQgmuFTaL.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 8,
+      "title": "Aquila pazza non avrai il mio scalpo",
+      "overview": "Un trio di impostori, che si spaccia per l'A-Team, sabota lo spettacolo sul Far West del capitano Winnetka. La notizia attira sia il colonnello Lynch, ossessionato dalla cattura dei veterani, che i quattro dell'A-Team, i cui membri si travestono per intrufolarsi nello show: Hannibal da Rufus Cantrell (che, alla fine del XIX secolo rubava cadaveri per la dissezione), Sberla da clown del rodeo, Murdock da pellerossa e P.E. da uomo di fatica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3rur82qDM3cqMuxe7aFpVDrv3WW.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 9,
+      "title": "Gli sceriffi di Rivertown",
+      "overview": "La costruzione di una diga per la fornitura elettrica a una città sudamericana è ostacolata da incidenti e dalla sparizione degli operai e delle forze dell'ordine locali. La compagnia appaltatrice chiama l'A-Team per stabilirsi nella zona in qualità di sceriffi e sventare i piani di Boyle, sempre che Hannibal trovi un nuovo stratagemma per far volare l'ormai diffidentissimo P.E.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ky7Vbex7Vmf7LtiFJjIhVTYyp3e.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 10,
+      "title": "Una brutta sconfitta",
+      "overview": "Una band musicale al femminile non ne può più delle molestie del proprietario di una casa discografica di nome Dave Luna. Per aiutare le ragazze, Hannibal si spaccia per il produttore discografico Danny Diamond e scopre che Luna agisce per conto di qualcun altro, mentre Sberla cerca di trattenersi dall'esercitare il suo fascino da casanova con le fanciulle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1XYVAyHTu9EorcLwPoiYNc6BtgC.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 11,
+      "title": "Alta moda... di fuoco",
+      "overview": "Sberla frequenta la modella Rina, la quale non si mostra particolarmente riconoscente quando lui la salva dalle grinfie del criminale Johnny Turian. Sberla ritrova la donna a una festa organizzata proprio da Johnny e scopre che questi è il fratello del compianto marito di Rina. Il malvivente la costringe a rubare i modelli dello stilista Jason Burnett, così l'A-Team li sostituisce con le creazioni \"alta moda\" di Murdock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4jocbsIdpFX6v6byz1CNpKmNHqr.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 12,
+      "title": "Evasione!",
+      "overview": "P.E. e Murdock finiscono coinvolti nella rapina a mano armata organizzata da Deke Logan e Malcolm Jones e, scambiati per complici, finiscono sotto chiave finché Decker non arriverà per prelevare P.E., riconosciuto dalle impronte digitali. Hannibal si spaccia per il colonnello, ma non fa in tempo a salvare gli amici che finiscono, di nuovo coinvolti contro la loro volontà, in un piano di evasione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rkpapgdPsJ5ebYWhgNjJRXNfIxZ.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 13,
+      "title": "Una ricetta esplosiva",
+      "overview": "Joe, proprietario di una tavola calda a gestione familiare, finisce in ospedale poiché si rifiuta di cedere l'attività a Jack Slater, già titolare della catena di ristori limitrofi. I cari di Joe chiedono l'aiuto dell'A-Team, che assume la gestione del locale e scopre come le mire espansionistiche di Slater siano legate all'imminente e lucrosa apertura di uno svincolo dell'autostrada.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ilDsbSMDOaEh3GVyI7hYvUbItuI.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 14,
+      "title": "Come soleva dire il mio prozio buonanima",
+      "overview": "L'A-Team si prodiga per aiutare un altro proprietario di ristorante, Gino Gianni, che si ritrova le dita spezzate dagli strozzini. Hannibal chiede un prestito per aprire un pub irlandese agli stessi che minacciano Gino e altri ristoratori, assumendo l'identità di Sean O'Shea, poi provoca di proposito il violento estorsore Jack, mentre Murdock si fa prendere dalla smania di fare il sindacalista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/axbD8YZPBOszLUlpNrMO3koeLxq.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 15,
+      "title": "Il campione",
+      "overview": "Gli scagnozzi di Sonny Monroe riempiono di botte il pugile Billy Marquette poiché si rifiuta di perdere un incontro truccato per finanziare le attività criminali del boss, connesse al contrabbando di droga con la Colombia. Hannibal si finge manager del pugile P.E., allenato da Murdock, e fa credere a Sonny che il match avrà senz'altro l'esito auspicato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nm3lQMHLNBpY33Ap0PfkqwFbnGU.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 16,
+      "title": "Zanne!",
+      "overview": "L'annosa questione di far salire P.E. su un aereo si ripresenta quando l'A-Team deve partire per il Kenya su richiesta di Kamara, la sorella di un guardacaccia. L'uomo si è rifiutato di farsi corrompere dai bracconieri che uccidono gli animali delle riserve per contrabbandarne pelli e zanne. Il piano di Hannibal contempla l'ausilio di una mandria di elefanti, mentre quello di Murdock è di risvegliare le origini africane di P.E.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u5W8wbs5MqPFhDXfPQDVIEVbjSR.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 17,
+      "title": "Gioco d'azzardo",
+      "overview": "Il responsabile di un orfanotrofio è un uomo per bene ma con il vizio del gioco, e ben presto si ritrova pieno di debiti e bisognoso dell'intervento dell'A-Team. Hannibal spedisce Sberla sotto copertura, il quale accetta molto volentieri di fingersi un truffatore per entrare nelle grazie di Johnny Royce, che organizza il gioco d'azzardo su un tir adibito a casinò.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pUydn4aYTCC8zJtuBFp7miqci6r.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 18,
+      "title": "Bersagli mobili",
+      "overview": "Il governo di una piccola nazione africana ingaggia l'A-Team per occuparsi della sicurezza durante il matrimonio della principessa locale, messo a rischio dai terroristi che pretendono il prolungarsi della guerra con uno stato adiacente. La situazione si complico a causa di Sberla, che ha un debole per la principessa, della principessa stessa, che non vuole essere protetta, e di P.E. che vive l'esperienza dell'atteraggio di fortuna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dQJIMsllsbYgINMYiz63H32Qfyy.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 19,
+      "title": "I cavalieri dell'asfalto",
+      "overview": "L'A-Team presta il suo aiuto a Jenny e a suo padre Robert Corson, proprietari di una ditta di camion da rimorchio dell'Arizona minacciata da una compagnia rivale. Mentre Sberla incontra finalmente una donna immune al suo fascino, Murdock si fa conquistare dal codice d'onore della strada e attraversa il confine col Messico su un tir per scoprire i traffici illegali dei malviventi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eRzZTtlQNTCd7LWXBGNGvcTGJzP.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 20,
+      "title": "Spazzateli via",
+      "overview": "Ike Hagen, manager di un'azienda che si occupa di smaltimento di rifiuti, vuole costringere A.J., ex pilota militare di elicotteri ora nel settore delle spedizioni, a vendergli la Speedy Express. Mentre Murdock si convince che la sua mano sinistra abbia una propria coscienza malvagia, Hannibal si spaccia per il nuovo proprietario della Speedy e scopre gli affari illegali di Hagen, spingendo quest'ultimo a rapire A.J. e la sorella cieca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/345OCcDpHF4Cn2LvE10JmklYQnP.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 21,
+      "title": "La taglia",
+      "overview": "Tre cacciatore di taglie prelevano Murdock dall'ospedale per veterani allo scopo di usarlo come esca per catturare il resto dell'A-Team. Hannibal e gli altri cercano di salvare l'amico prima che arrivi Decker, ma Murdock fugge e trova rifugio presso la veterinaria Kelly, di cui si innamora. La donna ricambia, ma viene presa in ostaggio dai cacciatori di taglie che vogliono portare a termine il loro piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4Iomu6x2HAkldcu0JgtSFGB8cq.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 22,
+      "title": "L'assalto a Beverly Hills",
+      "overview": "Il pittore Steven si rifiuta di contraffare dei dipinti e finisce in ospedale. Chiamato da Peggy, collega e amica dell'artista, l'A-Team scopre che il proprietario di una galleria di Beverly Hills sostituisce i quadri con dei falsi. Sberla si finge un critico e fa credere all'imbroglione che Murdock è la nuova promessa dell'arte contemporanea in grado di sostituire Steven nella realizzazione delle copie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xYZKVDhPTlNJGvz0uuMtxclQnA6.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 23,
+      "title": "A tutta birra",
+      "overview": "L'A-Team viene ingaggiato dalle sorelle Cathy e Maryann Rogers, proprietarie di una ditta che produce gassosa con l'acqua minerale locale. Le ragazze sono minacciate da Jason Webb, il quale vuole convertire l'azienda alla produzione della birra. Murdock si fa prendere da manie salutiste e cerca di nutrire l'A-Team con cibi naturali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wsBJQco3lgHt6OEqQ6wKI128hTt.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 24,
+      "title": "Una vacanza movimentata",
+      "overview": "Hannibal decide di portare l'A-Team a pescare in quel di Crystal Lake. Murdock si procura un finto compagno di pesca convinto che così la sfortuna colpirà il fantoccio e lui conquisterà un ricco bottino ittico. Nel frattempo, alcuni ladri in fuga mirano al furgone di P.E. e la polizia militare, capitanata dal colonnello Decker, giunge sul luogo per catturare l'A-Team.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a1FOXCDj9nxzs7dJE4dtGotO1TQ.jpg",
+      "runtime": 47
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Il giorno del giudizio",
+      "overview": "Il mafioso Joe Scarlett rapisce la figlia del giudice Mordente per metterlo sotto pressione, e l'A-Team viene in suo aiuto, nonostante il colonnello Decker sia nuovamente sulle loro tracce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uGHNsahbZzcZMD9H9Q6XjsmH1dn.jpg",
+      "runtime": 95
+    },
+    {
+      "episode_number": 2,
+      "title": "Dov'è il mostro?",
+      "overview": "Hannibal è impegnato sul set del suo prossimo film, dove interpreta un coccodrillo mutante. La produzione gira alcune scene in Messico dove l'accoglienza non è esattamente delle migliori. Sberla sostituisce la star del film, che ha abbandonato il set, mentre il resto dell'A-Team affronta il criminale locale e i suoi sgherri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kYHvgG0WEULPn3DapKKDVcD7JXt.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Affitto con clausola mortale",
+      "overview": "Gli inquilini di un complesso di Chicago vengono malmenati dai soliti mascalzoni. Purtroppo per questi ultimi, una delle vittime è la mamma di P.E., il quale la raggiunge subito con propositi di vendetta omicida. Presto l'A-Team scoprirà che dietro alle violenze si nasconde una ditta apparentemente rispettabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rmQbUp7ZIXuX25w4wbxGNUxPzU5.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "La strada della speranza",
+      "overview": "Mentre Murdock si convince di poter diventare invisibile, Sberla si lascia attrarre da un facile guadagno che si rivela una trappola per catturare l'A-Team. Interviene Hannibal, ma il suo travestimento da barbone lo conduce a un'imprevista scoperta riguardante la misteriosa sparizione di senzatetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6J1tp9VJVKqkQwD0toa7Q69Lw2v.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Il cuore del rock & roll",
+      "overview": "La leggenda del soul C.J. Mack sta per uscire di prigione dopo aver scontato dieci anni per aver provocato un incidente mortale. Il cantante e amico Rick James chiede aiuto all'A-Team per proteggere C.J. da dei loschi individui. La situazione prende una piega imprevedibile quando Hannibal decide di organizzare un concerto di beneficienza con le star del momento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oyQ23lf6kfDggBMcOLvu5wNv4Xq.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "Corpo a corpo",
+      "overview": "La leggenda del wrestling Hulk Hogan è un ex commilitone di P.E. che chiede il suo aiuto per proteggere il centro di recupero per ragazzi da lui fondato. Sberla scopre che il capo della famiglia Carter, responsabile delle minacce, in realtà mira a recuperare il bottino di una rapina nascosto nel centro. Hannibal si finge un corrotto agente dell'FBI per incastrare i malviventi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lYpRc4YwrKr8LtTceQqBdiRflFA.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Sangue, sudore e applausi",
+      "overview": "Kyle, pilota finanziato da uno zio mafioso, fa aggredire il suo rivale più abile, Kid Harmon, che finisce in ospedale. In suo aiuto accorre niente meno che zio Hannibal con tutto l'A-Team. Sberla e Murdock si fingono uno sponsor di Formula Uno e un filantropo messicano, ma quando tutto sembra stare per sistemarsi, qualcuno chiama Decker per liberarsi di Hannibal.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yozvnpAiBJkrhyw1IK1n9tJHW97.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "L'esca",
+      "overview": "Sberla riceve la grazia dal Pentagono e abbandona l'A-Team con l'intenzione di trasformare la sua storia in un successo editoriale e diventare una celebrità. Hannibal è convinto che la mossa sia solo un espediente per portare il team allo scoperto, nonostante l'azione non presenti scappatoie legali sospette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lBKCbypb95sYKqtEpUJoe4ygdr.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 9,
+      "title": "Arrivano i vicini di casa",
+      "overview": "Una cantante rock ha bisogno dell'aiuto dell'A-Team quando la sua vita finisce in pericolo a causa di una donazione benefica. Hannibal nasconde la donna in un quartiere residenziale tranquillo. La placidità locale, tuttavia, è solo apparente, come avranno modi di notare i nostri, che scoprono come nella zona si nasconda un pericoloso trafficante di droga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i56CvciO2Yf0UmlFEj36Thk7hX4.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 10,
+      "title": "Una fantastica bugiarda",
+      "overview": "Lo psichiatra di Murdock viene rapito da militare capitanati dal pericoloso colonnello Stoddard, il quale trama per rovesciare il governo di un Paese sudamericano. L'A-Team va in cerca del dottore in compagnia della presunta figlia dell'uomo, in realtà una reporter, o forse un agente della CIA, o la figlia del colonnello, o una paziente svitata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xNQlfNMnJvNsUkhgzTeU5KQRoyG.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 11,
+      "title": "Lo zio amico",
+      "overview": "In vena di cambiamenti, Hannibal decide di lasciare l'horror di serie Z per interpretare un orso in uno spettacolo per bambini. Il precedente interprete è quasi perito in un incidente mentre era ubriaco, almeno questo è quanto si crede finché l'A-Team non scopre che l'uomo è la vittima di un tentato omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r33oHXxgtgkfliCULsTnZn53U5.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 12,
+      "title": "La ruota della fortuna",
+      "overview": "Murdock vince un viaggio alle Hawaii giocando alla Ruota della fortuna. Sberla corre a prelevarlo dal manicomio per accaparrarsi il biglietto da accompagnatore, ma Murdock viene rapito dalla CIA che ha bisogno delle abilità di pilota dell'uomo per un importante missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/btVD2BLdCOMpIdI6VJLV8t3sVox.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 13,
+      "title": "Arrivano i nostri!",
+      "overview": "L'A-Team aiuta Katrina, una ballerina sovietica, a rifugiarsi negli Stati Uniti, solo per rendersi conto che la donna ha intenzioni pericolose. Il governo sovietico chiede aiuto all'A-Team per impedire che una pericolosissima arma satellitare venga rubata, scatenando un conflitto mondiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c1LwbKExVa5X1FEAmPQuYQUpBj.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 14,
+      "title": "Strettamente riservato ai soci",
+      "overview": "Sberla riesce a farsi ammettere come membro in prova di un esclusivo country club, solo per scoprire con sommo dispiacere che anche Murdock è riuscito ad accedervi. La situazione si fa ancora più sgradevole quando il ritrovamento di soldi falsi conduce a un banchiere corrotto, anch'egli membro del club.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e7XnexpcqtquHv7lPiB2cSDvEyH.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 15,
+      "title": "Cowboy George",
+      "overview": "Sberla ingaggia quello che crede l'ugola d'oro della musica country, tal Cowboy George, ma scopre che in realtà l'agenzia gli ha procurato un contratto con l'icona pop Boy George, dalla personalità e dall'aspetto tutt'altro che adatti al rude pubblico country. Hannibal cerca di rimediare, ma nel frattempo si aggiungono altri guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Vv2Mc54EgyR9quLybYcaPw8yvS.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 16,
+      "title": "Un ragazzo che promette bene",
+      "overview": "Un proprietario terriero contatta un gruppo di mercenari per eliminare un veterano del Vietnam e suo figlio Bobby, che vivono in un terreno di suo interesse. Tuttavia, gli uomini del proprietario scambiano l'A-Team per i mercenari, e questi ultimi si prestano al gioco per scoprire le malefatte e aiutare il ragazzo a combattere l'uomo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3h3tspaTKC0He4ZfVB4Cts7FanZ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 17,
+      "title": "Che fine ha fatto Jason Duke?",
+      "overview": "Una ex di P.E. dei tempi del liceo lo contatta per chiedergli aiuto. Il marito della donna, nonché rivale di P.E. ai tempi della scuola, è scomparso senza lasciare traccia. La sparizione diventa ancora più misteriosa quando viene rinvenuto dell'oro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h8llYh5fbZIwc6eqozLMdABvthe.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 18,
+      "title": "Sotto la superficie",
+      "overview": "Sberla torna in visita all'orfanotrofio dove è cresciuto, ignaro che la ragazza per cui aveva un debole da giovane vuole consegnarlo nelle mani di Fullbright per riscuotere la taglia. Mentre cerca di sfuggire al generale, Sberla deve anche aiutare la sorella di un amico a ritrovare il fratello scomparso. L'uomo, ex compagno di classe di Sberla, è ora un oceanografo alle prese con un antico galeone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/matQcT1dskaJN7ZtIc5Cmh4kSVA.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 19,
+      "title": "L'esploratore cavalca ancora",
+      "overview": "Gli anziani proprietari di un'attrazione turistica a tema Far West chiedono la protezione dell'A-Team contro un certo Ashton, che vuole impadronirsi della loro terra. Mentre Murdock si diverte a interpretare la sua nuova copertura, Sberla non è altrettanto contento di incontrare un truffatore più scaltro di lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/49nykWdhDhyiYkD2HTdARiJy3bT.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 20,
+      "title": "L'appuntamento",
+      "overview": "Un pugile vive in fuga da quando, molti anni prima, uccise un avversario sul ring. Ricercato per l'omicidio, l'uomo è diventato un alcolizzato, e sia la sua vita che quella del figlio sono state messe in pericolo dalla mala. P.E. e la leggenda del wrestling Hulk Hogan intervengono. Nel frattempo, Sberla e Murdock hanno un appuntamento con due gemelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bWjhDHLlFthLk764cQX1xX1av5X.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 21,
+      "title": "Un pieno... pieno di guai",
+      "overview": "I proprietari di alcune stazioni di rifornimento carburante sono minacciati da un concorrente che vuole rilevare le stazioni. Nel frattempo, Murdock è in pena per il pickup vinto alla Ruota della fortuna. Ben presto si scopre che le vittime delle minacce sono incorsi in un'associazione mafiosa gestita da un boss della mala ritenuto morto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6yKcaiHAHfsNv0wmpjFEL4NhODx.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 22,
+      "title": "Il rumore del tuono",
+      "overview": "Il generale Fullbright propone all'A-Team di dimostrare la propria innocenza andando in Vietnam e ritrovando un veterano disperso che potrebbe scagionarli. In realtà, non c'è nessun testimone, ma il generale è in cerca di un figlio presunto. Fullbright si salva per un pelo dall'aggressione di una ragazza che vuole ucciderlo, e scopre a suo volta di essere stato imbrogliato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lLIcLiB0NANSqb3rhcUDtXLnXE2.jpg",
+      "runtime": 48
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Processo per alto tradimento (1ª parte)",
+      "overview": "Il generale in pensione Stockwell ordina il rapimento di Hannibal per chiedere al veterano di liberare gli ostaggi di un aereo dirottato. Tra i passeggeri c'è un militare che potrebbe scagionare l'A-Team dalle accuse che pesano sui soldati dai tempi del Vietnam, ma non è detto che l'uomo sia disposto ad aiutarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wPwn44pQVR2uGjCv0nswlXQ2YPw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Processo per alto tradimento (2ª parte)",
+      "overview": "Curtis, l'unico uomo in grado di aiutare l'A-Team a difendersi dalle accuse della Corte marziale, ha lasciato i veterani al loro destino. Nel corso del processo vengono ricostruiti gli eventi che portarono alla morte del colonnello Morrison, ma finalmente nuove prove paiono indicare delle connivenze tra questi e i Vietcong. Purtroppo, anche Murdock sembra implicato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qbKbkj4StdzakiPkm30sYYX0a3X.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Processo per alto tradimento (3ª parte)",
+      "overview": "Con tanto di camicia di forza, Murdock se la svigna dall'ospedale psichiatrico e accorre per salvare l'A-Team dall'esecuzione imminente. Il generale Stockwell si reca nel luogo in cui sono custoditi Hannibal e gli altri e offre loro l'amnistia in cambio della disponibilità di tutti a partecipare ad alcuni missioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oH9aG2jNhHWcy3gh22gAuDVaxQJ.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Nella tana del lupo",
+      "overview": "La collaborazione tra il generale Stockwell e Hannibal conduce l'A-Team alla prima missione per conto del militare, aiutare uno scienziato della Germania Est a rifugiarsi negli Stati Uniti. L'A-Team si spaccia per il proprietario, l'allenatore e i membri della squadra di football che incontrerà in amichevole i tedeschi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lgixrmW6UtmDlN7YQxugY6H3gF0.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "La teoria della rivoluzione",
+      "overview": "Stockwell spedisce l'A-Team in missione a San Marcos, nazione governata da un dittatore e scossa dalla rivoluzione. I veterani devono liberare tre ostaggi americani. Mentre Frankie, nuovo membro del gruppo, prende una cotta per una ragazza locale, Hannibal e gli altri collaborano con i ribelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k3zfhDMPb8KBxaEo41R9jsAaxSX.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Nome in codice: volpe rossa",
+      "overview": "Murdock viene invitato a fare la cosa che gli riesce meglio quando il generale Stockwell viene rapito dal suo ex collega, il russo Ivan, con il quale ha collaborato a lungo durante l'impiego alla CIA. Ivan è in cerca di alcuni armamenti sottratti al Soviet dalgli Stati Uniti e cerca di ottenere informazioni dal generale. Se non sarà salvato in tempo, l'A-Team vedrà sfumare l'amnistia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rDPAe03ii6eLyahi8xIFSOF2RWq.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 7,
+      "title": "Una reporter molto vivace",
+      "overview": "Sberla è scettico circa la possibilità di ottenere l'amnistia promessa dal generale Stockwell prima di lasciare le penne in azione, così si ripropone di svignarsela durante l'adempimento del salvataggio della reporter Sally. Tuttavia, viene a conoscenza di alcune informazioni ed è costretto a cambiare i suoi piani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ap1cuq71eEnBAuGb4cylnvquP3L.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 8,
+      "title": "Il giorno del Ringraziamento",
+      "overview": "A.J. Bancroft possiede un documento che può provare la corruzione di alcune figure politiche. L'uomo, che sta morendo, in cambio delle informazioni chiede aiuto per rivedere la figlia e poter trascorrere con lei il giorno del Ringraziamento. Inoltre, Bancroft confessa a un membro dell'A-Team un segreto sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hdiEcFpjsnGK9faeZjYAPtQpPWu.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 9,
+      "title": "Un maledetto imbroglio cinese",
+      "overview": "Dopo la scomparsa di Hannibal, partito per una missione in solitario a Hong Kong, l'A-Team pretende dal generale Stockwell il permesso per partire alla sua ricerca, ma questi accetta solo se sarà lui stesso a guidare il recupero. Giunti sul luogo, i veterani incontrano Alice Weath, il contatto di Hannibal.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hjWi1FDFohGKAGkGd9sH5NJWCuI.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 10,
+      "title": "Il teschio di cristallo",
+      "overview": "L'A-Team recupera il famigerato e misterioso teschio di cristallo durante una missione in Australia dai risvolti imprevedibili. Murdock, infatti, viene scambiato per una divinità da una tribù aborigena e mentre deve dimostrare la propria immortalità agli aborigeni, una tribù rivale si riappropria del teschio con l'aiuto di monaci armati fino ai denti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q6e8lPtLlWoNstFgi2QY84vTmMM.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 11,
+      "title": "L'agente segreto Logan Ross",
+      "overview": "L'A-Team è incaricato di prendere in custodia il più pericoloso e misterioso terrorista sulla piazza. L'uomo ha ricevuto l'ordine di assassinare due figure politiche importantissime in quel di Monte Carlo, e Murdock si spaccia per l'agente Logan Ross allo scopo di sventare l'attentato e catturare il criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1cBMTt97J27ibvFgb8uh9q2a3tn.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 12,
+      "title": "La terza età",
+      "overview": "Paula, figlia di Randy, è convinta che il padre si accinga a vendere ai sovietici la documentazione relativa a materiale top secret. Aiutata dal vecchio amico Bernie, la ragazza si rifugia nella casa di riposo dove alloggia l'uomo, ma i sovietici sono sulle sue tracce. Nel frattempo, Murdock viene rapito da una donna misteriosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fpTdKfEBQCpqrJTNn4v3g0H0nfl.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 13,
+      "title": "La morte ha riservato un tavolo",
+      "overview": "L'A-Team si prende una pausa e il gruppo si divide temporaneamente. Mentre Frankie e Sberla vanno a trovare Murdock presso il ristorante dove aiuta come cameriere, Hannibal e P.E. preferiscono guardare una partita in TV. Quando il ristorante viene attaccato da tre criminali armati, Sberla viene ferito nel tentativo di fermarli, e i clienti del locale sono presi in ostaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c2nYyJTk3s81vIt5I4vpz39GGIj.jpg",
+      "runtime": 48
+    }
+  ]
+}

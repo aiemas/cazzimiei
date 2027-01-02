@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Al Britani",
+      "overview": "Dopo un’imboscata nel deserto, il trafficante Max e l’ex jihadista JJ stringono un’alleanza per sopravvivere, ignari di trasportare materiale per una bomba atomica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vHkr6lSvmtbsmFhGhSGWBc3rYBF.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Baal",
+      "overview": "Cassie Bryce indaga su un traffico di uranio altamente arricchito. Intanto Max e JJ, smascherati dal cartello, fuggono verso Marrakech passando dalla Siria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/54qUtw5gwAVpyKAJtB5nTzcgaIN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "La Fine Dei Giorni",
+      "overview": "In Siria, JJ affronta il suo passato mentre Cassie rischia tutto per smantellare una rete criminale. Max e JJ diventano pedine in un pericoloso traffico nucleare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m21rWUnfsBztS9iT3RBbz69vMH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il Ragazzino",
+      "overview": "Max tenta di salvare Laetitia, mentre JJ cerca redenzione lontano dalla violenza. Con Cassie tradita e una bomba in costruzione, la corsa per fermare il disastro entra nel vivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p0L2i0lXsTQrzBjsgeDfXaRjZOl.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Cammino Della Totalità",
+      "overview": "JJ convince Max a distruggere l’uranio per evitare una catastrofe. Braccati da CIA e cartello, i due affrontano il destino in una disperata corsa nel deserto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cnlnjKjX7TCd2ujOb8N63WEPg6o.jpg",
+      "runtime": 43
+    }
+  ]
+}

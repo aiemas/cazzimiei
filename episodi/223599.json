@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Shardlake si reca a Scarnsea per indagare su un brutale omicidio in un remoto monastero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sqqUDZYBBnRzM8o3GsA6axFHnEC.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Shardlake sente una scioccante accusa che incrimina Cromwell e che potrebbe metterlo in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sanGmzqYeL5tL3rpoqFWmbctZzn.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Un altro decesso porta Shardlake a una macabra scoperta che cambia il corso delle indagini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xhq3aRiM50iNuR9r8ngGvzQsPQ4.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Shardlake percepisce la rabbia di Cromwell, ma torna sperando di poter finalmente svelare la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iYlnj7cTk7oyCvREgcSaaPsNoyz.jpg",
+      "runtime": 56
+    }
+  ]
+}

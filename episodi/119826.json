@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Periferia dello spazio stellare: una giovane poliziotta e pilota di astronavi viene ingiustamente accusata di tradimento. E la sua vita cambia per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/teKxKyB9xDXCWkcti0vcQR45QvF.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre le evase cercano di aggiustare la nave danneggiata dallo schianto, Ash continua la sua fuga in un deserto alieno. Intanto, un criminale locale offre un patto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cxrZoMTK9mnSyMDFnhfykgeZkb1.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Alla deriva nello spazio, senza coordinate, l'equipaggio ribelle della Hamlock ha un altro problema: il carburante sta finendo... La soluzione è una sola: furto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Y7QGOSYnwNJQ0N8Hop2HZ4MTpa.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Dopo il furto, le autorità intergalattiche sono sulle tracce della banda della Hamlock. Con una taglia altissima sulle loro teste, è tempo per le evase di abbandonare la nave.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kLRve9uvzEYASAblNRedwWSM7LW.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Alla ricerca di cure mediche, le fuggitive decidono di fermare la nave sul pianeta natale di Candy, Skov. La scelta non è delle più felici...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pZW69mIPClJ1APcVXR6R1NEnsbT.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "La tensione tra l'equipaggio aumenta dopo la cattura di Emma, e Ash si ritrova da sola. Ma intanto sulla nave le evase fanno una scoperta sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/73WFLHZcQVFkDx63k7Y3pKJ56J3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "L'equipaggio si divide, quando Ash propone una rischiosa missione di salvataggio per Emma: come risolvere la situazione di stallo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fPRS7WLWl7pNwIg5NO7blEXoCl6.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Mentre l'equipaggio si imbarca per la tappa finale del suo viaggio verso Arcadia, la nave entra in rotta di collisione con un asteroide, provocando nuovi problemi...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mXcWDxipNfeKJfXmnvpY66u55C9.jpg",
+      "runtime": 45
+    }
+  ]
+}

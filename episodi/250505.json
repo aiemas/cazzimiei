@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'adorabile Bundle",
+      "overview": "Il giorno dopo una sontuosa festa nella tenuta dei Caterham, qualcuno ha il mal di testa... e uno degli ospiti non si sveglia affatto. Il dolore spinge Bundle a cercare risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vPXEZfDUCntmq7aLBcXysLWun3L.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Battle entra in scena",
+      "overview": "La disperata ricerca dell'assassino porta Bundle dai bassifondi londinesi a un incontro in una casa di campagna che potrebbe cambiare il corso della storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fd4GEqZByB9zX1ZPT5GDuMYxRjD.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Il terrore viene... sul treno",
+      "overview": "Dopo che la polizia cattura un'intrusa e Battle trova due proiettili, Bundle fa una scoperta sconvolgente. Riuscirà finalmente a scoprire l'artefice dell'intera vicenda?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AnTrFdZ4R4mMeduimL1fV4QIuJi.jpg",
+      "runtime": 56
+    }
+  ]
+}

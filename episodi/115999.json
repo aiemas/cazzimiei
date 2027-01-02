@@ -1,0 +1,76 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "The Big City",
+      "overview": "Nella grande città, solo gli insetti più temerari e scaltri sopravvivono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n35XgbwAYrXjxCXHr07TW0vSl0H.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 2,
+      "title": "Welcome to the Jungle",
+      "overview": "In Costa Rica è il primo giorno di lavoro per un'ape luccicante e una piccola formica!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/klMSnHNcJnzHxQMMboxCD95lxZh.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 3,
+      "title": "Braving the Backyard",
+      "overview": "Solo gli insetti più versatili possono prosperare in un giardino texano in costante cambiamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9j333Pv1YKf6Ib9nMFxmgrYUprV.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 4,
+      "title": "Land of Giants",
+      "overview": "Nella savana africana, due eroici insetti affrontano avversità enormi in una terra di giganti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tNCQq0754VCvndl6cjV1FNyWYKs.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 5,
+      "title": "The Busy Farm",
+      "overview": "In una fattoria britannica, gli insetti operosi danno una mano al contadino. O meglio, ne danno sei!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wwAVPVfBgyNzqlN5hcRDRNjqXMI.jpg",
+      "runtime": 31
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Amore nella foresta",
+      "overview": "Per gli insetti nella foresta, trovare l'amore è un'impresa epica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNAYiiNZ9a8NZMNvGeKqcdMbY7V.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 2,
+      "title": "Vita da spiaggia",
+      "overview": "Su una spiaggia tropicale, un paguro si mette nei guai per cercare una nuova casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ehC7dniyzX1wMS4VQ37oIfzhEgV.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "C'era una volta uno stagno",
+      "overview": "Minuscoli insetti devono sopravvivere a predatori e umani per lasciare lo stagno entro l'estate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rBP07Z1u7GssnXOTEDmpRKwMymw.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 4,
+      "title": "Piccoli eroi in Australia",
+      "overview": "Gli insetti australiani devono affrontare forze estremamente aggressive per sopravvivere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A88OcM51tPiaLNnTzLXzP4RWAXa.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 5,
+      "title": "Dietro le telecamere",
+      "overview": "Scopri come sono stati filmati minuscoli insetti, in questa serie rivoluzionaria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Q4Nwx1ecOHRvkAe95f9Nn3ZB98.jpg",
+      "runtime": 29
+    }
+  ]
+}

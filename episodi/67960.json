@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Un omicidio apparentemente casuale in un parco giochi sconvolge una cittadina inglese. Il poliziotto Bobby Day riceve alcuni pacchetti anonimi contenenti degli indizi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tlciRsLhOF0PCTeAUsazPygqXCA.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Alec invita Nina alla festa di sua madre. Un DVD inviato dal detective fantasma spinge Bobby e Alec a condurre le indagini di nascosto... con gravi conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nJHKVrVQjhA3abkaxesfXZp7159.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il detective fantasma visita Alec in ospedale. Sheri ricorda un dettaglio dell'ultima notte passata con Ruben. Un impiegato delle poste fornisce una pista determinante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kBG3HaJ50ODE2iGdBNtZ1nCsTxy.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Crowley tenta di ricattare Lucy. Nina scopre il nascondiglio del detective fantasma. A Düsseldorf un losco collaboratore rivela un movente per l'omicidio di Ruben.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dYYF6AuuPSDaRRWfkZXuUHOCJvv.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Il detective fantasma propone un patto alla polizia. Nina rivela una notizia bomba. L'uomo col cappuccio viene catturato. Bobby avvista Marquita in un luogo inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Hg8HtRx2ujKosY2aQYu3QcH8d2.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Grazie a un nome in codice trovato nel documento di Angela, la polizia scopre in cosa era immischiato Ruben. Alcune vecchie foto di Lucy mandano Bobby in crisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oSEYKM8ooMGBhdgdhms7mvxvD0O.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Bobby ritorna da Düsseldorf e cerca Lucy. Il dottor Crowley viene sorpreso a nascondere un telefono. Un'infermiera che ha preso parte al test clinico si apre con Nina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o1h3wFH3evNFO8waqD251YCzJaL.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Linda riesamina il caso dell'incidente del pullman cercando un nesso con Mainline. Mentre Henry tenta di estorcere una confessione a Crowley, un assassino è in agguato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bvEXomFSVnsIwKSkkqVrxCyS94V.jpg",
+      "runtime": 45
+    }
+  ]
+}

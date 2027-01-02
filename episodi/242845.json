@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1: Il fidanzato",
+      "overview": "Nel 2015 Aaron Quinn e Denise Huskins sono aggrediti nella loro casa in California durante la notte. Aaron diventa un sospettato in seguito al rapimento di Denise.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b7HrxPGmYAGHNTDk5T8ASiG4XVr.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2: Gone Girl",
+      "overview": "Giorni dopo Denise riappare apparentemente illesa e ricorda i dettagli del suo terrificante rapimento, mentre i dubbi delle autorità iniziano ad aumentare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7DRHQIYER4NW7xtVMbyxsx3bRE8.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3: Gli altri",
+      "overview": "Altri tentativi di rapimento portano gli investigatori a un nuovo e inatteso sospettato. Aaron e Denise si scontrano con il dipartimento di polizia di Vallejo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6wtx5towYADXbdEC5MbEkDIvM9N.jpg",
+      "runtime": 43
+    }
+  ]
+}

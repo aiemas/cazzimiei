@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Avevo un sogno",
+      "overview": "Cresciuto in una famiglia di calciatori accanto a un fratello talentuoso, Ronaldinho scopre una passione che cambierà la sua vita e lo porterà dritto alla Coppa del Mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jf57UFuVC7P783ZUpAML89gCcpG.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Il migliore del mondo",
+      "overview": "Dopo la Coppa del Mondo del 2002, Ronaldinho diventa una superstar mondiale, ma il suo stile di vita suscita pareri contrastanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ngM4GxLvGCZWSCPrR1SeCk8EvBj.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Chi ha detto che ero finito?",
+      "overview": "Ronaldinho torna in Brasile per realizzare l'ultimo obiettivo della sua carriera e ritrovare le proprie radici, ricevendo un sostegno senza precedenti in un momento difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yr60DEuUdEnw65st6Wf7KvBIeVc.jpg",
+      "runtime": 56
+    }
+  ]
+}

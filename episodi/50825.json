@@ -1,0 +1,444 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il Cavaliere dell'Apocalisse",
+      "overview": "Ichabod Crane, morto per mano del Cavaliere senza Testa 250 anni fa, si risveglia nella Sleepy Hollow di oggi. E cerca vendetta, aiutato dalla detective Abbie Mills.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xbjO4nZZ3XSvK01ZtiHjkCnAYeZ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Luna rosso sangue",
+      "overview": "Mentre Ichabod cerca di adeguarsi alla realtà del 21esimo secolo, lui e Abbie hanno una nuova missione da compiere: trovare e fermare una strega che risorgerà per distruggere l'intera Sleepy Hollow.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zUUplxAcO5NReHfZifTDz3nQPUM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il demone degli incubi",
+      "overview": "L'uomo di sabbia, un soldato dell'esercito del male, invade i sogni dei residenti di Sleepy Hollow che hanno chiuso un occhio davanti alla giustizia almeno una volta nella loro vita, e Abbie potrebbe essere prossima ad affrontare un oscuro passato che coinvolge la sorella chiusa in un ospedale psichiatrico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9hbR91QFgXvQlGHU8UZzWkAqMjR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La piccola chiave di Salomone",
+      "overview": "Quando la sorella di Abbie scappa da un ospedale psichiatrico, Ichabod aiuta Abbie a trovare la sorella. Ichabod e Abbie scoprono di più sul malvagio che si trovano ad affrontare, tra cui il suo nome.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/desZO3s0jYNPJorGjnC5Ys7LdiU.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Lo sconosciuto",
+      "overview": "Un ragazzino non identificato si trova a Sleepy Hollow, e Ichabod e Abbie sono chiamati nel caso per parlare con lui, ma devono affrettarsi per scoprire chi è e da dove viene, quando si rendono conto che sta per accadere qualcosa di sinistro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2ElhWbQUPMn7AJzryXRYW76TCcH.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Mangiapeccati",
+      "overview": "Ichabod e Abbie passano una rara giornata di relax insieme. Mentre torna a casa, però Crane viene rapito. Poco dopo la moglie di Crane appare ad Abbie in una visione, rivelandole notizie importanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9AFYcRs94uVnTGfkvDZXDEnxpqa.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Cavalcata di Mezzanotte",
+      "overview": "Ichabod e Abbie devono fronteggiare il diabolico pericolo che minaccia Sleepy Hollow, mentre Abbie riceve un'inaspettata visita, cui non riesce a dare un senso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dCK17BkOjDXsGRcDlNwfWcUy6aB.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Il Negromante",
+      "overview": "Jenny torna a Sleepy Hollow per aiutare Ichabod, Abbie e il Capitano Irving contro il Cavaliere. I quattro scopriranno che i motivi che spingono la creatura contro la città non sono quelli che si aspettavano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxVbnjqcugdggcbKInf4KuLpjqk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Il rifugio",
+      "overview": "Ichabod aiuta Abbie nel caso di una persona scomparsa. Le indagini li conducono ad una vecchia casa coloniale dell'epoca in cui era vissuto Ichabod, che potrebbe portarli a diverse verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xAkahiptoDSLbYZw4U4s1zNLmHc.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Il Golem",
+      "overview": "Ichabod chiede aiuto ad Henry Parrish per cercare di comunicare con Katrina. Il contatto con l'aldilà' avviene, ma provoca anche la fuga di uno spirito dall'aldilà'.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ayOpoNR7J9iHY1TFWoU2FeKbIt9.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Possessione",
+      "overview": "La figlia del Capitano Irving diventa il fulcro dell'attenzione maligna di diverse forze diaboliche. Irving è costretto ad implorare l'aiuto di Crane e Mills.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n8opNuKOXXXVnxrIZzlDObzieeC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "La mappa per il Purgatorio",
+      "overview": "Mentre Irving è costretto ad una dolorosa decisione per amore della sua famiglia, Ichabod e Abbie scoprono un passaggio nella Bibbia di Washington che rivela la scioccante verità sulla morte del Primo Presidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uG2YDUpCbIfgo0gAdQyse0kLr7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "La forza del sangue",
+      "overview": "Finale di stagione. I due mondi alla fine si scontrano, e Sleepy Hollow verrà scossa fino al suo centro pulsante dalla battaglia finale tra Bene e Male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qSREjrYcl2B30aLshvNKye4kn0n.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Guerra aperta",
+      "overview": "Dopo i drammatici eventi che chiudevano la prima stagione, troviamo Ichabod chiuso in una bara, Abbie in Purgatorio, e Katrina rapita dal Cavaliere senza testa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lAQKCOOwg9xMoYQTvS5rDuZ12ZS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il nuovo sceriffo",
+      "overview": "Ichabod ed Abbie lavorano a un piano per salvare la moglie di Ichabod, Katrina, dalle grinfie del Cavaliere senza testa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4NI7lSLvUi6UiekctPDIArYsXxY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "I denari di Giuda",
+      "overview": "Dopo una rapina in banca, Abbie e Ichabod si trovano a ricercare una moneta d'argento, che ha molto più potere di quello che si potrebbe immaginare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lRySByFFuiKzvFceLw10ROX2cZ0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Tu mi seguirai",
+      "overview": "Abbie e Ichabod indagano sulla misteriosa scomparsa di un bambino di Sleepy Hollow: scopriranno che il fatto è collegato ad un'antica maledizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1DuWHYOEvngJjKDveIAHkUa5a9w.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "La dama piangente",
+      "overview": "A Sleepy Hollow arriva una donna dal passato di Ichabod, nelle vesti pericolose e inquietanti di una dama velata e piangente... Abby è in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/niVYBgumGmBiouaBFj7sWfmu7vp.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Scrutare negli abissi",
+      "overview": "Il figlio dello Sceriffo Corbin torna dalla guerra, ma ha uno stranissimo comportamento che Ichabod e Abbie cercano di interpretare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6kAqFE9XBKuuhtV2EVA5u6VrSDU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La rinascita",
+      "overview": "Abbie e Ichabod vengono a sapere che Katrina è in pericolo: dovranno correre contro il tempo per aiutarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kniDqREJqJSzP2Xo0nhMa7ZBTbg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Desideri nascosti",
+      "overview": "Ichabod e Abbie devono unirsi a Katrina per combattere contro un demone mandato da Henry per uccidere le persone prosciugando le loro forze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yfNCuwlnzBnWZ2VjPgsxA1dgrmJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Mamma",
+      "overview": "Hollow. Abbie e Ichabod indagano su una serie di misteriose morti avvenute nell'ospedale psichiatrico della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e3agT16ef5to3oXwFWpbQLBU31F.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "La Gorgone",
+      "overview": "Corsa contro il tempo per Icahabod e Abbie, che devono trovare l'unica arma in grado di uccidere il Moloch.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e5shtp4MiUbtBRyXtmY1RI1tyt4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Sacrificio estremo",
+      "overview": "Nella battaglia contro il Male il team deve compiere sacrifici inaspettati che metteranno a dura prova la loro lealtà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sBIn1JiG2tMOXB8w1ToyuFiaIXa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Paradiso perduto",
+      "overview": "Ichabod e Abby incontrano Orion, un angelo che potrebbe aiutarli ad affrontare le conseguenze del loro ultimo incontro con Moloch. Katrina intanto non è ancora pronta a rinunciare ad Abraham.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fFvZ8lpiTJMtodJ22Tm7cx1hsyV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "L'appeso",
+      "overview": "Dopo la morte misteriosa di un restauratore d'arte durante una serata alla Sleepy Hollow Historical Society, Ichabod e Katrina ricordano un'amica del loro passato, Abigail Adams. Abbie intanto riceve una visita scioccante mentre si trova al distretto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xeEci1yDs66il1ICLBjpSaruQ0g.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Kali Yuga",
+      "overview": "Con l'aiuto di Ichabod, Abbie e Jenny, Nick Hawley riesce ad affrontare una presenza malefica della sua infanzia. Nel frattempo il Capitano Irwing cerca di abituarsi alla sua nuova vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fmJgU4J34MUyJ8UB9AcTthfX3Wn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "L'incantesimo del viaggiatore",
+      "overview": "Dopo essere scappato dal purgatorio, uno stregone responsabile dei processi di Salem ritorna nel presente per cercare un pericoloso grimoire. Abbie cerca di ritrovare la fiducia in Frank Irving mentre Henry fa fatica a trovare sé stesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AwhRH6zsRUtui7HeTG6rUoX6ScN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Segreti nascosti",
+      "overview": "Abbie e Crane sono chiamati a indagare sulla sparizione di un team di operai e tecnici. Frank si rivolge a Jenny per un favore all'apparenza innocente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gRKdku7YUws48vfG9xQXzF3x66f.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Il risveglio",
+      "overview": "Ichabod e Abbie stanno cercando di fermare un gruppo che vuole risvegliare una potente congrega di streghe. Jenny scopre una verità inquietante su Frank Irving.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qj2vvGjDElo8ohYOeF7ogRPSxWw.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Tempus Fugit",
+      "overview": "Spedita indietro nel passato da un incantesimo di Katrina, Abbie cerca di convincere Ichabod che è sua alleata e i due tentano di fermare Katrina prima che evochi il Cavaliere senza testa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6wteSXlfjDOkWvIEJAAEi7ZWhW4.jpg",
+      "runtime": 43
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Pandora",
+      "overview": "Mesi dopo la morte di Henry e Katrina, Ichabod Crane viene arrestato mentre sta cercando di ritornare negli States e Abbie, ora un Agente dell'FBI, va a prelevarlo. Insieme i due scoprono che una nuova minaccia grava su Sleepy Hollow.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6eC69nUtm1cwwbxx6LweMmuclvP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Sussurri nell'ombra",
+      "overview": "Pandora scatena una creatura che uccide coloro che portano alla luce segreti. Il nuovo capo di Abbie arriva in città, mentre Joe si rivolge a Jenny per avere risposte su suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/boDjKfwnjhFUgGCkjmBfLXujv7W.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Sangue e terrore",
+      "overview": "La nuova minaccia che arriva dalla scatola di Pandora è collegata al passato di Ichabod, di quando era ancora uno studente. Joe e Jenny intanto sono sulle tracce delle Scheggia di Anubis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zOyjTFJFS86oZeHn8jH1wR7LCRC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La fatina dei denti",
+      "overview": "Abbie, Jenny e Ichabod sono alle prese con una creatura che si nutre dell'anima dei bambini e che è stata la base per la creazione del mito della Fatina dei denti. Abbie parla con Jenny del padre e scopre che la sorella già sapeva tutto. Ichabod continua a studiare per ottenere la cittadinanza americana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ywAF5CDjfVJXAr5hYtseXwiy7g7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Gli zombie non parlano",
+      "overview": "Pandora resuscita un nemico del passato di Ichabod per scatenare il terrore in Sleepy Hollow. Per scoprire il modo di eliminarlo, Abbie e Crane si rivolgono ai nuovi amici incontrati al Jeffersonian, l'Agente Speciale Seeley Booth e la Dottoressa Temperance Breannan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vNcbLxFM3khHOazbDMdAVSjbQzy.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "La dama rossa dai Caraibi",
+      "overview": "Pandora scatena un altro mostro per piagare gli abitanti di Sleepy Hollow mentre stanno dormendo. Abby e Jenny stanno pensando di risolvere una volta per sempre una faccenda dolorosa del loro passato. Abbie prende una decisione cruciale per la sua carriera e Crane fa del suo meglio per darle un consiglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/45bTvmjY8XPoHNKcPZgCxYsJCMF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "L'arte della guerra",
+      "overview": "Reynolds si reca a Washington per discutere gli sviluppi del caso Nevin, mentre Abbie viene lasciata al comando della divisione. Jenny e Joe affrontano conseguenze inaspettate che metteranno a rischio la vita di Ichabod e di Abbie, nonchè la carriera di quest'ultima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ZM5kCs5I5BZWwvCs7bKJTN4EE0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Novus Ordo Seclorum",
+      "overview": "Dopo lo scontro tra Jenny e Joe con Sophie, Abbie è nei guai con Reynolds. Intanto i Testimoni, affrontano il significato di quello che la scheggia implica per quanto li riguarda e si trovano ad affrontare un nemico che è più micidiale di quanto potessero immaginare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oBBrfAbBjaVykCBs2bkCGr5M9W6.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Una sola vita",
+      "overview": "Dopo il sacrificio enorme di Abby, Crane e Jennie sono persi nel loro dolore e non sanno che direzione seguire. Cercando, disperatamente, di salvare la sua amica, Crane forma un'alleanza inaspettata mentre Jenny affronta un vecchio nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/umeAnXjjEQCYg0dkAKDdOVdJ5vV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Cuore di pietra",
+      "overview": "Crane e Sophie stanno cercando di salvare Abby ma si trovano di fronte una forza soprannaturale che minaccia i cittadini di Sleepy Hollow. Pandora continua a diventare sempre più forte; Jennie cerca di capire cosa è veramente successo a sua sorella e si rivolge al suo nemico più vecchio: suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5NwBSskYTxhphrgvSBHUzTmCUJH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Le anime dei congiunti",
+      "overview": "La creatura che Abby e Crane hanno usato contro il Cavaliere senza testa, ritorna a farsi vivo scatenando il panico a Sleepy Hollow.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ppFll87900fjPQhslKCaU0n2BqD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Fuga eterna",
+      "overview": "Jenny prende la decisione di affrontare suo padre ma problemi di famiglia si rifanno vivi dal passato. Atticus Nevins ritorna in città causando più problemi di quanti l'FBI potesse pensare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zPh7JS9itmdYA14UCjOpklqD0vL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Il diavolo del Jersey",
+      "overview": "Un mostro che somiglia al Diavolo del Jersey sta terrorizzando Sleepy Hollow e Crane deve scavare nel suo passato per scoprire indizi che li possano aiutare. Jenny e Joe intanto cercano di abituarsi alla loro nuova relazione mentre Abby è alle prese con le conseguenze del trauma subito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1mXIADSRHz75NpNUWb1BuGft4tk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Il verslinder",
+      "overview": "Abby e l'Agente Foster sono impegnati in un corso di sopravvivenza dell'FBI ma s'imbattono in una creatura da affrontare. Crane cerca di trovare più informazioni sul simbolo proveniente dal mondo in cui Abby è rimasta intrappolata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w5KjRNHztKsqQafb9UmiX2n0Uam.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Insolite alleanze",
+      "overview": "Crane ed Abby devono collaborare con i loro peggiori nemici per via di un avvenimento soprannaturale. Joe e Jenny intanto cercano di fare ammenda e ristabilire la loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u60X7q8AuqTd49diur7tpenr2t3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "La luce chiara dell'alba",
+      "overview": "Mentre il nemico diventa sempre più forte, Crane esamina il suo passato con Betsy Ross per cercare la chiave per fermarlo. Jenny si chiede se potrà mai avere un qualche genere di rapporto con suo padre mentre Abbie si trova di fronte a una decisione difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j5IIeyfIiasy15nHfDlZIoJUeef.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Onnipotenza",
+      "overview": "Il team accoglie un nuovo arrivato, Crane e Abigail continuano la loro ricerca per trovare le catacombe mentre la sabbia nella clessidra scorre e il nemico continua a rinsaldare la sua posizione. Jenny scopre qualcosa di nuovo su suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dl8KVllbLII7aE8CvB04zm2QQqR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Anima eterna",
+      "overview": "Dopo una scoperta scioccante, Crane e Abbie capiscono cosa devono fare per rendere nuovamente integra la scatola di Pandora. Tutti sono impegnati per evitare che il nemico abbia la meglio e distrugga l'umanità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4cl4X1bTtjkvgUGKVXw6bmlAmVy.jpg",
+      "runtime": 43
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "La cripta",
+      "overview": "Dopo la morte di Abbie Mills, Ichabod e Jenny sono a Washington per la loro nuova missione, trovare la prossima Testimone anche a costo di stringere alleanze improbabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sCVU5gza0nBatV6moupknDb75gV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "La parola ritrovata",
+      "overview": "Ichabod e Jenny capiscono che nel nuovo caso che stanno seguendo, può essere implicata la stregoneria, Ichabod è indeciso se dirlo a Diana perché non è sicuro che lei lo crederà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1AGM9xxp3cTvbkH4ulgly0MyAtL.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Caccia al presidente",
+      "overview": "Un vecchio avversario di Ichabod arriva a Washington rappresentando una minaccia per i funzionari della città. Nel frattempo, la familiarità di Jake con la rete di tunnel della città potrebbe essere utile per scoprire un importante segreto del passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kIVRWwb0M27snpOlSPZQZQWtby3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Il popolo contro Ichabod Crane",
+      "overview": "Washington, è minacciata da un mostro che attacca le sue vittime facendogli rivivere i ricordi e le esperienze dolorose, costringendo la squadra a cercare la salvezza nelle proprie debolezze. Nel frattempo, Jenny forza un'improbabile alleanza che potrebbe salvare il pianeta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gGgGlg7mf3vYZwxaVxmJkAdaStn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "La pietra filosofale",
+      "overview": "Mentre la missione di Dreyfuss va avanti alcuni dettagli riguardanti il suo passato, vengono alla luce. Nel frattempo, grazie al suo ex partner, si apprende che il coinvolgimento di Dreyfuss con gli eventi soprannaturali non è qualcosa di nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9LbM4pc0Z2wwW6b19oavkECo7nK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Ritorno a casa",
+      "overview": "La squadra crede che il talismano potrebbe essere nascosto in piena vista. Più tardi, Jenny e Ichabod ritornano a Sleepy Hollow per rivivere i momenti più importanti del loro passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oaqZy7fq3IQ3Zre38eaXSYoWGwd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Loco parentis",
+      "overview": "Quando il padre di Molly torna a casa poco prima del suo dodicesimo compleanno, Diana comincia a chiedersi se il suo ex è pronto a far parte della vita di sua figlia a tempo pieno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kAIY4Ydx4cabQ4Ss1ZL8leQzBVF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Visioni",
+      "overview": "L’arrivo del fenomeno d’internet, Logan Macdonald, in città, coincide con la diffusione di un'infezione soprannaturale attraverso un video virale. Nel frattempo, Molly ha una visione spaventosa che sembrerebbe prevedere un futuro molto cupo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zzoUJ3SfjsZTamzWJbvJnL0Awg4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "La scelta di Molly",
+      "overview": "Molly viene portata per la prima volta alla Cripta. Nel frattempo, Diana si preoccupa per la vita di sua figlia quando compare un mostro che assomiglia all’amico immaginario dell’infanzia di Moly.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aWvuwqUFtscSwPhI4f78n1rfumk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Insaziabile",
+      "overview": "Diana si convince che fermare Dreyfuss deve essere una priorità per la squadra quanto il suo mentore è preso di mira da un mostro. Nel frattempo, Dreyfuss e Jobe fanno una scoperta importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/duVscN68JI8VKo06Fk0JQ8iDDLF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Un tuffo nel futuro",
+      "overview": "La squadra deve scoprire l’identità di una donna misteriosa che si aggira nella Cripta e capire quali sono i suoi alleati. Alex deve fare i conti con i suoi sentimenti quando viene a trovarsi in una brutta situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uFvyFp7GOKmXkXWT2H3XWAAjbfO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Domani",
+      "overview": "La squadra ha una visione di un futuro dispotico, che potrebbe avverarsi nel caso in cui Dreyfuss arrivi al potere, inoltre apprende qualcosa di nuovo su Lara. Conoscendo la posta in gioco la gang ha un quadro più chiaro di quello che ci vuole per fermare il nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2ARnezlrJ1lb42PzY82nPkGeQyT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Libertà",
+      "overview": "Dreyfuss ha abbastanza potere da potersi infiltrare alla Casa Bianca e i suoi seguaci ora sono abbastanza forti da poter agire, tocca a Ichabod e i suoi alleati fermarlo una volta per tutte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4m7u6jtpf7ifabJSt1jv987Orfy.jpg",
+      "runtime": 43
+    }
+  ]
+}

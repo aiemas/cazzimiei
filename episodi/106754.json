@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il boom e la crisi",
+      "overview": "Space Invaders e Pac-Man diventano dei successi arcade, mentre il sistema di cartucce di Atari domina le console casalinghe finché un grosso flop ne segna il crollo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/27QAqVZjsojPJV1IIueGKWGlN7I.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "La rinascita",
+      "overview": "La Nintendo, un'azienda giapponese di carte da gioco, entra nel mercato dei videogiochi e sfonda prima con Donkey Kong e poi con il NES come console casalinga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w82tOS2lzEyGgctuoXMmWTPcbwa.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Giochi di ruolo",
+      "overview": "Ispirati da Dungeons & Dragons, per la prima volta i videogiochi di avventura e di ruolo offrono ai giocatori livelli di scelta e complessità senza precedenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9EScOCMpXGFiTcuQDefLas7E6ld.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "E guerra sia",
+      "overview": "La console Genesis della Sega debutta sul mercato con Sonic, un nuovo personaggio superveloce. Electronic Arts sigla un accordo con la leggenda del football John Madden.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5W3SHJbwDNWP1eyPxn98UOZ0rpV.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Fight!",
+      "overview": "Street Fighter e Mortal Kombat danno vita al genere picchiaduro, ma le immagini sempre più violente dei videogiochi generano controversie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A7i6aiZphBL0bxjxuZB201k2VSs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il livello successivo",
+      "overview": "Nintendo entra nel 3D con Star Fox. Wolfenstein 3D fa conoscere il genere sparatutto in prima persona, mentre Doom alza la posta con il gioco multiplayer in rete.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2OlK6Tq4fFSsWaEUnpkenGsydgE.jpg",
+      "runtime": 37
+    }
+  ]
+}

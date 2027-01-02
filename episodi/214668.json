@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Cinque concorrenti aprono la gara con le loro mosse più bestiali, ma dopo l'esibizione individuale solo quattro di loro passeranno al turno successivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bSRSsdIWIQLFyYsJfO1qPrQX5Dn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La prima eliminazione rivela la vera identità di un mostro danzante, mentre altri cinque contendenti scendono in pista. La giuria decide chi prosegue al turno successivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mWvcVZ2zR6v09Q5dRuk78FKbbNG.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Un altro mostro è eliminato e cinque nuovi concorrenti si mettono in gioco per la vittoria. Un mostro sfortunato è espulso dalla gara.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dr2BkXnOQhAY1Uk2RhkbBgJjVqW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Nella gara successiva, i concorrenti danno il massimo sulla pista per evitare la prima eliminazione. Quindi, tocca allo spareggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yzPoYHmRKIbAezs7iacDwVme78Q.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Arriva una nuova squadra di mostri assetati di vittoria, ma dopo le eliminazioni preliminari e lo spareggio ne restano solo quattro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n9ojiEAqf7nS0r13GYfDVxNZ6ML.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Rimangono in gara otto ballerini. Questa volta i mostri dovranno lavorare in coppia per evitare l'eliminazione. Chi passerà alle semifinali?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/doc8BjgogW5Y3ls49EJIB4zSEHa.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "I mostri si giocano il tutto per tutto dando risalto alle loro mosse con i superpoteri. Ma quando tutto è concesso, è ancora più difficile fare colpo sui giudici…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vrZmV9eLGzfGg1olSFG4fYL6KXi.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "È il momento della finale e un solo mostro potrà essere eletto miglior ballerino. La sfida si fa sempre più divertente, ma chi vincerà il premio di 250.000 dollari?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fAR99FEMTOxtyYJto8ud0wBDZkk.jpg",
+      "runtime": 50
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nel 2015 quattordici membri del comitato esecutivo della FIFA sono stati arrestati per corruzione. Un'indagine rivela i metodi di selezione dei paesi che ospitano i mondiali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bOtuKWOkVIbJaXHdqWM087F5SCY.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La vittoria di Joseph Sepp Blatter alla presidenza della FIFA è sospetta. Quando il Sudafrica è scelto per ospitare i mondiali del 2010, le voci girano sul dirigente Jack Warner.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pXFT5bE0kFGG6zCdkyjd51FXzHU.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Dopo le sorprendenti vittorie di Russia e Qatar per ospitare i mondiali del 2018 e del 2022, emergono losche transazioni che sembrano indicare corruzione e tradimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3fstRkT9FnXCzQoti2lVSUbMEuG.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Chuck Blazer stringe un accordo per evitare il carcere. Sepp Blatter affronta un nuovo mandato difficile. La FIFA cerca di ripulire la propria immagine, ma l'incertezza rimane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zXBGDNgvYkWsZznWffqmh55HLb7.jpg",
+      "runtime": 60
+    }
+  ]
+}

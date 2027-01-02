@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Una morte misteriosa",
+      "overview": "Un cadavere nella dark room di un bar gay mette la polizia di Berlino sulle tracce di un killer che avvelena e deruba le sue vittime. Ma lo fa solo per i soldi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2StTFGZFfrzEtePpPgYEDM0zuQC.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 2,
+      "title": "Un serial killer a Berlino",
+      "overview": "Mentre il mondo dei locali notturni gay di Berlino è sconvolto dall'omicidio, l'indagine sull'identità del killer riapre un caso precedentemente chiuso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aOVFUcikcTIATVU5QL5qDm0R8HG.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 3,
+      "title": "Il desiderio di uccidere",
+      "overview": "Mentre il numero di cadaveri aumenta, una svolta nelle indagini mette a fuoco l'oscuro passato dell'assassino e la polizia stringe il cerchio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5yTCfWFrVovkhVV0wKCSdV9kRQS.jpg",
+      "runtime": 35
+    }
+  ]
+}

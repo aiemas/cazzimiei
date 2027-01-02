@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Tornado",
+      "overview": "Impavidi cacciatori di temporali rischiano la vita per fornire dati diretti e studiare da vicino la forza selvaggia e distruttiva dei tornado negli Stati Uniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dNzoECyBQKgBT6ftcVqEVzjOQW3.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Vulcano",
+      "overview": "Dall'Islanda all'Italia, gli esperti studiano da vicino quattro imponenti vulcani: ognuno più grande, più letale e più esplosivo dell'altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3pZAH9NUW9ROiVINbBbMI6HnS4V.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Terremoto",
+      "overview": "Storie strazianti di terremoti e tsunami a Los Angeles e in Giappone portano alla luce le minacce che incombono nei punti nevralgici dell'attività sismica terrestre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cujuUneyQTpSIefYmZG2zvex40q.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Uragano",
+      "overview": "Un'analisi più approfondita degli effetti devastanti dell'uragano Ida nel 2021 rivela come l'aumento delle temperature globali stia producendo tempeste distruttive.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/evdxWOA2IiKfFE2gtggZqtTSlKW.jpg",
+      "runtime": 44
+    }
+  ]
+}

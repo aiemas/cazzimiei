@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Formaggio rotolante",
+      "overview": "Seguendo un'antica tradizione nelle campagne inglesi, impavidi atleti si lanciano giù da una ripida collina, inseguendo una forma di formaggio rotolante e... la storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7OmIu57owqXrgkQQSOSMYdyzZgJ.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 2,
+      "title": "Sfida all'ultimo peperoncino",
+      "overview": "Guerrieri esperti ed esordienti coraggiosi divorano peperoncini affrontando il dolore in uno scontro infuocato: riusciranno a sopportare il bruciore e a digerirgli?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/36FUfaTdHCJq2FMyKpZAPrc7gWF.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 3,
+      "title": "Pettinature fantasiose",
+      "overview": "In uno scontro che ha per tema il Mardi Gras, i parrucchieri si cimentano in look sperimentali e sconfiggono la concorrenza con le loro tricotiche creazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/awHJaiQj3p0Dj15vJh1ql46CaDn.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Armati di yo-yo, questi maestri del giocattolo danno vita a routine straordinarie e raccolgono clic nel tentativo di realizzare i loro sogni di gloria appesi a un filo...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8nR0NUEFahpXSyHex8xImrpsUoC.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 5,
+      "title": "Il ballo dei cani",
+      "overview": "Addestratori formidabili e i loro amici a quattro zampe estremamente determinati puntano alla vittoria in questa gara esibendosi nell'heelwork e nel freestyle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xVTpjStj5YQt5rB8aMM7bYyYaoF.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 6,
+      "title": "Il salto della rana",
+      "overview": "I fantini delle rane e le loro squadre gracidanti si apprestano a scendere in campo e a infrangere record mondiali, compiendo i tre salti che decreteranno la vittoria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6UUPN5Y6f25kieeSvbfjpXTYAqE.jpg",
+      "runtime": 30
+    }
+  ]
+}

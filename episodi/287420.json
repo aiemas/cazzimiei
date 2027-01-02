@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il suolo",
+      "overview": "Esperti del settore, piloti, soccorritori e familiari delle vittime ricordano le circostanze della tragedia dell'aeroporto di Congonhas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gP997CwpqaDqe9pA0pHGo0YruR7.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 2,
+      "title": "L'aria",
+      "overview": "Mentre il Brasile è in lutto e i leader mondiali inviano le loro condoglianze, le famiglie delle vittime sono unite nello sdegno ed esigono risposte dalle autorità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2xegfztFyFYvPDmPHzEgtzV2rGy.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "L'atterraggio",
+      "overview": "Alcuni esperti di aviazione discutono il connubio perfetto di fattori che ha portato alla tragedia. L'ex direttrice dell'ANAC Denise Abreu offre il suo punto di vista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6O673VPWCsLnwbEfayX9Wh3oKsg.jpg",
+      "runtime": 52
+    }
+  ]
+}

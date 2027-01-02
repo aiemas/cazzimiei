@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Oceano Pacifico",
+      "overview": "Nell'oceano più vasto al mondo una corrente poderosa porta la vita nel Pacifico in modi sorprendenti, dall'arricchimento delle foreste pluviali al sostegno alle barriere coralline.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/teKCswacDcHCQ7lBfL1BpLUd39o.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 2,
+      "title": "Oceano Indiano",
+      "overview": "Dalla minuscola canocchia pavone al possente capodoglio, gli abitanti dell'Oceano Indiano tropicale usano l'ingegno per trovare cibo e allevare i cuccioli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xQOaCmkjoh7iwYr96StHohbD7Mh.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 3,
+      "title": "Oceano Atlantico",
+      "overview": "Per sopravvivere nell'imprevedibile Oceano Atlantico, pesci e mammiferi devono affrontare i predatori e un clima che sta cambiando in fretta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hkBLKp8286jFZJoksdn5rJHACbd.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 4,
+      "title": "Oceano Artico",
+      "overview": "Con le temperature in ascesa e le banchise in scioglimento, le creature dell'Oceano Artico devono spingersi oltre nuovi limiti per continuare a vivere in un mondo più caldo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hZAW2vCb6KQBDfmX1jo22vAm49I.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 5,
+      "title": "Oceano Australe",
+      "overview": "Nell'oceano più isolato del mondo, la corrente oceanica globale raggiunge la potenza massima e le sue fredde acque sono la dimora di alcune specie straordinarie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b0qcQSFV9dO5HSH5Kc3GUZyJjHc.jpg",
+      "runtime": 59
+    }
+  ]
+}

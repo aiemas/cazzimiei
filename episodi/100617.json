@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Megatron vuole che Optimus Prime accetti il suo accordo, mentre Starscream contesta la leadership di Jetfire. Gli Autobot cercano di portare Bumblebee dalla loro parte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bu5Q7pK7ysgkkLLt66XBDilxb1n.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un visitatore inatteso si presenta al cospetto di Megatron. Shockwave svela come il leggendario Allspark può annientare gli Autobot. I Decepticon tendono una trappola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vwVV7UHlABrBRDHmkWVBw2SrwyJ.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Optimus ha un piano ma ha bisogno dell'aiuto di Ratchet. Ultra Magnus viene torturato per ottenere informazioni, mentre Starscream semina dissenso tra i Cercatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lP5quFH2li7Jl84kgGCAtvz2jnc.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Elita dubita del piano di Optimus, che prevede tra l'altro di riparare un ponte spaziale. Optimus chiede aiuto ai Guardiani e Bumblebee riceve un grande onore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gVIrNB3b0cejIfWL0o6HIMYVh0j.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Jetfire offre aiuto a Optimus per impossessarsi dell'Allspark. Bumblebee, Cog e Arcee vanno in missione per procurarsi energon. Wheeljack cerca di far decollare l'Arca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A5Lrt5HIUGZIO3liLuFhgotyK00.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Optimus cerca di impadronirsi dell'Allspark, ma Megatron intuisce il suo piano e ordina di attaccare gli Autobot, che ricevono un aiuto inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bLCW7kR6IHjeek2qTmjyZlEu03G.jpg",
+      "runtime": 24
+    }
+  ]
+}

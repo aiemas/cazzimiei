@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pianure al chiaro di luna",
+      "overview": "Dalla savana africana al deserto peruviano, la vita di prede e predatori dipende dalle fasi lunari e dalle opportunità che ne derivano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mmTH5yuS2m8TY6P7FpuZWCUpmRz.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Notti gelide",
+      "overview": "Nelle notti più lunghe gli animali percorrono paesaggi gelidi, dove madri e cuccioli lottano per la sopravvivenza e un macaco solitario cerca il calore del gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yeuCfnW6LYfzr5dbi4fkldJvB0W.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Notti nella giungla",
+      "overview": "Nella fitta vegetazione della giungla, fantastiche creature di tutte le dimensioni animano la notte socializzando, cacciando, arrampicandosi e strisciando nell'oscurità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hE2Qx5Phw2D7hgPPrX0OgEgDeG6.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "I mari oscuri",
+      "overview": "Come la marea degli oceani, anche la vita delle creature marine, dal più grande squalo balena al gamberetto più piccolo, segue il ritmo della luna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oUeEqqhMeIo35Cxv3C0QrJ8M63u.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Città insonni",
+      "overview": "Quando si fa buio, il mondo della natura si presenta in luoghi insoliti: elefanti in migrazione passeggiano in città e lontre urbanizzate scorrazzano per le strade.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i4HCkByKzDwawuANmWuNLeBTdQ1.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 6,
+      "title": "Dal tramonto all'alba",
+      "overview": "Nel corso della notte l'aria si riempie di magia, un dramma sconvolge gli abissi e il pericolo minaccia gli animali del pianeta che si svegliano al tramonto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qgYTa8QBqGSDhuKlH81FUXTUs3z.jpg",
+      "runtime": 51
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Relda",
+      "overview": "Sabrina e Daphne arrivano a Ferryport per iniziare un nuovo capitolo insieme alla loro eccentrica nonna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrBHjPw8U2axUwS8VMWAt0LFqGg.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Puck",
+      "overview": "Le sorelle fanno squadra con Puck, il folletto ingannatore della città, per liberare Relda e il signor Canis dalla tasca di un gigante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/imt7cavekQKQSxgQFigRun6GDwS.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Jack",
+      "overview": "Sabrina e Daphne orchestrano un'evasione con l'aiuto di un tappeto magico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9kLsQ9QXIkRmVURDB5C0RGlWhbF.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Principe Azzurro",
+      "overview": "Al ballo del sindaco Azzurro, le ragazze raccolgono segretamente informazioni sulla storia della famiglia Grimm.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7EJ4rQ0BOjFcRmYb1SHZ29B8HqL.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Il gigante (1)",
+      "overview": "Dopo aver scoperto la verità sui giganti, le sorelle si preparano a fermarli una volta per tutte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cpRTGXHyJJ7c6imlREEYo2QbIaH.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Il gigante (2)",
+      "overview": "Le Grimm uniscono le forze e lottano per tenere Ferryport Landing al sicuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zZ9X3E1tNs9y7ybxySzL4SdeT5r.jpg",
+      "runtime": 24
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Bella",
+      "overview": "Sabrina e Daphne cominciano la scuola, sperando di ritrovare un po' di normalità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5BKr0D1nnbogypBFd2lFJTdjHqa.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Anansi",
+      "overview": "Il sindaco Azzurro incarica le Grimm di districare una ragnatela di indizi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wIsKyxIT4noYghziNViv0Sc2AhG.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Charlie",
+      "overview": "Puck si improvvisa bodyguard, mentre a scuola continuano ad accadere cose strane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qk7Ku8M5Mcv1oNcTsEI4nfBYeev.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Wendell",
+      "overview": "Le Grimm rintracciano Wendell, che fornisce nuove informazioni e apre una nuova pista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ismRWBMdKGEEbWFdLsbfXmnQs4R.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Il Pifferaio",
+      "overview": "Una pozione rimpicciolente porta a un'indagine nei tunnel. Il sindaco Azzurro fa a Sabrina un dono speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zj9TkgYc8oYJzVznZ4GEk2P2IeE.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Tremotino",
+      "overview": "Sabrina deve scegliere tra salvare gli Eterni e ritrovare finalmente i suoi genitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sdso2Ssr2jbAuUJBamClYM6oe4e.jpg",
+      "runtime": 25
+    }
+  ]
+}

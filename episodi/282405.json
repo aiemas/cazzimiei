@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il sangue",
+      "overview": "Un cane dalle zampe insanguinate guida i vicini verso i cadaveri di Nicole Brown Simpson e Ron Goldman. Sulla scena del crimine si ritrova il DNA di O.J. Simpson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aS3oro0hh2r6mRLMEyKMU9JQUqg.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 2,
+      "title": "La caccia",
+      "overview": "O.J. accetta di costituirsi, ma poi non si presenta. Una soffiata porta la polizia a inseguire una Ford Bronco bianca in autostrada, scatenando l'attenzione dei media.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8YqVIwNSg191wxMe2mxOkTcf4o.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 3,
+      "title": "Il circo",
+      "overview": "La difesa di O.J. prende di mira i testimoni dell'accusa, le prove del DNA e un detective con un passato razzista. Le telecamere in tribunale danno al processo una svolta teatrale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w2jCneP1HQlw1m95aA2ly5ZrCHi.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 4,
+      "title": "Il verdetto",
+      "overview": "Le famiglie Goldman e Brown osservano con orrore come l'attenzione durante il processo si allontana dalle vittime. Milioni di telespettatori si preparano al verdetto della giuria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fLgyKhqE9hejiMd6vCxwUK8UbyE.jpg",
+      "runtime": 92
+    }
+  ]
+}

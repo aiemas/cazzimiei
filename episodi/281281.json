@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "David è un ufficiale di alto rango del GIGN che sta per lasciare le operazioni sul campo, ma un nuovo reclutamento e un attacco scioccante compromettono i suoi piani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/66tcm3jBg5AFUunr6iWjDINbN5c.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Sconvolta dagli eventi della notte precedente e sottoposta a un'ispezione, la squadra rintraccia un sospettato. Durante una missione, Max disobbedisce a un ordine diretto di David.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9KxmBRUcGXpOC8S3oRdHHZje2Kf.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Dopo la sparatoria nel bosco, David intasca una prova fondamentale. Max continua a interrogarsi sulla morte del padre e una visita in ospedale prende una piega inquietante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/480WpYGLoGSoiE0S2uQkmSqoPaD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Dopo aver collegato la mente dietro gli attacchi a una vecchia operazione, David intraprende una missione non autorizzata. Ma non è l'unico a cercare risposte...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sp3SeKiLkOk5zCVwM1f8V9qFjpM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "David affronta le conseguenze delle sue azioni. Convocato per un interrogatorio, cerca di proteggere Max e alla fine gli racconta tutta la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jm2EbD568qLF0aj2KRWLPZ5xjKa.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Quando arriva la notizia di una presa di ostaggi, la squadra lancia immediatamente una missione di salvataggio per neutralizzare un'abile assassina che non ha più nulla da perdere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Amj7n5TTqmohgtZ2rrRfgJuqS8G.jpg",
+      "runtime": 48
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "L'ex scienziato del CERN Alex Hoffman, ora nel campo dei fondi speculativi, riceve un misterioso libro antico nella sua villa di Ginevra. Quella stessa notte viene aggredito...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8BfHxRcv6r5Z4t18I3fylHImzfK.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un fatale incidente aereo, e il conseguente crollo delle azioni sul mercato, dimostrano la lungimiranza di Vixal, il sistema creato da Alex. Intanto Leclerc fa una scoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qorRo0UkBVYnSpBOwc3VGEBUjXA.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Alex segue il suo aggressore e lo affronta: ne nasce uno scontro che porta ad una situazione decisamente complicata...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9G6EtwggAEoaohDEMIX4KiSRy7n.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Il Vixal sta andando oltre i suoi limiti e sta distruggendo il mercato finanziario. Alex si rende conto con orrore che non è più in grado di controllare o fermare il sistema.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nUFNtqpZeMfKfkQco0VPS4tG4CG.jpg",
+      "runtime": 45
+    }
+  ]
+}

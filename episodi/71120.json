@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Bologna",
+      "overview": "Alessandro e Alessio partono alla volta di Bologna, per iniziare da qui la loro esilarante ricerca sociologica. Delle varie leggende locali, quella di cui i TheShow vogliono verificare la veridicità è l'esistenza di Gianni Morandi: il leggendario cantante e icona web esiste davvero oppure è solo un mito? Riusciranno i ragazzi a trovarlo, oppure saranno distratti dalle meraviglie della capoluogo, tra torri, tortellini e... feste di laurea?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sR522naAw5fXQnCcuFKRt4otEWC.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Genova",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Firenze",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Napoli",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Milano",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Palermo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 42
+    }
+  ]
+}

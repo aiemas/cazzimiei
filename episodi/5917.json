@@ -1,0 +1,810 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Vita nuova",
+      "overview": "Quando la famiglia Wilson si trasferisce a Beverly Hills dal Kansas, Annie Wilson e suo fratello Dixon iniziano la scuola alla stessa West Beverly Hills High dove si è diplomato il padre. Dovranno adattarsi a un'atmosfera completamente diversa da quella del loro liceo in Kansas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rNSbjHqJRad3nXZr84zoGyDR0oM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "The Jet Set",
+      "overview": "Nella seconda metà della prima puntata della serie, Naomi si trova in difficoltà dopo aver fallito un compito e Ryan e Kelly comunicano il voto a Harry. Nel frattempo, Dixon deve affrontare la gelosia di alcuni compagni della squadra di lacrosse e Annie si prende una cotta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nqstsg3Vok9aWQXaJNesg4ecSiu.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Serata in famiglia",
+      "overview": "I piani di Annie e Dixon per il venerdì sera sono messi in stallo quando vengono a conoscenza del fatto che Harry e Debbie hanno organizzato una serata di bowling in famiglia. Mentre sono al bowling, si presentano Ethan, Navid e Silver e la serata di bowling della famiglia viene rimandata in modo che Annie e Dixon possano uscire con i loro amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gBwfTpjF72RkjckUQSlVsuGjZvh.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "La bolla",
+      "overview": "Harry viene a sapere che il direttore teatrale della West Beverly Hills High non potrà dirigere il musical della scuola e così Tabitha offre il suo aiuto, sorprendendo Annie, Harry e Debbie. Quando Tabitha non riesce a gestire bene Adrianna, Kelly convince Brenda a subentrare come regista, il che porta a un acceso confronto tra le due per Ryan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/coKwnPlc2bSNOMXCL73k9JaDmAt.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "La grande occasione",
+      "overview": "Annie e Ty passano sempre più tempo insieme mentre la sera della prima del musical si avvicina rapidamente. Quando Harry vede Annie e Ty baciarsi, lui e Debbie si preoccupano di quanto stia progredendo velocemente la loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4ZPqMbbcMqchxRbv7zixP0HrQQE.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Una serata speciale",
+      "overview": "Quando a Debbie viene data l'opportunità di fotografare una sfilata di moda per Nylon Magazine, Annie usa l'evento per un progetto scolastico. Naomi cerca di usare il servizio fotografico per riparare il matrimonio dei genitori, ma il suo piano le si ritorce contro. Nel frattempo, Kelly riceve una telefonata che cambia la sua relazione con Ryan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/piylaEsaKuobTnFWxBnZBMR7o0V.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 7,
+      "title": "Beverly Hills per sempre",
+      "overview": "Annie e Ethan sono messi in coppia per un progetto di classe in cui devono prendersi cura di un bambino. Il tempo trascorso insieme li costringe a vedersi sotto una nuova luce. Alla festa di mezzo compleanno di Silver, Silver e Dixon si avvicinano sempre di più.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hC9NoTVfXTq4QWXvaLdo48THSx8.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 8,
+      "title": "Il ballo scolastico",
+      "overview": "Mentre Annie si prepara per il suo esame di guida, lei ed Ethan fanno dei piani per andare al ballo della scuola senza che si tratti di un appuntamento. Adrianna confessa la verità sul suo uso di droga, scagionando Naomi e costringendola a entrare in riabilitazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ah41vD5DR9VkxJ09y60IeZ8pel7.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 9,
+      "title": "Segreti e bugie",
+      "overview": "Harry e Debbie rivelano ad Annie e Dixon che Harry aveva un figlio che è stato dato in adozione 22 anni fa. Nel frattempo, Silver invita le ragazze per una serata tra amiche, ma la sobria serata insieme si trasforma rapidamente in una festa in casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fJXsjd9JtxQ8lIe2KxMLBqDSgdr.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 10,
+      "title": "Un compleanno indimenticabile",
+      "overview": "Naomi diventa ostile mentre Annie ed Ethan si avvicinano sempre di più, portandola a fare una sorpresa indesiderata alla festa dei 16 anni di Annie. Nel frattempo, la scuola è in fermento per la notizia che Ryan è stato congedato e Adrianna scopre il segreto di Navid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Aug8ewplAHrl24vTl1lTa1SDaQa.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 11,
+      "title": "Il ritorno del figliol prodigo",
+      "overview": "Annie e Naomi chiedono una tregua a causa della comparsa del loro fratellastro Sean in città, mentre sono alle prese con la sua inaspettata presenza. Nel frattempo, Silver è scontenta dell'interesse che una cheerleader sta mostrando a Dixon. Brenda e Kelly affrontano il distacco nella loro lunga amicizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uyPV9dBWl7296h9DkuXNan2fmfb.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 12,
+      "title": "I dubbi di Annie",
+      "overview": "Debbie, Harry, Annie, Dixon e Sean hanno una serata di giochi in famiglia, ma Annie diventa sospettosa di Sean dopo aver ascoltato una telefonata. Adrianna chiede a Brenda di andare alla giornata di sostegno al centro di riabilitazione, ma la giornata non va come previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ceil2oJlPtZpzDsZb3Y60ruRMA8.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 13,
+      "title": "Fuga a Palm Springs",
+      "overview": "Debbie e Tabitha si scontrano dopo che Tabitha sorprende Annie e Dixon con una nuova auto. Adrianna comincia ad aprirsi con Naomi sul suo segreto. Nel frattempo, Silver e Dixon passano la giornata insieme in spiaggia, ma le cose prendono una piega imbarazzante quando Dixon le dice una certa cosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4AG6SPvyP6UkAs9tq5S7qLzUVd5.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 14,
+      "title": "Per caso",
+      "overview": "Adrianna deve affrontare la sua decisione riguardo al bambino e al padre del bambino e si rivolge a Naomi e Kelly per un sostegno. Ethan aiuta Annie a prepararsi per il provino della recita scolastica, ma rimangono scioccati nello scoprire che anche Ty sta facendo l'audizione. Nel frattempo, Dixon chiede a Debbie qualche consiglio sulle relazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mIJciwZfbdeq9ovURKkVFozrdYz.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 15,
+      "title": "Aiutami, Rhonda",
+      "overview": "Adrianna rivela la sua gravidanza al padre del bambino ed è scioccata dal modo in cui genitori di lui gestiscono la situazione. Naomi rimane al fianco di Adrianna mentre escogitano un piano per dare la notizia della gravidanza alla madre di Adrianna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ouFv3s0CTISlGH2kU6Zfl7aDucg.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 16,
+      "title": "San Valentino",
+      "overview": "Naomi è incuriosita da un uomo misterioso che si è presentato a casa sua. Silver e Dixon riescono comunque a stare insieme nonostante i suoi piani per San Valentino vadano a monte. Nel frattempo, Ethan si è stancato della gelosia di Annie nei confronti di Rhonda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2TAmuswjut9xH0p9viLR6tfcm53.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 17,
+      "title": "Scandalo al cinema",
+      "overview": "Nel tentativo di avvicinarsi a Liam, Naomi si offre di fargli da tutor di matematica, ma ottiene più del previsto quando lui la porta fuori per una notte selvaggia. Silver si spinge un po' troppo oltre con un compito in classe quando crea un video che documenta il suo amore per Dixon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sFKysTXA4uFJGSfUgwPapE0Ipbg.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 18,
+      "title": "Fuori binario",
+      "overview": "Ryan esce per calmare Silver dopo la messa in onda del suo video, ma lei scompare prima che lui possa farlo. Dixon parla della situazione con i suoi genitori, che sono scioccati da quanto accaduto. Adrianna intravede le cose a venire quando lei e Navid fanno da babysitter per Kelly.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o0rOGym4X9oHEu9ezqA0KnR1R3k.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 19,
+      "title": "Il ritorno di Donna",
+      "overview": "Kelly e Silver sono scioccati quando Donna arriva in città. Annie e Dixon fanno un viaggio in macchina per visitare una persona del passato di Dixon, mentre Ethan passa le sue vacanze di primavera lavorando per beneficenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zOtJ4K8ASaUX7G52A48I30yhEqP.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 20,
+      "title": "Una decisione difficile",
+      "overview": "Dopo aver finalmente venduto la loro casa del Kansas, Harry e Debbie organizzano un mercatino, in pieno stile Beverly Hills. Nel frattempo, Donna parla con Kelly della sua separazione e, in seguito, la aiuta a cercare un posto dove Donna possa aprire un negozio di abbigliamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5xOIg3ZI0XGmAu3hvVf6UA8b3CQ.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 21,
+      "title": "L'ospite indesiderato",
+      "overview": "Mentre si trasferisce temporaneamente a casa dei Wilson, Naomi scopre che la sua drammatica sorella maggiore è tornata in città. Altrove, Adrianna e Navid raccontano i loro piani futuri ai genitori di lui e Naomi organizza per Annie un doppio appuntamento con un amico di Liam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sEEz81C3UsAXE7mtthFGxwawQKA.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 22,
+      "title": "La festa è finita",
+      "overview": "Adrianna e Navid non ricevono la reazione che si aspettavano dopo aver rivelato i loro piani futuri ai loro amici. In una dimostrazione di sostegno, Naomi, Annie e Silver organizzano una festa di fidanzamento per Adrianna, mentre Dixon, Ethan e Liam sorprendono Navid con un addio al celibato in un club di burlesque.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pILwG9qUsdSRTQxJYMHOaevx29N.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 23,
+      "title": "Tolleranza zero",
+      "overview": "Naomi è preoccupata per le spese eccessive di Jen dopo essere stata invitata al ballo di fine anno da Liam. Nel frattempo, Annie va al ballo con un secchione solo per dimostrare che Liam si sbaglia. Dopo che Navid affronta Ty sulle sue responsabilità paterne, Adrianna entra in travaglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yJ6MhZDpsUyf9jHzAUf1C2TRewS.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 24,
+      "title": "Tradimenti",
+      "overview": "A casa di Naomi si tiene una festa dopo il ballo, ma lei fa una scenata dopo aver sorpreso Liam ed Annie e lancia delle accuse che portano Annie al punto di rottura. Nel frattempo, Brenda visita Adrianna all'ospedale mentre partorisce e si scatena una lite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8YzZSglkG2txonV03wFFgxCw95Q.jpg",
+      "runtime": 40
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Un nuovo inizio",
+      "overview": "Costrette a frequentare la scuola estiva in seguito all'irruzione della polizia alla festa dopo il ballo, Naomi, Silver e Adrianna formano uno stretto legame tra loro, mentre Annie si trova sempre più isolata dai suoi amici e dalla sua famiglia mentre si preoccupa dell'incidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o752h56FPqjew1HupstkO3TxfSr.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "La vendetta di Naomi",
+      "overview": "Naomi è ancora arrabbiata con Annie e prende in considerazione l'idea di inviare a tutti un messaggio sessualmente esplicito per vendicarsi di lei. Silver decide di provare a ricucire il suo rapporto con Dixon, ma Naomi e Adrianna la convincono a non farlo. Nel frattempo, Liam e Dixon si uniscono alla squadra di surf.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aKWuLN9i7nD1MvzGEeXYjnlEEID.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Mal di mare",
+      "overview": "Annie, umiliata dal messaggio esplicito, si mette in testa di dimostrare che è stata Naomi a inviarlo. Harry e Debbie cercano di parlare della situazione di Annie, ma le loro discussioni causano solo più tensione, portando Harry a confidarsi con Kelly sui suoi problemi familiari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bIhkdM2VqUskAOQXb5uxpJJgrYk.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Verità nascoste",
+      "overview": "Dixon e Sasha si dirigono a Napa per il fine settimana, ma una gomma a terra sulla strada di casa porterà a un bagagliaio pieno di porno oltre che a delle bugie sempre più grandi. L'atteggiamento di Annie cambia completamente quando viene a sapere che Jasper, il nipote dell'uomo che ha colpito la sera del ballo, frequenta il West Beverly.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2qOI7FMXs5dTyr6TFhs285SIhpC.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Guai in vista",
+      "overview": "Naomi scopre che i punteggi dei suoi test potrebbero non essere abbastanza alti per venire accettata alla CU. La ragazza di Dixon, Sasha, diventa sospettosa sulla sua età e investiga un po' per scoprire la verità, lasciando Dixon devastato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/45iqmvjW3GwYEqjVdc37fC5Tm71.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Amore perduto",
+      "overview": "Kelly e Silver affrontano la notizia che la loro madre, Jackie, ha un cancro al seno. Il mondo di Navid viene scosso quando Adrianna gli dice che ha bisogno di tempo per stare da sola, ma finisce per rivolgersi a Teddy. Jen continua a usare Naomi e la convince a prestarle dei soldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d2rW1nwBm2UUMP4sWSzYMAryCRU.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 7,
+      "title": "Senza maschera",
+      "overview": "È Halloween e Adrianna incanala Marilyn Monroe per aiutarla ad affrontare la sua relazione interrotta con Navid. Silver e Kelly prendono posizioni diverse su come prendersi cura della loro madre. Naomi continua la sua relazione con Richard, ma poi condivide un momento di intimità con Jamie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tx48GiQEmWX9qOodvbIFvC4IHsY.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 8,
+      "title": "Intuito femminile",
+      "overview": "Navid e Gia (la guest star Rumer Willis) lanciano un'indagine sull'uso di droghe da parte degli studenti del West Beverly per Blaze News, che li porta al ragazzo di Annie, Jasper, lasciando Annie divisa su chi credere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hFl7ohAcr19zzbIN8FFk7b2CKZK.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 9,
+      "title": "Viaggio sulla Luna",
+      "overview": "Con l'aiuto di Teddy, Jackie sorprende Silver con una festa di mezzo compleanno, che le riporta in mente le feste di compleanno della sua infanzia. Navid è testimone di Adrianna che compra droga da Jasper, e si trova costretto a confrontarsi con lui sull'essere uno spacciatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uyPIeNVy8w9IzZuaZWbbpjdcpnw.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 10,
+      "title": "Sincerità prima di tutto",
+      "overview": "Annie lascia Debbie ed Harry sorpresi quando li informa che vorrebbe invitare Jasper a cena. Dixon decide di rinunciare all'evento a causa della sua rabbia per il modo in cui Debbie ha gestito la situazione di Sasha.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Uvh3BbW3xnifM3T1OkyBfuaf8v.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 11,
+      "title": "Un piano perfetto",
+      "overview": "Navid si risveglia dopo l'incidente, ma non ricorda chi lo ha spinto giù per le scale. Adrianna fa visita a Navid all'ospedale e questo la porta a prendere una decisione che le cambia la vita riguardo alla sua dipendenza dalle droghe. Silver e Teddy iniziano a legare sulle loro esperienze comuni della morte delle loro madri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iWQaDXrklj4qpr3unIH27tU03TD.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 12,
+      "title": "Racconti d'inverno",
+      "overview": "Navid, pensando che Jasper lo abbia spinto giù dalle scale, chiede ad Adrianna di aiutarlo a rivelare Jasper per quello che è. Annie viene confrontata dai suoi amici su Jasper e il suo spaccio di droga, ma quando lei gliene parla, lui le dice che sa del suo coinvolgimento nell'incidente stradale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yHeMEwbtA9KWFxz8S4cGhCTJdFc.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 13,
+      "title": "Malintesi",
+      "overview": "Naomi torna dalla sua vacanza a Saint Barts entusiasta di passare del tempo con Liam, il che porta i due ad avvicinarsi sulla sua barca appena costruita. Adrianna e Gia legano durante un incontro degli alcolisti anonimi e stabiliscono un sistema di supporto reciproco che porta le due a scambiarsi un bacio al Beach Club.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/692zpWeyvduotJZiOIK028KbWeJ.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 14,
+      "title": "Guerra tra donne",
+      "overview": "Naomi chiede l'aiuto di Ivy per ridurre l'imbarazzo con Liam e i tre decidono di fare un'escursione, una cosa che Naomi non ha mai fatto. Naomi scopre i secondi fini di Ivy e la affronta spingendole la faccia nella sabbia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kjMSO2xvkYjF8Yiaxc9aEOH9JRK.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 15,
+      "title": "Siamo solo all'inizio",
+      "overview": "Gia incoraggia Adrianna a fare un'audizione per una nuova band e ammette di avere una cotta per Adrianna. La madre naturale di Dixon, Dana, arriva per una visita a sorpresa e cerca di sviluppare una relazione con suo figlio. Silver e Teddy vanno al loro primo appuntamento ufficiale ma Silver trova difficile accettare il passato da playboy di Teddy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zbr5sPjueun1Hlozzxql6ipaoFU.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 16,
+      "title": "Risvolti imprevisti",
+      "overview": "Naomi si scontra immediatamente con il nuovo supervisore del Blaze, il professor Cannon, e viene rimproverata di fronte ai suoi compagni. Dopo non essere riuscita a convincere Navid a sostenere la sua opinione, Naomi decide di dire una piccola bugia che le sfugge ben presto di mano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7uJtVPbHJyEhyFv139QlphbHefO.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 17,
+      "title": "Il gioco delle coppie",
+      "overview": "Annie cerca di accettare la decisione di Jasper. Spinti dalla gelosia, Dixon e Ivy decidono di andare a un finto appuntamento. Adrianna e Gia ufficializzano la loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fXcY6waiuaCuze2KlPSe7d7XyY8.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 18,
+      "title": "Un'altra possibilità",
+      "overview": "La piccola bugia innocente di Naomi diventa un argomento chiacchierato a scuola e, quando è costretta a testimoniare di fronte al consiglio scolastico, sgancia una bomba che nessuno si aspettava. Annie è finalmente in grado di lasciarsi alle spalle la sua relazione con Jasper, ma quando lei e Silver passano inavvertitamente sulla scena del suo incidente, il senso di colpa torna a tormentarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wYLIdcaTVThJAi25zvHJ4LNGtjX.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 19,
+      "title": "Esami finali",
+      "overview": "Come risultato dell'aver falsamente accusato il suo supervisore di molestie sessuali, Naomi è ora tenuta a completare lavori socialmente utili e si scusa pubblicamente con i suoi compagni per i problemi che ha causato. Mentre il gruppo si prepara per gli esami SAT, Silver si mostra in disaccordo con la decisione di Teddy di saltare il college per concentrarsi sulla sua carriera da tennista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u5pEb3K9oyuZU5gCRAkgUifbII1.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 20,
+      "title": "Metti una sera a cena",
+      "overview": "Adrianna fatica a scrivere una nuova canzone per Laurel e si rivolge a Navid per un sostegno, costringendo Navid a rendersi conto di provare ancora dei sentimenti per lei. Adrianna registra un duetto con Javier Luna, un giovane e famoso cantante pop, che la conquista rapidamente con il suo fascino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g4QCrzr7BN8LYvKJyAWhPcKaLrc.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 21,
+      "title": "Javianna",
+      "overview": "La nuova storia d'amore di Adrianna con la pop star Javier continua a crescere, mentre Navid cerca di trovare il coraggio per dirle cosa prova. Jen ha preso il controllo delle finanze di Naomi e la mette sotto stretto regime, provocando un immediato tracollo di Naomi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ek5j264UfVC7FxBkF3vriUmY0eD.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 22,
+      "title": "Confessioni",
+      "overview": "Teddy cerca di vendicarsi dopo aver saputo che Spence ha cercato di corrompere Silver. Liam ed Annie condividono i loro segreti più oscuri. Ryan riceve un pacco misterioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/65jyvc3FjfE3bHDTVZg7dzV9gk2.jpg",
+      "runtime": 40
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Ultimo anno",
+      "overview": "Nella prima puntata della terza stagione, Beverly Hills è scossa da un terremoto. Naomi ha passato l'estate ad affrontare le conseguenze del suo stupro da parte del professor Cannon, Annie e Dixon stanno affrontando l'assenza del padre, mentre Debbie cerca di tenere insieme la famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vdZnqV3Jqt6z49XowXjJlhpr4SN.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Eredità",
+      "overview": "Naomi scopre che ora può accedere ai soldi del suo fondo fiduciario, così decide di organizzare una gigantesca festa di compleanno dove gli Honey Brothers si esibiscono in alcune canzoni. Dixon, Navid e Liam decidono di portare Oscar fuori per una notte in città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ttaLVTwNepIHbXPHBevAEZHmpUY.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Fra dieci anni",
+      "overview": "Naomi ha continui flashback del suo stupro e comincia a prendere dei sonniferi per poter dormire la notte. Il professor Cannon invita Silver nel suo appartamento per guardare il suo nuovo documentario e le mette qualcosa nel bicchiere di nascosto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3eNA21RJNJd05DGWh9ZWuzu8zoY.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "L'asta degli scapoli",
+      "overview": "Silver pianifica un evento di beneficenza per la consapevolezza del cancro in onore di sua madre e arruola l'aiuto di Navid, Dixon, Liam e Teddy per partecipare a un'asta di scapoli. Ian, uno studente di teatro al West Bev, viene coinvolto per aiutare a coreografare un numero di danza per l'asta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mmdEUra7kSXq3dvhF5uk4MyUjPB.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Trappola per Cannon",
+      "overview": "Silver, Naomi e Adrianna elaborano un piano per sedurre il professor Cannon e dimostrare che ha violentato Naomi, ma sottovalutano la sua capacità di controllare la situazione. Teddy e Ian sono costretti a fare lavori manuali come punizione per aver litigato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/axopbIgfHHRWaVCqtNTFqc0HzY2.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Alta tensione a Beverly Hills",
+      "overview": "I neogenitori Jen e Ryan vengono a sapere dello stupro di Naomi e Jen decide di prendere in mano la situazione. Ryan incoraggia Naomi a farsi avanti anche se il proprio lavoro potrebbe essere in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/29T1WwXrh26yCKdwZjdiI10nLJT.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 7,
+      "title": "Premi e contropremi",
+      "overview": "Ryan incoraggia Naomi a sporgere denuncia contro il professor Cannon e si prepara alle conseguenze. Oscar decide di mettere gli occhi su Naomi e, senza saperlo, la aiuta nella causa contro Cannon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fCugWa0Yd4K9EtLCY4pMabPnO6o.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 8,
+      "title": "Mamma carissima",
+      "overview": "Adrianna deve ritirare l'invito a Navid alla festa per la prima della sua rivista, dopo che Victor ha organizzato che lei vada con Joe Jonas per migliorare la sua immagine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dr1nVwTBgIorR3HBJY6edefelOT.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 9,
+      "title": "La cicatrice",
+      "overview": "Teddy comincia a sentirsi più a suo agio nella propria pelle e decide di visitare un bar a West Hollywood dove presto si rende conto di aver dimenticato il suo portafoglio ed è costretto a rivolgersi a Ian per aiuto. Annie è pronta a portare la sua relazione con Charlieto al livello successivo ma è mortificata quando i suoi amici la vedono in lingerie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kUoVMZTqtg8cEulujPAdFeHSFaY.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 10,
+      "title": "Festa hawaiana",
+      "overview": "Teddy e Ian si baciano. Naomi si tuffa di nuovo nel mondo degli appuntamenti quando nota Zach, uno degli amici surfisti sexy di Ivy, e cerca di impressionarlo fingendo di saper usare una tavola da surf.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2yKQO1Aa5JyRxFgnwjo3K0WuqyB.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 11,
+      "title": "Follie natalizie",
+      "overview": "Adrianna affitta una villa e decide di organizzare una festa di inaugurazione della casa con tanto di pista di pattinaggio sul ghiaccio ed elfi. Tutto va alla grande nel mondo di Adrianna fino a quando Victor decide di rivelare i segreti della ragazza ai media.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vytQCEYWafwEDXTJYyIe6zsPiGY.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 12,
+      "title": "Bugiardi",
+      "overview": "Naomi viene presa in ostaggio in casa sua da un Cannon che ha perso il controllo, il quale attira anche Silver nella situazione. Emily, la cugina di Annie e Dixon dal Kansas, arriva in città per una visita prolungata, ma dà subito sui nervi ad Annie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/taRYqO1dtnREcAX1P4voEK9Uljn.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 13,
+      "title": "Week-end bollente",
+      "overview": "Naomi, Adrianna, Silver ed Annie decidono di passare un fine settimana tra ragazze e di andare a un ritiro di yoga a Ojai. Annie cerca di essere una buona cugina e invita Emily per il fine settimana, ma la confronta sul fatto di essere una guastafeste durante il viaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/arm7Qfc1G66o8mAQdxGEK9woDi0.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 14,
+      "title": "Allo scoperto",
+      "overview": "Tutto cambia per Navid quando viene a sapere come Adrianna ha usato il bambino che ha dato in adozione. Adrianna chiede sostegno a Silver e fa una scoperta scioccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8xbOqdR4qoJLkcDezjHPdI70pTJ.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 15,
+      "title": "La rivincita",
+      "overview": "Navid e Dixon convincono un produttore musicale a girare un videoclip negli Shirazi Studios. I sospetti di Adrianna vengono confermati e lei racconta a Silver il suo piano per vendicarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vKjm5upEaBLMKNplK9saggCVKBi.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 16,
+      "title": "Amicizie in crisi",
+      "overview": "Tornata ai suoi vecchi trucchi, Emily manda all'aria lo stage di Annie al teatro e la relazione di Annie. Silver convince Navid a firmare la liberatoria per il reality show di Adrianna per aiutarla a distrarsi e portarla fuori strada.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nW0RZoY9GutJaVD3LvGhHygI4AL.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 17,
+      "title": "Tradimenti e vendette",
+      "overview": "Dixon e Navid formalizzano la loro collaborazione e un incontro casuale con Snoop Dogg potrebbe significare buone notizie per gli Shirazi Studios. Naomi cerca di impressionare Max mettendosi un costume da Avatar, ma non ottiene la reazione desiderata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hBxzyyGF3LBBYqITy42U1cFV4UU.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 18,
+      "title": "L'asino incantato",
+      "overview": "Quando il gruppo decide di fare una vacanza in Messico per prendersi una meritata pausa, scoppia il caos. Naomi porta con sé la sua cotta Max, con la scusa che ha bisogno di ripetizioni extra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/48DAeeN4x5TtLcc4jAB8JQybd6.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 19,
+      "title": "Piccoli segreti",
+      "overview": "Naomi, stufa di nascondere la sua relazione con Max e temendo che lui possa tradirla, lo segue a un evento di decathlon accademico per affrontarlo. Silver comincia a comportarsi in modo strano, cosa che preoccupa Navid e segretamente piace ad Adrianna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hc5QtyZ9BbwSJJ7vq5g9L2ZbbxW.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 20,
+      "title": "Donne al limite",
+      "overview": "Annie convince Marla a partecipare alla prima cinematografica di Hollywood di uno dei vecchi film di Marla, mentre Ryan riceve una visita inaspettata e Teddy coglie Marco in una bugia e comincia a chiedersi se lo stia tradendo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jlE5Y3S2oBqZoj5rKONNL18uw0D.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 21,
+      "title": "Il ballo prima della tempesta",
+      "overview": "Mentre il gruppo si prepara per il ballo di fine anno, Dixon ed Annie scoprono delle notizie devastanti sul loro futuro, mentre Ivy viene a sapere che la salute di Raj ha preso una brutta piega. Mentre Silver è in ospedale, Adrianna cerca di riprendere la sua storia d'amore con Navid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bc6vBVrgDL59Hj4gZ2xMePku8dL.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 22,
+      "title": "Brindiamo al futuro!",
+      "overview": "Naomi prende una decisione che potrebbe avere un impatto sul suo futuro. Liam fa una rivelazione ad Annie. Ryan chiede a Debbie di trasferirsi a Parigi. Adrianna viene allontanata dopo che il suo piano diventa noto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xnrVZFa7byVlbzJZtFSe8azONLq.jpg",
+      "runtime": 40
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Tutto in fumo",
+      "overview": "Nella prima puntata della quarta stagione, il gruppo di Beverly Hills si è diplomato al liceo. Naomi scopre che al college non ha lo status che aveva al liceo. Annie riceve delle notizie inaspettate che la trattengono in città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9JQDtCPtl9QqsRwCmqXfGR5onN2.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Ora di punta",
+      "overview": "Nel tentativo di riottenere il suo rango, Naomi si precipita in una popolare confraternita femminile, dove, insieme ad Annie, si sottopone ai giochi della confraternita. Annie scopre un segreto scioccante sul nuovo ragazzo Jeremy che potrebbe influenzare il proprio futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uu2ZYIpTcFSzyYGXCLB08vxGZzx.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Tragedia greca",
+      "overview": "Dopo essersi fatta nemica Holly, la presidente della confraternita, Naomi trova degli insoliti alleati che la aiutano a vendicarsi. Annie, a corto di soldi per le spese della confraternita, deve trovare un modo veloce per trovare denaro. Liam e Jane si avvicinano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5XDK3MPVl5QnPmk0VDr5gyMZCUV.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Che i giochi comincino",
+      "overview": "Dixon si sente sotto pressione per creare una nuova canzone. Naomi avrà bisogno dell'aiuto di Austin. Silver cerca di promuovere il bar di Liam. Ivy si sente combattuta tra Raj e i suoi amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o3gdDmEEYqaOr7jyuicgMQY45QN.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Tempo di elezioni",
+      "overview": "L'eccessivo interesse di Austin nei confronti di Naomi la fa rimanere fuori dalla sua stessa festa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTYJCAdMTZZ8wO5SJSqw56dIHMd.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "Il beneficio del dubbio",
+      "overview": "Naomi si scopre gelosa della partner di Austin in un talent show, organizzato con lo scopo di raccogliere fondi per il trattamento sperimentale del cancro di Raj.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zBqfFpDq6qErln4HT2PuuDplbG.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 7,
+      "title": "È tutta una farsa",
+      "overview": "A Liam viene offerto un contratto da modello mentre Naomi e Holly si scontrano per una festa in maschera alla CU. Annie ha dei dubbi sulla sua relazione con Patrick.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/caB82q6Z2mQyfBzxKyxaSRsjkwF.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 8,
+      "title": "Las vegas magari?",
+      "overview": "Naomi sorprende Austin a Las Vegas quando si presenta per il suo compleanno, insieme al resto del gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qIaEhEKQuu6VhEgXsNrcbqgj428.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 9,
+      "title": "Un migliaio di parole",
+      "overview": "Annie e Patrick non sono d'accordo sulla possibilità che lui veda altre donne quando è fuori città, finché Annie ha bisogno di soldi per pagare la riabilitazione di Dixon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vRfVkbsrP3gMhHdCJ5Hl92KUqml.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 10,
+      "title": "Il ringraziamento",
+      "overview": "Dixon torna dalla riabilitazione ed Annie gli consiglia di mentire su dove è stato. Liam organizza la cena del ringraziamento a casa di Naomi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p131YhthJVuqyNnY9Bk6nbAsvFQ.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 11,
+      "title": "Passerelle infuocate",
+      "overview": "Il compagno di stanza di Dixon dalla clinica si presenta ed Ade teme che possa causargli una ricaduta. Naomi e Holly competono in una gara di moda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5BRlWOTswFz1wfIDl95TXuFXhrr.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 12,
+      "title": "Chiarimenti",
+      "overview": "La madre di Holly, Rachel, assume Naomi come sua nuova stagista. Annie si introduce nell'appartamento di Jeremy per recuperare la collana di Marla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bYZmrRaFFI7UIixBoVYvPUeDmhH.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 13,
+      "title": "Voltare pagina",
+      "overview": "Annie torna a casa da Parigi e scopre che Liam è pronto ad andare avanti con la sua vita e a frequentare Vanessa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7aWruY5g7qDSMZyrK7HjAyokVja.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 14,
+      "title": "La mia migliore arcinemica",
+      "overview": "Annie costringe Vanessa a dire la verità a Liam. Il nuovo ragazzo di Silver le chiede di trasferirsi a New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qyP8poZmbqU2XRxj9JpC4BHhpJW.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 15,
+      "title": "Fiducia, verità e traffico",
+      "overview": "Liam chiede a Naomi di supervisionare le spese di Vanessa per la grande festa del suo bar. Dixon è sospettato per l'incendio che ha bruciato la casa della confraternita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/irh43hc1XyohUfZtG4kDe7eX3qI.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 16,
+      "title": "Nessuna buona azione",
+      "overview": "L'agente di Liam si licenzia dopo che Vanessa si intromette. Annie cerca di aiutare Naomi a riallacciare i rapporti con Navid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ykKo5Gu0FFEyTDC56cHUfLOgdRG.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 17,
+      "title": "Cogli l'attimo",
+      "overview": "La sorella di Naomi, a caccia di soldi, si presenta per una visita a sorpresa, mentre Adriana e Dixon si contendono l'attenzione di un produttore per un nuovo film.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gVmENiTHgvr4mw8CZZpO9aRewJc.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 18,
+      "title": "La profezia",
+      "overview": "Naomi e la sorella si contendono le attenzioni di un nuovo uomo, mentre la performance di Dixon al Desert Valley porta a un'offerta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lRi0MXG1LjUCExbopKXU7aX40xF.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 19,
+      "title": "Questioni di cuore",
+      "overview": "Il collasso di Dixon a causa dello stress provoca una diagnosi che potrebbe stravolgere la sua carriera, mentre Silver affronta la propria emergenza medica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nTZ2v5EPyMsLX24TcJgEgXZ6NIA.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 20,
+      "title": "L'ultimo saluto",
+      "overview": "Naomi è sul punto di offrire il suo cuore a PJ quando scopre che lui potrebbe nascondere altre intenzioni nella loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/djqcfXQWDDgazRsRihRZ4Zt0EVZ.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 21,
+      "title": "Sposa e pregiudizio",
+      "overview": "Sono tutti preoccupati che Naomi abbia fretta di sposarsi mentre Austin torna a Los Angeles.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a0n7KvU7U6BrXHOzeEB6bVt2x2C.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 22,
+      "title": "Vero amore",
+      "overview": "Diego fa evadere Ivy dall'ospedale psichiatrico, ma vengono arrestati. Navid confronta Liam riguardo a Silver.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2VlmDz2tlmd4JMrkjnPSFvQ4wmY.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 23,
+      "title": "Racconto di due parti",
+      "overview": "Una riluttante Naomi cerca di sabotare l'addio al nubilato che deve tenere per Madison, la fidanzata di Max. La cotta d'infanzia di Madison, Nick Carter, fa una comparsa a sorpresa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A3xU1c3tBuNed31S4gagdMQKvxS.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 24,
+      "title": "Ultima chance",
+      "overview": "Naomi sconvolge tutti quando annuncia che non potrà supervisionare il matrimonio di Max (guest star Josh Zuckerman) perché ha accettato un lavoro a New York e dovrà partire immediatamente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/PEwUBcBPByCVXvRH146vniPBoH.jpg",
+      "runtime": 40
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Finché morte non ci separi",
+      "overview": "Naomi e Max fanno grandi piani che però falliscono miseramente quando entrambi vengono arrestati e finiscono in prigione. Liam è costretto a mettere in vendita l'Offshore per pagare Vanessa e rilevare la sua quota di 200.000 dollari nel contratto cinematografico di Liam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/odg7ggOZsAa6bFRKeU9seZBlwwb.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Legittimo matrimonio",
+      "overview": "I piani per la luna di miele di Naomi e Max vengono sospesi dopo che Alec informa Max che il suo matrimonio ha causato un problema con le pubbliche relazioni e ha causato un abbassamento delle quotazioni della loro società.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dFxHhBgcR0HQ3gvMIp4BUARbwCs.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Il miglior amico",
+      "overview": "Silver deve ancora fissare il suo appuntamento per l'inseminazione e si preoccupa di non essere più attraente dopo aver subito gli interventi preventivi. Adrianna incoraggia Silver a concedersi una giornata di divertimento irresponsabile, facendo tutte le cose che non potrà fare una volta diventata madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eSrwxvcKg8kmktWc3iYMJjuvYSn.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Natura selvaggia",
+      "overview": "Naomi pianifica una fuga romantica con Max, con l'intenzione di rivelare che Alec l'ha baciata. Nel frattempo, Silver scopre che le foto di nudo del suo servizio fotografico sono state pubblicate su internet.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lW21nyEHoGa8PwwIZyYLqIIvxl5.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 5,
+      "title": "Dall'odio all'amore",
+      "overview": "Mentre Dixon continua a riprendersi, Adrianna confida ad Annie che lei e Dixon stanno avendo problemi di intimità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/75ImGwfQEWjY8lPeBCrMKkYfNYW.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "La convention",
+      "overview": "Liam e Lindsey tengono nascosta la loro relazione, ma quando la vena di gelosia di Navid ha la meglio su di lui, fa in modo che il video porno di Liam e Lindsey sia proiettato al posto della prima del film di Liam al Phenomi-con.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ib1drtJk0Y5vC849k3dT1MVPNYO.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 7,
+      "title": "99 problemi",
+      "overview": "Quando Adrianna apre all'Hollywood Bowl per un artista principale, Dixon decide di farle un regalo per festeggiare. Sospettando che lui possa chiederle di sposarlo, Silver convince Ade a confessare la sua relazione con Taylor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/59CFjgqTt1eCoYnIKZsaAiDS0Np.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 8,
+      "title": "902-100",
+      "overview": "Naomi organizza un elaborato spettacolo di lingerie alla Playboy Mansion nel tentativo di guadagnare lo status di membro con il gruppo elitario di ex alunne del West Beverly.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5qKpTlL0HIW6x6mogSgMHTUkfRI.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 9,
+      "title": "Solo per amore",
+      "overview": "Quando Alex contatta Max per formare una nuova compagnia con lui, Naomi interviene cercando di convincere Bryce a riassumere Max nella sua azienda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7X7zeTPkKpmGlh6HfbuaMC7IgfD.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 10,
+      "title": "Miseramente insieme",
+      "overview": "Annie e Vanessa cercano Liam, dopo aver scoperto che Ashley si fingeva la sua guardia del corpo ingaggiata dallo studio. Avendo bisogno di una pausa, Naomi parte per un viaggio con Adriana, per poi farsi rubare la fede nuziale. Nel frattempo, Dixon fallisce nel convincere Megan di aver dimenticato Adriana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2us22zwprNWucsgDwUwDEgh73ur.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 11,
+      "title": "Tra sogno e realtà",
+      "overview": "Annie sperimenta una realtà alternativa su come sarebbe stata la sua vita se fosse rimasta in Kansas, compreso l'essere fidanzata con il suo ragazzo del liceo. Nel mondo alternativo, Dixon diventa un artista hip hop di grande successo che non ha più contatti con la sua famiglia, mentre Adrianna è un'attrice fallita e la cattiva ragazza di Hollywood.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xZ3PakEUnUIQWdy7b3YCxkYhrTa.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 12,
+      "title": "Addii",
+      "overview": "Naomi e Max vedono un consulente matrimoniale per decidere se rimanere insieme, mentre Teddy dice a Silver che non rovinerà la sua chance di avere un bambino se accetta delle condizioni. Navid usa la fama di Liam per entrare in un'elitaria società segreta ed Annie si affretta a confessare a Riley i suoi veri sentimenti prima che lui si sottoponga a un intervento chirurgico sperimentale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hTpTfEvK3pcEO965BCbhxhnllNx.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 13,
+      "title": "Chiarezza",
+      "overview": "Naomi e Max organizzano una partita di calcio di beneficenza che riaccende vecchi sentimenti, mentre Navid spinge Liam a continuare i combattimenti clandestini. Adrianna sabota intenzionalmente una performance in modo che Dixon la liberi dal suo contratto, e il blog di Annie ottiene l'attenzione di un editore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hItpd3zeDBRI5Z18POM3oZaikEz.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 14,
+      "title": "Il fratellastro",
+      "overview": "Liam presenta alcuni sintomi di disturbo post traumatico da stress mentre si prepara a testimoniare contro Ashley. Nel frattempo, Annie è furiosa quando Naomi rintraccia il loro fratellastro Mark, uno chef con un furgone di cibo gourmet. Wolfgang Puck ha un cameo come giudice in una gara di cucina. Silver è prepotente con la sua surrogata Michaela, che Dixon scopre avere straordinarie doti canore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ESuwhPGrgweOmaekT6x5ODc8DP.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 15,
+      "title": "Sogni da realizzare",
+      "overview": "Annie si rende conto che potrebbe provare ancora qualcosa per Liam. Naomi decide di aprire un ristorante con il suo fratellastro Mark, mentre Dixon ingaggia Michaela per esibirsi all'inaugurazione, all'insaputa di Silver. Annie si sente confusa circa i nuovi sentimenti riemersi per Liam e Navid accetta di accompagnare la fidanzata di Campbell a un evento, ma scopre che Campbell la tradisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b7RAYzrr225Yx1DCWowe5gfMt1M.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 16,
+      "title": "Surf festival",
+      "overview": "Liam mischia gli affari con il piacere e i risultati sono disastrosi. Liam decide di aprire il suo negozio di tavole da surf personalizzate per donne, ma le cose si complicano quando diventa romanticamente coinvolto con il suo primo investitore. Naomi cerca di convincere Mark a rimanere a Los Angeles dopo che lui riceve un'offerta per diventare capo chef in un ristorante di New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ig9FstFnq0j9Ek3OFsx5fZnCS0L.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 17,
+      "title": "La notte dei misteri",
+      "overview": "Naomi incontra il magnate emergente Jordan Welland, che la assume per organizzare eventi per il suo impero mediatico. Annie, Adrianna e Silver organizzano una serata tra ragazze per Naomi, che finisce in maniera disastrosa. Dixon prova dei sentimenti per Michaela. Liam scopre che la Cronus vuole incolpare Navid per il giro di imbrogli ed è costretto a stringere amicizia per ripulire il suo nome.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iIRcL7APtc0xtELJ7daQE8MlCjq.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 18,
+      "title": "Il ritratto dell'artista",
+      "overview": "Jordan chiede a Naomi di organizzare una festa di lancio per l'ultimo scrittore di successo, noto come Autore X, costringendo Annie ad ammettere che lei è Autore X. Silver teme che Adrianna non sia d'accordo che lei stia uscendo con Mark. Nel frattempo, Dixon scopre che Michaela prova qualcosa per Navid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d5m5P0qvDozZWt9IXnj6qs6Xqaw.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 19,
+      "title": "Rivelazioni",
+      "overview": "Liam e Navid, per far diventare la giovane surfista Cassie loro prima atleta sponsorizzata, chiedono al suo musicista preferito Olly Murs di esibirsi in una performance speciale. Naomi va a New York per fare una buona impressione su Cheryl, la madre di Jordan, con disastrose conseguenze. Annie decide di dichiarare pubblicamente che il suo romanzo è finzione, ma Dixon la convince a dire la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qG98iMfFvAzRMl9xNsshieDoYZ3.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 20,
+      "title": "Il processo",
+      "overview": "Annie deve affrontare le conseguenze del suo libro. Jordan chiede un favore a sua madre per aiutare Mark, ma in cambio deve porre fine alla relazione con Naomi. Annie affronta il tradimento provato da Liam per essere apparso nel suo libro e Michaela sorprende Navid durante un momento di intimità con Adrianna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mBvUIBsgqzyaxzNCeajH8w6NbAs.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 21,
+      "title": "Scandalo regale",
+      "overview": "Elizabeth, la sorella di Jordan, si mette nei guai con un reale fuori controllo e Naomi la aiuta, prendendosi la colpa per proteggere la sua reputazione. Silver viene chiamata dal suo medico per i risultati di alcuni test. Annie decide di dimenticare Liam, andando a Parigi per il tour del libro. Intanto, Adrianna si esibisce dopo i Fall Out Boy in un grande evento, ma il concerto finisce nel caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5VGk65rFPNS6CYMeaF7FVoOjoly.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 22,
+      "title": "Lieto fine",
+      "overview": "In un addio memorabile, il nostro gruppo preferito di Beverly Hills si riunirà di nuovo dopo un evento traumatico che farà loro capire l'importanza delle loro amicizie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tXvI6zizPrHabNNRTFSLJL9zK36.jpg",
+      "runtime": 40
+    }
+  ]
+}

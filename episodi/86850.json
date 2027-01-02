@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Le regole della bestia",
+      "overview": "Una suora inconsueta aiuta un avvocato tormentato a ricostruire i dettagli del suo fatale viaggio di lavoro al castello del conte Dracula.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5OdnfJ7RGUIMEPZjPlQEmwsavCu.jpg",
+      "runtime": 90
+    },
+    {
+      "episode_number": 2,
+      "title": "Veliero di sangue",
+      "overview": "Una nave diretta in Inghilterra vira verso un terribile destino orchestrato da un tenebroso passeggero. Ma presto Dracula trova un ostacolo sul suo cammino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m4rHDK32dh3jKwTzci8Ymhn0rGv.jpg",
+      "runtime": 90
+    },
+    {
+      "episode_number": 3,
+      "title": "La bussola oscura",
+      "overview": "Dracula si sveglia in una terra estranea. Mentre riprende le antiche abitudini in nuove circostanze, trova una sposa attraente e una sfida spaventosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pf0PbgjYWsU9BAF5evMkieJEEh.jpg",
+      "runtime": 90
+    }
+  ]
+}

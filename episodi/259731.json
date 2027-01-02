@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "La giornalista televisiva Anna torna nella sua cittadina della Georgia per seguire un caso di omicidio di cui l'ex marito Jack è l'investigatore principale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fJjdHdLMdx9hM20hQU5XAHMtpvY.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Jack e Priya cercano di smontare l'alibi del sospettato principale. Anna torna nella sua vecchia scuola per un'intervista difficile con un'ex compagna di classe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dTYoHapJoPmAYYfA6vXEHuTcTEE.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Anna coglie l'opportunità di tornare a condurre il telegiornale. Zoe affronta Jack riguardo ai segreti che nasconde. Il peggioramento di Alice porta a conversazioni difficili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sfxcPyZzPEpZLAI9tiN2P6te2qd.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Jack fatica a calmare gli animi durante un infuocato incontro pubblico. I sospetti di Priya raggiungono il punto di rottura. Anna è tormentata da ricordi dolorosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2fJzyBF7QFJFMVI9XT7fw2Tv9Vt.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Jack è messo alle strette e diventa sempre più instabile. Anna si trova a dover rispondere ad alcune domande in un'intervista. Il passato di Richard viene alla luce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a5Yw9mxR4ex2yjHLelS1jEQnYYt.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Il caso volge al termine e Jack e Anna devono fare i conti con i peccati del passato e le dure conseguenze nel presente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iw6hFVQ8ItYOGS4excmauXnyEI5.jpg",
+      "runtime": 40
+    }
+  ]
+}

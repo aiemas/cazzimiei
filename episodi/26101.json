@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'omicidio",
+      "overview": "Due ex allieve si lanciano in un'ostinata indagine sul caso irrisolto di suor Catherine Cesnik, una religiosa trucidata nel 1969 a Baltimora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vxSDqKEkExIc3cXbSVkpgx4iQ4L.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "La scuola",
+      "overview": "Le sopravvissute, ormai adulte, descrivono gli abusi sessuali perpetrati da un sacerdote e come le sue azioni potrebbero aver portato all'omicidio di suor Catherine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fxwhkN7acKT37KpF6sulkfgg2kq.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "La rivelazione",
+      "overview": "Nel 1992 una sopravvissuta trova la forza di affrontare il suo dolore e di svelare una terribile minaccia che l'aveva spaventata, costringendola al silenzio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8izBQX90an1LCGEmhAr0f5s82E5.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 4,
+      "title": "La sepoltura",
+      "overview": "Nel 1994 due ex studentesse denunciano il prete sotto accusa. Devono però affrontare le intimidazioni e la strenua resistenza dell'arcidiocesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/su5vxzgCvA7f7QFQ3Wi3BVToYiL.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 5,
+      "title": "I sospetti",
+      "overview": "Una pagina web dedicata raccoglie racconti che indirizzano le indagini verso altri due uomini che potrebbero essere coinvolti nell'omicidio di suor Catherine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a9I6CupPQaDB4wz8JoB8rAZPRKG.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "La rete",
+      "overview": "La sorella minore di Catherine si unisce alla causa e il gruppo cerca di ottenere risposte precise dalle autorità e da ulteriori possibili sospetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jk501A706pd9RrGqof0qAH8JJtY.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 7,
+      "title": "La conclusione",
+      "overview": "I sopravvissuti e i parenti delle vittime cercano un po' di pace, ma devono affrontare una burocrazia frustrante e una battaglia legislativa contro la loro arcidiocesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eXUf5tPKEEj4qibqSQ3ETrygnCK.jpg",
+      "runtime": 66
+    }
+  ]
+}

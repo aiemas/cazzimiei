@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Dopo un tentativo di fuga, Òlòtūré si trova nel mezzo di una guerra tra gang. Beauty tenta disperatamente di tornare a casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e3x6ATLo4yfu4nRiKghhoLH0Hf6.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Non più sotto copertura, Òlòtūré si affida a una comunità locale. Quando la sua vita va in frantumi, Beauty cade nelle mani di un vecchio nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Q0SLw7ljh3KSKTJLY1ZEijIz3z.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Òlòtūré prosegue il suo viaggio tra nuove minacce, ma l'unico modo per uscirne è attraverso un deserto pieno di pericoli oltre il quale l'attende un destino incerto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/swoXKyMs1bbkzJaQQvrLmzRT7Tb.jpg",
+      "runtime": 40
+    }
+  ]
+}

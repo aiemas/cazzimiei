@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Scomparsa a Los Angeles",
+      "overview": "L'ormai decaduto Cecil Hotel fa da terrificante sfondo alla storia della sparizione di Elisa Lam. Le ultime immagini girate in un ascensore scatenano una caccia virale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ApFcj9r8nnR48un4DZv25mxSjKf.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "I segreti del Cecil Hotel",
+      "overview": "Detective improvvisati sul web analizzano i post di Elisa sui social media, ma una macabra scoperta cambia tutto nell'hotel noto come il nascondiglio del Night Stalker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4zQfAFoLbTKPzyC3pzExBlbRtUJ.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Nella tana del Bianconiglio",
+      "overview": "Il mistero si infittisce: che sia stato un crimine? Orde di appassionati arrivano al Cecil per cercare di risolvere il mistero ritrovandosi in un vortice di complotti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bmocyaxhgRjYliBj8WiFeX5V5H5.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "La dura verità",
+      "overview": "Arriva l'attesa autopsia, ma non riesce a fugare i sospetti. Oggi un'improbabile vittima parla, mentre gli esperti dicono la loro sui misteri irrisolti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pUHfxcQOUTUSVq0MyD0WmPeCXYS.jpg",
+      "runtime": 54
+    }
+  ]
+}

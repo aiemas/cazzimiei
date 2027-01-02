@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La razza superiore",
+      "overview": "1939-1940: la Germania ha già annesso Austria e Cecoslovacchia, ma l'effettivo scoppio della Seconda guerra mondiale avviene con l'invasione della Polonia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b143eV3hcy7URrUNOeTy0YJTAAc.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "Dominio mondiale",
+      "overview": "1941: la guerra si intensifica e le potenze dell'Asse sembrano inarrestabili. Hitler invia truppe al confine sovietico per lanciare l'Operazione Barbarossa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9KUnVMawH3bazMriwNh7mvRHhWA.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Punto di svolta",
+      "overview": "1942: la guerra coinvolge il mondo intero e i tedeschi stanno vincendo, ma la situazione comincia lentamente a cambiare dopo la Battaglia di Stalingrado.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f4uCjduZRoxXC9ZIxtmn7OVPHaw.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Fortezza Europa",
+      "overview": "1943: gli Alleati cambiano tattica e si avventurano in territorio nemico, ma nonostante i pesanti bombardamenti faticano a prendere piede nella \"Fortezza Europa\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cyAjG5B5KHmh1fcFTUEfu9kKtxL.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Invasione",
+      "overview": "1944: gli Alleati sanno di non avere altra scelta che invadere l'Europa occupata dai nazisti. Nel D-Day, 100.000 soldati attraversano la Manica per riprendersi la Francia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cV9b2dtlg61bd4LeyWEQwWHAIyZ.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 6,
+      "title": "L'ultima difesa",
+      "overview": "1945: le forze alleate hanno raggiunto Berlino, ma la Germania e il Giappone non mostrano segni di cedimento. Gli Stati Uniti danno un'ultima dimostrazione di potenza militare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/njvkRoPxvmaWzmEPDqqR92hYK8i.jpg",
+      "runtime": 56
+    }
+  ]
+}

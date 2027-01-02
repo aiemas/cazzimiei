@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Dov'è Anabel?",
+      "overview": "Una giornata normale si trasforma in un incubo quando Anabel è rapita mentre fa jogging. I rapitori contattano subito la famiglia chiedendo un riscatto esorbitante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lXw7ycqeoRvK0x9mWcBJJaKA0nq.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Prova di vita",
+      "overview": "Un'operazione di polizia fallita porta alla richiesta di una prova di vita, ma la risposta dei rapitori non fa che sollevare altre domande.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7z7UHEdd4pp8feHByNy9mvMWCTg.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Messaggio avvelenato",
+      "overview": "L'intero paese si unisce per chiedere la liberazione di Anabel. Dopo un lungo silenzio, la polizia diffonde le registrazioni delle voci dei rapitori, gettando nuova luce sul caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jUY4lus4bSvXaIelnWDaRlbvTas.jpg",
+      "runtime": 59
+    }
+  ]
+}

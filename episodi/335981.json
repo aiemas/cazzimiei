@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il primo ciak",
+      "overview": "Philomena Cunk torna agli albori del cinema, quando foto di persone nude, riprese mosse e film muti sono bastati in qualche modo a dare vita a una forma d'arte rivoluzionaria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/euXEM1hucBygh7X6QOEf1gAPuKS.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 2,
+      "title": "Il dolce suono del successo",
+      "overview": "Il cinema impara finalmente a parlare e inizia subito a diffondere la propaganda sovietica, incubi tedeschi e audaci musical hollywoodiani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vKjfSCZWV6p3d79d2GqmjHR7Uzg.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "È/Sono nata/e una/varie stella/e",
+      "overview": "Il cinema sconfigge i nazisti, sfida la TV e perfeziona l'ideale di sex symbol di Hollywood con Marilyn Monroe, o meglio \"la Marilyn Monroe della sua epoca\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/56pvDS9Gy08h6qtcIORt113tvtQ.jpg",
+      "runtime": 30
+    }
+  ]
+}

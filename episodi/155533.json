@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pilot",
+      "overview": "Il presidente Lincoln viene assassinato cinque giorni dopo la fine della guerra civile. Edwin Stanton, il suo braccio destro, si ritrova in prima linea a gestirne le conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6CAcjm6WD4KDPqY70qegc1sOncV.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Post-mortem",
+      "overview": "Di fronte a una nazione orfana di un presidente, Stanton è alle prese con funerali, sospetti e il tentativo di mettere insieme i pezzi di una più vasta cospirazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6QkGcpYzbrVeSJMW203vZsJp90U.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 3,
+      "title": "Lasciate che le pecore fuggano",
+      "overview": "La caccia all'uomo arriva in Québec, dove si ricostituisce un covo di spie confederate e di persone espatriate. Si pensa che Booth sia in clandestinità nel Maryland.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8C5qexu6glpgj92O82RD4HEgXrk.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "La linea segreta",
+      "overview": "Stanton e il detective Baker indagano sui legami tra coloro che operano nell'elite di Wall Street a Manhattan, la Confederazione e Booth.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9VXqqAP5cHOd3BCl5qV0CEaBf5w.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 5,
+      "title": "Un uomo del destino",
+      "overview": "Il presidente Johnson interferisce con i piani fondamentali di Lincoln. La salute di Stanton peggiora mentre è sempre più vicino a Booth.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oSaRpGFoX93l64iexDwBaEwDMH8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Inutile",
+      "overview": "Stanton ottiene una vittoria, ma non nel modo in cui voleva. Pianifica il processo contro coloro che cospirano, dal quale uscire vittorioso per mantenere viva l'eredità di Lincoln.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2qZzWK0teEjyJEpgGHD6cRJ4wqF.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "L'atto finale",
+      "overview": "Rischiando la sua posizione personale e professionale, Stanton mette in piedi il processo del secolo affinché venga fatta giustizia contro tutte le persone responsabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ttzXgYxeW7ZQf0nS44O6fUi2jU.jpg",
+      "runtime": 57
+    }
+  ]
+}

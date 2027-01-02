@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La città della paura",
+      "overview": "New York, 1976: una serie di sparatorie apparentemente casuali provoca il panico in città, mentre le forze dell'ordine faticano a trovare un collegamento tra le morti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uPc9PrJILh0gdMMKQuIFETX7V8c.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "In perlustrazione",
+      "overview": "Man mano che il numero delle vittime aumenta, Berkowitz diventa più audace e inizia a giocare con i media. Più tardi è rivelata l'origine del soprannome \"Figlio di Sam\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5NiVL1aIlChG1quUo2Q6GDGjPEL.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Nessuno è al sicuro",
+      "overview": "Mentre la paura della gente cresce giorno dopo giorno, la polizia è alla ricerca disperata di una pista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2AG4ZaopIblg9Vh5gCsee5AdUnY.jpg",
+      "runtime": 60
+    }
+  ]
+}

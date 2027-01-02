@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Perso/Ritrovato",
+      "overview": "Il Jedi insegue la sospettata di uno scioccante crimine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9BU5OxTFSPGEUMF7qEbU0BBrgOM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Vendetta/Giustizia",
+      "overview": "Un’assassina colpisce di nuovo, ma stavolta i Jedi tentano di catturarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ukNUswsOXC8Wfvtu5Q7kp7Knf6b.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 3,
+      "title": "Destino",
+      "overview": "Su un pianeta misterioso, ha inizio il tragico viaggio di due sorelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bvlKFXQ959hnKZZiQNsM9MydEBa.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Giorno",
+      "overview": "Soccorrendo il prossimo obiettivo, i Jedi vanno su un nuovo mondo, sulle tracce dell’assassina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ombxA88DsT1iP2xPwBYCTQsE7zR.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 5,
+      "title": "Notte",
+      "overview": "In una fitta giungla, i Jedi sono messi alla prova quando affrontano un’oscurità crescente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yciO9MBnZstxNWgWWbNztb77Z3w.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 6,
+      "title": "Insegna / Corrompi",
+      "overview": "Su un’isola remota, sorgono inquietanti domande sull’identità e sul destino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mS4HF4LYm1Gi21Tt9MLXi2mN5Nk.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 7,
+      "title": "Scelta",
+      "overview": "Un’amara verità viene rivelata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3pPhQF6IzU752V6FJMFQpJpPToL.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "La Seguace",
+      "overview": "Uno scontro e una rivelazione incombono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vL4r1s05zqL3SmHwTDGK9MKC7Vc.jpg",
+      "runtime": 49
+    }
+  ]
+}

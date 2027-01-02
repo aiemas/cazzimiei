@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Matinée",
+      "overview": "Qualcuno farà il remake di Wonder Man?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/puibHtmvOmuj6AJEOskWwkndV8Y.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 2,
+      "title": "Self-Tape",
+      "overview": "Non è mai stato così difficile fare un self-tape.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/70EKlIWAu8fWjbRufqJouHVb4Ca.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Pacoima",
+      "overview": "Le feste di compleanno sono piuttosto stressanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9WdCvYevrOCJ0BTMsEQ8Sh5pRCV.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 4,
+      "title": "Doorman",
+      "overview": "Din Don.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rP2wAtWGiRxHB3C4eM9Z1rEdIkk.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 5,
+      "title": "Il video",
+      "overview": "Assaggia un anellino. Capirai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8G11kvZAjgP9oEcIOxTg7Kjtj2H.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "Callback",
+      "overview": "Molto fico, Jake.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6VhTlCAUkHBPB6o14u4mts8GXx5.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 7,
+      "title": "Kathy Friedman",
+      "overview": "Il New York Times ci trova affascinanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oyUdIN5KAfQpvia6WYFs1TpE8Kg.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 8,
+      "title": "Yucca Valley",
+      "overview": "Non crescere i tuoi figli come cowboy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Xa7j3I4LQjkDdTEi3fmR23HKQ5.jpg",
+      "runtime": 35
+    }
+  ]
+}

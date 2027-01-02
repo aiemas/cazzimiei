@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il serial killer Simón è catturato e trasportato in un carcere psichiatrico, rovinando i programmi del direttore per la vigilia di Natale... ma questo è solo l'inizio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4xKkkmYR2y8vIwDLy41hULBd5KB.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Ruso e il suo gruppo cercano un altro modo per infiltrarsi a Baruca. I pazienti iniziano ad agitarsi e sospettano di essere tenuti all'oscuro della verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eZ9CrEQPMjRtfZRraNkKBAt3sI9.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Mentre gli aggressori continuano a lavorare sulla porta del blocco verde, Cherokee inscena una rivolta nel blocco rosso e i figli di Hugo sono presi in ostaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9fJMFQUBCxLFrz8TCfLPUvj09R0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Le vittime aumentano e le guardie sono costrette a unire le forze con i pazienti per respingere gli aggressori. Montes mette in dubbio il buon senso di Hugo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5gpNBQQyaT67BpoBJTcJKvNjD4R.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Montes e Hugo si scontrano riguardo a Simón. Manuela avanza un'accusa sorprendente contro Espada e implora Cherokee di vendicarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d3pEVkFX3Zcu7DJbc7deIIb2hKh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Poco prima che gli aggressori raggiungano il blocco rosso, Hugo compie un ultimo sforzo per difendersi e salvare la figlia rapita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oWeIq3xMCmumHR5si2v75MAFmFK.jpg",
+      "runtime": 44
+    }
+  ]
+}

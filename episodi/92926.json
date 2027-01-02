@@ -1,0 +1,55 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Edgar",
+      "overview": "Mentre il tempo stringe, gli inquirenti mettono sotto pressione un medico impassibile accusato dell'aggressione sessuale e dell'assassinio della figliastra adolescente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4F6uD8X33rvruOWWBGoFwEXnF2Z.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Stacey",
+      "overview": "Sotto lo sguardo osservatore di un collega ombroso, la squadra scopre incongruenze nella storia di una donna battagliera accusata dell'avvelenamento del cognato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qkOncddoDP6gV0cM5pdbwtVhYyd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Jay",
+      "overview": "Sulle tracce di un rimorchio abbandonato pieno d'immigrati, la squadra incalza un autista di camion, ma la pessima idea di un nuovo inquirente rischia di rovinare tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/usmKGVwqeSfOLpiLUYW9XbaLhw4.jpg",
+      "runtime": 44
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Julia",
+      "overview": "Una domenica la squadra è convocata per evitare un errore di protocollo quando l'interrogatorio con la moglie di un uomo condannato per omicidio ha una svolta inattesa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1WbGqpwAK7sRED3I69wcSHP4BG2.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Alex",
+      "overview": "Gli investigatori interrogano un arrogante uomo d'affari accusato di stupro da una sua dipendente con solo poche prove a disposizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Wi0W7twYLcKcNuNj3Pfxn0SaMC.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Danielle",
+      "overview": "La squadra usa domande sempre più incalzanti per fare breccia nella difesa serrata messa in atto dalla persona alla testa di un gruppo che smaschera molestatori online.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wZuYFsyLkMoj1siuqVtBI1c6FhL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Sandeep",
+      "overview": "Alle prese con l'astuzia di un uomo condannato per omicidio che vuole negoziare un accordo, gli investigatori chiedono aiuto a un ex collega screditato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8w7hbN0GBOBkOnFYknxQgAPm2KZ.jpg",
+      "runtime": 47
+    }
+  ]
+}

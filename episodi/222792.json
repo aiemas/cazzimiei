@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il paradiso",
+      "overview": "Nel gruppo centrale degli scimpanzé di Ngogo, il predominio del maschio alfa Jackson è in pericolo, mentre Christine si prende cura del suo secondo cucciolo appena nato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uGAMDv9xpe0CgCNho7hQahX5R6j.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Gli altri",
+      "overview": "Alcuni scimpanzé rivali del Ngogo occidentale si avventurano in un territorio conteso in cerca di frutta, cogliendo l'occasione per dare un avvertimento ai gruppi circostanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7GDOJsfjXZSDJzArXZEycXbtMmI.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "La guerra",
+      "overview": "Alcuni scimpanzé creano alleanze, mentre altri tramano ribellioni. Anni di rivalità minacciano di sfociare in violenza quando uno dei gruppi occidentali parte in avanscoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fFjB0jABY81whnoCwkXPCkCCHhk.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "La resa dei conti",
+      "overview": "Le ferite di Jackson lo lasciano alla mercé di nemici e presunti alleati mentre un temporale si abbatte su Ngogo. Che sia la fine della sua era di maschio alfa?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/46iHajMFkTF8ylXh45DBr5bloTE.jpg",
+      "runtime": 47
+    }
+  ]
+}

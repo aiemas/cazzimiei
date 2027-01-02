@@ -1,0 +1,712 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il laboratorio del dottor Bishop",
+      "overview": "Nel primo episodio, l’Agente speciale Olivia Dunham indaga su un volo internazionale fatale, e chiede aiuto al Dott. Walter Bishop e a suo figlio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8xQ53bHlFwxQ32m1ct77jcNAlh3.jpg",
+      "runtime": 82
+    },
+    {
+      "episode_number": 2,
+      "title": "La solita vecchia storia",
+      "overview": "L’improbabile trio collabora per indagare sul legame tra una gravidanza stranamente accelerata e un neonato “vecchio”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3lZHMMe2sb1lXH1j03VpYFIHJAe.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "La rete fantasma",
+      "overview": "Dopo un orribile incidente d’autobus, Olivia, Peter e Bishop scoprono un uomo che riesce ad avere visioni relative al Pattern di certi accadimenti prima che questi si verifichino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l3RXE42QRBMc9WE5ABMs1NAUSfa.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 4,
+      "title": "È arrivato",
+      "overview": "Dopo un’esplosione mortale a New York, il nostro improbabile trio indaga su uno strano cilindro trovato sulla scena, che è rimasto immune alla devastazione circostante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bfLs3moEQmjP6sDnLBqLYJD5udE.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 5,
+      "title": "Sete di potere",
+      "overview": "Quando si scopre un uomo semplice che ha la capacità di controllare l’elettricità, si verificano eventi pericolosi e il nostro improbabile trio indaga su questa stranezza super-carica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tUdpOnnJNUSYWxQSocpQ4ANGjqK.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "La cura",
+      "overview": "Quando una donna con una rara malattia provoca dolori terribili e la morte delle persone che incontra, le circostanze indicano sperimentazioni farmacologiche illecite… o cause peggiori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/38JNBgJrDebzHHOBHuuT2tJ9EBY.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Piacere, sig. Jones!",
+      "overview": "Quando uno strano parassita si attacca agli organi interni di un agente, Dunham si precipita in Germania per incontrare un prigioniero che rivela dettagli su una minaccia molto più grande.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2jiFhIKLtNLe0FeJy4jvxwFIXUg.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "L'equazione",
+      "overview": "Quando un prodigio della musica viene sequestrato, la sequenza di luci lampeggianti comparsa sul luogo del rapimento ricorda a Walter il suo compagno di stanza all’ospedale St. Claire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oE7Sg6AR8lqkxyoask96Gi2oOF2.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 9,
+      "title": "Fuga nel sogno",
+      "overview": "Durante l’indagine su un incidente sconcertante a Massive Dynamic, Olivia cerca di liberare la sua mente dalle visioni dell’Agente Scott e il passato di Peter lo persegue.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pCOb1DtR4v3HSFX6MFpLC0KUvV.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 10,
+      "title": "Al sicuro",
+      "overview": "Durante l’indagine su una serie di rapine in banca che sfuggono alle leggi della fisica, Walter si rende conto che i ladri ad alta tecnologia vogliono qualcosa che gli appartiene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m21jONsAgRMI1sL2pSInl7Rq6d8.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 11,
+      "title": "Risposte",
+      "overview": "Dopo che l’intraprendente Agente dell’FBI Loeb ha orchestrato la fuga del Sig. Jones da una prigione tedesca e il rapimento di Olivia, si presentano i segni di una minaccia più grande.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dTjZ4SsMGco3rHkItlaYkKaTBDL.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 12,
+      "title": "Strizzacervelli",
+      "overview": "Uno scienziato informatico, trasformatosi in serial killer, ha scoperto una maniera non tradizionale di uccidere le persone liquefacendo il loro cervello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7brSFfGdH6POUcxvwTOJ5gn3hxB.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 13,
+      "title": "Trasformazione",
+      "overview": "Quando un altro misterioso virus compare su un volo internazionale e lascia residui mostruosi, Peter e Olivia sono costretti a svolgere indagini sotto copertura sulla più recente minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7ZA3PcNsC4nytzVXamWbqvPEY0X.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 14,
+      "title": "Prova di abilità",
+      "overview": "Gli agenti tedeschi rivolgono domande ad Olivia quando ritorna il Sig. Jones, e viene rilasciata una tossina letale che causa la chiusura degli orifizi e la morte delle vittime senza volto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ulfxMLKWaiYw6YAjgGpEthb5yqO.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 15,
+      "title": "Empatia",
+      "overview": "La Divisione Fringe dell’FBI indaga su un ragazzo muto e misterioso che instaura un rapporto con l’Agente Olivia Dunham. Nel frattempo, ricompare un sinistro serial killer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/clOwgi78DLpgzkDBVNhyQpRTlf8.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 16,
+      "title": "Bestia in libertà",
+      "overview": "Liberata da un gruppo di animalisti, una famelica bestia creata in laboratorio attacca Charlie. Walter deve ora affrontare il suo passato e la creatura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sdiCSkkwYzAdcxNFJU3iUEuBn3t.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 17,
+      "title": "Incubi",
+      "overview": "Il Pattern assume un aspetto elettrizzante quando l’Agente Dunham non può smettere di sognare eventi violenti, che si verificano contemporaneamente nel mondo reale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yS5lPQ7yura3IR23aoipfi4O6Zx.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 18,
+      "title": "Mezzanotte",
+      "overview": "Quando si accumulano vari corpi mutilati cui sono stati aspirati i fluidi spinali, la Divisione Fringe indaga su uno scienziato possibilmente collegato al gruppo terrorista ZFT.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qcdhA2F0b4nihC0reHFFQPffQbs.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 19,
+      "title": "La strada non presa",
+      "overview": "Durante un’indagine sull’inquietante caso di una donna che sembra prendere fuoco spontaneamente, Olivia è tormentata da alcune visioni elaborate che le fanno vedere cose che non esistono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n9cWLtbyJYIkTRWre3qbqbqxOrd.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 20,
+      "title": "Uno sguardo dall'altra parte",
+      "overview": "La Divisione Fringe viene attaccata, il Sig. Jones ritorna, Walter scompare e viene finalmente introdotto lo sfuggente William Bell di Massive Dynamics.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4z4LQh3qbYCXJIMVBDGR9tYo3bl.jpg",
+      "runtime": 47
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Un nuovo giorno nella vecchia città",
+      "overview": "Olivia ritorna nell’universo parallelo di William Bell, mentre Peter, in una lotta contro il tempo, cerca informazioni sulla visita di Olivia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4d7LASXpra5lt1jsCM92NdlXvFq.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "La notte degli oggetti desiderabili",
+      "overview": "Quando le circostanze che circondano Olivia si intensificano, la squadra Fringe indaga su uno sconcertante caso che riguarda una mutazione genetica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/th6exy7xxsL29WLq9StainZMmhV.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Frattura",
+      "overview": "Alcune bombe inesplicabili mettono a rischio la vita di innocenti e la squadra Fringe dell’FBI, in una lotta contro il tempo, deve neutralizzare la misteriosa minaccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wM6X68DBttzsEJ9JAGfLWUJxOpf.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Il simbolo",
+      "overview": "Riprendendosi dal suo incontro nella realtà alternativa con William Bell, Olivia consuma una potente mistura “Fringe” che Walter le prescrive per stimolare la memoria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zwnTKNP95qXT1hw8aMcKnxoUTNR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Sogni elettronici",
+      "overview": "Quando la squadra Fringe esplora un incidente misterioso che riguarda un uomo i cui sogni strani e raccapriccianti proiettano eventi spaventosi, l’Agente Broyles incontra Nina Sharp.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/53G5XcQe56qxvFAN8bT4Txa0Hxn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Il cosmonauta",
+      "overview": "Un caso misterioso getta luce sul passato dell’Agente Broyles e avvicina la squadra ad una possibile Scienza di confine straniera, quando emergono eventi e dettagli allarmanti su Broyles.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hJY5ZuMLSTgtHBWLaPfXBq5aEQ3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Conseguenze indesiderate",
+      "overview": "Un rapimento sconcertante si trasforma rapidamente in una sequestro di ostaggi a New York, quando la Divisione Fringe svela una misteriosa forza con conseguenze inimmaginabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AgZgBz7ELRLmaEmqX5HAOZj0Dgs.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Agosto",
+      "overview": "Esiste più di un Osservatore! Quando uno dei misteriosi Osservatori della serie rapisce una donna, la squadra Fringe cerca di scoprire la ragione del sequestro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/csgPL40TYsw6EIyoSJWVDg55uI3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Testa di serpente",
+      "overview": "Una nave mercantile si arena e la squadra Fringe deve indagare su un misterioso parassita, quando il litorale si riempie di corpi che ospitano una creatura simile ad un enorme calamaro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fLzdavsqAvEC7YlCCP1F8Y45he3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Materia grigia",
+      "overview": "La materia grigia di Walter Bishop assume un nuovo significato quando la squadra Fringe indaga su improvvisati interventi chirurgici al cervello, e ricompare William Bell.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j5xzNZE9INSnE7vwT3G33KHpA6r.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Resurrezione",
+      "overview": "Una ragazza risorta con legami imprevisti con un soldato scomparso richiede l’intervento della squadra Fringe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rftCf4EsUWGMpJS8CLRCPLkj3u0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Progetto Elephant",
+      "overview": "A seguito di un attacco inspiegabile, la squadra Fringe si reca in una piccola cittadina dove la popolazione sfigurata si è nascosta, e fa di tutto per non essere trovata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1wHQDS7GpISa3PHAu6JgvMUbOps.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Il contagio",
+      "overview": "Indagando su un virus letale, Peter e Olivia rimangono isolati in un edificio sottoposto a quarantena e affrontano circostanze pericolose, mentre il resto della squadra cerca di salvarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1DkIs6aP706gYdPmtMJRw1ZSIpa.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Segreti di famiglia",
+      "overview": "Durante l’indagine su una tossina letale rilasciata come arma sperimentale durante una cerimonia di nozze, Walter scopre una allarmante formula collegata all’albero genealogico Bishop.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kSJscfhdYFNezpvfkSiOjOhT8gX.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Jacksonville",
+      "overview": "Quando una violenta scossa scuote un edificio di Manhattan, soltanto un individuo sopravvive; Walter presume che la causa dell’evento risalga alla sua ricerca passata con William Bell.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ucAZ2SDmy4jOWrTbVFSgUSth3Ej.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Peter",
+      "overview": "Mentre cerca di spiegare a Olivia le origini fuori dal mondo di Peter, Walter torna indietro negli anni al 1985 e ricorda la madre di Peter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hHUJNRP2tUXI29NJEYEql49LfLB.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Olivia. Nel laboratorio, con la pistola.",
+      "overview": "Quando una donna viene trovata morta a causa di una malattia che non aveva mai contratto, la squadra indaga sull’origine di questa condizione fatale, prima che possa colpire altri individui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7uYvjJi1xJ5ItOIbyI6ThSAFm5a.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Un tulipano bianco",
+      "overview": "Quando i passeggeri a bordo di un treno vengono trovati completamente privi di energia, la squadra Fringe indaga su un altro insolito caso con conseguenze mortali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r4vt8KCaGnwAg0o5NhZFjyAlHUy.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Sincronia",
+      "overview": "Ritorna Thomas Jerome Newton, e con lui le prove dei mutaforma del mondo alternativo. Peter rivela un segreto di famiglia mentre Walter si sforza di capire le motivazioni di Newton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yajSzXB3MaGKvNGwCAwfwiHIYQA.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "Cuore di vetro",
+      "overview": "Walter deve affrontare alcune notizie preoccupanti, e racconta a Ella, la nipote di Olivia, una favola che include le performance musicali di Olivia e dell’Agente Broyles.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ug3NdWFC2sXFLycYvW5qIMC852w.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Passaggio a Nord-Ovest",
+      "overview": "Peter collabora con un poliziotto locale per indagare su un assassinio seriale associato a Newton. E un individuo dell’“altra dimensione” viene in visita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/scprpl96whEgz6y2Dkqkya2tkGI.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Dall'altra parte - Prima parte",
+      "overview": "Walter e Olivia si avventurano nel mondo alternativo per l’anticipata resa dei conti con William Bell.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fdzgHUpiPGeCu3eCUJu7X4oFj07.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 23,
+      "title": "Dall'altra parte - Seconda parte",
+      "overview": "Vengono compiuti alcuni sacrifici e entrambi gli universi potrebbero non essere più gli stessi quando Walter e Olivia visitano l’“altra dimensione”.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xRrZdfD8dVkzz5Z9X10TsTzvueW.jpg",
+      "runtime": 45
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Olivia",
+      "overview": "Olivia cerca la strada di casa; Peter e Walter riprendono la loro vita ordinaria inconsapevoli della presenza dell’Olivia alternativa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ry0kAkXcCIBTz5GoMrJK983nbg.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "La scatola",
+      "overview": "Vengono rivelate informazioni essenziali sul futuro, quando Walter e Nina si incontrano al Massive Dynamic per la toccante lettura del testamento di William Bell.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m8yd7s0KZCl0AVdf4IPRs1zaCog.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Reazioni a catena",
+      "overview": "La tempistica è essenziale quando una serie di eventi anomali portano la Divisione Fringe ad indagare su incidenti mortali con coincidenze inimmaginabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oJuNBesyLu0ZtG17hcWyfaoAS1b.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Sono tra noi",
+      "overview": "Newton è costretto a chiamare all’azione un mutaforma addormentato. Walter e il resto della squadra trasferiscono l’indagine a Massive Dynamic e Olivia è in massima allerta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bP2KXs4PgTxauJarkXg7v8CXCjN.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Ambra 31422",
+      "overview": "I Fringe dell’universo alternativo indagano su una violazione della sicurezza; un gemello fa uscire il fratello da una zona Ambra sottoposta a quarantena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e6cja5VdzFAzfohwadHsmiH2FY2.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "6955 kHz",
+      "overview": "La Divisione Fringe (di questa realtà) indaga sullo strano caso di 15 persone che soffrono tutte di amnesia retrograda, dopo aver ascoltato le loro radio a onde corte sulla stessa frequenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/znmYLLyfrY0aZeJoQNVkch7lZsX.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Rapiti",
+      "overview": "Quando un sequestratore seriale dell’altra realtà colpisce di nuovo, il caso risulta familiare al Colonnello Broyles che invia Olivia ad indagare sui rapimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2SvF9MfVjZcOFuryUzRlw6wTDw1.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Missione compiuta",
+      "overview": "Peter deve affrontare le conseguenze di eventi recenti, e Olivia cerca disperatamente un alleato. Intanto, la Squadra scopre un dispositivo essenziale che comunica tra gli universi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bsuFah7YYSAfDWYL1EjyHbUjcWf.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Marionetta",
+      "overview": "L‘estrazione del cuore di una vittima rappresenta soltanto l’inizio di una serie di eventi misteriosi di rianimazione. Nel frattempo, Peter deve affrontare la sua relazione con Olivia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7q1cYKlkiTMoioN0yInWoChZ4aH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "La lucciola",
+      "overview": "Nella puntata di metà stagione, un Osservatore contatta la Squadra per cercare di correggere un errore. Nel frattempo, Walter fa amicizia con uno dei suoi eroi musicali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tYLE0skqAL1HRrQFm4a0T8DyoRA.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Reciprocità",
+      "overview": "Quando la Squadra Fringe visita la Massive Dynamic durante l’assemblaggio di un dispositivo universale, Walter si preoccupa della sorte di Peter e si rivolge a Nina per ottenere aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rosRHx6A5YD5mT2ar6i57TncEW7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Concentrati e chiedi",
+      "overview": "La squadra Fringe indaga su un caso sensibile, quando uno scienziato muore dopo aver inghiottito una nuvola letale di polvere blu e quando le sue ossa si disintegrano all’interno del corpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjuq4AWYL0sdAU8Qm8mmrJga3AP.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Immortalità",
+      "overview": "La squadra Fringe alternativa indaga su un bioterrorista armato di un insetto che gradisce la carne umana. Walter alternativo scopre un confine che non è disposto a superare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6KLkb3qfWTczjTF39SefW66DjIY.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Interno 6B",
+      "overview": "Una serie di eventi collaterali guida la squadra fino alla casa di una donna che piange la morte del marito; intanto Peter e Olivia cercano di riparare la crepa emotiva tra di loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5TLFQNqKxsSMAyCexyzJCuUvUrw.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Soggetto 13",
+      "overview": "Il team rivisita il passato in questo follow- up a \"Peter\" episodio flashback della scorsa stagione che rivela un periodo struggente di tempo sia per i Vescovi e Olivia .",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4ISIjPZWxRZehrdPDWYe9jBzqI7.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Os",
+      "overview": "La Squadra Fringe indaga su un gruppo di ladri in grado di violare la legge di gravità. Intanto, Walter cerca di ritardare i danni che ha causato al tessuto dell’universo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v2ikxqR4UnknmBsr3t16G0RcmSd.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Passeggera clandestina",
+      "overview": "Quando la Squadra Fringe indaga sulla vittima di un suicidio, viene alla luce una seconda serie di impronte digitali che conducono a una donna immortale con caratteristiche inspiegabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9R10FcbsweGJhOtdDb4ui5CSLUu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Discendenza di sangue",
+      "overview": "L’intensità della vita nell’altra dimensione accelera e Olivia corre pericoli mortali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vW6OaQJAmgZJXR3zXF8z5rwpf5c.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "LSD",
+      "overview": "Usando un esperimento di laboratorio rompicapo, la squadra cerca disperatamente di rimuovere la coscienza di William Bell dal corpo di Olivia, prima di perdere definitivamente la donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aXkRKMNOrYJPX2Yw9Fm2oMqy451.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "6:02 a.m. EST",
+      "overview": "L’inizio della fine viene scatenato quando il Walter alternativo trova il modo di provocare distruzione e caos nell’altra dimensione, mettendo a rischio entrambi gli universi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1EG41MMYSzn2ALj4S5LzicqMe4y.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "L'ultimo Sam Weiss",
+      "overview": "Olivia si unisce al misterioso Sam Weiss in una corsa disperata contro il tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mWgDi7Ip3aPqeURI76F9M8VxJcr.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Il giorno in cui siamo morti",
+      "overview": "Peter deve affrontare il suo destino e un membro della squadra incontra prematuramente la morte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7kSPIJXQeoX5hyWTCyNjiLzf1o8.jpg",
+      "runtime": 44
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Né di qua né di là",
+      "overview": "È trascorsa una settimana da quando Peter Bishop ha evitato un disastro; la tregua tra i due mondi rimane intatta e le due realtà sono costrette a lavorare insieme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nyl315EPsWmKlSQu5fykQZiA6Mc.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Una sera di ottobre",
+      "overview": "Un killer seriale dell’“altro universo” costringe le due squadre Fringe a collaborare, e il doppelganger del killer di “questo universo” viene coinvolto per fornirgli assistenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cpPbQ8JVn1i3FHEUYRzML7peWgK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Solo al mondo",
+      "overview": "La squadra Fringe indaga sul misterioso caso di un assassinio e di una rapida decomposizione, e scopre una figura amorfa che cerca di fare altre vittime. Walter soffre di allucinazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/phL5jemjJcoZNEZLikHQ2SFZEUz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Soggetto 9",
+      "overview": "Olivia scopre una forza misteriosa connessa al passato di Walter, e lo costringe a lasciare il laboratorio per la prima volta in anni e ad affrontare i demoni del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pENIqgbMladceONvTxFJqEhki7a.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Sostituzione",
+      "overview": "A seguito dei recenti eventi drammatici, le cose peggiorano quando i mutaforma traslucidi ritornano. Quando la minaccia cresce, un ex-scienziato di Massive Dynamic si unisce alla squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gmJprEq6Hf1LCizZ6cC25bmI9K7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Chi non è più con noi",
+      "overview": "Una coppia di scienziati che aiuta la squadra Fringe a scoprire un pattern nelle anomalie mortali della sequenza temporale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fEAT9Smp2rgHb2QjwTJ0iwtN38J.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Camaleonte",
+      "overview": "Mentre indaga sulla morte di un uomo per mano di una forza invisibile, la squadra scopre un pattern seriale e le prove che collegano il predatore alla vittima di un disturbo genetico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xgDMEKouVmQrqJjHJTUKLOiyr7O.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Missione per due",
+      "overview": "Mentre cerca di tornare a casa, Peter deve affrontare Walternate nell’altro universo, e l’impresa si rivela molto pericolosa. Olivia riceve un terribile avvertimento da un Osservatore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jabcMR7fvpajafqYb697HyY4TYs.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Nemico del mio nemico",
+      "overview": "La visita di Peter nell’altro universo si intensifica quando la divisione Fringe alternativa deve affrontare un formidabile nuovo nemico, in una corsa sconvolgente contro il tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x18gnaQDsWcHacsLTECnyqeGhBX.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Visioni forzate",
+      "overview": "Olivia cerca di tener testa all’infausto avvertimento degli Osservatori; Peter e la squadra rintracciano una ragazza dotata della misteriosa capacità di vedere il futuro e predire la morte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j8KpoodxE8z23FkIiB9QChsTbZh.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Per diventare angeli",
+      "overview": "Astrid riceve la visita inattesa della sua “altra”, mentre Peter e Olivia sono sulle tracce di un killer che utilizza una tossina che deve ancora essere inventata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1abPLnPCkzCxxj4Se5W2BPMxx6r.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Benvenuti a Westfield",
+      "overview": "Peter, Olivia e Walter devono affrontare un misterioso e terrificante evento criminale, quando rimangono intrappolati in una città da cui non si può fuggire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/upI1FyrAvdYBWKaSMVl4dFpL3C8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Un essere umano migliore",
+      "overview": "Nel corso di un’indagine su un paziente malato di mente associato ad una serie di omicidi, Olivia scopre alcune spaventose connessioni e viene a conoscenza di spaventose rivelazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s0zINNFN036fYAzvhqAAvlBMluT.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "La fine di tutto",
+      "overview": "Peter e la squadra Fringe prendono misure straordinarie nel tentativo di arrestare l’evolversi di minacciosi eventi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gM4w2fhnAyTYZnrZJCt9yfE16Pv.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Brevi amori",
+      "overview": "Dopo le recenti rivelazioni spaventose e gli eventi emozionanti, Peter prende in considerazione le sue opzioni, mentre la squadra Fringe indaga su un assassino che ha come bersaglio l’amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37ZT4k53RQ7aSDevQ8kxK1PZrVS.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Nulla è come sembra",
+      "overview": "La squadra Fringe deve affrontare un caso che Peter crede di conoscere. Stranamente, l’evento si verifica in questo mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uMY43DX6RmFXTPfBUI41VetScHS.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Ogni cosa al suo posto",
+      "overview": "Lincoln viaggia fino all’altro universo per unire le sue forze a quelle di Bolivia e del suo proprio “altro”, alla ricerca di un vigilante collegato con i mutaforma in maniera inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/noPYjbUAXURqE7fXjOkAGiX2vG1.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Il consulente",
+      "overview": "Walter si reca nell’Universo alternativo per aiutare con l’indagine su un evento criminale che riguarda entrambi i mondi; David Robert Jones rivela il suo prossimo obiettivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y8oDS362vQrDvF0Ulmqq5AjKffc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Lettere di transito",
+      "overview": "Nell’anno 2036, la squadra Fringe e gli osservatori combattono una battaglia fondamentale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tQbwQxEqQTgfgwdLsITy15wnzn5.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "A un mondo di distanza",
+      "overview": "Le squadre Fringe di entrambi gli universi combattono per una causa comune, quando i bambini a cui è stato somministrato il Cortexiphan si presentano con nuovi fatti inquietanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ouK2yLKnFLPR9KhvlIAID2XOxn0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Il coraggio di un nuovo mondo - Prima parte",
+      "overview": "Un caso di combustione spontanea costringe Walter a riesaminare il suo doloroso passato, mentre la squadra Fringe deve affrontare David Robert Jones per salvare il mondo, o i mondi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nWxqB8w0lxym4gxq3xbou6FyZ3P.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Il coraggio di un nuovo mondo - Seconda parte",
+      "overview": "La squadra Fringe viene spinta fino all’estremo, quando cerca disperatamente di impedire un evento catastrofico che minaccia le vite di tutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ussjDhFsMNXdZvCIMvuAgU5JP6B.jpg",
+      "runtime": 44
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Unificatore di pensieri",
+      "overview": "Peter e sua figlia Etta si accingono a scoprire cosa sia accaduto ad Olivia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9CKYeSshzBPunuHVetdAQTIXc1D.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Il mondo è cambiato",
+      "overview": "La squadra Fringe visita nuovamente il laboratorio di Walter a Harvard, per ottenere informazioni di cui potrebbe aver bisogno per la missione mirata a salvare il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jgYU8skW5ViKEawZqRqhfuIdAAN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "L'archivista",
+      "overview": "Mentre l’isolato team Fringe continua a combattere l’oppressiva invasione degli Osservatori, eventi imprevisti lo conducono in una foresta dove incontra uno strana comunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ushBOI9SWdYPjYWBfIHJaKFUI5A.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "La pallottola che salvò il mondo",
+      "overview": "La squadra segue una pista fino a un luogo ostile e protetto e ricompare Phillip Broyles... ma ci si può fidare di lui? Gli eventi che seguono sono importanti ed emozionanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mFtp5nbtEeNhbOuvC5VGWoWUPdv.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il prologo",
+      "overview": "La Squadra Fringe risponde a recenti eventi devastanti lanciando un’offensiva, mentre uno dei personaggi principali fa una mossa essenziale e sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bWwiTIAU4fkmPrw50md4di63wMj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Attraverso lo specchio",
+      "overview": "Walter segue una traccia fino ad un elemento chiave necessario per sconfiggere gli Osservatori, mentre un membro della squadra Fringe assume un nuovo ruolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hWmCFRuyrSg2EaUP28LNCo9F0ri.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "La combinazione",
+      "overview": "Mentre la lotta per il futuro si intensifica, un membro della squadra Fringe organizza un proprio evento criminale che cambia le regole del gioco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mdAGpyAlf0EPns0HH1F1nSkcog2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Genere umano",
+      "overview": "Olivia incontra una persona intuitiva e forse profetica, Simone, mentre cerca di riparare un pezzo fondamentale dell’equipaggiamento di Walter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hDByeoa3C0bVf6IygfCxoaQd4wj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Tampone nero",
+      "overview": "Nel tentativo di ricordare il suo piano per sconfiggere gli Osservatori, Walter intraprende un viaggio con LSD nel mondo dei ricordi, alla ricerca di risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mhvpFC2rYeBtkPtd2UXoD56IXlf.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Anomalia XB-6783746",
+      "overview": "Quando Peter, Olivia, Astrid e Walter si sforzano di attingere ad un elemento chiave del puzzle per sconfiggere gli Osservatori, chiedono l’aiuto di Nina Sharp che elabora un piano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ml2jN9OEYqfYcQI4A0bFWCFMSu7.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Prova vivente",
+      "overview": "Walter entra nella vasca di deprivazione sensoriale del laboratorio, per scoprire informazioni sul misterioso Donald. Intanto, Windmark prepara una propria missione rivelatrice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r6TzJ4R8BSr7HEEhVW6jhP7kHkY.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "L'isola della libertà",
+      "overview": "La squadra deve affrontare gli Osservatori in una battaglia finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fFIZwblrMRSDcJ67TYJvxiTvkTU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Nemico del destino",
+      "overview": "La squadra deve affrontare gli Osservatori in una battaglia finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uVMhRDMUB5iKW1z5wX5AkVnonR9.jpg",
+      "runtime": 44
+    }
+  ]
+}

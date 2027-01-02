@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il cuore dell'imperatore",
+      "overview": "In Antartide, le società dei pinguini imperatore svelano legami misteriosi che si formano fin dalla nascita. Questi legami sono il segreto della loro sopravvivenza in condizioni estreme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrynF3UoDEasNNG8IRk3Fxe00Jj.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 2,
+      "title": "La sopravvivenza del più intelligente",
+      "overview": "I pinguini fasciati si spingono ben oltre le loro case ghiacciate, conquistando deserti, isole tropicali e persino la vita in città, diventando forse i più intelligenti di tutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/93Ymdm1gBGgje1ScT2JqprpICj4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Ribelli per una causa",
+      "overview": "Nell'Oceano Antartico, pinguini audaci infrangono le regole per distinguersi. L'azzardo è ciò che li porta a essere i più vincenti di tutti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/crOYrGoKQNhECULXOyzHTd7yrGt.jpg",
+      "runtime": 47
+    }
+  ]
+}

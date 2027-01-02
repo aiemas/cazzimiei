@@ -1,0 +1,111 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nello Zombiverso nessuno è al riparo! Sul set di un dating show scoppia un'epidemia che spinge i concorrenti verso la loro prima missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jsZXLNJxLkVNL5RL59vBbiG83fn.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "In un supermercato il gruppo incontra alcuni sopravvissuti. Presto però scopriranno che il pericolo si nasconde dietro ogni scaffale quando gli zombi mietono la loro prima vittima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gcCtVpy5xhCxT6R8KNfnUhArm6i.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "I sopravvissuti preparano un pericoloso piano di fuga dal supermercato. Il panico però dilaga quando un tradimento mette in pericolo un membro della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dtqk0rHMtcqBK5x3Z3fVTK4ukgE.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Mentre affronta gli implacabili zombi, la squadra deve gestire una situazione difficile, per poi fuggire in campagna. Ma questa città piccola e sonnolenta è veramente così sicura?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jksjPiU4ifwJ7wBR6v961mFguDp.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "I sopravvissuti ora divisi e in pericolo provano a scoprire i segreti di questo borgo così tranquillo. Riusciranno a fuggire restando tutti interi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zNlqyPqdSkkrNNwY0Zhjk1LRb7C.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Un sopravvissuto si è infettato e ora aspetta l'inevitabile. Intanto un giornalista appena arrivato dà nuove informazioni sugli zombi. Sarà affidabile?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7KwHTBiDGG9nXpwH7qAKpQdtHZP.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Ora che il piano di fuga è definito, i sopravvissuti raggiungono un parco divertimenti per un riparo temporaneo. Incombono però minacce nascoste... e nuove sorprese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zgzocpsE9xPNJcBnnDSwwQq3ZjK.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "I sopravvissuti rimasti si giocano tutto mentre l'umanità composta da mezzi zombi scompare pian piano. Chi riuscirà a mettersi in salvo sulla barca?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7W3wRjpppvNls1YEy23yss1QKkz.jpg",
+      "runtime": 61
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Un nuovo gruppo di sfollati che non ha mai incontrato gli zombi arriva sull'isola di Jeju, apparentemente sicura. Ma la loro fortuna sta per finire...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zUOLbY8m7EqshEDnVWpCUicE1Wc.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Dopo una fuga rocambolesca, Dex, Si-young e i sopravvissuti lottano per salvarsi la pelle. Apprendono poi che un elicottero sta arrivando per salvarli: ci sarà spazio per tutti?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dgUk7HANCwUcG1S4Pdunz3OURQo.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Una volta sulla terraferma, i sopravvissuti si rifugiano in un locale di una città costiera, dove notano un volto familiare: come può essere sopravvissuto se è diventato uno zombi?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vpTFm8wbsqgXGQxtIbUH1Y2yQn6.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Il nascondino omicida finisce e i sopravvissuti si dirigono a Seoul con una cura promettente, ma affrontano un dilemma: cosa sono disposti a sacrificare per salvare l'umanità?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/96oNksXvGXzyvum4X5J30s1K17I.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Insieme agli sfollati scelti dal rifugio, il gruppo deve orientarsi tra i tunnel bui e infestati dagli zombi per raggiungere la banchina della metropolitana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xyg2shOOCVnIcBHMVudK6CF6Btm.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Dopo un tradimento, il gruppo si ritrova su un treno per Seoul pieno zeppo di zombi feroci: riusciranno a fuggire da questo incubo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxc3JdioHzmse8JPJfqirDZaFdC.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "I sopravvissuti si spingono al limite per affrontare zombi incredibilmente resistenti. La loro determinazione salverà l'umanità o i loro sacrifici saranno vani?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/14znrodMvcuT2EGrQ2LTdfZKKyn.jpg",
+      "runtime": 50
+    }
+  ]
+}

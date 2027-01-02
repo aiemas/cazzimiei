@@ -1,0 +1,870 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L’importante è crederci",
+      "overview": "L'entusiasta funzionaria pubblica Leslie Knope cerca di ottenere il permesso per convertire un cantiere abbandonato in un parco per la comunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xeI3nBESPQ7l5lZ9R647tXs4OgG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Propaganda",
+      "overview": "Leslie ed il suo comitato cercano di far crescere il sostegno per il nuovo progetto, mentre Tom usa delle tattiche di reclutamento piuttosto discutibili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p19BvvrZEDhRv8a4RhyJarasKIN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "La giornalista",
+      "overview": "La situazione va di male in peggio quando Leslie porta un giornalista per scrivere un pezzo sul progetto del parcheggio. Tom intanto cerca di guadagnare punti con il suo capo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yol1AcHO0nGFd2xQ1MyEwKM7icv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Benvenuta nel club",
+      "overview": "Un incontro fortuito provoca una difficile scelta etica per Leslie, contribuendo a farle causare una tempesta in un bicchier d'acqua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Bc1CKAwm8lezkq4Hcg99qTw4oH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il banchetto",
+      "overview": "Leslie fa una buona impressione ad un banchetto, onorando sua madre. Intanto Mark e Tom vanno in un bar per rimorchiare delle donne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/puQKYn7DD7C5CmuE07PJFWKkTcS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Un fidanzato per Leslie",
+      "overview": "Leslie va ad un incontro con una persona importante della zona, mentre i membri del suo comitato vanno al primo concerto di Andy da quando si è rotto le gambe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oTVKt2I8bZIWQiYcbY3BzZFnR0A.jpg",
+      "runtime": 27
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Amore tra pinguini",
+      "overview": "Per promuovere lo zoo di Pawnee, Leslie decide di sposare due dei pinguini che vi abitano come lancio pubblicitario. Non può prevedere lo scandalo che sorge quando viene rivelato che entrambi i pinguini sono di sesso maschile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lbIWkp4EbufbYANarxW4LmkTPN7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "L'appostamento",
+      "overview": "Iniziando a prendersi cura del nuovo giardino della comunità, Leslie e Tom scoprono che qualcuno ha piantato della marijuana tra le altre piante. Decidono di fare un'indagine notturna per scoprire l'identità dei colpevoli. Nel frattempo Ann esce con Mark.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o0Eg8Q7xOOJBR3Bli6UuXrGiLcz.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Concorso di bellezza",
+      "overview": "Leslie è ansiosa di eleggere la nuova Miss Pawnee, ma ha dei dubbi sugli altri giudici, che hanno opinioni diverse dalle sua sulla \"ragazza ideale\". Intanto Ann continua a vedere Mark e scopre che Andy vive da un po' dietro la sua casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4gHnfTWsah3ED9hIZDUmGWYSN2K.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Scheletri negli armadi",
+      "overview": "Il momento del primo appuntamento si approssima, e Leslie è estremamente nervosa, quindi Ann decide di portarla fuori per farle fare pratica. Intanto un consigliere locale rimane coinvolto in uno scandalo sessuale e Tom, Ron, Mark e April decidono di vedere quanti scheletri ha ciascuno di loro nell'armadio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kk16HuRcl17dlch0CUzSgQs09LG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Città gemellate",
+      "overview": "Leslie ospita i membri del dipartimento Parchi e svaghi della città venezuelana gemellata con Pawnee, ma trova le differenze culturali difficili da superare. Intanto April cerca di familiarizzare con uno stagista venezuelano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qCalFFcJl44J2jl0X72ukT5pweP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Scorciatoie",
+      "overview": "Leslie e il resto del comitato aiutano un'associazione locale chiamata KaBOOM! a costruire un piccolo parco giochi in una cittadina attigua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ede3PxgV89vnYnUqiZdhzvV5Ntj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Finché c'è festa c'è speranza",
+      "overview": "Leslie recluta Dave e Andy per stanare e fermare un vandalo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2X8w5mUapfEUtEnnduFG5igBkW1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Pericolo per il parco",
+      "overview": "Leslie è sconvolta nello scoprire che l'ex moglie di Ron, Tammy, vuole appropriarsi del suo pozzo ora riempito per la biblioteca cittadina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wbu8MXeDdLSKsbPsJikpUUw16tH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Il murale",
+      "overview": "Leslie e la gente della Park & Recreation cercano di fare un nuovo murale, perché il precedente è stato vittima di un atto vandalico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x5qsLbwEpCwI2klJ0ba7sq0srtf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Battuta di caccia",
+      "overview": "Leslie si auto invita all'annuale battuta di caccia di Ron per provare di poter essere \"uno dei ragazzi\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jORB3rauZ29vQuh4r6fNdg9UOYo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Il divorzio di Tom",
+      "overview": "Il matrimonio tra Tom e Wendy, organizzato per ottenere la Green Card, arriva alla conclusione e Tom è costretto a fingersi triste con gli altri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/je49qpYIVWVTlX3qrGRnzkutmO6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Scandalo di Natale",
+      "overview": "Leslie organizza il Pawnee Winter Wonderland Festival, ma deve nascondersi dalla stampa perché l'incontro con un consigliere cittadino la getta nel mezzo di uno scandalo sessuale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ykX5G8XeaXyJdGKoFWdfdZDuzqL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Appuntamento al buio",
+      "overview": "Leslie ha un incontro al buio con un amico di Ann, ma l'appuntamento non va nel modo sperato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c9kaj7PWx5k6KKQKCscqP57H1pS.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 14,
+      "title": "A casa di Leslie",
+      "overview": "Dopo un meraviglioso appuntamento con Justin ad Indianapolis, Leslie cerca di impressionarlo con una cena a casa sua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1sMUkXqBhTGQ6lTxzz5ufFiEKky.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Lo sponsor",
+      "overview": "Un'azienda locale si unisce con Parks Department per vendere barrette energetiche, ma Leslie scopre che fanno male alla salute.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lBsNbHFN9yPtM3G3JALUjQtQM6P.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Missione d'amore",
+      "overview": "Leslie e Justin cercano di rintracciare uno dei vecchi fidanzati della madre di lei per il giorno di San Valentino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Qp2YJpB33OkJXFBnxkIlswe8Yf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "La donna dell'anno",
+      "overview": "Leslie è delusa quando Ron si aggiudica il premio di \"Donna dell'Anno\" per un progetto che lei ha iniziato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/190R7vZevNWLSBhUu8he7QOPySe.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Caccia all'opossum",
+      "overview": "Quando un opossum morde il cane del sindaco sul campo da golf di Pawnee, Leslie riceve l'incarico di occuparsi della situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uZjZbww4eGRyx2Hq9Ds7UpdBZnR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Sicurezza nei parchi",
+      "overview": "Jerry sostiene di essere stato derubato da un gruppo di ragazzi nel parco e Leslie cerca di migliorarne la sicurezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3dV2Pcw73vBBhTrsg7nMzdScTtm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "L'opuscolo",
+      "overview": "Leslie invita Ron ed i precedenti direttori di Parks Department ad un picnic per ricevere da loro indicazioni su come preparare il Summer Events Catalog.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aP6czOjWr9XpoZFL90CqfEdiSJD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "94 appuntamenti",
+      "overview": "April organizza un incredibile numero di incontri per Ron, mettendolo nella condizione di essere obbligato a fare il suo lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lLtREc2ALNu5JxXAqbaYNOav3bI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "La lunga notte di Leslie",
+      "overview": "Leslie si occupa di condurre uno show notturno in una emittente locale e riesce ad avere come ospita Detlef Schrempf.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ahv7yf8872nxHdbkgPU99didd1A.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Il bilancio non quadra",
+      "overview": "Il piano di Leslie per il nuovo parcheggio viene messo in attesa da una visita di personale statale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cwIgDU3p76rKlvdV47FK29ZR5ZT.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 24,
+      "title": "Freddy Spaghetti",
+      "overview": "Ben impedisce a Leslie di tenere un concerto per bambini, mentre Mark prende delle importanti decisioni riguardo la sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vIv4XDoKb4u8ure07iu4zqzXDFr.jpg",
+      "runtime": 26
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Si ricomincia!",
+      "overview": "Leslie chiede di accedere ai fondi discrezionali per organizzare un festival del raccolto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/28LveFsLafGd6eTIsIqHBeoyP74.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "La stagione dell’influenza",
+      "overview": "L’intera città è prostrata dall’influenza mentre Leslie cerca di proporre l’idea del festival del raccolto ai piccoli esercenti locali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/803OAyUIaOkjzXYmQkZ4F13aaWC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "La capsula del tempo",
+      "overview": "Leslie seppellisce una capsula del tempo a Pawnee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AtiutnONMGyVi0iUmDCOvi00hEi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Il ritorno di Tammy",
+      "overview": "Tammy Swanson colpisce ancora.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nZrVuAURf8KFYz37maf8L5upX5x.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il festival del raccolto",
+      "overview": "Leslie promuove il festival del raccolto e i media impazziscono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3F3GlVkh5r44y4y2TVwDRlcGdZG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "La premiazione",
+      "overview": "Leslie e Ron vanno a Indianapolis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vsTbcxXIE14VaolRemfM6cF5mC2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "La maledizione dei Wamapoke",
+      "overview": "La carriera di Leslie è a rischio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iAsSm0pSRU7zKHFISH2cQMxBhJf.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 8,
+      "title": "Campeggio",
+      "overview": "Leslie porta l’intero dipartimento in campeggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qtZbUhYWLeZuXFHOsNMSull0p2a.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Perché rimandarlo se puoi farlo?",
+      "overview": "April e Andy organizzano una cena tra amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fN6MKiJQSxP8CFDO0JiRuFb9olP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Anime gemelle",
+      "overview": "Leslie trova un’improbabile anima gemella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g85EbXZ8ulMB75l9TpwhzccVTyN.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Il quadro di Jerry",
+      "overview": "Un’opera di Jerry lascia il segno alla mostra di Pawnee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iptAaQ0I5Sa1jSOdstr25JYq2Nw.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 12,
+      "title": "La mia ex migliore amica",
+      "overview": "L’ex migliore amica di Leslie sferra un attacco a Pawnee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/P1rC7dexr6Rxysp34SbPJ4yEMx.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Il litigio",
+      "overview": "Leslie e Ann litigano per via di un’offerta di lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dhZgFvKDnOUeHHKJWnvTs20CjIR.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 14,
+      "title": "l viaggio",
+      "overview": "Leslie e Ben si dirigono a Indianapolis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4dNEDSC954Ml3WZd9B6vB9eU8KR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Non dirlo a mamma",
+      "overview": "Chris sconvolge il dipartimento parchi pubblici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vtsxv2WUphq1AFNJbxfs18dCsYf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Tentazioni",
+      "overview": "Leslie dice addio a un amico speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mbvAjTtlEYme3uuJg2ZqKRHEEIB.jpg",
+      "runtime": 23
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Candidatura",
+      "overview": "Leslie prende una decisione clamorosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eCGwh8gtCaUCs9wzyk5r3vi2wzw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Ron e le Tammy",
+      "overview": "Tammy I ritorna e rende impossibile la vita a Ron.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bzB2hm4mCzOt6YyQVskmk1w1MsC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Il club del libro",
+      "overview": "Il libro di Leslie su Pawnee esce appena in tempo per la sua campagna elettorale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ludRZYnv5LA9YzyDZbpJubiVDqo.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "I rangers di Pawnee",
+      "overview": "Ron porta la sua truppa, i rangers di Pawnee, nelle terre selvagge.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sZpmkTYLPVwDnQ961EadP4LEPi3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Incontro elettorale",
+      "overview": "April e Andy organizzano una festa di Halloween a casa loro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nLPVhU7wNtoZNgYd3U9DXIWkvzn.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Fine del mondo",
+      "overview": "È la fine del mondo per come lo conoscono a Pawnee, ma son tutti contenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7qFj3IZeeS4xKOQmC9fNjtfki0w.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Simulazione ONU",
+      "overview": "Leslie organizza una simulazione ONU in una scuola superiore di Pawnee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A8zX0aQfxXcZyhOuVisbykFH1lM.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il parco più piccolo dell’Indiana",
+      "overview": "Leslie costruisce il parco più piccolo dell’Indiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tE5HR6Ezpry7Qqi8tJawA95iHVU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Il processo di Leslie Knope",
+      "overview": "Leslie difende le proprie azioni davanti a un giudice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fPv5g4yxaoAI85OKbM5xIjoEzWY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Dimissioni con disonore",
+      "overview": "Leslie lotta contro il potere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/91Zh7tINRjfew6p4dB61QHw1pNt.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "La leggenda vivente di Pawnee",
+      "overview": "Leslie fa spettacolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xhfHQZWfUD55gBctlntaXMHYGy.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Spot elettorale",
+      "overview": "Leslie e Ben lavorano a uno spot elettorale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fx9XCP8DcHfQHH4AYt76sgT9lGq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Raccolta fondi",
+      "overview": "Leslie organizza una serata di bowling a sostegno della sua campagna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zwVveBPQ5hyesVgvNQj62ja61mR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Buon San Valentino!",
+      "overview": "Leslie ha un nuovo obiettivo: trovare un fidanzato per Ann.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6YoPbEcQXp7hpmW7FVBxxHk14Eh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Il ritorno di Dave",
+      "overview": "Torna la vecchia fiamma di Leslie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kg4OxNksELcI6N7LC6ulfGFw8s6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Festa a sorpresa",
+      "overview": "Leslie organizza una festa di compleanno molto speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xjY2aDQKEqGNNUEALditgo6EPnE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Senza esclusione di colpi",
+      "overview": "L’avversario di Leslie ingaggia una temibile spin doctor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yKlvhNc7urdD9EnhCwEbkzR1OiY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "L’intervista",
+      "overview": "Colpo di fortuna per Leslie: un’intervista coi fiocchi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mKI8znK474tqlQ9pUlK7zCZgo0O.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Taglio di budget",
+      "overview": "Leslie s’impegna in prima persona per aiutare il dipartimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sEg51Fqi5Z6SH9fOEUM1ZcoWS8P.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il dibattito",
+      "overview": "Leslie può finalmente sfidare Bobby Newport in un dibattito pubblico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ogqB655EhFLX2fbf1VYbsJZPzad.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 21,
+      "title": "Una parola di troppo",
+      "overview": "L’ultima sfida di Leslie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/spIRC4TbXZKIuzUDp1vHHrB6PIW.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 22,
+      "title": "Risultati elettorali",
+      "overview": "È giorno di elezioni a Pawnee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i6wOfRi5L6JKQV5ONoxCOLUsAUF.jpg",
+      "runtime": 27
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "La signora Knope va a Washington",
+      "overview": "Leslie e Andy vanno a Washington.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tfY5uDHNnnK5L7IqVuaMmUMuEcv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "La tassa sulle bibite",
+      "overview": "Leslie contrasta l’obesità a Pawnee con una nuova tassa sulle bibite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ij9fGOetPLAUPJ2WnzE8eEM93KJ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Voto di scambio",
+      "overview": "Leslie aiuta la squadra locale di nuoto a passare più tempo in piscina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qkjKGlIkKbfL7GpF9FqIkI0e1Gq.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Educazione sessuale",
+      "overview": "Leslie alle prese con l’educazione sessuale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gnaFG4RetuBseScvv2J1scFSN5i.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "La sorpresa di Halloween",
+      "overview": "Leslie riceve brutte notizie e lo spirito di Halloween s’ammoscia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/shemUSr5qOlY2B71ix86ic3GOZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "I genitori di Ben",
+      "overview": "Leslie incontra i genitori di Ben per la prima volta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lrgknVo3XSYoxsDLUpvd4ADR908.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Il parco per cani",
+      "overview": "Leslie litiga con April a causa di un parco per cani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yZO2fSziFGPU2D61RySwvY19bgP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "La guardia giurata",
+      "overview": "Leslie lancia un concorso di idee per il parco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f7ez5EkXguOpSQf2jTjMV5Q3ynY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Una coppia da salvare",
+      "overview": "Ron viene nominato per un premio di falegnameria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9WweQTZIULmnWTT1T1240L0vGb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Due feste",
+      "overview": "Ann e Chris organizzano il perfetto addio al celibato… e al nubilato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m955xzsN79O2Qyi9YJk17YLq1vw.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Una giornata da netturbine",
+      "overview": "Leslie si concentra sulla parità di genere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9XXlf5dpzOwfwYtACJfphuNwdmu.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "La decisione di Ann",
+      "overview": "Ann si prende un po’ di tempo per flirtare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jQjfgms1hVLSbbTTWiIa1TZO5SL.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Piano d’emergenza",
+      "overview": "Leslie viene coinvolta in una simulazione d’emergenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5CQPLZoS8OuDxNvaAe7Dp66e7cb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Leslie e Ben",
+      "overview": "Leslie e Ben hanno due ore di tempo per completare un progetto covato da anni. Intanto, Ron si caccia nei guai appena perde le staffe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AlxTM8rotWVgClDyPFUqpoSxuZi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "La cena dei corrispondenti",
+      "overview": "Leslie rimane letteralmente senza parole quando le rubano il podio a un grande evento mediatico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4FJBhDsUb7L5Gjaw2njTnPZgaUR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Salviamo il cineclub",
+      "overview": "Leslie cerca di salvare il videonoleggio locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9oZQItWvUlJaSf7ss3t0d2bBQCh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "False testimonianze",
+      "overview": "Ben torna al paese natale per fare ammenda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2MbstijNRON7py73mSyIzwjMNwT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Vigilanza faunistica",
+      "overview": "Leslie s’impossessa della vigilanza faunistica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pAIZrZXLTSUhnpaIwtBkRdpUbsE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Articolo due",
+      "overview": "Leslie lotta per sbarazzarsi di regole sorpassate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rhIDJsu1VKfb6It3Uqlv81OOgjC.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Jerry va in pensione",
+      "overview": "Leslie tenta di festeggiare il pensionamento di Jerry.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kYDhVul3UMLGIFxkzj3taT8IXb9.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Voto incerto",
+      "overview": "Leslie tenta di convincere il consigliere Jamm a salvare il campo di minigolf di Pawnee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wTWZ4wch3EqQBdjj6BljVOLYQwI.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "State meglio di un anno fa?",
+      "overview": "Leslie festeggia il suo primo anno da consigliera comunale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zpF5sDZwKej7DQoDjksk6ax6Qnv.jpg",
+      "runtime": 22
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Si va a Londra!",
+      "overview": "Leslie deve andare a Londra a ritirare un premio e Ben e Andy ne approfittano per andare a offrire un progetto benefico a un nobile inglese. Tra Andy e il nobile inglese nasce un feeling particolare, tanto che quest'ultimo chiede ad Andy di rimanere a Londra per dargli una mano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mACiOfr2mNnylq4IGqqKDLMcK8f.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Risanamento conti pubblici",
+      "overview": "Si sta per svolgere l'annuale partita di basket tra Pawnee e Eagleton, città nemiche da generazioni. Eagleton ha dei grossi problemi di bilancio comunale e sta per andare in bancarotta e la consigliera Ingrid è quindi costretta a chiedere aiuto a Pawnee. In un primo momento Leslie si rifiuta, ma alla fine accetta di aiutarla a risanare il bilancio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xPSpNSacmDmZDLLLxgeOGRbBGU3.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "I doppioni",
+      "overview": "Leslie fa squadra con la controparte dell'ufficio Parchi di Eagleton, tuttavia non tutti i partecipanti vanno d'amore e d'accordo. Jerry decide di mettere da parte il suo pensionamento e tornare a lavorare. Ann dice a Leslie che lei e Chris stanno progettando di trasferirsi dopo la nascita del bambino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/srwc7G8CSuRud4NoDtTAuujY45u.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Uno scabroso cinguettio",
+      "overview": "Leslie cerca di calmare le acque per via di uno scandalo concernente un tweet di Donna. Tom cerca di far impressione sulla sua ultima fiamma mentre Ben convince Ron a preparare le sue ultime volontà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uExjhwKVDtV4puKUIBY17n5uU5F.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Ostruzionismo",
+      "overview": "Il giorno della votazione per la revoca del mandato di Leslie si avvicina, e Jamm fa di tutto per impedire ai suoi sostenitori di votarla. Dato che tra questi, potrebbero esserci gli ex cittadini di Eagleton, inventa un'assurda proposta di legge che li escluderebbe dal diritto di voto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v4bU1abHSKZN0c4y9u0t7sehGd2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Voto di revoca",
+      "overview": "La votazione per la revoca del mandato di Leslie si è ormai conclusa ed il nervosismo pre-risultati si fa sentire. Per cercare di aiutare Leslie ad affrontare il momento, Ben ed Ann istituiscono una Task Force di supporto morale e si preparano insieme a tutti gli altri, a sostenere la lunga notte d'attesa dello spoglio elettorale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ePXAoCSpYgqSThQ571psI3rgxH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Fluoro",
+      "overview": "Leslie cerca di raggiungere alcuni degli obiettivi che si è prefissata, come ad esempio aggiungere fluoruro all'acqua potabile. Chris e Ron sono impegnati a costruire culle per i futuri figli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x4ke0ziwB7t97NwslfNNwGLRt19.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Un difficile negoziato",
+      "overview": "Leslie affronta il Consigliere Jamm. Ben intraprende un nuovo hobby. Tom, April e Donna aiuta Ron a vendere la sua baita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sOPRTqKW4JYEHNNezigZHSM3dsp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "L'ultimo giorno",
+      "overview": "È l'ultimo giorno da consigliere di Leslie. Il passaggio delle consegne alla sua sostituta si rivela, com'era prevedibile, molto duro. Per cercare di tirarle su il morale, Ben chiede l'aiuto di tutti i loro amici e colleghi. Ma l'impresa è quasi disperata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnw0el2H7AQl1i3RSQjuSzjznBj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Nuovi inizi",
+      "overview": "Dopo la fine del suo mandato da Consigliere, Leslie torna al vecchio incarico di Vicedirettore del Dipartimento Parchi. Ma, con grande sorpresa, trova una situazione molto diversa rispetto al passato: tutto sembra efficiente ed organizzato, gli impiegati fanno il loro lavoro diligentemente e lei sente di non avere piu' un vero e proprio ruolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5kOAMTWX7UCzFzlYqpWNqRTn3r5.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Scontro all'ultima bietola",
+      "overview": "Una delle grandi conquiste di Leslie in qualità di Consigliere è stata far aprire il mercato ortofrutticolo cittadino, che tra le altre cose, è un luogo di ritrovo ed aggregazione per le famiglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nsLNHxCW2YiNeNzMr0m5YTlbU9D.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Amici veri",
+      "overview": "Ann e Chris stanno per lasciare definitivamente Pawnee per trasferirsi in Michigan, perciò Leslie decide di organizzare una festa spettacolare per l'addio alla sua amica del cuore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hZlFZLxKLtYa5H0gMCPoXp8FZHa.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Anniversari",
+      "overview": "È il primo anniversario delle nozze di Leslie e Ben e per cercare di sorprendere la sua sposa come mai prima d'ora, Ben decide di anticipare di un giorno la consegna del suo regalo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jsaNGcZPLIcL5uyvEYzialutJJh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Il muro",
+      "overview": "Leslie fa di tutto per portare avanti la sua missione: unire Pawnee a Eagleton. A questo scopo organizza un concerto durante la festa dell'unità, ma i suoi piani vengono boicottati da diversi avvenimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Xy0aK6A1Ia9ZLVQEkjc5bqCDgR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Pensare in grande",
+      "overview": "Per cercare di stimolare il senso di appartenenza ad un'unica comunità nei cittadini di Pawnee ed Eagleton, Leslie decide di lanciare un sondaggio online per trovare uno slogan sulla nuova città che rappresenti il simbolo di questa unione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nKGBKuRetawguVzmSJO0vmdfKRR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Una nuova migliore amica",
+      "overview": "Leslie improvvisa un frettoloso \"Galentine's Day\" nel tentativo di trovare una sostituta di Ann come migliore amica. Tom e Ben cercano di finalizzare un accordo sull'organizzazione del Festival dell'Unione mentre Ron si ritrova a prendersi cura di Andy proprio come farebbe un padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eDbky30oJpzIjLlPXBlMTkOQQZi.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Il ballo di fine anno",
+      "overview": "Il Dipartimento Parchi organizza il ballo di fine anno della scuola e Ron contende a Leslie una studentessa che intende assumere come tirocinante per il periodo estivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d9EQJmZb45LiQoYzFDKfKpQKpoP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "La stagione dell'influenza 2",
+      "overview": "Leslie fa una scioccante scoperta personale mentre lei e Andy cercano di procurarsi un cantante per il Festival dell'Unione. Nel frattempo Ben è sconvolto perché i suoi genitori hanno venduto la casa sul lago mentre Tom è alla ricerca di un sommelier per il suo Bistrot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gHvPMw3GMGuACFADh4fKK8RQKlP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Uno su 8.000",
+      "overview": "Andy si spaventa quando sa della gravidanza, ma Leslie è stranamente calma. Nel frattempo, Andy cerca di mantenere il segreto della gravidanza con April, e Ron incontra l'\"orribile\" ex fidanzato di Donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dHcTELFzjDmwb8fqNfXF2uAhPsO.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Il festival dell'unione",
+      "overview": "Leslie non riesce a decidere se accettare il lavoro a Chicago. Durante un convegno a San Francisco Ben cerca di ottenere la Wi-Fi gratuita per Pawnee. Nel frattempo a Pawnee, Tom decide di aprire il suo Bistro'.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oCnK1n9dxlNnjE5B60Z2HYgHSyZ.jpg",
+      "runtime": 44
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Gara d’appalto",
+      "overview": "Leslie lancia una gara d’appalto con la compagnia tecnologia Gryzzl relativa a un grande appezzamento che vuole trasformare in parco nazionale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zkVsg4cHuHatxUoPe2TXd8bhsqV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Una prova di resistenza",
+      "overview": "Leslie e Ben mettono momentaneamente da parte i loro dissidi per aiutare il vecchio nemico Jeremy Jamm a sfuggire alle grinfie della diabolica Tammy II. Ben intende aiutare April a trovare la sua vera passione, mentre Andy e Tom vanno a Chicago.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qjJtXKOasnTuee4iuNPVYkvFLEU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "William Henry Harrison",
+      "overview": "Il team di Leslie cerca di rilanciare la sua idea di trasformare l’appezzamento di Newport in un parco nazionale. Il team di Ron risponde sfoderando una persona famosa come socio di minoranza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cGcbFXL4SS6YyDFeV4CArvU1erj.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Il segreto svelato",
+      "overview": "Leslie e Ron cercano di smussare le differenze che li separano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hYQx6P8i91YcAZCtmIRtaxlBPxp.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Violazione della privacy",
+      "overview": "Leslie e Ben nutrono il sospetto che la Gryzzl stia invadendo la privacy dei cittadini di Pawnee. April si rivolge ai nuovi stagisti del dipartimento, mentre Tom e Andy rinegoziano un contratto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gfDcEhEDUFzAqXvKccI6ILuNQ4Q.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Una squadra invincibile",
+      "overview": "Leslie tiene un comizio per evitare che il JJ’s Diner chiuda i battenti. Tom sorprende Donna con uno strepitoso regalo pre-matrimoniale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5n6xm4gpIDl4oJnjOkO6k34Qk3e.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Donna e Joe",
+      "overview": "Donna e Joe si sposano, mentre April fa sì che la cerimonia proceda senza intoppi. Ron crea una strana situazione tra Tom e Lucy. Jen Barkley si presenta a casa di Ben e Leslie con un’interessante opportunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gQagjmq20NZLxwiqIy3m9OYdeo1.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Il nuovo lavoro",
+      "overview": "Leslie e April fanno un viaggio a Washington, e April deve pensare al proprio futuro. Intanto, a Pawnee, Andy cerca di trovarle il lavoro ideale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cdFOLlPPUTtlh3NfAyxZnDUAiXS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Le pasticciarie",
+      "overview": "Leslie e Ben finiscono sotto accusa per aver partecipato a un’antica tradizione locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qcfWtuqlBkHs9na1K5XizsEIPVT.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "L’ultimo episodio",
+      "overview": "Nell’ultimo episodio dello show televisivo di Andy, i suoi amici gli augurano ogni bene per il futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1XUlvMFBk9eYXPsDm6oOCrgHJqn.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Due funerali",
+      "overview": "Leslie dà una mano a Tom a organizzare una serata grandiosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4WG0X25bsA6uIqLiBYBQJVjRzwv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "L’ultima corsa",
+      "overview": "La squadra del dipartimento compie un’ultima missione insieme prima di dire addio a Pawnee.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Ejiy0tsEKYj7ESQbb5LrjzxyKn.jpg",
+      "runtime": 44
+    }
+  ]
+}

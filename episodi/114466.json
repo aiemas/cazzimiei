@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Cass",
+      "overview": "Cass ricorre a Baymax quando un infortunio minaccia di impedirle di gestire il Lucky Cat Café.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o04MIDckb6b8ONssc4p2CxKkaar.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 2,
+      "title": "Kiko",
+      "overview": "Baymax esorta una riluttante Kiko ad alleviare i suoi dolori e ad affrontare le sue paure.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/grnEckrSvmUZNEWGg2uPZgCUVSg.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Sofia",
+      "overview": "La giovane Sofia affronta alcuni importanti cambiamenti di vita con il risoluto sostegno di Baymax.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2T4kZg0GgaP8kOseIjYdxhdqC3o.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 4,
+      "title": "Mbita",
+      "overview": "Mbita serve le sue specialità finché un'allergia inaspettata e Baymax lo spingono al cambiamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cphDanqeisx1SgFxlrlQmhTs741.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Yachi",
+      "overview": "L'affamato Yachi resiste ferocemente agli sforzi di Baymax per liberarlo da una scomoda intrusione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r69tczM3NxyPsB4mCyAhdo9V6JR.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 6,
+      "title": "Baymax",
+      "overview": "I migliori pazienti di Baymax si uniscono in una frenetica corsa per aiutare l'assistente sanitario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgYr64o4ZWXpgXXODuZ6V6NxQFI.jpg",
+      "runtime": 12
+    }
+  ]
+}

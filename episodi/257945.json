@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Uomini sul campo",
+      "overview": "Nel 1965, l'America manda in guerra giovani soldati in un Paese di cui non sanno nulla. Due tunnel rat formano uno stretto legame, finché uno non è gravemente ferito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aDiq0F3nEef92hlPWGRLpk3ZooT.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "La rivolta",
+      "overview": "Le guerriglie comuniste lanciano un attacco a sorpresa: l'offensiva del Têt. Gli americani nella città di Huế si trovano al centro di una sanguinosa battaglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aZfapR4XPUqiutkoFedzvKXrdwI.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 3,
+      "title": "Non è la mia guerra",
+      "overview": "La vita di un bambino vietnamita è distrutta dalla guerra e un pilota è abbattuto in territorio nemico. Negli Stati Uniti scoppiano le rivolte sociali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mknoi419uWXkGzX8JYNM1aW8iBE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Ammutinamento",
+      "overview": "La vittoria è lontana e i soldati americani perdono la speranza. Un'infermiera fatica a proteggere i suoi pazienti e una moglie riceve una notizia sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sctw0e8uWmHAG4qcyX43G6PCrrA.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Ritorno a casa",
+      "overview": "I soldati fanno ritorno in un'America divisa e si rendono conto di quanto la guerra li abbia cambiati. Opinioni discordanti creano una frattura tra due migliori amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f80FVzraMLf86ftIg6kN4eAgrVc.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 6,
+      "title": "La fase finale",
+      "overview": "Dieci anni dopo, nel 1975, gli americani rimasti e i sud-vietnamiti cercano di fuggire durante la più grande evacuazione in elicottero mai organizzata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n7Tx53DVxb3nXje0gi4aT2M0JXO.jpg",
+      "runtime": 47
+    }
+  ]
+}

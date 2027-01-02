@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Riley è ormai teenager e Paula deve aggiornare i suoi lavori precedenti pieni di glitter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ctNrx6OZSuatdVW1NidIi9bhrdH.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Paula litiga con Xeni mentre il sogno d'esordio di Janelle è un grande successo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lypX5LerHWilGfCuHlgbkzLJN0u.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La produzione di Paula e Xeni è fuori controllo spingendo Riley a camminare nel sonno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hAuLbhb50r2b7THRCWqP6AK6ABC.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Paula e Xeni bloccano un incubo, creando un sogno che potrebbe dare a Riley ciò di cui ha bisogno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xaioy7HW4FKRGtRVVODWIiQC1LG.jpg",
+      "runtime": 27
+    }
+  ]
+}

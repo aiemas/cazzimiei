@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Lo spazio è di tutti",
+      "overview": "Il programma Space Shuttle conquista l'America e attira un gruppo eterogeneo di astronauti risoluti, ma dietro le quinte si scoprono problemi di sicurezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e3fShxGLaH7RttOoY532rZdWJ9v.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "AIUTO!",
+      "overview": "Per riaccendere l'interesse, la NASA apre ai civili e sceglie l'insegnante Christa McAuliffe per salire sullo Shuttle. I razzi a propellente solido danno ancora problemi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gvclZLAqi0rjauUEgF1OTrCN8Qf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Un grave malfunzionamento",
+      "overview": "Dopo molti ritardi, l'equipaggio è pronto al lancio, ma ingegneri e pubblici ufficiali NASA esprimono forti preoccupazioni sulle guarnizioni e sul fronte d'aria fredda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xPfimHz3Oemym7mvBVftQzR8dgC.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Non è la fine della storia",
+      "overview": "L'esplosione del Challenger sconvolge i familiari dell'equipaggio e i milioni di spettatori che vedono le immagini dal vivo. Un'indagine mette la NASA sulla difensiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bGj7bVjdbwYWJHP62qZwjq6494S.jpg",
+      "runtime": 53
+    }
+  ]
+}

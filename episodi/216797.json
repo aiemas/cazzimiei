@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Ruth Bader Ginsburg",
+      "overview": "In una delle ultime interviste, la defunta giudice della Corte Suprema Ruth Bader Ginsburg riflette sulla sua instancabile ricerca dell'uguaglianza per le donne... e non solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lQ7ZwGfaNtEqdd8OsGpwsiCeFUl.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 2,
+      "title": "Greta Thunberg",
+      "overview": "La protesta solitaria della giovane attivista svedese Greta Thunberg per il cambiamento climatico è diventata un invito all'azione che ha ispirato un movimento globale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dnXJcd7i5yEsT9Z4l5jhHp9Bljp.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 3,
+      "title": "Bryan Stevenson",
+      "overview": "L'avvocato per i diritti umani Bryan Stevenson si batte per i prigionieri condannati ingiustamente e si sforza di cambiare la situazione della parità etnica in America.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l7njOrbAoJe8RM6d93NSxV8Fuz7.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Jacinda Ardern",
+      "overview": "La prima ministra neozelandese Jacinda Ardern si concentra sul potere dell'amore, della gentilezza e dell'empatia mentre affronta crisi nazionali e ostacoli alla sua leadership.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ny52I2NKaXiSKK3EuYKmIpnOJDk.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 5,
+      "title": "Siya Kolisi",
+      "overview": "Cresciuto in povertà, Siya Kolisi ha portato il Sudafrica a vincere la Coppa del mondo di rugby come primo capitano nero della squadra e ha creato una fondazione filantropica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1z1VzGPW6yMkL3APEH4ekiu57RA.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 6,
+      "title": "Gloria Steinem",
+      "overview": "La scrittrice ed esponente d'avanguardia del femminismo Gloria Steinem ha dato vita a un movimento di donne e promosso un futuro di uguaglianza, onestà e rispetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cKBxoe672cUnvcMkyvm8sjp1ati.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "Albie Sachs",
+      "overview": "Il combattente per la libertà Albie Sachs racconta del suo percorso di attivismo, della lotta contro l'apartheid in Sudafrica e di come un'autobomba gli abbia quasi tolto la vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cmWtcVC51ounFgiyTL2clZ2FZHH.jpg",
+      "runtime": 30
+    }
+  ]
+}

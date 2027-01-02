@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Elf - Un elfo di nome Buddy",
+      "overview": "Nonostante il cast di talento e i fantastici effetti speciali, quest'amata commedia natalizia è stata lanciata in sordina, ma ha finito per riscuotere un enorme successo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eRipPXBB8z2CGsgJeoR2sPBBFig.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Nightmare Before Christmas",
+      "overview": "L'improbabile classico di Natale e primo lungometraggio in stop motion prende forma con sinistra creatività e l'agilità di una banda di strampalati ribelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mEanWgfRceIMHicKbjRyUcWrMMm.jpg",
+      "runtime": 45
+    }
+  ]
+}

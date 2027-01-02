@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nuovo mondo",
+      "overview": "Nel 2033, la prima missione umana su Marte entra nell'atmosfera del pianeta, ma l'equipaggio Dedalo deve affrontare una emergenza che minaccia la loro vita quando il sistema di atterraggio della nave va offline.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q0I5KQNZ7nb6r2gvIEEjTnEwO9h.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "A terra",
+      "overview": "Un astronauta della NASA riceve l'incarico per una missione della durata di un anno sulla Stazione Spaziale Internazionale per capire le difficoltà di esplorazione dello spazio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lUFQA60veq7nyl0IL3m1ohhsro9.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Una casa su Marte",
+      "overview": "L'agenzia spaziale europea e Roscosmos lanciano una sonda orbitante che aiuterà le future missioni su Marte per l'insediamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xFll91zxuvYfjGLokIArQyOAnr9.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Nuovi arrivi",
+      "overview": "Un nuovo gruppo arriva su Marte quattro anni dopo che Dedalo è atterrato, per aiutare nell'espansione e nella ricerca di vita. La stazione McMurdo, in Antartide, serve come un esempio moderno per quando gli esseri umani si insedieranno su Marte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrNLDOohosMm53hRYgupTdWdYOo.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Giorni oscuri",
+      "overview": "Nel 2037 le pressioni psicologiche della vita su Marte sono sempre più forti, mentre l'equipaggio è intrappolato all'interno dell'habitat. Nel presente, gli scienziati studiano gli effetto dell'isolamento estremo in analoghe missioni a lungo termine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ifnQ2bt1TCX3wZJEFMGzvqT45Ca.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Il futuro della missione",
+      "overview": "La SpaceX tenta di nuovo di aprire la strada alla tecnologia dei razzi che potrebbe aiutare l'umanità a raggiungere il pianeta rosso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7YNzduNfPjaIcMd1EgY6v9PrluK.jpg",
+      "runtime": 50
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Non siamo soli",
+      "overview": "Dopo alcuni anni dall'insediamento, il futuro della missione sta per cambiare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/waWPqIOZpQobFkq9Uu9on6V7u7s.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Mondi separati",
+      "overview": "La coabitazione tra due colonie è a rischio. Alcuni attivisti sono contro le trivellazioni nell'Artico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/whxdttELNYWwxFbgNS4HTtY5UDT.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Al calare dell'oscurità",
+      "overview": "Un'eruzione solare interrompe bruscamente le comunicazioni tra le colonie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bDanuxuZPVCOdqfkxJQv4ue2NUF.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Contagio",
+      "overview": "Un attivista di Greenpeace tenta di far luce su un problema tenuto all'oscuro dei russi per sfruttare le zone nell'Artico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gnOkuJiheQ3HRMiuTnoywGJtO3z.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Interessi comuni",
+      "overview": "La Lukrum stringe un accordo con la Russia per i diritti minerari esclusivi. Il disagio si estende su Olympus Town quando Mike mina la leadership di Hana, mettendo in pericolo i membri della Colonia Lukrum.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k9D8BesdO7ttSHG42s2p8NVvXVd.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "La riorganizzazione",
+      "overview": "La Lukrum si spinge troppo in là nel perseguire il proprio interesse aziendale, mettendo involontariamente a repentaglio la sicurezza di entrambe le colonie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bpvWHQc3iG16PSKyC2CYXEjJB03.jpg",
+      "runtime": 50
+    }
+  ]
+}

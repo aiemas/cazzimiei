@@ -1,0 +1,786 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Una squadra di eroi",
+      "overview": "Per salvare il mondo dalla distruzione portata da Vandal Savage, Rip Hunter, signore del Tempo, va nel 20 secolo per reclutare una squadra di eroi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5nOka9nlGoRIav7RGzONnMwbb2u.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Versus Vandal Savage",
+      "overview": "Per ritrovare Savage, le Leggende avvicinano nel 1975 il giovane professor Stein, creatore di un innovativo rilevatore di particelle Alfa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aX6YKEJb20Fz7Xu8aZAhHHqVYIH.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Legami di sangue",
+      "overview": "Kendra rischia di morire a causa delle schegge di pugnale che ha in circolo, così Palmer decide di trasformarsi in Atom per salvarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lSZmLjfbBNzcTbYoCy3aJyyCPbL.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Cavalieri bianchi",
+      "overview": "Per rintracciare Savage nel 1986, occorre un fascicolo contenente informazioni riservate. La squadra se lo procura violando il Pentagono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dbad1SeZFKQwOSEmNPcJuHNiXnC.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Piano di riserva",
+      "overview": "La dott.ssa Vostok cerca di convincere Martin Stein, detenuto in un gulag sovietico, a rivelarle l'equazione che l'aiuterà a creare un Firestorm sovietico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/urFEnlpP2b43C6dR3W4MKj74bU1.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 6,
+      "title": "Il mio nome è Connor Hawke",
+      "overview": "La Waverider ha un guasto e Gideon è fuori uso. Per riattivarlo serve un prototipo di corteccia neuromorfa da cercare a Star City.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oSmcmDw3LOrrqD4HhJXf8KeFZO6.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 7,
+      "title": "I pirati del tempo",
+      "overview": "L'atmosfera sulla Waverider si fa pesante e Rory dà segni dinsofferenza. Intanto, una nave spaziale del tempo lancia una richiesta di aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bMAWK4t2ClLA56I6Et9rGqu3oPa.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "La notte di Hawkgirl",
+      "overview": "Rip e la sua squadra viaggiano nel tempo fino al 1958, per trovare Savage, il quale si finge medico psichiatrico nellistituto di una tranquilla cittadina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hzUKOJkKiZifiiQcjZsdkoDV1b1.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Nanda Parbat",
+      "overview": "Rip sta tornando con la Waverider nel 1958, ma la nave viene attaccata da Chronos, che rapisce Snart. Chronos in realtà è Rory, in cerca di vendetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A2VAlVyv6HCDSrbh9mSNbuAOFvO.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Progenie",
+      "overview": "La Squadra si sposta nel 2147 per convincere il Capitano Hunter a non uccidere un ragazzino che da adulto aiuterà Vandal Savage a conquistare il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g11UcWWj7ckjIUzVKtNjcak8lyv.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "I magnifici otto",
+      "overview": "La Squadra ha bisogno di un posto dove nascondersi e il Capitano Hunter imposta la rotta sul Vecchio West. Nasce un conflitto con una banda di fuorilegge.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rY4iRPTArvfcMpt5GPn5DwNQeX8.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 12,
+      "title": "L'ultimo rifugio",
+      "overview": "Per sventare la minaccia della Pellegrina, il sicario mandato ad uccidere gli alter ego giovanili delle Leggende, Rip decide di rapire tutti i possibili bersagli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hzjdlWdUcZ1uSViQKMZrYgy2H7I.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 13,
+      "title": "Il leviatano",
+      "overview": "Rip ed i suoi affrontano Savage nell'anno della ascesa al potere, il 2166. La situazione però è compromessa ed i ribelli sono in rotta, incalzati da un robot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hJuML6hH95hrNjJfS93mQUfERNq.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 14,
+      "title": "Flusso temporale",
+      "overview": "Savage è prigioniero sulla Waverider e Rip decide di consegnarlo al Consiglio del Tempo. Inoltre Carter, anche lui prigioniero, è soggiogato mentalmente da Savage.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oc6TNU6QNIksYabtbX8ySgvhNDk.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 15,
+      "title": "Destino",
+      "overview": "Rip è stato catturato da Druce, che gli mostra l'Oculus, colui che domina il destino di tutti, e vede la fine che faranno le Leggende.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aRqBxQWA4pVPW9UaPwUjhQGJdit.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Leggendario",
+      "overview": "Rip e la squadra delle Leggende vogliono trovare il modo di sconfiggere Savage, che ora può disporre anche di una nave temporale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8YKUa2n4tPe1rlpIjxxGKMA0euc.jpg",
+      "runtime": 42
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Fuori dal tempo",
+      "overview": "Hank Heywood, uno studioso di storia, si accorge della presenza delle Leggende nel lontano passato e contatta Oliver Queen, sindaco di Star City. I due trovano la Waverider nelle acque dell'oceano Atlantico; al suo interno si trova Mick Rory, l'unico superstite. Una volta rianimato, Mick dice loro cosa e' successo alla squadra delle Leggende nel 1942.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/szxGuQ3gvEIhocSAEvVfg6UVyT1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Justice Society Of America",
+      "overview": "La squadra delle Leggende e' costretta a collaborare con la Justice Society of America per recuperare dai nazisti il misterioso \"Amuleto Askaran\", ignari che e' l'Anti-Flash che brama prenderne possesso. Infatti, consegna al Barone nazista Krieger una fiala con un siero per acquisire poteri sovrumani. Nel frattempo Nate incontra suo nonno, il Comandante Acciao, mentre si instaura un legame tra Ray e Vixen, membro della squadra della JSA.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/853FRwK82oexIOna5hHLy9ph4IS.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Shogun",
+      "overview": "Nate Heywood scopre che grazie al super siero nazista iniettatogli da Ray Palmer, riesce a trasformarsi in un uomo d'acciaio. Durante un'esercitazione per testare i suoi nuovi poteri, si apre uno squarcio nella Waverider e Nate e Ray precipitano nell'epoca del Giappone Feudale del 1641. Devono fare i conti con lo Shogun Tokugawa Iemitsu che si impossessa dell'Atomo Tuta di Ray. I due uccidono il dittatore, ma durante lo scontro la supertuta viene distrutta. Nel frattempo, Jax e il Professor Stein scoprono un compartimento nascosto nella Waverider e un messaggio segreto inviato da Barry Allen.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3EYU92L9GnY7yxtPUvjWDZwhxnh.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Abominio",
+      "overview": "Un Pirata del Tempo in possesso di un'arma batteriologica rubata precipita con la sua navetta nel Mississippi del 1863 durante la Guerra Civile americana. Gli effetti del diffondersi del virus in essa contenuto non tardano a manifestarsi: interi plotoni di soldati confederati si trasformano in temibili e invulnerabili zombi pronti a mutare gli eventi della Storia a scapito dell'Esercito dell'Unione e del suo comandante il generale Grant. La squadra delle Leggende interviene per cercare di riparare questa aberrazione e si divide i compiti: Sara e Nate incontrano Grant per aiutarlo a combattere gli esseri abominevoli; Jax e Amaya rubano i piani che i confederati hanno per la battaglia di Champion Hill; e il professor Stein e Palmer sono a bordo della Nave alle prese con Rory che e' anch'egli diventato uno zombi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/isLskvJXjhptzwKalU3hd0X9mB2.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Compromesso",
+      "overview": "Le Leggende, grazie a un nuovo congegno, il sismografo temporale, scoprono che l'accordo bilaterale tra USA e URRS sulla riduzione delle testate nucleari del 1987 e' a rischio. Infatti Darhk e' riuscito a infiltrarsi come collaboratore della Casa Bianca per i suoi loschi interessi. Ma le Leggende, aiutate anche da un vecchio membro della JSA, Todd Rice, riusciranno a sventare la minaccia e a non modificare il corso della Storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c8r9HT792yxKB37WV6dX4Jdcj5h.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Stato fuorilegge",
+      "overview": "Una scossa temporale datata 1876 conduce l'equipaggio della Nave Temporale a Liberty, in Colorado, all'epoca del selvaggio west. L'Aberrazione che potrebbe mutare il corso della storia stavolta riguarda un fuorilegge locale, un certo Quentin Turnbull, un modesto ladro di bestiame divenuto di recente e all'improvviso ricco e potente. Il motivo di questo suo repentino cambiamento sta nel fatto che Turnbull, grazie all'aiuto di un Pirata del Tempo, ha scoperto una miniera ricca di un minerale molto piu' prezioso dell'oro, un minerale proveniente forse da altri mondi, resistente e indistruttibile: la stella nana. L'estrazione di questo minerale dal sottosuolo lo ha reso potente in tutta la regione, al punto che sta progettando di creare uno Stato tutto suo indipendente dal governo federale. Per riparare l'Aberrazione gli uomini sotto il comando di Sara Lance si servono dell'aiuto di Jonah Hex che ha piu' di un conto in sospeso da regolare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A8Vx9rp8QJKeudjctB2LSEMWrEf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Invasione!",
+      "overview": "Dopo aver appreso il piano dei Dominatori per la conquista del mondo, le Leggende devono unirsi con Flash, Supergirl e Arrow per sconfiggerli una volta per tutte. Nel frattempo, Stein scopre come la squadra potrebbe sconfiggere i Dominatori, ma e' distratto dalla Aberrazione Temporale che lui stesso ha creato nel 1987, cioe' sua figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gUlzUK4YxAvueJjFlAkE1kg9ODM.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Gli intoccabili",
+      "overview": "Le Leggende rilevano una possibile aberrazione a Chicago nel 1927. Qui infatti Damien Darhk e Thawne chiedono aiuto ad Al Capone per tendere un'imboscata alle Leggende. Inoltre queste dovranno slvare la vita a Ness, che sara' colui che riuscira' ad incastrare Capone. Le Leggende si salveranno, ma Thawne rubera' loro l'amuleto che, in realta', e' parte di qualcosa di piu' importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3yvOuDiah2dbz2xZyR0lg2JyneZ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "I predatori dell'arte perduta",
+      "overview": "Il professor Stein e' impegnato a scoprire la causa delle continue e inspiegabili visioni che tormentano Rory e scopre che all'interno della testa gli e' stato impiantato da qualcuno un dispositivo sensibile alla trasmissione di onde gravitazionali. Intanto Darhk e Merlyn, che Nate ha battezzato Legion of Doom, stanno andando a caccia della Lancia del Destino, perche' si suppone abbia il potere di riscrivere la realta'. La loro ricerca li porta a Los Angeles nel 1967 dove Rip ha portato con se' parte della Lancia del Destino, dopo aver lasciato con un salto temporale la Waverider ed essersi disperso nel Tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pCAKh0fcgCtlqsph4YaJ3fZ1dRm.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "La legione del destino",
+      "overview": "Le Leggende organizzano un piano per salvare Rip, ma per farlo dovranno trovare la Lancia del Destino. Intanto Malcolm e Damien si rendono conto che Thawne sta cercando di imbrogliarli mettendoli l'uno contro l'altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tuWfgxMp0Pl2AQFEyCCjFP2RgzV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Voltagabbana",
+      "overview": "Una grave aberrazione temporale spinge le Leggende a recarsi nel 1776 per proteggere George Washington durante la Rivoluzione Americana. Tuttavia Sara è costretta a prendere una decisione in merito a Nate e Amaya quando i piani non vanno come previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z60Bmok79h0Wg3Q5qKLhc7lTMX8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Camelot 3000",
+      "overview": "Le Leggende continuano la loro ricerca per la Lancia del Destino prima che i loro nemici possano trovarla. La loro prossima fermata è nel futuro, in seguito si recano a Camelot dove trovano Stargirl a fare da guardia a un pezzo della Lancia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nNHbBZExZGujWla6mnddUz2vc15.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "La valle dei dinosauri",
+      "overview": "I nostri eroi finiscono intrappolati nel passato nell'era preistorica dopo che Rip ha fatto precipitare il Waverider in seguito alla sua cattura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dQJQHD70TBXE6NbPmvOPC5JdbDq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "L'uomo sulla Luna",
+      "overview": "Le Leggende scoprono dove si trova l'ultimo frammento della Lancia del Destino dopo aver rintracciato il Comandante Steel al Quartier Generale della NASA nel 1970.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9pW8tFz9KZegn5Yn3FXm7qAw238.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "La compagnia della lancia",
+      "overview": "Il team finisce in Francia durante la Prima Guerra Mondiale e riceve l'aiuto di J.R.R. Tolkien per recuperare l'ultim o pezzo della Lancia dai loro nemici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nDOlCHkaL6pasvGcHSFF8tqTOns.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Il mondo dei cattivi",
+      "overview": "I villain della Legione riscrivono la storia dopo essersi impossessati della Lancia del Destino cambiando le Leggende e le loro vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s02Lc8RMpFFs48zhDI90ihfiqIW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Aruba",
+      "overview": "Quando un devastante terremoto temporale colpisce la nave mentre le leggende si preparano a raggiungere la loro prossima destinazione, il team deve rompere la prima regola cardinale del viaggio nel tempo per poter affrontare la situazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrDfih6jweOgqtV2ie1ZpibWYH6.jpg",
+      "runtime": 41
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Anacronismo",
+      "overview": "Prima che le Leggende abbiano il tempo di sistemare l'anacronismo creato nel finale della seconda stagione, il Time Bureau comandato da Rip Hunter risolve il problema e \"licenzia\" Sara e Co. confiscando il Waverider. La gang cerca di andare avanti riprendendo una vita normale, ma ben presto torneranno a viaggiare nel tempo per catturare Giulio Cesare e riportarlo nella sua legittima linea temporale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/prfMHldEWx0HWtrpYFwXfnc4wQ7.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Fenomeni da baraccone",
+      "overview": "Le Leggende stanno lavorando per sistemare un anacronismo nel 1870 che riguarda il circo di P.T. Barnum.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/to0V27tYeNcHT9GqJIGhR47tLTB.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Zari",
+      "overview": "La gang sta cercando di proteggere un fuorilegge di nome Zari per cercare di catturare un viaggiatore del tempo non autorizzato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9eiwNONYcGi0lqW6P0jIFa1d8LK.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Telefono, casa!",
+      "overview": "Durante una riunione che la squadra tiene per accogliere degnamente l'ultima arrivata Zari, Palmer scompare misteriosamente. Si scoprirà che nel 1988 era stato ritrovato morto, assassinato, due giorni dopo la notte di Halloween. Così le Leggende tornano a quell'epoca per intercettare il Ray Palmer ragazzino...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9nvVpEHTWToYNgl9fATqFGqg2kv.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Eclissi Mortale",
+      "overview": "Le Leggende arrivano nella Londra di fine '800 per scoprire un'anomalia riguardo un vampiro che lascia vittime lungo la strada. Al loro arrivo si imbattono in Rip, che è lì per dare la caccia a Mallus. Le leggende scoprono che una sacerdotessa con in corpo Mallus riporta in vita Damien Darhk e inseguito si scopre che il nome della donna è Nora Darhk, la figlia di Damien, e così entrambi riescono a neutralizzare le leggende e il Time Bureau. L'episodio termina con il direttore del Bureau e l'agente Ava Sharp che arrestano Rip, il quale prima di essere portato via avvisa le leggende che Mallus sta arrivando.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bGBXJM9SqgbYjgya43HVXjP8faE.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Caccia a Elena",
+      "overview": "La squadra rileva un'anomalia nella Hollywood del 1937: a causa di una dispersione temporale Elena di Troia si ritrova negli studi cinematografici contesa tra due delle più importanti major di quegli anni. E così come nella sua epoca la bellezza di Elena fu la causa della sanguinosa guerra tra greci e troiani...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qxE1WOhfw4aoGLfaPYvXSHn0NFV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Benvenuti nella Giungla",
+      "overview": "Le leggende hanno a che fare con un anacronismo creatosi nel 1967 in Vietnam durante la guerra. Un mostro misterioso rischia di cambiare gli eventi storici. Scopriranno che si tratta di Gorilla Grodd, che vuole creare un suo popolo per impadronirsi del mondo dopo che le nazioni si saranno distrutte con le guerre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ScBX3bsodfqfCdKZ19w7iND6K0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Crisi su Terra-X - Parte IV",
+      "overview": "Gli eroi tornano su Terra-1 e Iris, Felicity, Kara vengono salvati dagli eroi ritornati e dalle Leggende rimaste sulla Waverider. Crossover con Arrow e Supergirl",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/FPZYi1odpUPTY9r06sGIhGxSFg.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Beebo il dio della guerra",
+      "overview": "Mentre Jax cerca di elaborare il lutto per la morte di Martin, le Leggende devono sistemare un anacronismo riguardante i Vichinghi che hanno conquistato l'America e non si vogliono convertire al cristianesimo credendo al dio Beebo, un pupazzo parlante portato nella loro epoca per un misterioso salto temporale dal giovane Martin Stein.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oWEtPv3AeBrCkWzCsXnBo8mM2yb.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "L'esorcismo",
+      "overview": "Star City 2017. John Constantine si reca nell'ospedale psichiatrico in cui è rinchiusa la piccola Nora Darhk registrata sotto il falso nome di Emily assegnatole dai servizi sociali dopo la morte del padre. Il suo intento è quello di praticare su di lei un esorcismo per liberarla dal demone di Mollus che la possiede e che, per sua bocca, lo avverte che presto prenderà con sé anche Sara Lance facendola scivolare nell'oscurità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3UEsd2Q0rf631MNDmulB4yvQnfO.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Il loop temporale",
+      "overview": "Zari è insofferente agli ordini di Sara e ha dubbi sulla permanenza nella squadra. Si ritroverà in un loop temporale, alla fine del quale la nave esplode.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rHhy7Jovm2MCRJirLSGhAgs1792.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "La maledizione del Totem della Terra",
+      "overview": "Mentre Sara si reca a un appuntamento galante con Ava a Star City, il resto della squadra va alla caccia del Totem del Fuoco e di quello della Terra. La loro ricerca li porta alle Bahamas nel 1717 dove Amaya, Nate e Palmer si spacciano per pirati con l'intento di avvicinare il famigerato Barbanera, che, al momento, è in possesso del Totem della Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ivQ9lfbOLFm9B7lSvNh99B1rKf3.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Non è un paese per vecchi papà",
+      "overview": "Dopo essere stato preso in ostaggio dai Darhk, Ray viene torturato. Decide quindi di andare con Nora nella Berlino del 1962 per salvare il dottor Vogal.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uQSlBvFNWmIOiWl12i3cCLyUj9Q.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Amazing Grace",
+      "overview": "Le Leggende vengono informate che una vera e propria epidemia di terrore si è impadronita della città di Memphis nel 1954 costringendo la popolazione a fuggire altrove e trasformando così quella che sarebbe diventata la patria del rock and roll in una città fantasma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wTuJIF0cJ0WSXIqG9dD7l7yJqin.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "All'inseguimento della pietra occulta",
+      "overview": "Mallus, tramite il totem della morte, prende il controllo di Sara, trasformandola in una minaccia per le altre Leggende sulla nave. Quando sembra non esserci più speranza, Ava chiede aiuto a Constantine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ovx602qDfeptYeiLMV1i6aTCCJn.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Io, Ava",
+      "overview": "Gary chiede aiuto alle Leggende per ritrovare Ava, scomparsa da qualche giorno. Sara e Ray si mettono sulle tracce della donna, ma si ritrovano a dover affrontare un misterioso Anacronismo a Vancouver in Canada nel 2213 che li porterà faccia a faccia con molteplici Ava.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Cfo1SEBagg4gqvue1CIHy59pwq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Ospite d'onore: John Noble",
+      "overview": "Amaya è intenzionata a salvare il suo popolo anche a rischio di cambiare il corso del tempo e liberare definitivamente Mallus. Intanto le leggende tornano indietro nel 1979 e salvano Barack Obama da Grodd.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/22NX43qWCeDEzrxvyDRdBX6PBZx.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Il buono, il brutto, il tenero",
+      "overview": "Rip sacrifica la sua vita per dare alle leggende il tempo sufficiente a fuggire da Mallus e per mettere al sicuro i sei Totem. Il demone viene spedito nel vecchio West dove le Leggende ritrovano Jonah Hex. Ma ci sono anche altre loro vecchie conoscenze che vogliono i Totem per conto del demone, per fortuna in loro aiuto vengono Ava, Kuasa e Jax",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yhTzBkT69WGsPIQt8em5NnnMOiC.jpg",
+      "runtime": 42
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Gary il vergine",
+      "overview": "Le Leggende, dopo aver sconfitto Mallus e aver riparato l'ultimo Anacronismo, si ritrovano in una situazione per loro del tutto nuova: senza piu' una missione da compiere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vXzK7C8sEQ90WWiRxMyjr5aYi1p.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Caccia alla strega",
+      "overview": "Le Leggende, a caccia di creature magiche, si ritrovano nel 1692 al tempo della caccia alle streghe, dove tentano di salvare Jane Howthorne dal rogo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mciSIESCc4D2axo0dK61YmJYZF9.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Missione punk",
+      "overview": "Le Leggende viaggiano nella Londra del 1977, dove la Regina sembra uscita di senno e il paese è nel caos. Ray viene inviato sotto copertura presso i The Smell, una band Punk che sembra essere all'origine dell'anomalia. Scopre che la loro leader, Charlie, è una mutaforma. Parlando con lei Ray capisce che non è cattiva, mentre le Leggende vorrebbero semplicemente inviarla all'inferno. Quando stanno per catturarla si trasforma in ognuno di loro e infine in Amaya, facendoli desistere. Charlie viene quindi portata sul Waverider e rinchiusa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k88d0uJvwAhekREch3OPFIbterf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "L'estate del primo bacio",
+      "overview": "Le Leggende piombano nel 1995, per infiltrarsi in un campo estivo di adolescenti. Devono indagare su delle misteriose sparizioni notturne di ragazzi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qIaRQQbEmiVMBCgF57dkVgTFSJ1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Tagumo attacca!",
+      "overview": "Tokyo 1951. Sara, Zari, Rory e Charlie danno la caccia a un nuovo Fuggitivo che si nasconde nella baia davanti alla città. Intanto Constantine lotta per guarire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bFzB8hIRFO2e7NOBQdHoRARdso1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Il tenero Nate",
+      "overview": "Nate convince suo padre Hank a salire sulla Waverider per mostrare il lavoro delle Leggende e convincerlo che combattono realmente creature magiche. Le Leggende coinvolgeranno Hank in una missione nella Parigi degli anni venti, dove dovranno catturare un nuovo fuggitivo magico. Nate inoltre scoprirà che a bordo della nave le Leggende hanno una mutaforma con le sembianze di Amaya.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kMqPknYsKNHb5fo1kjNOye2CvaL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Il bambolotto assassino",
+      "overview": "Mentre una nuova creatura magica attacca le Leggende, Constantine deve affrontare il suo tragico passato, ma questo può avere effetti devastanti sugli altri componenti della squadra. Intanto Mona ha un piccolo incidente con un collega che si rivelerà non proprio amichevole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5UfAcTfR3hLxlHgB7aU6Tyn2fCw.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Puppets of Tomorrow",
+      "overview": "Constantine, Charlie/Amaya e Zari trasformata in gatto, viaggeranno nel tempo per sistemare la linea temporale incasinata da Constantine per cercare di salvare il suo uomo Desmond. Ma di volta in volta le cose invece di migliorare peggiorano. Constantine capirà che l'unico modo di sistemare il tempo è lasciare che Desmond muoia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o2Bfs8UGFwGy2IWEKvKsCB8NfFA.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Lucha de Apuestas",
+      "overview": "Mona è accusata di aver fatto fuggire il Kaupe, ma in realtà lo ha salvato da un tentativo di sequestro da parte di agenti segreti. Le Leggende lo trovano a Città del Messico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g1BSduGCBInGmdvo83MZtgdR4nQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Via di fuga",
+      "overview": "Insospettiti dal fatto che il Presidente Nixon, nel 1973, dica sempre la verità, Le Leggende, per capire cosa stia accadendo, lo rapiscono e fuggono a bordo di un camper.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/irLGSSe91rMUSZZsYmBNlut1YZf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Spirito e sentimento",
+      "overview": "Tutta la squadra partecipa al funerale del padre di Nate. Nora rivela a Ray di non essere stata lei ad uccidere l'uomo, ma un demone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8uGk75TlDEWlWKPWslP7sQgl3UE.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "La melanzana, la strega e l'armadio",
+      "overview": "I componenti della squadra delle Leggende si rendono conto che sistemare la storia implica problemi maggiori di quelli che si aspettavano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pv0FbdxD3ETSRgdVBVX1qxZBhqj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "L'uovo MacGuffin",
+      "overview": "Sara invia Zari e Nate in missione, nella New York del 1933, a cercare un fuggitivo. In realtà avranno a che fare con un uovo misterioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pJGbM47ViC5HU3EhV8SU6vZ4t1D.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Destinazione inferno",
+      "overview": "Il demone Neron ha preso stabile dimora nel corpo di Ray. Constantine, nel tentativo di combatterlo e liberare Ray, viene trascinato indietro nel tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Fv6mu3W1TW5n2CyPX8duA5fBuM.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Condizioni di utilizzo",
+      "overview": "Sara e Ava escogitano un piano per riprendersi il Time Bureau. Le cose si mettono male e Zari e Charlie lavorano per scoprire il piano del demone Neron.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yEr4FsHGxXTOrhwor8GNyrWXcNC.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Hey, world!",
+      "overview": "Le Leggende devono fermare Neron, che con Tabitha vuole impadronirsi del mondo. Constantine e Nora si fanno aiutare da Astra per trovare l'anima di Ray.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gZ0yqOpdIinZieVN4A0qS0M2nTy.jpg",
+      "runtime": 42
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Crisi sulle Terre infinite - V Parte",
+      "overview": "Oliver è morto per salvare il mondo e gli eroi si riuniscono per salvare il pianeta e combattere in onore di Green Arrow.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Pw4MZepGTi0QuPA00pOSYJkDy1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Incontriamo le leggende!",
+      "overview": "Kevin, un cineasta, decide di realizzare un docu-film sulle Leggende e Sara si trova nel bel mezzo delle riprese.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1nj1mEcEN3MMn5FCojgQxAeFSJa.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Mi manchi, baciami, amami!",
+      "overview": "1947, le Leggende sono a Los Angeles dove regna la corruzione gestita da un gangster di nome Benjamin Siegel, detto Bugsy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kknft22MqIWVuKJAZmDqbmGiEGq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Uccidere tutti!",
+      "overview": "Le Leggende devono fermare un pericoloso serial killer - liberato dall'Inferno nel 2004 - autore di una strage durante il ballo nel 1989.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pIfW07z4wpt6AuEi4F0oBjVEaP9.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Il telaio del destino",
+      "overview": "Sara è costretta a lasciare il comando della Waverider per recarsi a Star City. Affida il delicato incarico ad interim ad Ava.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pBKITbC2ekwoWnF8be7ckL0KWhh.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Mortal khanbat",
+      "overview": "Ava mette a punto un nuovo strumento di rilevamento di Encore e scopre che sta per manifestarsi un'anomalia nel 1997 ad Hong Kong.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6bkhIQDRblEanqdEyJaZbQ9SkHV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Il vicolo cieco del signor Parker",
+      "overview": "Ray organizza una serata romantica con Nora, ma salta tutto al manifestarsi di un Encore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5n0krz4EVD9uQ64oyNMKjWBKKCy.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Romeo contro Giulietta: l'alba della giustezza",
+      "overview": "Ray chiede a Nora di andare a vivere fuori dalla nave, ma non ha il coraggio di dirlo a Nate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zeNwEsz0tgqbYcUCswQ5xSTH3O0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Zari, o non Zari",
+      "overview": "Sara, Constantine e Charlie si ritrovano in British Columbia alla ricerca di un altro pezzo del Telaio del Destino, ma c'è un imprevisto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lkOYtty7IjPhJKLQYCnTvguappC.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Alla ricerca dell'anello di Lachesi",
+      "overview": "Zari e John sono sempre alla ricerca dell'anello per ricomporre il Telaio del Destino e si ritrovano risucchiati nel 1910.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3BiUek6fGr1ZNB5NHS3E0EjpthI.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Nave in avaria",
+      "overview": "Mentre Mick porta sua figlia a visitare la Waverider, si verifica un'avaria sulla nave che ne compromette tutte le attività.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iWjoAckqjdE3XpjKa2ZhCdm6cHb.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "La sorellanza delle leggende",
+      "overview": "Le Leggende si ritrovano catapultate ai tempi del college. Fondano una sorellanza con lo scopo di recuperare un antico manufatto chiamato Calice di Dioniso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eOYNsjbrIvkTGumRfpch8SfUcpm.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Io sono le Leggende",
+      "overview": "Dopo aver bevuto dal Calice, le Leggende acquisiscono l'immortalità per 24 ore. Dovranno raggiungere la Waverider, ora nelle mani delle sorelle di Charlie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fWAQ5d6e4E7Dj3BMunMcih5XXJ3.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Quella volta che restammo intrappolati in tv",
+      "overview": "Charlie, per proteggere le Leggende dalle intenzioni malvagie delle sue sorelle Parche, decide di sparpagliarle tutte in diverse serie TV.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xWTLCng0cBUt7dqOE7rpV5Uz4jU.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Notte al museo di storia",
+      "overview": "Le Leggende devono chiudere i conti con le Moire. Mentre metà squadra è impegnata a cercare la Waverider, l'altra metà è alla ricerca del Telaio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pBHbPzTgFQIXjyusNst6FVzKBhF.jpg",
+      "runtime": 42
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Torre di controllo a Sara Lance!",
+      "overview": "Le Leggende si risvegliano dopo una notte di bagordi nella Londra del 1977. Constantine e Zari hanno addirittura passato la notte insieme. Ma Ava si accorge che Sara è scomparsa. Scopriranno che è stata rapita dagli alieni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o7JgZ6WzJxTe3w0W0khOjqmZymo.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Big bang burger e dintorni",
+      "overview": "Ava si affida a Spooner e ai suoi poteri per individuare gli alieni sparpagliati lungo la Linea Temporale nel tentativo di recuperare Sara, finita con Gary su un pianeta sconosciuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fFOh0QoLQiaJF86hvsfFa4UdTmb.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Il fattore ex",
+      "overview": "Le Leggende volano nel futuro, precisamente nel 2045, per fermare un'invasione aliena. Zari dovrà esibirsi in un talent show per sconfiggere l'alieno Knoxaclillon ed evitare che questo si proclami re del pianeta Terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bn6BwxfjgJ3iN80gO3QIIzLhkij.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "La baia dei calamari",
+      "overview": "Rory è al comando della nave e riesce a individuare dove si trova un alieno, ma conduce le Leggende nel bel mezzo della Crisi dei Missili di Cuba del 1962. Ava è ansiosa di interrogare l'alieno per sapere dove potrebbe trovarsi Sara,",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/voBdavCJt0iBTf3vYaJzl580CKA.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "L'apprendista satanista",
+      "overview": "Sara è prigioniera di Bishop e non riesce ad arrivare alla nave per ripartire. Astra invece è alle prese con i problemi quotidiani sulla terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mcoye797rISCM5eILUn9zIWyUcZ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Partita di alfiere",
+      "overview": "Mick e Kayla in cerca di Sara atterrano con la Waverider su un pianeta sconosciuto dove ritengono di poterla ritrovare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lqjIG7QybHrssGMqawV5fvGZbTL.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Ritorno al finale - II parte",
+      "overview": "Sara è ancora prigioniera di Bishop, e le Leggende provano a salvarla. Rory va sul pianeta dove è prigioniera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8qvY3JQRaGcW0CgRpwiwWrIXGZW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Stress nel Far West!",
+      "overview": "Finalmente le Leggende sono nuovamente riunite, ma l’entusiasmo del ritrovarsi tutti insieme è smorzato dalla rivelazione shock di Sara.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ocn56wzfuzT83DYfEU7FrUE3iib.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Ti presento Gus!",
+      "overview": "É il compleanno di Behrad, e quest’ultimo si trova ad assistere dal vivo alla sua sit-com preferita. Un alieno cambierà i programmi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dFq9wCrdHtvgjn4zUEcBNH5t6HQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Cattivo sangue",
+      "overview": "Sara e Lita sono un po preoccupate per lo stato di salute di Nick che ha scoperto di avere uno strano rigonfiamento sulla nuca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gXRVS7do47rEsfiJxivOBkauKVc.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "L'ultimo frame",
+      "overview": "Sara, Spooner, Astra e Rory, in cerca della capsula si imbattono in una sorta di invito che li trasporta dall'altra parte dell’universo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vRWIIhfQRrWFaUBXxZtpYgCVzj8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Noia mortale a bordo",
+      "overview": "Le Leggende sono finalmente pronte a tornare a casa, ma le riserve di energia della Waverider sono ridotte e bisogna risparmiarle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/23ucWavUof7r1igeEM2aQ3wFuPf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Il silenzio dei sonogrammi",
+      "overview": "Bishop è prigioniero a bordo, e Sara e Ava cercano di capire cosa ha in mente. Lui finge di collaborare ma cerca solo di identificare l'anello debole.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ktKRl1XlXeEOr116DzxkGhL8A8v.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "La prole che verrà",
+      "overview": "Astra e Spooner, per raggiungere John Constantine ancora a caccia della Fontana Imperiale, si ritrovano nel Texas del 1925.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6hPv0sholzdTgmtMRmFRI9ku5wQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Il fungo tra noi",
+      "overview": "Le Leggende riescono a salvare le uova con i piccoli di Rory, ma capiscono che Bishop si sta preparando all’attacco finale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mWGfOcZZSI0M1eTuoMnmvQTJZUi.jpg",
+      "runtime": 42
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Le bionde proiettili",
+      "overview": "Dopo aver sconfitto gli alieni e aver salvato la Terra, le Leggende si ritrovano bloccate nel 1925 a Odessa, in Texas, con un Waverider distrutto. Volendo aiutare a sistemare le cose, Astra cerca di usare i suoi poteri, il che crea attenzioni indesiderate dalla città e dal nuovo Direttore del Bureau of Investigation, J. Edgar Hoover, e una sorpresa che nessuno si aspettava. Rendendosi conto che hanno bisogno di scappare, Sara e Ava creano un diversivo andando in una follia criminale con Hoover alle calcagna. Nel frattempo, Zari ha difficoltà a dimenticare Constantine, quindi Behrad suggerisce che l'unica cosa che sa può aiutare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/spLetUuQQCZlMfiimIgwnriRPan.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Caccia al cattivo",
+      "overview": "Le Leggende stanno cercando di raggiungere New York nella speranza di riuscire a incontrare il dottor Gwyn Davies e grazie al suo aiuto riallineare la linea temporale. Behrad scopre che J.Edgar Hoover aveva in tasca i biglietti del treno per Washington, perciò Nate, con l'aiuto di Gary che realizza una pozione magica, prende le sue sembianze nel tentativo di fermare gli eventi che lo porteranno alla morte e quindi per evitare danni alla Storia. Ma scoprirà presto che il compito è più difficile di quanto si aspettava. Nel frattempo Astra e Spooner sono rimaste in Texas e stanno affrontando le conseguenze dell'incantesimo che sembra aver dato vita a Gideon.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sKYRLoweFyJaXVR1t4EmQfebHRX.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "wvrdr_error_100notfound",
+      "overview": "Astra, Spooner e Gideon sono impegnate a salvare le Leggende, ma Gideon viene sopraffatta dalla sua nuova condizione umana che la annienta in una sorta di stato catatonico. Così Astra e Spooner uniscono i loro poteri per entrare nella mente di Gideon scoprendo che un virus sta cercando di cancellarne tutti i ricordi. Senza i suoi ricordi Gideon non può fare niente per aiutare Astra e Spooner a recuperare le altre Leggende, ma il tempo scorre inesorabile e queste ultime stanno per affrontare un nuovo nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tcZaYYJt0KYSa4SLnMhqWJ4QxM.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Spaccio d'alcolici clandestino",
+      "overview": "Le Leggende si rifugiano in un locale clandestino di Chicago per nascondersi dalla polizia che è ancora sulle tracce delle Bionde Proiettili. A corto di denaro, si mettono in affari con Eddie, il gestore di un locale clandestino, fornendogli alcool in cambio di una percentuale sugli incassi. Il padrone del locale però è un mafioso al quale non va a genio che Eddie abbia nuovi fornitori, lo fa pestare e si riprende tutto. Presa dai sensi di colpa, Zari convince le Leggende a rimediare al danno e organizza una serata di beneficienza per Eddie, ma l'Hoover-bot è sulle loro tracce. Nel frattempo Astra, Spooner e Gideon, accolte da una jazz band di sole donne, cercano di salvare la sua cantante Maude da un fidanzato manipolatore e violento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wla3WEgYV9zsr2emeceYqAuy2yV.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Questo pazzo, pazzo, pazzo, pazzo scienziato",
+      "overview": "Le Leggende arrivano a New York e pianificano di usare la macchina del tempo inventata dal dottor Gwyn Davies. L'accensione anticipata della macchina però fa scomparire alcuni membri della squadra e per rimettere la linea temporale in carreggiata dovranno recuperare i progetti originali della macchina del tempo da Thomas Edison e liberare il dottor Davies da un ospedale psichiatrico. Intanto Spooner, Astra e Gideon cercano di raggiungere New York in tempo per salvare i loro amici e un sasso portafortuna sarà la loro guida.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4VSA9SLTkJigASoOqLEOfnQAeFb.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Deus ex latrina",
+      "overview": "Quando le Leggende e Gwyn finalmente viaggiano indietro nel tempo, la macchina del tempo va in tilt lasciandoli bloccati in una foresta lussureggiante senza idea di quando o dove si trovino. Vedendo che Sara e Ava sono notevolmente stressate, Nate si fa carico e dà a tutti le faccende per allestire il campo e tenere tutti occupati. Nel frattempo, all'insaputa delle Leggende, qualcuno sta ancora cercando di distruggere le anomalie che continuano a spuntare e che potrebbero creare increspature più grandi nel corso della storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQpbzZdTm9PLdZ87ns9c2S1zRee.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Il posto di una donna è nello sforzo bellico!",
+      "overview": "Quando le Leggende sbarcano nella Seattle degli anni '40, si ritrovano nel mezzo della seconda guerra mondiale con un ospite a sorpresa. Avendo bisogno di pezzi di ricambio per riparare la macchina del tempo, Sara, Ava, Astra, Spooner e Gideon si ritrovano a lavorare in diverse sezioni di una fabbrica di aeroplani insieme a delle \"Rosie\". Astra, frustrata dalla disuguaglianza nella forza lavoro, prende in mano la situazione. Nel frattempo, Behrad si offre di ospitare e aiutare a insegnare a Nate la cultura e l'etichetta persiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a5cbgpFizTwSFsYidxHkDjhgPvN.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Androide paranoide",
+      "overview": "Sara inizia a rendersi conto che la sua squadra sta prendendo decisioni discutibili quando si tratta della sequenza temporale. Cercando di scoprire chi c'è dietro a tutto, Sara scopre alcune dure verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wIVlTKAaAA6w9Tpp6GH8iwJhaaG.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "Minimo comune demon-inatore",
+      "overview": "Quando Gideon lancia la macchina del tempo nella Mansion Dimension, che atterra all'Inferno, Astra nota che una spaventosa troupe televisiva degli anni '90 si sta intrufolando nella villa. Con la troupe del reality show che fa salire le emozioni, Sara e Ava condividono i loro veri sentimenti riguardo al loro ruolo di co-capitani. Behrad chiede consiglio su Astra a Nate e Zari, ma Behrad scopre che il suo passato viene mostrato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/85Wr9K1JKLVDfxg5uaatWC9CpAR.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Il punto fisso",
+      "overview": "Per rimpossessarsi della Waverider, Gideon propone di impedire l'assassinio dell'arciduca Francesco Ferdinando nel 1914.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/42lsR141z8bSGskbmsI4pvGcUGq.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 11,
+      "title": "Rabbia contro le macchine",
+      "overview": "Con l'aiuto di Eobard Thawne, le Leggende rompono un punto fisso creando un'aberrazione che attrae la Waverider Malvagia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q6vr8omSUEZx4arB08Ek5yQJ7iH.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 12,
+      "title": "Troppo impegnati per smettere",
+      "overview": "Per salvare la vita di Gideon, le Leggende si vedono costrette a riattivare la Gideon malvagia che subito tenta di ucciderli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u3cldMj0ZLUtDnJyN8myt0sXZ7A.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 13,
+      "title": "Incinta e fuori combattimento!",
+      "overview": "Le Leggende sono costrette a fare i conti col comportamento di Gideon le cui azioni sono guidate dall'Intelligenza Artificiale della Gideon Malvagia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o8R7W2mdhD1sF2oJYf0N4Efkwyp.jpg",
+      "runtime": 42
+    }
+  ]
+}

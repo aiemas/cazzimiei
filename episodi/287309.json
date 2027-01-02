@@ -1,0 +1,897 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Miglior cacio e pepe a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata; Alessandro Borghese",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xoR1m1qtC7xw0VjWytyKqd5kUaR.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Miglior montanara napoletana a Napoli",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Aurora Leone",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fDRcbbtjnSF9jSfWXUWOLQOuHOr.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Miglior cotoletta alla milanese a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Germano Lanzoni",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/slk5eJoRM7WpbMXxW7Ov315tS3X.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Migliori noodles a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare impresso nella memoria di Joe e del suo ospite di puntata: Costantino Della Gherardesca",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A3aUm0T13Rg6Udrqd2ETngZXo1P.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Miglior pasta alla vongole a Napoli",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Antonella Fiordelisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yngGUR3prRbx3CZvYkKewscxdus.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Miglior risotto gourmet a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Rocco Tanica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Wgi2vhtCgUkam1s2V4xw2ZS0ar.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 7,
+      "title": "Miglior lasagna a Bologna",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Beppe Signori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tgSiLTQEGWsVGC6fZOW9nCZGiIa.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 8,
+      "title": "Miglior panino a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Herbert Ballerina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wS30cdiv1QHsOz9B2g4ttLEjFQV.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 9,
+      "title": "Miglior genovese a Napoli",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Marisa Laurito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o3wGLNZYTzUZthJbeoebpiZms6R.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 10,
+      "title": "Miglior uramaki a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Giulia Salemi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dAOmcAVptR8KPKfHkvevNyzLA1r.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 11,
+      "title": "Miglior shawarma a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Guido Meda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vyyqykXeyRwPZX90A7NBqteIsZp.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Miglior cuoppo a Napoli",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Gigi e Ross.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mV7Do0IU4yBf5MK6GGgVlwY0ZCb.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 13,
+      "title": "Miglior supplì a Roma",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Scintilla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/phGIjnTr7Iqhq9HZlw0k7hMvtGZ.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 14,
+      "title": "Miglior hot-dog a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Justine Mattera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oOhyOJHagXzxg7DQj0BhuOxBAcU.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 15,
+      "title": "Miglior uovo a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Toni Bonji.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aS146tRvADKiC4HaSwGwBTQfQ7.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 16,
+      "title": "Migliori tortellini a Bologna",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Roberta Capua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tRzvLKqd55zUUqMvlnWf2FbEyKR.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 17,
+      "title": "Miglior pizza al taglio a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Alvin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a1zhL3Nj6hyRJaXocpUoHM5o1gp.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 18,
+      "title": "Migliore hamburger a Roma",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Frank Matano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iwdNn6G7RQmx43eNcpB1cDL2iBi.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 19,
+      "title": "Miglior picanha a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Juliana Moreira.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pMwWwUonaMIq4doIHOnsqIURaMh.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 20,
+      "title": "Migliori orecchiette a Bari",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Vladimir Luxuria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8pLhwzqlptCqUY6XbUT6Tr33iQi.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 21,
+      "title": "Migliore fritto di paranza a Roma",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Paola Minaccioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qOwx8JpM9P3NhedmegxRzqfNUJM.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 22,
+      "title": "Migliori tacos a Milano",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Edoardo Franco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a3Q1YB0FDyq8ThxpLCriKVx0wBv.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 23,
+      "title": "Migliore carbonara a Roma",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Bianca Guaccero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xlpgbq3JajCMlBIgQW1URTK7mSb.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 24,
+      "title": "Miglior plin a Monferrato",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Bruno Barbieri",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Y3kk5BG55cryPx9320UePuHAZW.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 25,
+      "title": "Migliore amatriciana a Roma",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Alessandro Tersigni",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nLsPaXCNr864foSJrzsVKW12bOg.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 26,
+      "title": "Migliori casoncelli a Bergamo",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Ludovica Pagani",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8AI4xtb6Cj6TZHZwvGg4Ea6Y8m0.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 27,
+      "title": "Migliore pappa al pomodoro a Firenze",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Fabrizio Biggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kNxmYkkpa2O61zKTt3ZnhFNUEoe.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 28,
+      "title": "Miglior vitello tonnato a Torino",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe Bastianich e del suo ospite di puntata: Antonella Elia",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yqdflbQeFCINr6PAvRCDwO180pW.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 29,
+      "title": "Miglior coda alla vaccinara a Roma",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe Bastianich e del suo ospite di puntata: Vera Gemma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dYIsWShuc734BlJsLCjjEm7qIjn.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 30,
+      "title": "Miglior puccia a Bari",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe e del suo ospite di puntata: Dolcenera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4yMShp5h3ipj3JEMnWfnL91YtoE.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 31,
+      "title": "Miglior lampredotto a Firenze",
+      "overview": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impresso nella memoria di Joe Bastianich e del suo ospite di puntata: Cristiano Tomei",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tP3NhUdKOXhjAvhqB7hGyAxtVkx.jpg",
+      "runtime": 56
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Migliori gnocchi a Milano",
+      "overview": "Joe Bastianich e Benedetta Parodi vanno alla ricerca degli gnocchi più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Rt8QpFnEmBUWiIlQgnxlSpxgLZ.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Miglior panino con porchetta a Roma",
+      "overview": "Joe Bastianich e Tina Cipollari vanno alla ricerca del panino con la porchetta più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k2Myc1MH9km7DC0SDTHRHp6Yqdu.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Miglior pasta al pesto a Genova",
+      "overview": "Joe Bastianich e Dario Vergassola vanno alla ricerca della pasta al pesto più Foodish di Genova",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/styjr5kpcCSsKCoRYHWqULPAwWj.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Miglior parmigiana di melanzane a Roma",
+      "overview": "Joe Bastianich e Lucia Ocone vanno alla ricerca della parmigiana più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4wULjOL7qflGuqZtf5lCo7TCbK6.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 5,
+      "title": "Miglior panino con la milza a Palermo",
+      "overview": "Joe Bastianich e Cristiano Malgioglio vanno alla ricerca del pane ca meusa più Foodish di Palermo",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/piltbnwodbH0x4WmL3fTKxsNTqy.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 6,
+      "title": "Miglior arancino a Catania",
+      "overview": "Joe Bastianich e Raimondo Todaro vanno alla ricerca dell'arancino più Foodish di Catania",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eE5cxsUkdTv5JQUlihHtH6yuSuZ.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Miglior pollo fritto a Milano",
+      "overview": "Joe Bastianich e Alessandro Betti vanno alla ricerca del pollo fritto più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sMvqDLS1zYv2UwJN2pmL7xsof2q.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Miglior cannolo a Palermo",
+      "overview": "Joe Bastianich e Sergio Friscia vanno alla ricerca del cannolo più Foodish di Palermo",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ukZTCaq2o216XdqwcJqC3IYBiYi.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 9,
+      "title": "Miglior raviolo cinese a Milano",
+      "overview": "Andiamo a Milano per scoprire chi prepara il miglior raviolo cinese con Rosy Chin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2L14IPLNJOmjNjgIY49x8ISm5AI.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Miglior sfogliatella a Napoli",
+      "overview": "A Napoli, seguiamo la gara con protagonista la sfogliatella insieme a Fru. I concorrenti sono: Pasticciera Mignone, Sfogliate e sfogliatelle, Blanco e Gran Cafè Gambrinus.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/16gANfFn9MFSSopOfKcziLlYoCo.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 11,
+      "title": "Miglior gricia a Roma",
+      "overview": "Joe Bastianich e Gianmarco Tognazzi vanno alla ricerca della gricia più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dXxzPhWTv3XrTePyZw0JWoiYBKE.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Miglior toast a Milano",
+      "overview": "Joe Bastianich e Simona Ventura vanno alla ricerca del toast più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sCyTkhjLFP8LlP6TT7INeyRVds8.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 13,
+      "title": "Miglior piatto di alici a Genova",
+      "overview": "Joe Bastianich e Carolina Stramare vanno alla ricerca del piatto di alici più Foodish di Genova",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iai32VPxwKXBvREc0zwWM7XWKda.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 14,
+      "title": "Miglior pizza gourmet a Napoli",
+      "overview": "Joe Bastianich e Tosca D'Aquino vanno alla ricerca della pizza gourmet più Foodish di Napoli",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/if9a7JLkpu8xDvXnBWMcfTVfcjq.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 15,
+      "title": "Miglior focaccia ripiena a Genova",
+      "overview": "Joe Bastianich e Carmen Russo sono alla ricerca della focaccia farcita più Foodish di Genova",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AaCMyTKJy0aOv8NJhxMnBQVrZfc.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 16,
+      "title": "Miglior pancake a Milano",
+      "overview": "Joe Bastianich e Sofia Giaele De Donà sono alla ricerca dei pancake più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kD3bsmmR4ci6DrNBtQDOzsrDNbp.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 17,
+      "title": "Miglior pasta patate e provola a Napoli",
+      "overview": "Joe Bastianich e Francesco Paolantoni sono alla ricerca della pasta patate e provola più Foodish di Napoli",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y9H3uySNs6gH4CEtpCKSWkUFXP3.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 18,
+      "title": "Miglior risotto alla milanese a Milano",
+      "overview": "Joe Bastianich e Giorgio Mastrota sono alla ricerca del risotto allo zafferano più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8hNdPOlERLRzbHLs5ihUp9RqoPC.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 19,
+      "title": "Miglior frico a Udine",
+      "overview": "A Udine, seguiamo la gara per il miglior frico in compagnia di Lidia Bastianich. I partecipanti sono: Allegria, Vitello d'oro, Osteria da Dalia 3.0 e Hostaria alla tavernetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2L14IPLNJOmjNjgIY49x8ISm5AI.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 20,
+      "title": "Miglior frittata di pasta a Napoli",
+      "overview": "Joe Bastianich e Lello Arena sono alla ricerca della frittatina di pasta più Foodish di Napoli",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iIpJyFUdz5k9atjXoXdShhlhjRv.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 21,
+      "title": "Miglior bao a Milano",
+      "overview": "Joe Bastianich e Paola di Benedetto sono alla ricerca dei bao più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/82xlc9igaClNnIQU4VTj85uUhKR.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 22,
+      "title": "Migliori saltimbocca alla romana a Roma",
+      "overview": "Joe Bastianich e Nicolas Vaporidis sono alla ricerca dei saltimbocca alla romana più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mkz8fFqIWEIsBXrtqAkwb6g3XPZ.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 23,
+      "title": "Miglior cheesecake a Milano",
+      "overview": "Joe Bastianich e Sarah Toscano vanno alla ricerca della cheesecake più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7zQyGGdKytYI6QqN8ReqJ5EyTW4.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 24,
+      "title": "Miglior pasta alla Norma a Catania",
+      "overview": "Joe Bastianich e Andrea Lo Cicero sono alla ricerca della pasta alla norma più Foodish di Catania",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iPDh2rhawVgW41QNite1pJeh0bQ.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 25,
+      "title": "Migliori pallotte cacio e ova a Pescara",
+      "overview": "Joe Bastianich e Gabriele Cirilli vanno alla ricerca delle pallotte cacio e ova più Foodish di Pescara",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/si29Qs6svzNVxRIL01axEirZIvr.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 26,
+      "title": "Miglior spiedino a Milano",
+      "overview": "Joe Bastianich e Beatrice Luzzi sono alla ricerca degli spiedini più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m3oBBzV3LMD8mR3IWaAJ2Q71ZzI.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 27,
+      "title": "Migliori arrosticini a Pescara",
+      "overview": "Joe Bastianich e Paride Vitale vanno alla ricerca degli arrosticini più Foodish di Pescara",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o1lkvGlOgZxiTK20TsBgLfCf3tD.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 28,
+      "title": "Miglior pasta allo scoglio a Milano",
+      "overview": "Joe Bastianich e Valeria Graci vanno alla ricerca della pasta allo scoglio più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aY2fMVPK6QSjAnCaSnoviU4ACU3.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 29,
+      "title": "Miglior fritto misto all'ascolana ad Ascoli Piceno",
+      "overview": "Joe Bastianich e Pino Strabioli vanno alla ricerca del fritto misto all'ascolana più Foodish di Ascoli",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pzhesbTwN4qbKYTMWm0VFo4n2F9.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 30,
+      "title": "Migliori mondeghili a Milano",
+      "overview": "Joe Bastianich e Max Pisu vanno alla ricerca dei mondeghili più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k1IqHZYZbhqXMQYBxgsm0TwdUQJ.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 31,
+      "title": "Migliori polpette alla romana",
+      "overview": "Joe Bastianich e Pierluigi Pardo sono alla ricerca delle polpette alla romana più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qra63tfJt4RTeStFEhCf2artLYG.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 32,
+      "title": "Miglior paella a Milano",
+      "overview": "Joe Bastianich e Valeria Marini alla ricerca della paella più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iwK4vvzWxAL9RIGS4R0WX0PVg2i.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 33,
+      "title": "Miglior tiramisù a Milano",
+      "overview": "Joe Bastianich e Alba Parietti alla ricerca del Tiramisù più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xOVWinsHkxxyVc9yQAnGFlTYcsO.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 34,
+      "title": "Miglior veggie burger a Milano",
+      "overview": "Joe Bastianich e Marco Mazzoli alla ricerca del veggie burger più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/87u30JVcS124Y6srbBPFj8lOtut.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 35,
+      "title": "Miglior panino notturno a Milano",
+      "overview": "Joe Bastianich e Paolo Noise alla ricerca del panino notturno più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uw7oaKRhYEcxyamhIuxuYJC1etD.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 36,
+      "title": "Miglior fish & chips a Milano",
+      "overview": "Joe Bastianich e Carolyn Smith alla ricerca del fish & chips più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gDuxF71uwZF7jzj4Dt4Y8ekBISz.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 37,
+      "title": "Miglior pinsa a Roma",
+      "overview": "Joe Bastianich ed Enrica Guidi alla ricerca della pinsa più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ugIh8CELXXeeSzVsGs1DV0gsnik.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 38,
+      "title": "Miglior involtino di carne a Milano",
+      "overview": "Joe Bastianich e Fabio Rovazzi alla ricerca dell'involtino più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qwRUdn2LgsQ3VTTil5ePqEWdf6r.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 39,
+      "title": "Miglior pasta e fagioli a Verona",
+      "overview": "Joe Bastianich ed Eva Grimaldi alla ricerca della pasta e fagioli più Foodish di Verona",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5y7PDJAiTpc3jaYvnIFlp8nNGl4.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 40,
+      "title": "Miglior empanadas a Milano",
+      "overview": "A Milano, cerchiamo chi prepara le migliori empanadas con Lodovica Comello. I partecipanti alla gara sono: El gordito, Minta, Fidel's bakery e The brisket.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8lZBV2Rtpqz7oRce2p6FcJv0XMu.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 41,
+      "title": "Miglior panettone gastronomico a Milano",
+      "overview": "Scopriamo il miglior panettone gastronomico di Milano in compagnia di Paola Iezzi. I locali in gara sono: Pasticceria caravaggio, Malìa, Pasticceria marlà e Pasticceria dosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wEykvGkm0jiokKKE16nEzTUSYfw.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 42,
+      "title": "Migliori bigoli a Verona",
+      "overview": "A Verona, scopriamo i migliori bigoli in compagnia di Federica Pellegrini. I locali in puntata sono: La loggia bistrot, Ristorante du schei, Ristorante alla Bassona e I Morosetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zhpbk7Z1FS7ZJOMs7nguXY4mbmj.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 43,
+      "title": "Miglior polenta a Milano",
+      "overview": "A Milano, scopriamo chi prepara la miglior polenta in compagnia di Enrico Bertolino. I partecipanti alla gara sono: Consorzio Stoppani, Crotto quartino, Galeria antica trattoria e Caminetti di Sempione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rZlrKPejFgXgkdm9o1C1DyzAVGu.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 44,
+      "title": "Miglior club sandwich a Milano",
+      "overview": "Joe Bastianch e Fabrizio Zampetti alla ricerca del club sandwich più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2L14IPLNJOmjNjgIY49x8ISm5AI.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 45,
+      "title": "Miglior pollo tandoori a Milano",
+      "overview": "Joe Bastianich e Vicky Piria alla ricerca del pollo tandoori più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1rxGCePfi3MUBQUiI3PwSoS3puc.jpg",
+      "runtime": 56
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Lo Gnocco fritto di Modena",
+      "overview": "Joe Batsianich e Iva Zanicchi alla ricerca dello gnocco fritto più Foodish di Modena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/439GH9V9d9hAfmnyQTChPQniv.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Salsiccia e friarielli a Napoli",
+      "overview": "Joe Bastianich e Antonio Orefice alla ricerca della salsiccia e friarielli più Foodish di Napoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sldECPpIWcT5qWNIuS574aeClSy.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Cassoeula a Milano",
+      "overview": "Joe Bastianich ed Enzo lacchetti alla ricerca della cassoela più Foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4oTPL0J1YqA8PaJTDLMmcpR1BuW.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 4,
+      "title": "Tramezzini a Milano",
+      "overview": "Joe Bastianich e Big Mama alla ricerca del tramezzino più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zSluPtlO7gCknbnRcXd9wocmDDW.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 5,
+      "title": "Pici di Siena",
+      "overview": "Joe Bastianich e Benedetta Parodi alla ricerca dei pici più Foodish di Siena",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/egBPQCu4TcwmuFmx29QUEUZwBNm.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 6,
+      "title": "Pasta Al Forno a Napoli",
+      "overview": "Joe Bastianich e New Martina alla ricerca della pasta al forno più Foodish di Napoli",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hVnYNH6csv4yD4hcJunjzVqUbIP.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 7,
+      "title": "Pad Thai A Milano",
+      "overview": "Joe Bastianich e Soleil Sorge alla ricerca del pad thai più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kZgqfvnC2rLFMmjMXgHT2XGpZEU.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 8,
+      "title": "Grigliata di carne sui colli senesi",
+      "overview": "Joe Bastianich e Massimo Ceccherini alla ricerca della grigliata di carne più Foodish dei colli senesi",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/taGmjMMRXLGU66SKYvKcw1c2U81.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 9,
+      "title": "Pasta al pomodoro a Napoli",
+      "overview": "Joe Bastianich e Cristina Donadio alla ricerca della pasta al pomodoro più Foodish di Napoli",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6GFJ3ST38pDvETCMbldh4Z64ZNL.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 10,
+      "title": "Spätzle di Trento",
+      "overview": "Joe Bastianich e Isolde Kostner alla ricerca degli spätzle più Foodish di Trento",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lNXv0Mq8bVkX3pPCVY2na8ZNoJ9.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 11,
+      "title": "Lobster Roll a Milano",
+      "overview": "Joe Bastianich e Ubaldo Pantani alla ricerca dei lobster roll più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ddjH5Y4NsTKyIooEEfaBqWyq2RS.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 12,
+      "title": "Burrito a Milano",
+      "overview": "Joe Bastianich e Roy Paci alla ricerca del burrito più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xpPXHIBAILquvLpAlTsGmoh9SRe.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 13,
+      "title": "Tortello di zucca di Mantova",
+      "overview": "Joe Bastianich e Chiara Maci alla ricerca del tortello di zucca più Foodish di Mantova",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9vYVttRM3LUFBoNfBtNkSPbd9ss.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 14,
+      "title": "Tagliatelle al ragù A Bologna",
+      "overview": "Joe Bastianich e Carlton Myers alla ricerca delle tagliatelle al ragù più Foodish di Bologna",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hlJF41rRzzY6XYhex367Tk6iuH7.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 15,
+      "title": "Canederli di Trento",
+      "overview": "Joe Bastianich e Deborah Compagnoni alla ricerca dei Canederli più Foodish di Trento",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2NkB62PcwpcX4NOOuQm3KWrS97b.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 16,
+      "title": "Le bombette di Lecce",
+      "overview": "Bastianich e Adriano Pappalardo alla ricerca delle bombette più Foodish di Lecce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/trEYy5cLsciBIUYeZ5H5IuujfP6.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 17,
+      "title": "Grigliata di pesce a Riccione",
+      "overview": "Joe Bastianich e Elenoire Casalegno alla ricerca della grigliata di pesce più Foodish di Riccione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cRQjiFjD4fhcj5osfBD63CK3pUX.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 18,
+      "title": "Fregola a Cagliari",
+      "overview": "Joe Bastianich e Rebecca Staffelli alla ricerca della fregola più Foodish di Cagliari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3vxPi5mfmpdlvZRLfBISb7mPcAd.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 19,
+      "title": "Aglio, olio e peperoncino a Milano",
+      "overview": "Joe Bastianich e Roberto Di Pinto alla ricerca dell'aglio, olio e peperoncino più Foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yQt9OcbpBO0ueSL5VEjo0Dxw08F.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 20,
+      "title": "Fave e cicorie di Lecce",
+      "overview": "Joe Bastianich e Maddalena Corvaglia alla ricerca delle fave e cicorie più Foodish di Lecce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vVhLE3OGnERQ1eUAf42F6DAgEoQ.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 21,
+      "title": "Fritto misto al Poetto di Cagliari",
+      "overview": "Joe Bastianich e Martina Miliddi alla ricerca del fritto misto al Poetto più Foodish di Cagliari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rm5FX8RcFrNgk3fZSQ8yqg8Hxsw.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 22,
+      "title": "Panino calabro A Milano",
+      "overview": "Joe Bastianich e Gabriele Vagnato alla ricerca del panino calabro più Foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s8V8KPJHckpcpe5If0h4mwLhJ80.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 23,
+      "title": "Ceviche A Milano",
+      "overview": "Joe Bastianich e Costantino della Gherardesca alla ricerca del ceviche più foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mpHLIZDdMmoQC6LjTnObhzM0rZ3.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 24,
+      "title": "Pizza a Napoli",
+      "overview": "Joe Bastianich, Vittorio e Antonio Orefice alla ricerca della pizza più Foodish di Napoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xBT4b1fQKtO5vwHHmhSuAJPnKLD.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 25,
+      "title": "Pollo arrosto con patate a Milano",
+      "overview": "Joe Bastianich e Jerry Calà alla ricerca del pollo arrosto con patate più Foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jFw9ZrghKlQ8hF8X4mHaKBCWLgu.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 26,
+      "title": "Fritto misto piemontese a Torino",
+      "overview": "Joe Bastianich e Paola Barale alla ricerca del fritto misto piemontese più Foodish di Torino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jQH7lHtM1KgMBQsOuvHNmHpfFYr.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 27,
+      "title": "Involtini orientali a Milano",
+      "overview": "Joe Bastianich e Yoko Yamada alla ricerca degli involtini orientali più Foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g8AEAFezMCTDLbM4u8zC9pM0mS9.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 28,
+      "title": "Brasato a Biella",
+      "overview": "Joe Bastianich e Massimo Giletti alla ricerca del brasato più Foodish di Biella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3hHI5tRMExCEiBKE7RvlIP0cWh4.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 29,
+      "title": "Gnocchi alla sorrentina a Milano",
+      "overview": "Joe Bastianich e Awed alla ricerca degli gnocchi alla sorrentina più Foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5jGkg3fHNOseIaESCc80Uj70UNq.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 30,
+      "title": "Pizzoccheri della Valtellina",
+      "overview": "Joe Bastianich e Giorgio Mastrota alla ricerca dei pizzoccheri più Foodish della Valtellina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gboCX4XXdoK0CvueB1XxT9dTRTD.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 31,
+      "title": "Anatra pechinese a Milano",
+      "overview": "Joe Bastianich e Anna Zhang alla ricerca dell'anatra alla pechinese più Foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/byuBbVLzTBL1X927InmFOQWDWrG.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 32,
+      "title": "Piadina notturna a Rimini",
+      "overview": "Joe Bastianich e DJ Ringo alla ricerca della piadina notturna più Foodish di Rimini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i0u1kzbKGvDwAT2d4sOXFNN2fGa.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 33,
+      "title": "Avocado toast a Milano",
+      "overview": "Joe Bastianich e Estefania Bernal alla ricerca dell'avocado toast più Foodish di Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mNDLx4z5Dj8IuzLX9ZcelTMFN7O.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 34,
+      "title": "Pasta alla Nerano a Napoli",
+      "overview": "Joe Bastianich e Pasquale La Rocca alla ricerca della pasta alla Nerano più Foodish di Napoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iHlSjsSgc3Rc3zWYfvWLeamqLAs.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 35,
+      "title": "Riso al salto a Milano",
+      "overview": "Joe Bastianich e Cochi Ponzoni alla ricerca del riso al salto più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jov2isc1njV7PfzrHwsBRafvZUE.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 36,
+      "title": "Malloreddus a Nuoro",
+      "overview": "Joe Bastianich e Alessandro Onnis alla ricerca dei Malloreddus più Foodish di Nuoro",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rwn2s8ij84Q2EuYHb4YUQitLQdY.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 37,
+      "title": "Baccalà alla romana",
+      "overview": "Joe Bastianich e Giulia Penna alla ricerca del baccalà alla romana più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oe0hSbKe9kkRbDECRxXDxKDCbBa.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 38,
+      "title": "Sciat della Valtellina",
+      "overview": "Joe Bastianich e Giorgio Mastrota alla ricerca degli sciat più Foodish della Valtellina",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1PHkIS17zZVSjRzwYzZk27OU6UN.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 39,
+      "title": "Tapas a Milano",
+      "overview": "Joe Bastianich e Christine Zonca alla ricerca delle tapas più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t6OeGSPjtMQHscigEbFeaajKEvI.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 40,
+      "title": "Polpette veggie A Milano",
+      "overview": "Joe Bastianich e Marco Bianchi alla ricerca delle polpette veggie più Foodish di MIlano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4F1dcRyPDRT1SHwJz2bN08wmgee.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 41,
+      "title": "Cacio e pepe a Roma",
+      "overview": "Joe Bastianich e Francesco Pannofino alla ricerca della cacio e pepe più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5n6vf3YFSNO1ygzGpZD8uBbUbBF.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 42,
+      "title": "Caesar salad a Milano",
+      "overview": "Joe Bastianich e Raffaella Fico alla ricerca della caesar salad più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cAmjubfnVS8hRbdM8938ZNdj5Mv.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 43,
+      "title": "Gattò di patate di Napoli",
+      "overview": "Joe Bastianich e Natalie Guetta alla ricerca del Gattò di patate più Foodish di Napoli",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xSq9EMhbfllBabUpBbdKlvXisRv.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 44,
+      "title": "Spezzatino a Milano",
+      "overview": "Joe Bastianich ed Edoardo Prati alla ricerca dello spezzatino più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/L9YzRzxqKsEN8zoAgayCwevXx3.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 45,
+      "title": "Culurgiones a Cagliari",
+      "overview": "Joe Bastianich e Valerio Scanu alla ricerca dei culurgiones più Foodish di Cagliari",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dsJQsklYtUyhhRuoRTgTpHXHR7j.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 46,
+      "title": "Cannelloni a Milano",
+      "overview": "Joe Bastianich ed Elisabetta Gregoraci alla ricerca dei cannelloni più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fMKwwuFquI6RhTvmsLbVPuqMyy8.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 47,
+      "title": "Cozze a Gallipoli",
+      "overview": "Joe Bastianich e Vincenzo Schettini alla ricerca delle cozze più Foodish di Gallipoli",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ydFbYEgw3g7tfzaC6iDmqglt28z.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 48,
+      "title": "Trippa alla romana",
+      "overview": "Joe Bastianich ed Edoardo Tavassi alla ricerca della trippa alla romana più Foodish di Roma",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rbY9Urb5tHyMN0qZ96UWxiXio5E.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 49,
+      "title": "Aglione nel Chianti",
+      "overview": "Joe Bastianich e Ciccio Graziani alla ricerca dell'aglione più Foodish del Chianti",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/77sCTZNLNPXbRRzl0HOAgrcOlY2.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 50,
+      "title": "Spaghetti cinesi a Milano",
+      "overview": "Joe Bastianich con Federico Russo alla ricerca degli spaghetti cinesi più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mV5rM4cu3EEzj8nC6iCpXiD4hTH.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 51,
+      "title": "Carbonara a Milano",
+      "overview": "Joe Bastianich con Fabio Caressa e Benedetta Parodi alla ricerca della carbonara più Foodish di Milano",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AaOq4akYsiNsUjMW4QPYeOT6p2l.jpg",
+      "runtime": 58
+    }
+  ]
+}

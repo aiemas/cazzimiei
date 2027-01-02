@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La vita è una stronza. E quella stronza morde",
+      "overview": "Al verde e in fuga, Lee chiama il vecchio socio Dwight.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bUTmAT4V5rAP8GzorVXeQzwZvKn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Chi dà, riceve",
+      "overview": "Lee si ambienta a Frisco con un piano e trova un socio inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/16Ey4uaG7qnHkHlJoKW8xhBZCs3.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 3,
+      "title": "Senza fretta",
+      "overview": "Lee scopre che restare in vantaggio non è mai facile come sembra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7v2spi3g0WyOGyhmLcJaTiWsAK5.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9UtS4DrJls7MOZpv91DtHa2wwBm.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cs8x86tjoCyE6b2HH0caSWQ7sHl.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

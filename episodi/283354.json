@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Stringeremo i denti come sempre",
+      "overview": "Katrina si avvicina e a poche ore dal suo arrivo l'ordinanza di evacuazione volontaria diventa obbligatoria. Senza via di fuga, migliaia di persone cercano riparo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9fFAGNo9WxggpkdhTkzvHsR0Lyr.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 2,
+      "title": "Un ricovero improvvisato",
+      "overview": "Bloccati dalle acque o trattenuti contro la loro volontà al Superdome, i sopravvissuti affrontano condizioni disastrose senza ricevere aiuto dal governo federale per giorni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3hrhhDzCKUZa8XJ8vmirXhuNWte.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 3,
+      "title": "Dio aiuta i pazzi e i bambini",
+      "overview": "Abitanti passati e presenti di New Orleans rendono omaggio ai loro cari perduti nell'uragano e riflettono sulle odierne sfide per la cultura e le comunità della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ylNdfMIgQ9qY1wVH0TnyPpvd3ie.jpg",
+      "runtime": 88
+    }
+  ]
+}

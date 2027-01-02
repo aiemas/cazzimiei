@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Lo showcase di Jimmie Allen",
+      "overview": "La competizione inizia quando gli artisti di Jimmie arrivano a Nashville e fanno le prove per il primo showcase con il direttore musicale Adam Blackstone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/drG7YQjKHkJDAi5vUABUBcEGZOM.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Lo showcase di Mickey Guyton",
+      "overview": "Gli artisti di Mickey affrontano lo showcase raccontando gli alti e i bassi della loro carriera e dando una nuova veste a canzoni famose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rSGgvW1LY6sChYHP1qPItETZ3BV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Lo showcase di Orville Peck",
+      "overview": "Gli artisti di Orville mettono a nudo la loro anima e salgono sul palco per l’ultimo showcase sperando di passare alla fase successiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aih9xpJdwfOt8xHb79PLnXmX5nx.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Il workshop sulle collaborazioni di Jimmie Allen",
+      "overview": "Per il primo workshop, Jimmie divide gli artisti in coppie e sceglie le canzoni per una serata di collaborazioni ad alto rischio al Nashville Palace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vMrNKXwW7SH6fDO7Aw9RfJAu0l9.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 5,
+      "title": "Il workshop sulla performance di Mickey Guyton",
+      "overview": "Mickey aiuta gli artisti a trovare il loro io più vero in un workshop sull’autenticità durante il quale dovranno cercare un significato personale nelle canzoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5vz6dOzIJlSiCF3bDdKKDRH43t7.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Il workshop sulla narrazione visiva di Orville Peck",
+      "overview": "Nell’ultimo workshop, Orville sfida gli artisti a esplorare la narrazione visiva elaborando scenografie personalizzate che illustrino le storie dietro le canzoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mWM9HTYBWhK12AB7C6thPtFuEcV.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Finale  (1)",
+      "overview": "La tensione sale mentre gli artisti preparano un brano originale, una cover e un’esibizione di gruppo per il pubblico più grande e prestigioso che abbiano mai visto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uYfuNcgGTT5LpraQyf9ThxWHTV0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Finale  (2)",
+      "overview": "I finalisti sfruttano tutto ciò che hanno imparato dai talent scout e dagli altri concorrenti per avere un’ultima possibilità di diventare la prossima grande star della musica country.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cc4YBoSZffsF4Qogh2I0JWPStfN.jpg",
+      "runtime": 52
+    }
+  ]
+}

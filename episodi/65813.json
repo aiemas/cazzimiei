@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Prima notte",
+      "overview": "Rosemary e Guy iniziano una nuova vita a Parigi, dove fanno amicizia con una coppia potente che potrebbe nascondere un oscuro segreto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cIl078B0cq4BxYijEohTaDqJpWN.jpg",
+      "runtime": 84
+    },
+    {
+      "episode_number": 2,
+      "title": "Seconda notte",
+      "overview": "Ansiosa e sofferente, Rosemary inizia a sospettare sempre più che il marito e i vicini abbiano secondi fini nei confronti del nascituro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vhRdbESC9b5001oZxqAPCiLyTUn.jpg",
+      "runtime": 84
+    }
+  ]
+}

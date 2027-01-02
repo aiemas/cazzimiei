@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il sogno",
+      "overview": "Melania Rea scompare durante una gita al Colle San Marco. Il marito Salvatore Parolisi dà l'allarme: tra ricerche e ricordi emerge la genesi del loro amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cOLQUuyxCtE6vFXcbLYEFum5xh.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "I sospetti",
+      "overview": "Il corpo di Melania viene ritrovato senza vita. Mentre gli investigatori indagano, dal passato emergono le prime crepe nella loro storia d'amore perfetta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s2XopGAowoi0JmFVw3plJH2sEuW.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "I tradimenti",
+      "overview": "La doppia vita di Salvatore rivela una relazione tossica e costellata di menzogne e inganni che, tra prove e intercettazioni, delinea un possibile movente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pXt3iiZDMlUX8yk9VqBGOuYTkFl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Oltre il caso",
+      "overview": "La verità finalmente emerge e il caso diventa simbolo di una battaglia civile contro i femminicidi ancora in corso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vp1Nmutm5pQEJBSvPHsnpNezSDJ.jpg",
+      "runtime": 39
+    }
+  ]
+}

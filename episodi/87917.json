@@ -1,0 +1,362 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Luna Rossa",
+      "overview": "I sovietici sbarcano per primi sulla Luna e la NASA entra in crisi. Inizia una storia alternativa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/frCjSLPWXcAEqaBxH0MjgCbSx1C.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 2,
+      "title": "Costruì il Saturno V",
+      "overview": "Von Braun va contro le direttive del presidente Nixon, con gravi ripercussioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wzS11xHVyQ0QapkwHbEShUJnZQe.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 3,
+      "title": "Le donne di Nixon",
+      "overview": "Deke deve reclutare delle astronaute dopo lo sbarco di una donna russa sulla Luna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9SsJXu7BIRqd10eu9pzdm4OsV0c.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 4,
+      "title": "Equipaggio primario",
+      "overview": "Un incidente durante l’addestramento fa scoppiare un dibattito sulle astronaute.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zwsgucFhhTsAuC4UH5ckFbmXhWP.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 5,
+      "title": "Nell’abisso",
+      "overview": "Il sito di atterraggio dell’Apollo 15 viene modificato dopo il rilevamento del ghiaccio lunare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q8sMUt3JAFYp5zcGp2x3A9fKqkA.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Ritorno a casa",
+      "overview": "Un incidente ritarda le missioni e fa partire i controlli dell’FBI.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wfcd5CQ1X2AZMLmQm9zrp4GYrC4.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Ciao Bob",
+      "overview": "Ed, Gordo e Daniel sono in difficoltà durante la missione Jamestown.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pJmMJjYnXBf8g217McdA59zDgfw.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 8,
+      "title": "Lontano dalla vita",
+      "overview": "La NASA prepara una missione di soccorso e Karen attende notizie in ospedale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iXe5Pow00sh5pvdYAlT9w93ftCs.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 9,
+      "title": "Uccellino dormiente",
+      "overview": "Una crisi nello spazio mette in pericolo gli equipaggi dell’Apollo 24 e 25.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qAmXiD6DvLeGO3AowxpyYKJ5wpJ.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 10,
+      "title": "SOS",
+      "overview": "Ed deve occuparsi di un intruso. Ellen e Deke tracciano una nuova rotta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/50knWydiQ9C8gUquGliDRC31h3j.jpg",
+      "runtime": 76
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Ogni piccola cosa",
+      "overview": "Quasi un decennio dopo, la tecnologia e l'esplorazione lunare hanno fatto passi da gigante, ma una tempesta solare minaccia gli astronauti di Jamestown.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yuCu8oKWRn5KNmmXPDP1oghko63.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Ferita sanguinante",
+      "overview": "Margo deve condurre una missione apparentemente impossibile. Danielle vuole tornare sulla Luna. Gordo è alle prese con la sua esistenza sulla terra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mSUuMg2o6omqVs83r4BbYXgAwXC.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Regole d'ingaggio",
+      "overview": "Una contesa sulla Luna spinge i funzionari della NASA a valutare di armare gli astronauti. Il passato di Ed torna a perseguitarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xvz3ddXbqmcdZO7lujrB6wymwb9.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Pathfinder",
+      "overview": "Con l' aiuto di Molly, Ed pianifica un cambio di carriera, mentre i suoi vecchi compagni di squadra di Jamestown Gordo e Danielle sono in crisi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sMah25eXkvmMksudY8TQO4M0B6x.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 5,
+      "title": "Il peso",
+      "overview": "Il comportamento sconsiderato di Ed alla NASA mina la stabilità della famiglia Baldwin. Tracy tenta di riadattarsi alla vita nello spazio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2CqJcVeQAFUjvYKMnBiDfddx36H.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 6,
+      "title": "Progetti e imprevisti",
+      "overview": "Gli astronauti americani e la leadership della NASA si preparano per una nuova missione con partner improbabili. Ellen si mette in contatto con un vecchio amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sfrV0TIaOM151QvzJYfL1vgsG5h.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 7,
+      "title": "Non essere crudele",
+      "overview": "Il nuovo ruolo di Ellen è contestato. Le alleanze di Margo vengono messe a dura prova. Karen scopre nuove opportunità, personali e professionali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eLKQoeoXjc255BQWm34z2o1o4bf.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 8,
+      "title": "Ed ecco a voi",
+      "overview": "Gordo torna nello spazio. Molly affronta una nuova e sconvolgente realtà. Aleida affronta il suo primo grande ostacolo al lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b6tfCJKHMcJRlzeV0ZS2GdLFbsz.jpg",
+      "runtime": 70
+    },
+    {
+      "episode_number": 9,
+      "title": "Triage",
+      "overview": "La rivalità tra astronauti americani e cosmonauti sovietici si intensifica poiché i cambiamenti dell'ultimo minuto influiscono sul piano della missione Pathfinder.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6dXfCMJLXriUQR0BX66ocZbG0kc.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 10,
+      "title": "Il Grigio",
+      "overview": "Le tensioni tra Stati Uniti e Unione Sovietica raggiungono il massimo storico sulla luna, mettendo in pericolo molteplici missioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xmlAfz45cCbYC8AJMnJGfhnR9LP.jpg",
+      "runtime": 77
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Polaris",
+      "overview": "Sono passati quasi 10 anni. Danielle ed Ed partecipano a un matrimonio, ma le cose prendono una piega terrificante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wBwxrxyFuTyumkfTbfBKlHAqVB1.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 2,
+      "title": "Cambio delle regole",
+      "overview": "Una compagnia di voli spaziali commerciali fa un annuncio. La scelta del comandante della missione verso Marte porta ad avvicendamenti del personale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7gN7zOrkA9nfSlAC0tvebYk4Bmm.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 3,
+      "title": "Tutti dentro",
+      "overview": "Mentre la NASA accelera la data di lancio della propria missione su Marte, Margo affronta una dura realtà personale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qe0QFqg8ioG0EViJnpGFhi7yDnx.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 4,
+      "title": "Happy Valley",
+      "overview": "Una manovra a sorpresa durante il viaggio verso Marte provoca misure d'emergenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nRNswhCQOrijh91HJPkSKwF8SOJ.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Sette minuti di terrore",
+      "overview": "La corsa per il primo ammartaggio sul pianeta rosso crea un'alleanza inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xQGaF72xP3xeMZS7JY2J1nIxeFA.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 6,
+      "title": "Nuovo Eden",
+      "overview": "Gli astronauti si danno da fare per costruire basi marziane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x7aqktplalQB6lU1x3OisDVyITX.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 7,
+      "title": "Buttalo giù",
+      "overview": "Una missione congiunta provoca conflitti tra i membri dell'equipaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iXrlEq1fjHaNjUvOQmoeaevPJhp.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 8,
+      "title": "Le sabbie di Ares",
+      "overview": "Dopo un'improvvisa crisi, i tre equipaggi su Marte si fondono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uB7dpov3WlSfmEXNBChBld6JXYS.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 9,
+      "title": "Ritorno a casa",
+      "overview": "Il piano per lasciare Marte è complicato da un'emergenza imprevista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xbrN5tGenWyz0TH5vuCXXNOF22k.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 10,
+      "title": "Straniero in terra straniera",
+      "overview": "Su Marte, l'equipaggio misto discute sul modo migliore per salvare la vita di un astronauta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nUcNEzu8qDhxoe2BFRA18gGhPtV.jpg",
+      "runtime": 85
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Glasnost",
+      "overview": "Otto anni dopo la precedente, comincia una nuova missione, ma Aleida e Danielle devono ancora fare i conti col passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qr66Z18mfbA5f4PXS36xcXLYLQd.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 2,
+      "title": "Buon Sol",
+      "overview": "Nuovi dipendenti Helios arrivano su Marte mentre la NASA subisce importanti cambiamenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uUIR6Lu5ZJGKUEelzhPEILJ0ZsO.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "La stretta dell'orso",
+      "overview": "Miles cerca di sbarcare il lunario. Margo si trova coinvolta in una situazione pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s8Jchby9KqSwDievIvxKcONDXvj.jpg",
+      "runtime": 74
+    },
+    {
+      "episode_number": 4,
+      "title": "Divisioni interne",
+      "overview": "Un incidente su Marte mette a dura prova i rapporti, mentre Miles Si lancia in un'avventura rischiosa",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mEwhcGHYzmd1Qla7G0EFNrw1x7y.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 5,
+      "title": "Riccioli d'oro",
+      "overview": "Una nuova scoperta mobilita le squadre spaziali su Marte e sulla Terra, in cerca di risposte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o2vZVXqVoKToWlObPiQQGLPtFDO.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 6,
+      "title": "Leningrado",
+      "overview": "Nascono alleanze improbabili durante una conferenza internazionale della massima importanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2mttslqGBC9MAm1Xp1Y9a1xHkAr.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 7,
+      "title": "Oltrepassare il limite",
+      "overview": "Su Marte, è tempo di decisioni drastiche. Margo è alle prese con un nuovo incarico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8hAEjRnKYJkCNg3O0UHZHX7ed8a.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 8,
+      "title": "Eredità",
+      "overview": "Vengono elaborati piani con ramificazioni interplanetarie. Ed inizia a lavorare con un partner inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r8rn7L4qOxnBuRXo2hjEmDIe6mk.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Brasile",
+      "overview": "Un'importante missione è in un momento critico e qualcosa rischia di andare storto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jKIfAoB2bgytGA7je4louhRaLNo.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 10,
+      "title": "Perestrojka",
+      "overview": "Le tensioni sulla Terra e su Marte giungono al culmine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bv9mDXZYpubGg0tLwBl2aPwEa1g.jpg",
+      "runtime": 81
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Le prime luci",
+      "overview": "Sono trascorsi nove anni dal furto di Riccioli d'oro mentre Happy Valley è una colonia fiorente, ma una scoperta inquietante minaccia la loro serenità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3MoS4yUk21uk3gNgSCSoC8WpuyA.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 2,
+      "title": "Doppio tre",
+      "overview": "Ed raduna gli abitanti di Happy Valley per sostenere uno di loro. Kelly non vuole lasciarsi sfuggire un’occasione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3HiJm0cxrWzjJ2Kglwd2y8etriO.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Casa",
+      "overview": "Le conseguenze delle azioni di Ed iniziano a farsi sentire. Aleida trova una soluzione inaspettata al suo problema.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7mGR0mqHIw1mfiaw6L2fTCex6ip.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Open Source",
+      "overview": "Alex accetta il consiglio di Ed e si concentra su un nuovo progetto: un lavoro alla Helios.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h6Z8B5DPnZW6ztNQPOpBcP9BCER.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 5,
+      "title": "Svoboda",
+      "overview": "Su Marte si scatena il caos in seguito a una rivelazione sconvolgente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vJbCJdX3sFVZNZFTfEBBCBWiyVu.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 6,
+      "title": "Niente movimenti bruschi",
+      "overview": "Un gruppo di Marsies cerca disperatamente di sistemare una situazione pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4kcf79uwo6t4UhCt5sHYobq6USP.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 7,
+      "title": "Le sirene di Titano",
+      "overview": "Un errore di calcolo fatale mette a rischio la missione su Titano. Dev prende una decisione drastica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dBJHN8EixKSZhNAarQnQB7PzrMM.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "Il mondo nuovo",
+      "overview": "L'equipaggio di Titano valuta una mossa azzardata, mentre su Marte si cerca di tenere alto il morale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/43fE8dN3T1HSOXcp1eF3c29iGTo.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 9,
+      "title": "Figli e figlie",
+      "overview": "I Marsies escogitano un piano. Kelly subisce un duro colpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8zqitH8WqLxUY5w7V9QwfCtvc2f.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Questa è la nostra terra",
+      "overview": "La resilienza di Marte è messa a dura prova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pwiyXpcVlkFJWH5SvqY7GZno0oj.jpg",
+      "runtime": 70
+    }
+  ]
+}

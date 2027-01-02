@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il tunnel",
+      "overview": "Mentre sgomberano un villaggio per riaprire un tunnel in una montagna considerata maledetta, alcuni soldati incontrano resistenze tribali... e un attacco sovrannaturale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2FyxMUuvH0IeNLonDxigYdotPDw.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "La caserma",
+      "overview": "Il gruppo si barrica nell'antica caserma, ma le morti inspiegabili e le sparizioni continuano, così Sirohi spinge Puniya a svelare la verità sulle vittime.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9BnNu9ix2g9DXPq7uqRDyeD2RK9.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "La battaglia",
+      "overview": "Un soldato del gruppo è posseduto dallo spirito di un malvagio colonnello. Le minacce all'interno della caserma indifesa aumentano e l'esercito di zombie si avvicina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sKT6j5QaGO7YRBqJAsxJdgLaJ3O.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Il colonnello",
+      "overview": "Un vulnerabile Sirohi rischia di soccombere ai mortali ordini del colonnello. I sopravvissuti si dirigono verso la montagna per la battaglia finale contro la maledizione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vokPNIgiFWgStFUbdHieJ5hkivY.jpg",
+      "runtime": 46
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pilot",
+      "overview": "L'infermiera Mildred Ratched cerca un impiego alla Clinica Statale di Lucia, dove tutto è pronto per accogliere un nuovo paziente: il noto killer Edmund Tolleson.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gdmwItCSR0FHpiyDfHa18BkTLRj.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Il punteruolo",
+      "overview": "Il dottor Hanover illustra una procedura avveniristica, mentre Ratched fa visita a un sopravvissuto del massacro di Edmund e va a Monterey con Gwendolyn.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sSsQdp3XwnHzb26J8mlgZcXPVUV.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Angelo misericordioso",
+      "overview": "Quando una donna riemersa dal passato mette una taglia sulla sua testa, Hanover rivela a Ratched un oscuro segreto. L'infermiera Bucket ricorre a una procedura brutale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ycyvPzplRvfbaCXxRxSWjFcyzWQ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Angelo misericordioso (2)",
+      "overview": "Ratched aiuta Edmund a trovare una valvola di sfogo per i suoi impulsi e offre aiuto a Wainwright. Stanca di vivere nella menzogna, Gwendolyn lascia suo marito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/C6Nc1Kq4YOblHckuc7GCxHjGoO.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Il ballo",
+      "overview": "Promossa a capoinfermiera, Ratched organizza una festa da ballo in ospedale e invita Gwendolyn ad accompagnarla. Lenore fa un'offerta a Mildred.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nqDtRTRBIrMKu2GJs1WFik7exdt.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 6,
+      "title": "Marionette",
+      "overview": "Gli amanti in fuga trovano rifugio in una fattoria abbandonata, mentre Ratched assiste a uno spettacolo di marionette che fa riaffiorare traumatici ricordi d'infanzia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7kLx8UOC7kQsGq13yCMLKPUQexS.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "La lista dell'infermiera Bucket",
+      "overview": "Due rivali mettono in atto un piano mentre riemergono segreti del passato e Hanover corre un rischio che si rivela proficuo per Ratched.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5WvpzF3ANz7o7ITYJOvy4ichFvt.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 8,
+      "title": "Mildred ed Edmund",
+      "overview": "Un mese più tardi, Ratched lotta per salvare Edmund dalla sedia elettrica e sogna di iniziare una nuova vita con Gwendolyn",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e346ZCl0jUwXEUojQOtQZtvlOeS.jpg",
+      "runtime": 59
+    }
+  ]
+}

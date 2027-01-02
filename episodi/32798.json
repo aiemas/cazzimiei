@@ -1,0 +1,1702 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Ritorno sull'isola",
+      "overview": "Steve McGarrett è richiamato a casa sull'isola di Honolulu per il funerale del padre, ucciso da un pazzo. Il governatore Jameson vuole Steve a capo di una squadra speciale della polizia ed ha intenzione di dargli pieni poteri. Steve inizialmente rifiuta l'incarico, ma cambia idea dopo aver incontrato l'uomo responsabile della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7SW2paVM9khn7El1YzijQdlqggK.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Famiglia",
+      "overview": "Per proteggere la sicurezza nazionale, McGarrett ed il suo team sono incaricati di ritrovare un esperto di cyberterrorismo che è stato rapito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cAsNUal7guGD8DlMrwTAPngMuo3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Bande rivali",
+      "overview": "Quando la guerra tra bande raggiunge momenti di tensione durante una partita di football scolastica, la squadra Five-O scopre un collegamento tra le bande locali e la criminalità del continente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bDWYlCkbqdmdrgaELLUs5peD7IB.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Lanakila",
+      "overview": "Five-0 deve trovare una giovane coppia in vacanza che è stata rapita da un evaso che mostra segni di instabilità e violenza e sta cercando i suoi soldi rubati. Nel frattempo, la sorella di McGarrett arriva dalla terraferma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aFC4UwwJQC6sO1VZae4Hll12uBH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Scomparse",
+      "overview": "Quando il corpo di una ragazza adolescente viene trovato vicino al Waikiki, Steve e la squadra vengono assegnati alla ricerca della sorella scomparsa. Il caso si complica ulteriormente in quanto il padre delle vittime è Michael Reeves, un ambasciatore degli Stati Uniti assegnato alle Filippine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l3G4uFXchmI1Y6o8dZSl9X7fDhG.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Figlio",
+      "overview": "I Five-0 scavano nel mondo della North Shore Surf a seguito dell'omicidio di una personalità di alto profilo di una società di navigazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/liGFqCm9rPpUeIqVVjpWtq1UKdN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Ho'apono",
+      "overview": "McGarrett deve far appello sulle sue abilità di Seal per risolvere una situazione di omicidio ed ostaggi molto delicata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kdoX9sbE1ZhfIzCaGJuVPcqZiJy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Fede",
+      "overview": "Gli affari interni sospettano del team di Hawaii Five-0 in un'inchiesta che contempla corruzione e droga collegate all'omicidio di Danny Honolulu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nFmjk5ymmD8AgmNS1kAoIl8oRI5.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Un amico",
+      "overview": "Un membro della sicurezza viene ucciso prima che riesca a sventare il piano di un complotto per assassinare uno spietato dittatore. Five-0 deve proteggere il dittatore mentre indaga sull'omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mHaYeOjJQpgNzGkYXhlgjN7WUZB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Vicini di casa",
+      "overview": "Per smascherare un gruppo di ladri che ha attaccato un blindato uccidendo le guardie di sicurezza senza prenderne il denaro, Danny è costretto a chiedere aiuto alla sua ex-moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Iju9tKGLcUi8VnI1aQmtwIGMkl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Paradiso",
+      "overview": "La squadra è chiamata ad investigare l'assassinio di un uomo e il rapimento della moglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uAwDfTDP4wIs0I8yGSIgi91SUgZ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il prestito",
+      "overview": "Victor Hesse fa ritorno alle Hawaii mentre Steve scopre le sue ulteriori connessioni con la criminalità locale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ddwTXZCIEq4ngLjT4l867bTe5Rk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "La verità",
+      "overview": "La mafia giapponese è probabilmente coinvolta nell'omicidio della madre di Steve. Intanto Mary Ann McGarrett viene rapita e la scatola rubata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sqzTL74C3ClbWUy8Ess431d8Uhb.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Un padre",
+      "overview": "Un inseguimento della polizia termina con l'inseguito morto e a una scoperta a dir poco sorprendente. Mentre il team indaga sul caso, scoprono che hanno bisogno di scambiare due chiacchiere con l'ex fidanzata di Chin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hfoaWsSANgClmvf83H8gzQxa6dm.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Tsunami",
+      "overview": "La squadra è alla ricerca del dirigente del Centro Avvistamenti Tsunami che è scomparso proprio quando l'isola sta per essere investita da una gigantesca onda anomala.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ZGXhBjhgcvXVoCi86s9yKONcA5.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Testimone in fuga",
+      "overview": "Il gruppo Five-0 è alle prese con un caso di omicidio il cui unico testimone è scomparso. E' indispensabile ritrovarla in tempo prima che venga uccisa da chi la vuole morta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gbshCJQLoyFLkgsI1trNfnL2QO1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Pirati",
+      "overview": "Five-0 deve vedersela con una banda di pirati che ha preso in ostaggio uno yacht pieno di studenti in vacanza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l6yXV2dLFvBtMbuWH1ddWb95fTF.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Dirsi addio",
+      "overview": "Il team deve scovare un dinamitardo prima che la sua vendetta distruttiva uccida altre persone innocenti. Intanto il fratello di Danny, Matt, arriva in città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Pjmn8dU5Sm1Sf4lEpYGktbHTwh.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Buoni e cattivi",
+      "overview": "La squadra sta passando al pettine una convention di fans di fantascienza per trovare un killer che ha ucciso un fan facendolo letteralmente volare da una finestra. Intanto un agente della CIA si sta interessando all'omicidio dei genitori di McGarrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ObRJdW4yD8NnOvCrtfyhCRcUW5.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "Padri e figli",
+      "overview": "Steve e Donny incappano in un di omicidio mentre stanno lavorando ad un altro caso. Mentre si trova in visita con Chin Ho dalla zia morente, Kono scopre cosa è accaduto a Chin Ho e alla sua carriera di poliziotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xRpuqJkmXCFgWxtQzcwdhlJDROP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Conchiglie",
+      "overview": "Il team deve intervenire quando un detective di New York arriva sull'isola in cerca di una vendetta personale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/63oeAD5SFhbPjw16EmDhQ2I1bkR.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Vendetta",
+      "overview": "Un rinomato fotografo è stato assassinato e Dannyh pensa che questo caso possa metterlo in contatto con bellissime modelle che si trovano in città per girare un servizio fotografico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4qX5p1SaxvjRi5ge46fSyDvhSBM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Di nuovo insieme",
+      "overview": "Le informazioni dell'agente Kaye hanno aiutato il team a catturare Wo-Fat, ma prima che possano cantare vittoria, Danny viene esposto a un letale composto chimico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x5CSJS7CUCZfHk8yuspk1geTqkK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 24,
+      "title": "Lealtà",
+      "overview": "McGarrett e il suo team sono ormai sulle tracce di Wo-Fat che però si vendica del Five-0 e senza l'appoggio del governatore e l'accusa di omcidio di McGarrett potrebbe significare la fine della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4mSBTlHNMPTAUBgm9HOXu5cSMMC.jpg",
+      "runtime": 44
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Prova d'innocenza",
+      "overview": "Danny lavora con un vecchio amico per chiarire il nome di Seve. Kono è sotto l'occhio degli affari interni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g5pEZiBPn71XmSzVsOGMB48ER3z.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Madri",
+      "overview": "Il team indaga sul rapimento di un teenager mentre Kono è ancora nell'occhio del ciclone degli affari interni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qkaQqxGxy5gv8PtTySKhUeXYvCz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "L'eroe",
+      "overview": "Joe chiede a McGarrett aiuto per il caso di un Navy Seal ritrovato morto. Kono sta trascorrendo del tempo con un gruppo di ex poliziotti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mGaY146J3DKZTaO7CzvFXIbuB8S.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Il tesoro",
+      "overview": "Un sommozzatore locale viene ucciso e il team deve spostare le sue indagini nell'oceano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dMSeV7Pe1Pgq0SGzGU1cn3jvy3M.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Pulizia",
+      "overview": "Il team sta indagando sulla morte di un istruttore di pallavolo che porta a delle scoperte su un membro della squadra. Chin si ritrova a trascorrere del tempo con la sua ex fidanzata, Malia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5tLvHMnInH3DEwIliXjORW087XU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Una buona causa",
+      "overview": "Per indagare sulla morte di un proprietario di un ristorante, Steve finisce iscritto a una gara di arti marziali per beneficenza. Steve e Joe si mettono in contatto con l'agente Kensi Blye dell'NCIS per esaminare un video di John McGarrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xgLXpDH99cLs0YFEwmHqiafqnbF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Ossa sacre",
+      "overview": "Il team sta indagando su una giovane coppia uccisa mentre stava filmando un documentario, Danny si ritrova colpito da una 'maledizione' da un passante alla scena del crimine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ltzUqlOHExpKSw39lc6biqn7HS8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Guarigione",
+      "overview": "Il team sta indagando su un incidente aereo e sulla morte di un agente della dogana che potrebbe essere stato ucciso prima dell'impatto. Danny si prende cura di un cane abbandonato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mU1T23bbomzq40w8fKejvsAVWOr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Identità",
+      "overview": "La squadra sta indagando su un corpo ritrovato nel portabagagli di un'auto e reso quasi irriconoscibile dallo stato di decomposizione. Danny al momento deve accontentarsi di dormire sul divano di Steve.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AtHWrroGbgaYxqsHUxcWyqKYUqP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Imbrogliona",
+      "overview": "Jenna Kaye cerca l'aiuto di McGarrett per portare il riscatto richiesto per il suo fidanzato in Nord Corea. Mentre stanno indagando sulla morte di una reporter, il team trova un collegamento con Jenna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aqA95RS3xjAyJN768J9Ex4leq1F.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Intrappolati",
+      "overview": "Un autobus pieno di bambini scompare e il team lotta contro il tempo per trovare il responsabile e salvare i bambini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bausfIz5SR6U4Kv3Kd7IDIOM9X8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Crudeli speculazioni",
+      "overview": "Un uomo lasciato per morto in un bunker abbandonato porta il team a indagare su un caso seguito dal Capitano Fryer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/czphMWpRl14587LRZaTwDCaGJkj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "L'imbroglio",
+      "overview": "Il team scopre che l'omicidio di una teenager è opera di un killer professionista e devono scoprire chi è il mandante del contratto per poter catturare l'assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uDeDs6BkBduTa4cjnKW2sba5ws2.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Il pacco",
+      "overview": "McGarrett rimane scioccato da alcune notizie riferitegli da Chin Ho a proposito di Joe White. Nel frattempo Danny sta accanto alla sua ex moglie che è in travaglio e sta per dare alla luce il suo bambino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l56WqVuK2c077D5x68wZU0ZEGqo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Dal passato",
+      "overview": "Un poliziotto corrotto sta cercando vendetta contro Danny e decide di recarsi sull'isola e mettere in pericolo Danny e la sua famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lgYkoGT1VD3jKQ00gUNeztzfHhO.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "La resa dei conti",
+      "overview": "Le azioni del team danno seguito a dei problemi e rischiano di creare un incidente internazionale. Il Governatore Denning annuncia al team che un membro sta per perdere il lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/25j9m4M5rLL1kAUYGQpYyQGQKbK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Il difensore",
+      "overview": "Un esperto di storia Hawaiiana da una mano al Five-0 per le sue indagini in merito a un uomo vestito con un Nakoa, un vestito guerriero, trovato morto nella giungla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6AhAF5kihxXt1NfVifM6DH0NMYH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "L'eredità",
+      "overview": "La squadar sta indagando sulla more misteriosa di un dj radiofonico e scopre delle prove che portano a Tony Archer, un investigatore privato del luogo, ex poliziotto che lavorava per la squadra artificieri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jab41Pc6g4vHfnCh8Paf2MPhjxF.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Fiducia",
+      "overview": "La sorella di McGarrett viene arrestata per aver tentato di contrabbandare venti milioni di dollari in diamanti. McGarrett e Fryer chiedono aiuto a un ex detenuto per organizzare un'operazione truffaldina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/anesyZk6jyig2Ip9f3BR28fnYuj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 20,
+      "title": "Abbandonati",
+      "overview": "Max svela delle informazioni sulla sua infanzia per convincere il team che c'è un serial killer in libertà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Aq8EuNqm3u5L7XhH08jMTDHMXqa.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Il tocco della morte - Parte 1ª",
+      "overview": "La task force si unisce agli sforzi del team dell'NCIS di Los Angeles per fermare un uomo che sta per rilasciare in città un virus mortale.\n\n(La sua continuazione logica è NCIS: Los Angeles 3x21).",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ghUFs32lhnbzewOP8FZqpBzdgS0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 22,
+      "title": "Nella rete",
+      "overview": "McGarrett riesce finalmente a mettere le mani su Wo Fat durante un raid delle forze speciali, ma scopre che la Yakuza è sulle tracce di entrambi e ha un piano per eliminarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sKCIinTNml8EVwYkUfB4Y1YQrQD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "La scelta",
+      "overview": "La squadra è sulle tracce di un killer che ha assassinato un poliziotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sw0lXfJmlmpFINTpYebNapPZHa9.jpg",
+      "runtime": 44
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La festa della mamma",
+      "overview": "Steve McGarrett riconduce la madre Doris sull'isola dove incontra Catherine, amica del figlio. Ma la vita della donna è in pericolo dopo che Wo Fat è evaso con l'aiuto di un complice insospettabile, Frank Delano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ly1MF8RkSNzeJgwCg3j5H6jNbT6.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Il dubbio",
+      "overview": "La squadra è alle prese con un furto d'opere d'arte. Per dare una svolta alle indagini, la squadra dei Five-0 si rivolge ad un ex ricettatore. Intanto McGarrett chiede a Catherine di rintracciare sua madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lkgWKYZTnQHs9iSeR2XYHc7xnWH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Alla deriva",
+      "overview": "Mentre pescano in alto mare, Danny e Steve sono rapinati della barca da un'ex guardia giurata. Raggiunto a nuoto uno Yacht, vi trovano il cadavere di un ricco uomo d'affari ucciso da chi li aveva derubati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/N07BdmTpH1pELeHBFjhOxDTHo6.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Sventura",
+      "overview": "La task force indaga sulla morte di un giocatore di polo, il cui corpo è stato rinvenuto decapitato. Nel frattempo Doris, la madre di McGarret, rivela al comandante un insospettabile segreto di famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A2GqzVoIy7Rk8hYRclnQeHRcGWt.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "L'offerta",
+      "overview": "La squadra è alle prese con l'efferato omicidio di una ragazza. Quando l'autopsia rivela che l'assassino ha usato un'arma con inciso un pentagramma, Danny capisce che il killer segue un rituale legato all'occulto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jv39quMQ2cuxpPFgpuWAH4wBead.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "In un tempo passato",
+      "overview": "Danny uccide un terrorista, ma si rende conto che il criminale indossava un giubbotto esplosivo che ora si è attivato. Mentre aspetta gli artificieri, racconta a Steve di quando era un poliziotto nel New Jersey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uT9skYO1z9CeL0eVELnY7bmHmTY.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Il segreto",
+      "overview": "Mentre il capitano della task force McGarret tenta di riavvicinare sua madre, la squadra speciale è alle prese con l'omicidio di un giovane hacker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ae5RGpSF18P5aIObNVNQWqcUGIZ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Disegno diabolico",
+      "overview": "La Five-O viene chiamata in una piantagione, dove è stato trovato un corpo carbonizzato. Il tabulato delle telefonate della vittima porta il capitano McGarret a sospettare della sua terapeuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l7kuTTfpM32HIa5CfItv4YdNbgt.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Morte e riscatto",
+      "overview": "Nel suo giorno libero Max va in banca per fare un deposito e flirta con la cassiera. Ma all'improvviso, fanno irruzione dei rapinatori e una pallottola colpisce la donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hskJyYbf2WGbr9stVhDJO7UhuuT.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Gita scolastica",
+      "overview": "Danny e McGarrett accompagnano in campeggio la piccola Grace e alcune amiche. La loro vacanza viene interrotta da un uomo armato che rapisce il capitano McGarret e una delle ragazze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pfEtSjZpJqtZivMC8DIKMPVrjnj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il guardiano",
+      "overview": "Il capitano McGarrett è alle prese con la scomparsa di un commerciante che si teme sia stato ucciso. L'uomo riforniva segretamente un criminale che vive isolato e che vuole riavere i suoi soldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mIHudl3uo47jRdL60tVdJJymwgs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "L'isola proibita",
+      "overview": "Danny e McGarrett indagano sull'omicidio di un professore della Oahu University, il cui corpo viene ritrovato in decomposizione in un tubo pieno di acido. Tra i sospettati ci sono il suo capo, il suo assistente e uno studente che era stato sorpreso a copiare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/enaDgm5shl70Kp3GHM35j5F7VxE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Sentenza di morte",
+      "overview": "Chin viene rapito nel cuore della notte dal fratello di Frank Delano, e lasciato nella prigione di Halawa con gli abiti da detenuto. Dopo aver rischiato la vita contro un poliziotto arrestato per corruzione, viene salvato da Sang-Min, un informatore della polizia, grazie al quale riesce a fuggire dal carcere prima che venga riconosciuto dagli altri detenuti come membro dei Five-0.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rV7IRoG3ARvoXjGHEYOu6kfLEZG.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Scandalo",
+      "overview": "Alla vigilia delle elezioni il Governatore Denning chiede al team della Five-0 di indagare discretamente sull'omicidio di una prostituta, trovata morta nel letto di un deputato che risulta scomparso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2KIuwoXAX6WVqYaalBAkbmO9weC.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "L’ora della vendetta",
+      "overview": "La task force indaga su un killer misterioso che seleziona le sue vittime nel corpo della polizia. Si scopre che l'assassino sta attuando una vendetta, ed il prossimo obbiettivo sulla sua lista è il comandante McGarrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l7inm6pdNC34SrYr09K9gxNG04t.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Incontri clandestini",
+      "overview": "La squadra indaga sull'omicidio di un maestro di Lua, un'antica forma di combattimento. Intanto, il capitano McGarrett ha ingaggiato un detective privato per seguire sua madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/suImub2dzcyv2MXkKtVsdNcOBd6.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Il gioco",
+      "overview": "È il weekend della finale del campionato di footbal. La task force indaga sull'omicidio di un dirigente di un'azienda. Un aiuto inaspettato arriva da una stella della National Football League.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pFTc2VDmvPNWGI2mhCono3PSihA.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Bambole",
+      "overview": "Dog, cacciatore di taglie, vede una donna cadere da un balcone. La task force scopre che la vittima era in una squadra di pattinaggio su pista. Per indagare, Catherine (la ragazza di Steve) entra nel tram sportivo sotto copertura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/chlX80S5YEJlDRvD8NnNNxWWbZb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Vero amico",
+      "overview": "McGarret e Danny indagano su una serie di incendi dolosi ai danni delle barche di un'agenzia che propone tour dell'isola. Tutto si complica quando un impiegato dell'azienda viene trovato morto in una gabbia per squali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zDDcKrVdVvnEa10iG9fNXktT1TJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "La promessa",
+      "overview": "Catherine e McGarret si recano in Nord Corea per recuperare i resti di un amico ucciso in azione. Steve ricorda l'ultima volta che si è trovato sul posto durante una pericolosa missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fikoL5C24didfKKtwgHb8Eyenmr.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Dietro le quinte",
+      "overview": "La squadra viene seguita durante il servizio della troupe di un noto show televisivo. La situazione diventa pericolosa quando McGarret e i suoi uomini si trovano sulla scena del crimine Wo Fat.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5tze2JWaY40gwCb8XiYoS8ixiz0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 22,
+      "title": "Bambini prigionieri",
+      "overview": "A 10 anni dal rapimento, una giovane ragazza viene ritrovata assassinata. Sul corpo ci sono delle tracce di DNA di una bambina di 6 anni rapita pochi giorni prima. Si scoprirà che alla base di tutto c'è una coppia di rapitori che con documenti falsi percepiscono soldi per l'affido delle bambine, e che queste due non erano le prime vittime.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2CT9JRGSli1BNYa9nWteStuznhh.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 23,
+      "title": "Affari di famiglia",
+      "overview": "McGarrett scopre la missione sottocopertura di sua madre, finalizzata al recupero del microchip che le fu rubato. Intanto, Kono si avvicina sempre più al segreto di Adam, il suo fidanzato, senza sapere però che così rischia la vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9GR8FmVhNmUQ0ySCaday8zDhFO0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 24,
+      "title": "Addio e abbi cura di te",
+      "overview": "La CIA contatta la task force dei Five O, perché un aereo è atterrato a Oahu con 5 cadaveri; bisogna trovare un terrorista in fuga prima che attacchi sul suolo americano. Intanto Kono è ricercata per un omicidio, accuse che si riveleranno infondate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1wVtEGXPvtGyTMiZJTAjXNcEH0O.jpg",
+      "runtime": 44
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Compromessi",
+      "overview": "Steve McGarrett salva la vita a Wo Fat, che stava per essere ucciso da una squadra d'assalto catturandone un membro. In seguito, un commando fa irruzione nel quartier generale della Five-0 mentre un altro gruppo prende in ostaggio Catherine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aooAhS1r9550VViNWCqp6yyijcM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Un pesce fuor d'acqua",
+      "overview": "Il team della Five-0 indaga su una serie di omicidi compiuti da un Ranger del Texas che, però, è giunto sull'isola per cercare la propria figlia scomparsa. Intanto Kono e Adam lottano per sopravvivere all'agguato di un commando inviato dalla Yakuza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qnuZtn3ETF0D5csSorBSWpB7kaH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "La chiave",
+      "overview": "Jerry, uno strampalato e poco credibile teorico fissato con i misteri in stile Codice da Vinci, aiuta i Five-0 a risolvere un complicato caso di duplice assassinio. L'inchiesta ruota intorno a una rapina con omicidio, che vede coinvolto il nipote di un componente di una vecchia setta hawaiiana ormai scomparsa; questa, stando ai miti e alle leggende, fu coinvolta, a fine Ottocento, nella sparizione di tre anelli della famiglia Medici. Con l'aiuto di Jerry, la Five-0 riesce a recuperare questi resti nel piede destro della statua di Re Kamehameha e a rimandarli in Italia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1jV3zWQndnZb5NgJ4f3NLHEaN4.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Cambiamenti in vista",
+      "overview": "Mentre la sposa di un matrimonio esclusivo sembra sparita, la task force indaga sull'omicidio di un invitato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gvWiGv8bfmUKbr9FGKbNFPAxSOK.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Un eroe caduto",
+      "overview": "Kono e Adam sono in fuga ad Hong Kong, e Adam si fa catturare per salvare Kono. Ad Honolulu, durante un appostamento, Catherine e Bill (ex-commilitone di Steve e titolare di un'agenzia investigativa per cui lavora Catherine dopo il congedo dalla Marina) intervengono poiché l'uomo sorvegliato viene aggredito da un uomo armato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mhHz5A9CMz6EPHhjcoGg1ZE3Cvs.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "La cura",
+      "overview": "Durante la festa di Halloween Max e Sabrina sono al drive-in, quando un uomo in stato confusionale aggredisce gli spettatori e Max, ferendo un agente mordendolo al collo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgWsDpY7IDVePm5VPXJfgFDltuY.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Sotto copertura",
+      "overview": "Quando un poliziotto in incognito viene ucciso, la task force deve capire se si era venduto o se è stato scoperto. Intanto Catherine si unisce ufficialmente al team.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/O06YeQPZBiIt1JIm6rCJbSoKXX.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Una strana coppia",
+      "overview": "La squadra trova e interroga Sato per scoprire che fine ha fatto Adam. In seguito Steve ed il Capitano Grover vengono convocati dal Governatore che, con l'intento di creare un minimo di collaborazione tra loro, dà loro l'incarico di arrestare un ragazzo a causa di un discreto numero di multe non pagate. Ma i due si troveranno ad affrontare un difficile caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tXFmYvVUuTw0NGdIefAghvxxuOI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Felice Giorno del Ringraziamento",
+      "overview": "La task force indaga sulla morte dell agente segreto Kyle Russo, mentre il presidente degli Stati Uniti si sta per recare alle Hawaii per un summit riservato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gKzHGuXq7uAPiAPiK7vrUPnjSfE.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Onora il padre",
+      "overview": "Steve, dopo una commemorazione dei caduti di Pearl Harbor, impedisce a David Toriyama (un veterano della guerra di Corea) di uccidere Ezra Clark (un veterano della Seconda Guerra Mondiale).",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9WrwMm2iSol374WY3wpXPwR03y7.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Il ricordo",
+      "overview": "La Five-0 indaga sull'omicidio di un ladro seriale, più tardi identificato da Kamekona come Victor Dobbs, ritrovato nel bagagliaio di una macchina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gGaoJFHIhIi7rwRVX1wWzEVfLNF.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Ogni tanto",
+      "overview": "La Five-0 è alla ricerca di Jack Anderson, un amico di Grover, in fuga dopo aver ucciso un pregiudicato locale fuori dal suo bar.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bX5NaWnKeMDmbNYw20b5nJm6y7u.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Il favore",
+      "overview": "Chin Ho è interrogato da un agente degli Affari Interni sull'omicidio del padre in una rapina 15 anni prima, rimasto irrisolto fino a poco tempo prima, e sul suo rapporto con Malia Waincroft (la moglie di Chin).",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mhYW4YGp6dTj2UEijTm6tx9MCJ9.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "I peccati del padre",
+      "overview": "Un assassino in prigione riesce a evadere dal carcere in cui è rinchiuso, prendendo sia McGarrett che Danny in ostaggio. L'uomo sostiene di essere innocente e di essere stato incastrato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8d4vH4MS36qfetFGSJViS5P8fO3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Segreti sepolti",
+      "overview": "Un agente immobiliare viene ritrovato morto nelle mura di una delle sue planimetrie. Intanto, la madre di Danny fa una visita improvvisa e porta con sé delle notizie sorprendenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sZ1wmRbz8pykg62czQABAVEulAe.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Fuoco dal cielo",
+      "overview": "Mentre la madre di Danny si rimette in gioco sentimentalmente, la squadra collabora con un agente cinese per recuperare informazioni rubate di interesse nazionale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nvGdOrv7H8Cw3All8cY8jq8CiRK.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Dietro l'apparenza",
+      "overview": "La squadra Five-0 mira a scoprire la sordida verità quando una ragazza viene prelevata dalla sua casa e suo padre viene assassinato. Nel frattempo, Danny cerca di far tornare i suoi genitori di nuovo insieme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eOOaRroNoUvpwt5dt2s00q0lqvD.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Riunione di classe",
+      "overview": "La squadra Five-0 indaga sull'omicidio della figlia di un magnate, uccisa con un tacco a spillo durante la rimpatriata della classe della scuola superiore di Chin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBbpDorEIPraI84mmKg0gA8Gomn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Macerie",
+      "overview": "La squadra Five-0 è alla massima allerta: un edificio abbandonato sta infatti per esplodere con McGarrett e Danny intrappolati all'interno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cy5gkLJ0xe48NoPpmlwOZN7Aj9W.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "In mezzo a noi",
+      "overview": "La ricerca dell'assassino di un addetto alla pulizia di una piscina porta la squadra Five-0 a scoprire una possibile cellula terroristica di studenti che stanno stanno tramando un attentato sul suolo americano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a8xUxebhc9muVjDDjNPLDwvCPL6.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Buona fortuna e buon viaggio",
+      "overview": "Cathrine viene chiamata da un suo vecchio amico in Medio Oriente per aiutarlo a ritrovare il figlio rapito. A Honolulu, intanto, il resto del team è alle prese con un caso di omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gFsBrDr5HqrTlF5ZR5hrEPl5aTG.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "La famiglia viene prima",
+      "overview": "Quando la figlia di Grover viene rapita da un vecchio nemico, è costretto a dare il suo contributo per rubare 100 milioni di dollari al fine di ottenerne il rilascio. Nel frattempo, Wo Fat sfugge dal carcere e si dirige verso Oahu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9x5qHOwkRqOXsHlP94RdJAB9NLC.jpg",
+      "runtime": 43
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Sotto assedio",
+      "overview": "Danny e Steve sono dalla psicologa per fare una valutazione richiesta dal Governatore. Nel frattempo, nell'isola si scatena il panico per gli attacchi di un drone che uccide 7 persone e ne ferisce molte altre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zAJBFf9vNEMhL8ad9oQe4768zix.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Padre di famiglia",
+      "overview": "La figlia di un militare, il quale è in missione in Afghanistan, viene rapita. Ben presto si scoprirà che il rapitore ha sbagliato obiettivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pDynTmAKatHLJllYYq0rqv2Z1tu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "L'ultimo colpo",
+      "overview": "La Five-0 indaga su un omicidio avvenuto su un bus turistico. E' stato ucciso il titolare di un'azienda che si occupa di sicurezza informatica...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mLNSE2GpJrBgUylVgUpw0NKwiaf.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Il pittore",
+      "overview": "Un sicario che lavora per una famiglia mafiosa di Detroit, arriva alle Hawaii per compiere degli omicidi, ma viene ucciso da un altro sicario che lavora sempre per la stessa famiglia…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ebtnEdvdoIjzJNLFDc82FXJ11G.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "L'eredità",
+      "overview": "Mentre si trova al cimitero per l'anniversario della morte di suo padre, Steve incontra una donna misteriosa che sta lasciando dei fiori sulla sua tomba…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fRId2DJwcTN3bYv88V1ltiDLM95.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Il falsario",
+      "overview": "Mentre le indagini sul presunto falsario Farrow proseguono, la Five-0 s'imbatte in un serial killer mascherato che, durante la notte di Halloween, commette efferati omicidi…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7LQzPkJUGhSbXUSUUSXcIZW9sAq.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Se per caso...",
+      "overview": "Steve viene rapito da Wo Fat che vuole scoprire il luogo in cui viene tenuto prigioniero suo padre. L'iniezione di fort i droghe gli procureranno allucinazioni e visioni distorte del passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/waLrGhON502oq2KONgRnJsjJtlC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Il matrimonio",
+      "overview": "Una zia di Steve arriva sull'isola con l'intenzione di sposarsi con il compagno, un ex avvocato legato a vicende di mafia. All'inizio Steve si mostra contrario, ma una scope rta gli fa cambiare idea…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6J4vi5xZauTo7cF9UfXUiBwXjKA.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Alberi di Natale",
+      "overview": "Un uomo viene trovato morto in un campo di addestramento aerospaziale. La Five-0 si reca sul posto per aiutare la Poliz ia locale a risolvere il caso…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vtCKW2BcuNrhOPUSlVpDbNIG2Zd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Sogni infranti",
+      "overview": "La Five-0 indaga sull'omicidio di una ragazza. Presto incontra un uomo che la stava seguendo e che non era riuscito a proteggerla. L'uomo aiuta la squadra a risolvere il caso…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mTXgjt7IQgGEehV7HalT8auAaq8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Il più grande colpo",
+      "overview": "Un uomo, appena arrivato alle Hawaii con la sua famiglia, viene ferito nella sua stanza d'albergo. Presto si scopre che si trovava solo al posto sbagliato nel momento sbagliato...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/111MbWiGoGGRj9p6VTKuFsUZbYn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Duplice omicidio",
+      "overview": "La Five-0 indaga su due omicidi, apparentemente non collegati, che portano a scoprire delle atrocità avvenute nel 1974 in un riformatorio. Nel frattempo, un ragazzo ruba l'auto di McGarrett…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AwpYIOdQxcEPjF4CEHeXFZ1tWkB.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Il giorno del giudizio",
+      "overview": "Il vecchio Joe torna alle Hawaii come capo della scorta di un medico proveniente da Manila ed affetto da una grave forma di influenza aviaria…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oPecZZud5GbqOJux0KNj9VbDUxx.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Black-out",
+      "overview": "Dekker, vecchia conoscenza della squadra, viene arrestato mentre prova ad entrare nel carcere da dove era stato fatto uscire tre giorni prima per aiutare un distaccamento dell'Immigrazione…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cU4A214HsSLvH14vf0WDbuG2arr.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Il signore della guerra",
+      "overview": "Alla vigilia di San Valentino, dopo il ritrovamento di due cadaveri, la Five-0 scopre che un efferato criminale internazionale, che era stato dato per morto, in realtà è vivo e si trova alle Hawaii…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gZ2POxlJ0j6CbkloVqg3Ihsup6c.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Brace",
+      "overview": "Un piromane sbarca alle Hawaii ed uccide una coppia di coniugi in un incendio. Ad aiutare la Five-0 arriva un'agente dalla California, esperta in questo genere di crimini e molto interessata al caso…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o4TjHjtxEehjm8LnPY2GMBuq6fg.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Appostamento",
+      "overview": "MgCarrett e Danny parlano del loro legame professionale e di amicizia durante un appostamento collegato a un furto di diamanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Qs7NCa6pfMQdkixLjfClSHqtFU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Giustizia per tutti",
+      "overview": "Danny e Chin Ho sono arrestati per il loro coinvolgimento nella morte di Marco Reyes, il signore della droga colombiano che ha ucciso il fratello di Danny. Con l'aiuto di Joe White McGarrett scopre che c'è qualcosa di sospetto dietro l'arresto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5LOep3jhfgZfytYpfr25RL1wZjC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "L'apparenza inganna",
+      "overview": "McGarrett e Odell si ritrovano assediati nel negozio di quest'ultimo mentre cercano di aiutare un uomo inseguito da una gang. Jerry viene ingiustamente accusato di una serie di rapine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tRQ9TNH66zVauietzdpmtRmPxdz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "Istinto",
+      "overview": "La moglie del miglior amico di Grover viene uccisa durante il viaggio per celebrare il loro anniversario ma Grover sospetta che il colpevole sia proprio il marito. Danny rimane bloccato in ascensore con un cadavere e il coroner.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zY8kTLWr9ug3EpKtx9KkO2T0lGI.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Stella cadente",
+      "overview": "Un imitatore di Elvis viene avvelenato e il caso porta il team a indagare su un traffico di diamanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zqk0Fo7pXCtxxUoK1CnBsTLLR3x.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "A caccia del passato",
+      "overview": "Tre contabili di mezz'età trovano un cadavere nella loro camera d'albergo dopo una notte trascorsa a festeggiare le vacanze estive e il team è chiamato a indagare. Jerry invece, scopre un possibile traffico di schiavi dopo aver scoperto un omicidio mentre stava effettuando una consegna per Kamekona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ueaiQS72scNsAuUZ0lq33dLEUyN.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 23,
+      "title": "Tradizioni di famiglia",
+      "overview": "Mentre Chin Ho è alle prese con un vecchio nemico, il team rintraccia un trafficante di metanfetamine connesso a un omicidio. Kono intanto è dispersa in mare dopo una violenta tempesta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yhlPvRCiUQHYt21RdmHUtqGAT1U.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 24,
+      "title": "Preghiera",
+      "overview": "Mentre il team indaga sull'omicidio di un cacciatore di taglie, Rachel svela un segreto a Danny che comporterà una serie di gravi conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y4MEicPd9DAvrg703uPyHLwFV4C.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 25,
+      "title": "Il matrimonio",
+      "overview": "Mentre la squadra è impegnata nelle ricerche di una testata atomica nascosta sull'isola, Catherine ritorna per partecipare al matrimonio di Kono e Adam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9fGtB5DEglc66OLLWFrgf6lVnDc.jpg",
+      "runtime": 44
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Il tesoro dei pirati",
+      "overview": "Dopo il loro matrimonio, Kono ed Adam vengono rapiti e torturati da Gabriel. Egli pretende che Adam gli invii tutti i soldi provenienti dalla sua precedente malavita, che sono il prezzo da pagare per l'uscita di Adam dalla Yakuza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dmctTF10xT0WEknglkqQ8tJTpDN.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Cenere alla cenere",
+      "overview": "La squadra 5-0 indaga su un attacco avvenuto ai danni di alcuni genieri, in risultato del quale viene emessa una condizione: dalla galera deve uscire l'incendiario seriale Jason Duclair, pena un altro attentato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xtr5biD7oRlsYvlRlVfuNaXZ6H3.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Arrivi e partenze",
+      "overview": "La Five-0 indaga sulla morte apparentemente accidentale di un uomo in mare. Nel frattempo, Catherine decide di dire addio a Steve prima che lui riesca a chiederle di sposarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xAFa6td2m770H4OttpsT8MdZYtn.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Riscatto",
+      "overview": "In una foresta, la Five-0 rinviene un cadavere vicino ad un milione di dollari in banconote false e scopre che il corpo appartiene ad un uomo che aveva fatto perdere le sue tracce negli anni '80…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rRBZoDjK07LxQrP8IvCfRkRwBml.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "La doppia vita",
+      "overview": "Un uomo viene brutalmente ucciso da un sicario in sella ad una moto. Doveva testimoniare contro la mafia samoana, quindi la squadra pensa che i mandanti siano loro, ma la realtà è ben diversa…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5QvA2aMb2Qv1JJLQccrNnw6rjvz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "La notte di Halloween",
+      "overview": "Durante il periodo di Halloween, la squadra si trova ad aver a che fare con un serial killer ossessionato dall'idea di ricreare l'immagine del corpo di sua moglie, persa in un incidente aereo…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5PDXgsqvTnhRG11okWirJy07kOX.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "La scommessa",
+      "overview": "Steve porta una ragazza a fare snorkeling su un'isola disabitata. I due s'imbattono in alcuni pericolosi criminali che si sono nascosti lì, dopo essersi finti morti anni prima...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aBCNtRLNAkFO9OlQ2Cek8lgJKcu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Il truffatore",
+      "overview": "La squadra indaga sull'omicidio di una truffatrice, facendosi aiutare dal suo complice, ma il caso nasconde guai per la squadra Five-0…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6uVDTeWrsMxbz8wY81mF5HN0ORm.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Gli infiltrati",
+      "overview": "La squadra indaga sull'omicidio di un professore universitario. Per risolvere il caso, Danny e suo nipote Eric si devono infiltrare nella Facoltà di Economia...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zztbqdVCLnitjrcd6ymdElNbm6s.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Campione del mondo",
+      "overview": "Alla vigilia di un importante incontro di boxe, il fratello dello sfidante viene ucciso e la Five-0 deve indagare sul caso…",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hEqub9JR3Kcma4Fp0K8bRfnP9a4.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Responsabilità",
+      "overview": "Mentre McGarrett e Danny frequentano un seminario di coppia a Maui per lavorare sui loro problemi, il passato pericoloso di Kamekona torna a tormentarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gQyQFyHPclVLY3m3UVwHAE3dmil.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Il bunker",
+      "overview": "Mentre la zia di McGarrett, Deb, visita Oahu per una speciale missione personale, il team Five-0 deve scoprire chi ha rubato delle bombe giapponesi della seconda guerra mondiale, lasciandole poi nascoste sull'isola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/py37C97Un8zo5yep5FQtgUZhMpu.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Trattieni il respiro",
+      "overview": "Lou deve prendere misure estreme per trovare la verità sulla morte dell'amico. Nel frattempo, Danny, Steve, Kono e Chin entrano in competizione per una scommessa, che però ha conseguenze mortali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sApJwJBfVqAdKopIWoBvGcCSQRW.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Buon San Valentino",
+      "overview": "Mentre la squadra Five-0 indaga su un duplice omicidio che ruota attorno a un'infedeltà coniugale, McGarrett e il resto della squadra raccontano le loro disastrose esperienze durante la festa di San Valentino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e9780CW0RJFYaWpaEyFRllIcCID.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Il buon soldato",
+      "overview": "Neil, un ragazzo autistico, porta in ospedale un suo amico, gravemente ferito. L’uomo morirà e la Five-0 inizia a indagare sul caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yyNDIU908uPu2TNoFnQpneDFLLK.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Il ragionevole dubbio",
+      "overview": "Steve chiede a Odell, il suo barbiere laureato in legge, di difendere in tribunale Sang Min, un collaboratore della five-0, accusato ingiustamente di omicidio. Odell accetta il caso e aiuterà Sang Min durante il processo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bh8Tg1vNd2vwGCSW4h2GHuADQtE.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 17,
+      "title": "Risorse",
+      "overview": "McGarrett e la squadra Five-0 devono rintracciare una spia russa che ha rubato un flash drive contenente informazioni classificate NSA che potrebbe mettere a rischio la vita di un membro della loro Ohana. McGarrett scopre finalmente il motivo per cui Catherine lo ha lasciato e Abby continua a nascondere la sua vera missione a Chin e al Five-0.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kKbUC9xMxyBcOpQkEN0MPcphYsO.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Il cacciatore",
+      "overview": "Quando un uomo viene trovato morto al largo della costa di Oahu, il Five-0 scopre un commercio di schiavi a bordo di una nave da pesca illegale. Inoltre, mentre Danny è fuori con i suoi figli, la sua auto viene rubata, così prende un autobus per inseguire i ladri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d2GVoQqy6NEIba9WD2jxU7Io0Zz.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Abbine cura",
+      "overview": "Un caso di 15 anni costringe Grover a portare la sua famiglia in fuga quando un pericoloso boss della mafia lo rintraccia per vendicarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oMTUMD6tQwbpIfTO65r6CeAUlEv.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "Furia",
+      "overview": "Mentre il Five-0 indaga su un furto high-tech, un equipaggiamento indistruttibile costruito per l'esercito degli Stati Uniti, Jerry aiuta la sorella a salvare un elefante in cattività.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hz0lDAHTE6BfzeY5uceTeJiHccW.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Il prezzo della libertà",
+      "overview": "Il Five-0 inizia una caccia all'uomo quando una fuoriuscita di sostanze chimiche fa evadere sei detenuti pericolosi, tra cui il marito di Kono, Adam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3wx6DnidgNwdc2jJeRf1ppVq3DZ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 22,
+      "title": "Perché il mondo sappia",
+      "overview": "La squadra Five-0 cerca di salvare uno studente del college rapito da un vigilante pericoloso. Nel frattempo, Max, Kamekona e Flippacombattono per sopravvivere dopo un naufragio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f24sZ6ZV3eVBReGdgvBzP7DXc9G.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 23,
+      "title": "Legami di sangue",
+      "overview": "Quando una donna viene uccisa nella sua casa, il Five-0 viene a sapere che uno di loro ha un profondo legame con la giovane figlia della vittima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8G4IwKJrhp1uv41wzilJfvcJ6PK.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 24,
+      "title": "Trappola a Chinatown",
+      "overview": "Intrappolata all'interno di un edificio fatiscente a Oahu Chinatown, la squadra Five-0 deve proteggere un Gabriel ferito e pianificare la fuga quando uomini armati assaltano l'edificio cercando di uccidere lui e chiunque si metta sulla loro strada.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w90HCyZOm250Md5N3KeUGGQAQyh.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 25,
+      "title": "Ho attenzioni solo per il capo",
+      "overview": "Steve e Danny riescono a infiltrarsi nell’organizzazione di un certo Dae Won e, sotto mentite spoglie, si apprestano ad effettuare un volo come pilota e co-pilota per consegnare una partita di droga e cercare di scoprire chi mette in circolazione la metanfetamina letale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4BFa9Gapr68o90EGjTwyISdiqk0.jpg",
+      "runtime": 44
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Pronti a giocare?",
+      "overview": "Il ritrovamento di un cadavere nel quartier generale della Five-0 mette la squadra in allarme. La vittima è un pericoloso serial killer che aveva ucciso alcuni turisti poco tempo prima e che con molta probabilità agiva con un complice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8NrxFZSVi9zthh8fCesaG4A1E5p.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Dio salvi la regina",
+      "overview": "In seguito alla misteriosa morte di una modella, la Five-0 si ritrova a dover collaborare con un agente segreto britannico inizialmente sospettato di essere l'assassino della ragazza, con l'obiettivo di fermare un pericoloso terrorista e sventare un attentato in Europa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yHZ4lD27ibEx1Yz3cjqG7Fx65wC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Nuovo giocatore",
+      "overview": "Dopo aver trovato il cadavere di uno sconosciuto nel suo letto, l'ex profiler dell'FBI Alicia Brown, non ha scelta: deve collaborare con la Five-0 nella ricerca dello spietato serial killer.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yavTTmxOAKXW0SuEQbXum1wIhga.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Ossessioni",
+      "overview": "Alicia e McGarrett sospettano di aver scoperto l'identità del pericoloso serial killer che muove i pezzi della scacchiera e vogliono porre fine al suo gioco, ma questi capisce le loro intenzioni e li anticipa colpendoli alle spalle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fy59YK9GssC4JqDpEyiRFiEt1RD.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il secondo emendamento",
+      "overview": "Adam viene rilasciato di prigione e può quindi finalmente riunirsi a Kono. Nel frattempo la Five-0 è alle prese con un uomo che, dopo aver sfondato con un bulldozer un poligono di tiro e aver rubato armi molto costose, prende in ostaggio delle persone alla Corte suprema.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxg4L7u0kfJbJgGcddDGTzd1VLT.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 6,
+      "title": "Dolcetto o scherzetto?",
+      "overview": "È Halloween e la squadra indaga sulla misteriosa morte di una medium che abitava in una casa infestata dagli spiriti fin dagli anni '40.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/acSNOisVXX4S5CSPp5Lx8iyWYHC.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Madre e figlio",
+      "overview": "Catherine, l'ex fidanzata di Steve, si presenta inaspettatamente a casa del comandante per comunicargli che la madre è in pericolo: è questione di tempo e per salvarla sarà necessario anche il suo aiuto. Nel frattempo Chin deve iniziare a rassegnarsi all'idea che la piccola Sara potrebbe essere presa in custodia dai parenti e quindi trasferita in Messico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ta52KK4q3pK0jBXmM5t27wZycWd.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Riti di passaggio",
+      "overview": "Danny si prepara ad accompagnare Grace al \"Gran ballo d'inverno\" con l'intento di scoprire chi è il ragazzo della figlia, ma la serata assume una brutta piega quando cinque uomini armati irrompono nella sala e prendono tutti in ostaggio, con l'obiettivo di rapire il figlio di un diplomatico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/npCIif4QC62QLk6dvsd80Tmlsda.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Due giorni di novembre",
+      "overview": "Susie, una teorica del complotto amica di Jerry in visita sull'isola, viene uccisa proprio quando credeva di essere sul punto di trovare nuove informazioni sulla morte di JFK che avrebbero cambiato la storia. La Five-0 vuole quindi vederci chiaro e capire quali fatti accaduti nel novembre del 1963 potrebbero aver messo in pericolo la vita della donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o62MuNGyujUQ4YtZPGBUEiuSsjT.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Il fardello",
+      "overview": "Durante una seduta ipnotica, un giovane ricorda di aver assistito a un omicidio irrisolto accaduto dieci anni prima; la scoperta di nuove prove fa quindi riaprire il caso. Nel frattempo la sorella di Danny, Bridget, è in visita a Oahu e lui sospetta che ci possa essere del tenero tra lei e un collega.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8C2zrNZ92sGbmAh6RDnFKpoc4ZT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Il salvataggio",
+      "overview": "Si respira aria di Natale e tutti stanno celebrando il compleanno di Chin, ma il party finisce quando il festeggiato riceve una telefonata in cui gli viene comunicato che la piccola Sara è stata rapita. La Five-0 si reca quindi in Messico dove farà tutto il possibile per ritrovarla sana e salva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wJeczGRl5cVTbiVpIYf6rQK2pes.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Il contratto",
+      "overview": "Dopo che Chin si è consegnato a un cartello della droga per salvare la piccola Sara, la Five-0 non intende tornare alle Hawaii senza prima aver recuperato il collega. Una volta giunta a Oahu, la squadra affronta un caso che porterà Lou a lavorare sotto copertura nei panni di un venditore d'auto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/94AmvcKcAPpfCOlyiKUX7IlG6bs.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Le nuvole tornano sempre ad Awalua",
+      "overview": "Max si sta preparando per il suo trasferimento e Jerry gli dà una mano, ma prima del commiato la Five-0 è chiamata ad indagare sull'omicidio di un sergente della polizia di Milwaukee, arrivato sull'isola per un convegno e ritrovato senza vita tra i detriti di un'esplosione che ha devastato gli uffici di uno studio legale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/udkOZqO1hvaMHUtVYMP87X0MXWP.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Confini",
+      "overview": "Un ex detenuto sospettato di omicidio si è rifugiato nel territorio di uno Stato sovrano che secondo gli accordi governativi non appartiene agli Stati Uniti. La Five-0 cerca quindi di negoziare con la comunità del luogo nel pieno rispetto dei confini, ma il compito si fa particolarmente arduo quando interviene un agente federale che non intende perdere altro tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kEBbfBci32c8aOmI3HLa4wW0uzj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "A caccia di squali",
+      "overview": "Il corpo di un uomo senza vita rinvenuto al porto e il cadavere di una donna trovato in acqua dalla guardia costiera sono i due casi all'ordine del giorno per la Five-0. Il primo è un cacciatore di animali esotici arrivato sull'isola per catturare uno squalo bianco, mentre la seconda è una giovane donna giunta alle Hawaii apparentemente per fare volontariato, ma un tatuaggio sospetto sul suo braccio dà il via alle indagini della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rpyUXoFsSQRFZtX0t5G0oZrBoJU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Pazzi d'amore",
+      "overview": "È San Valentino e mentre McGarrett e Danny condividono una giornata romantica con le rispettive compagne, il resto della squadra indaga sulla misteriosa morte di un giovane programmatore di Palo Alto arrivato sull'isola per seguire un seminario su come rimorchiare le donne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yHe31gKaWsIkSBI6s4Erz5nXYww.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "La grande sfida",
+      "overview": "Dopo mesi di latitanza, in stato confusionale e con le mani sporche di sangue, la dottoressa Madison Gray si presenta inaspettatamente alla centrale della polizia, affermando di non ricordare nulla degli spietati crimini commessi. Alla Five-0 spetta ora capire quale strategia intende attuare l'arguta manipolatrice, prima che la vita di Alicia venga nuovamente messa in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1dpjMZbdl25H49xyiotNqfcwUVr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Maneggiare con cura",
+      "overview": "Un gruppo di pericolosi terroristi, nascosti nel bel mezzo della giungla, si è impossessato di un carico di uranio scomparso per costruire una bomba in grado di uccidere la metà della popolazione dell'isola. La squadra riesce a rintracciare l'ordigno, ma McGarrett e Danny hanno solamente un'ora di tempo per tentare di disinnescarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2PsWHGmEqNSbyhBuErPAa2MFgjj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Exodus",
+      "overview": "McGarrett e Kono indagano su una giovane ragazza scappata di casa settimane prima e sospettano che sia vittima di un giro di prostituzione minorile. Nel frattempo Grover e Chin sono alle prese con la misteriosa morte di tre uomini freddati in un centro di recupero e scoprono che la sede veniva usata come deposito da spacciatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iIuaQeRUMFYYKDIQf1NW7HKMWKQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Vecchia scuola",
+      "overview": "Harry Brown si presenta alla Five-0 denunciando il rapimento di una donna che stava seguendo per conto del marito di questa. Anche un'amica della donna, amante del marito, viene anch'essa rapita. Rachel e Sten stanno per divorziare, Danny è preoccupato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2rwV9V87n7YwhSRS0X7zJPkz2Qs.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Fantasmi",
+      "overview": "La Five-0 indaga sugli omicidi avvenuti su un'imbarcazione della guardia costiera e ciò li conduce alla Yakuza, che li imprigiona. Nel frattempo Lou è a Chicago per testimoniare su Clay Maxwell e si rende conto di non avere più amici lì.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fvGxCXmX8u6lV81JqsbtM05HorY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Lacrime nere",
+      "overview": "Il team indaga su una serie di rapine in banche legate ai militari compiute da uomini di un'agenzia di sicurezza privata che operava in Afghanistan. Adam, che lavora in un cantiere, rinviene un osso mentre lavora e chiede aiuto a Jerry.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kElQq78tGglZ100w2QQpFiq8Tdf.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 23,
+      "title": "La voce del silenzio",
+      "overview": "Il capitano Tanaka in pensione va da Danny per riaprire un caso di omicidio su cui avevano indagato 7 anni fa, il cui testimone credevano morto ma si scopre che in realtà era in coma e che ora cercano di eliminare definitivamente. La squadra tenterà di salvarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lbnlXhGCsTNYJycjBDKCSkWrtdv.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 24,
+      "title": "Shukran",
+      "overview": "Una vecchia conoscenza di McGarrett, Salaam, lo avverte di mettere al sicuro la sua famiglia perché a breve ci sarà un attacco a Oahu. La squadra inizia a indagare da una rete di riciclaggio di soldi. A Chin viene proposto di trasferirsi a San Francisco a capo di una propria task-force.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nNqLoBkbjYvLfRd7HwfqyVwDpuI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 25,
+      "title": "Atto eroico",
+      "overview": "Il team Five-0 continua ad indagare sul traffico di prostituzione minorile. Ciò porta all'inseguimento di un complice su un camion con a bordo un gruppo di ragazze. Alla festa per il distintivo di Jerry, Steve confida a Danny che si sta curando da un avvelenamento da radiazioni; Kono non si presenta alla festa, infatti è su un volo diretto a Carson City, Nevada.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eI0nkpi29vJqeC4wDwtjJaAUJmv.jpg",
+      "runtime": 43
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Inferno di fuoco",
+      "overview": "La Five-0 indaga su un hacker di classe mondiale, che altri non è che il fratello dell'hacker seriale Ian Wright, dopo che ha hackerato la prigione di stato delle Hawaii per liberare l'omicida ed incendiario seriale Jason DuClair. Comincia così una caccia all'uomo che termina in uno scontro a fuoco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4emPXswHXPz5DW2rZsAmWJsuMqa.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Il miglior amico dell'uomo",
+      "overview": "In seguito ad un fallito blitz antidroga, la Five-0 fa squadra con la DEA per risolvere il caso. Nel frattempo Junior Reigns si presenta da McGarrett chiedendogli un lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rLwZsma91m81ABZOudBd4iNTXK2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Lezioni di pianoforte",
+      "overview": "La Five-0 con l'aiuto dell'ex agente del MI6 Harry Langford investiga l'omicidio del mafioso Jimmy Okada e di 9 membri della sua famiglia criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nfPZJ97zxVylriojSgkd8FULWXu.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Pirati informatici",
+      "overview": "L'informatore della Five-0 Toast viene assassinato durante una telefonata tra lui e McGarrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2T8WaGmdXTOvhRdozMbiWrmAlP0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Il sentiero nella foresta",
+      "overview": "Ad Halloween la Five-0, con l'aiuto di Alicia Brown, indaga sull'omicidio di Tyler Riggins che è stato trovato morto nel suo camion.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ZZjTpEdIoRcXHQBvz54Niw3A3e.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Gestire lo stress",
+      "overview": "Quando un uomo con un disordine multiplo della personalità, in uno diventa violento mentre nell'altro un bambino, commette una serie di omicidi, la 5-0 deve fare di tutto per trovarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgqwWeaJ4hvaNnXV1lvAcNFtt1K.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Incidenti",
+      "overview": "Dopo aver preso Adam dall'aeroporto, McGarrett riceve una chiamata da Junior che lo informa che è in corso un furto in una banca. In seguito i 3 entrano nella banca che i criminali sono scappati attraverso un tunnel. Ha quindi inizio una caccia all'uomo per catturarli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xktPF3nTxY7jFUOZaH9zcOk2v9U.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Identità nascoste",
+      "overview": "La Five-0 è chiamata ad indagare su uno schianto aereo che ha ucciso il famoso stuntman Jason Sachs.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/icAEeSiTLqB35mGsIHok3ULLZy8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Morte in mare",
+      "overview": "La Five-0 indaga su una donna che è stata trovata alla deriva incosciente. McGarrett, Danny, Tani e Junior scoprono uno yacht abbandonato e 11 cadaveri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2bHlbGd67t4ZbrAFR89wkoux4pW.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Il futuro è nel passato",
+      "overview": "McGarrett, Danny, Tani e Junior si stanno recuperando dagli eventi, si trovano in quarantena in ospedale. Ad un certo punto una persona irrompe nella stanza e spara a Danny. Il team non può lasciare la stanza in quanto un esplosivo è stato piazzato sulla porta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sv9e7KuWzqwvudl1dgUMRKB4Npn.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Un Natale speciale",
+      "overview": "Nel giorno della vigilia di Natale, Danny racconta la favola della buonanotte a Charlie. Si tratta di una storia vera dove alcuni veterani di guerra feriti aiutano la squadra Five-0 ad arrestare e incriminare un gruppo di ladri travestiti da Babbo Natale. Nel frattempo, Junior ottiene il distintivo entrando ufficialmente nella squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j16fB97lT1rweU4hXoTZ5pq5m8u.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "La retata",
+      "overview": "Il governo decide di affrontare le violenze delle gang inviando una squadra, ma un membro viene ucciso a causa di una bomba. La squadra Five-0, insieme alla squadra governativa e alla guardia nazionale cercheranno di risolvere l’omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lZjSR0PV7lI302fqrcDLU6s76Aa.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Presunto colpevole",
+      "overview": "Mentre sono in auto Lou Grover e suo figlio vedono un uomo deciso a suicidarsi. Grover cercerà di parlargli per tentare di farlo desistere, mentre il resto della squadra indaga sul suo caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9rAXstngK4hKKPdTR79HTbVaH6c.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Un nuovo informatore",
+      "overview": "Nel ristorante di McGarret e Danny avviene una rapina, così i due si chiedono a Pua Kai, della polizia di Honolulu, di occuparsi del caso e recuperare gli attrezzi rubati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6cOuEf0Uchcx20cl0eeSBVmf3eS.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 15,
+      "title": "Attraversando il ponte",
+      "overview": "Lo zio di Danny, Vito arriva sull'isola per aiutare a finire i lavori al ristorante.Tuttavia, mente lo zio dispensa i suoi non utili consigli,Danny e McGarrett ricevono l'informazione sul ritrovamento di un cadavere nella laguna di Waimano Falls.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9zVhJD2sYSaguMADgV2G4zqFUVO.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Caccia al tesoro",
+      "overview": "La squadra della Five-0 si trova a indagare sulla scomparsa del preside Waller della scuola Lawrence Academy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3TVHMsq8UnS5LpAag6HmN97YOqE.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Attacco chimico",
+      "overview": "Adam aiuta Jessie a rubare delle bombole di gas cloro chieste da Hideki, usate nella produzione di metanfetamina. Kazuya Nimoto, uno degli uomini del clan, rivende due bombole all'insaputa di Hideki,acquistate da un gruppo di persone comuni solo in apparenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5I1vqiAcYmgkbLubsbEfWEQKDwU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Mettersi in gioco",
+      "overview": "Per una soffiata anonima, Adam viene arrestato in auto dalla polizia e nel bagagliaio viene trovato il corpo di Hideki Tashiro. La squadra lavora per scagionare Adam e trovare chi l’ha incastrato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a4S7k5NLxfROf0DBCoE2G9EeIeW.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Scheletri nell'armadio",
+      "overview": "Un uomo anziano si reca alla Five-0. Si rivela essere un sicario legato al crimine organizzato. Non fu mai arrestato dal padre di McGarrett. L'uomo chiede del comandante Steve per costituirsi e confessare gli omicidi commessi. Inoltre rivela dove ha seppellito i corpi. Intanto Adam vede la sua sorellastra che gli concede solo sei ore per consegnarle i 20 milioni di Shioma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rYdZK6Il0qbSBENa0F1AFSyx2gu.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "La tomba del re",
+      "overview": "Alle Hawaii ritorna Catherine, ha bisogno dell'aiuto della Five-0 per cercate e trovare una partita di uranio impoverito che potrebbe portare alla cattura del capo di una cellula terroristica somala che tenta di trovare da mesi. Intanto, Junior durante una corsa con il cane cade in un burrone e ha bisogno di soccorsi. Adam, scosso dalla morte di Jessie, informa McGarrett che vuole lasciare l'incarico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/avamkHKiTgiz4aPU9XkTkF5JwKX.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 21,
+      "title": "Lady Sophie",
+      "overview": "Alla Five-O viene consegnato un pacchetto anonimo che contiene una videocassetta che documenta un omicidio avvenuto vent’anni fà. Tani, Grover e Junior capiscono che, a riprendere l'omicidio di nascosto e in diretta, fu l’ex inserviente Arthur Dubbins,un voyer che lavorava proprio nel motel in cui avvenne l'omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8lR9mJ55MGfJMTbqwRSvcFChbDP.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Missione speciale",
+      "overview": "Ben Pollard, paziente dell’ospedale psichiatrico di Kanehoe, viene rinvenuto morto in un dirupo. La Five-O invia Hector, sotto copertura all’ospedale, che scopre che fra i pazienti si nasconde un criminale ricercato perché fuggito dall’FBI, nonche assassino di Ben Pollard.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gOm6PP71svhDmtVdQHOAhIUDcYj.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 23,
+      "title": "Genitori e figli",
+      "overview": "Tommy Boyle,ex boss mafioso, viene ucciso e Cammy Lin è la testimone del delitto visto che era in casa, per aiutare la madre in una seduta di agopuntura, quando avviene l'omicidio. Cammy scappa con la madre Mei che a causa di una gamba rotta non riesce a proseguire e viene uccisa. La Five-0 indaga sulle morti sapendo che i federali stavano già indagando su Conor Boyle, il figlio di Tommy nonché erede dell'impero criminale del padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Iw4qh1eg085QT7Szsi0jqIkrAH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 24,
+      "title": "Missione segreta",
+      "overview": "Mentre fanno una grigliata a casa di McGarrett, Junior sparisce misteriosamente. Tramite una telefonata, Junior avverte McGarrett che è stato richiamato dai Seal per una missione segreta in Nigeria. Anche McGarrett si unisce alla missione che consiste nel salvare un ex ufficiale dei Navy SEAL preso in ostaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uIva94JUX21kK1mDir0y8m2Kabx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 25,
+      "title": "Atto ostile",
+      "overview": "Un sottomarino nucleare russo si trova a largo della costa. Questo comporta che sull'isola si rifugia un ufficiale colpevole di ammutinamento e omicidio. Sembra che l'uomo abbia intenzione di saldare un vecchio conto personale. La sua vendetta farà scoprire qualcosa di preoccupante per la Five-0.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/32yBJ3ZUoSYMppJ8uYG86DSPPLa.jpg",
+      "runtime": 43
+    }
+  ],
+  "9": [
+    {
+      "episode_number": 1,
+      "title": "Cocoon",
+      "overview": "Un agente della C.I.A., amico di McGarrett, viene trovato morto sulla spiaggia. La squadra inizia ad indagare e ritrova alcuni frammenti di suoi appunti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jkJGFlbAiADjIf4a0JjGbcxOz36.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "L'uomo che cadde dal cielo",
+      "overview": "La Five-0 si trova a indagare sul caso di un uomo che viene rapito e paracadutato da un aereo in volo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n0sRiTXvLRZcPnaxpGFWKw6qNML.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Caldo torrido",
+      "overview": "L'ondata di calore sulle Hawaii sembra portare un aumento della criminalità. Steve e Danny, impegnati al ristorante a evitare che il cibo vada a male, vengono chiamati a indagare sulla morte di due poliziotti uccisi da Tracy Benson, una criminale che avevano arrestato per l'aggressione perpetrata nei confronti del suo amministatore di condominio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tZQufzFVFSa6EHrZPiYo7YDQrl8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Ritorno a casa",
+      "overview": "La Five-0 indaga su un omicidio emerso per caso. Inseguendo un camion pieno di sabbia delle Hawaii rubata, un’attività multimiliardaria visto che la vendita al mercato nero frutta molti soldi oltre a ridurre il costo del cemento, il carico si rovescia in strada scoprendo il cadavere dello sconosciuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qjocldwmjyYByrsAv0YtF18YY1R.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Il racconto di Jerry",
+      "overview": "Jerry assieme ad alcuni amici, durante la vigilia di Halloween, torna nel campeggio che frequentava da ragazzino. Nel 1982, il piccolo Jerry aveva assistito a un omicidio mentre si trovava in questo campeggio. Ossessionato da quello che ha visto, ogni anno continua le ricerche per trovare il corpo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ofgTneUJDlOwq5ZtJtz7oIkKv37.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Amicizia",
+      "overview": "McGarrett indaga sulla morte del suo ex collega nei Navy SEAL, oltrepassa il limite e quindi viene arrestato. Il collega è morto a causa di un atterraggio d’emergenza, ma la notizia positiva e che l’unico sopravvissuto è un bambino. Adam intanto è tornato a Oahu con delle notizie scioccanti sul suo matrimonio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nh34qoZKQ36twVTKpRhYxmvHGrv.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Un vecchio caso irrisolto",
+      "overview": "Nell’episodio numero 200 della serie, McGarrett indaga su un cold case degli anni 40, a cui avevano lavorato suo nonno e il famoso detective di Honolulu Chang Apana, e cerca di risolverlo. Inoltre, McGarrett e Danny si prepararono a inaugurare il loro ristorante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y8o9XCBW8OWU1KZI7CB2wUmzX3X.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Buon ringraziamento",
+      "overview": "Si festeggia il Ringraziamento a Oahu e Grover riceve la visita dei suoi genitori (le guest star Louis Gossett Jr. e Gladys Knight) e di suo fratello Percy Jr. (Clifton Powel), con cui non va d’accordo. Intanto, la Five-0 indaga sul caso di un ladro morto schiacciato da una cassaforte vuota.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gxJCRptiKiw957CB3AcGg6X3JON.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 9,
+      "title": "Supereroi",
+      "overview": "Un giustiziere locale viene ucciso mentre effettua un arresto da cittadino e la Five-0 si ritrova a indagare nel mondo dei fumetti e dei supereroi per trovare l’assassino. Intanto, Adam sta per scoprire il responsabile della morte di sua sorella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eBRzga59kvkzYdvfGq9GxE2gvXW.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Addio",
+      "overview": "Dopo un faccia a faccia con un assassino nella propria casa, McGarrett va insieme a Joe White (la guest star Terry O’Quinn) in Montana per prepararsi a combattere contro un gruppo intenzionato a vendicarsi di una vecchia missione dei SEAL.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7816PE8GeGz5noAUShufy35eUNl.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Sulla strada senza ritorno",
+      "overview": "Ancora scossi per la morte del loro amico, Steve e Catherine (Michelle Borth), insieme a Danny, Junior, alcuni vecchi colleghi, Harry Langford (Chris Vance) e Wade Gutches (David Keith) danno la caccia all’assassino. Intanto, Tani e Grover indagano sulla scomparsa di una borsa contenente ossa umane custodita in un box abbandonato all’interno di un deposito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sWPvHnfFmzIwUsbLMWFyLOzsUFI.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Bentornata a casa",
+      "overview": "McGarrett e la Five-0 aiutano Danny e Rachel (Claire van der Boom) indagando sulle dinamiche del grave incidente d’auto in cui è rimasta coinvolta Grace (Teilor Grubbs), ricoverata in condizioni critiche. Intanto, Tani assiste Koa (Kunal Sharma) nelle ricerche di una paziente della clinica di riabilitazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mqU34zAS3X1ZUqmMHB1lJqRCrTX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Verso il fondo",
+      "overview": "Adam, Junior e Tani si spingono sul fondo dell’Oceano Pacifico per indagare su un omicidio avvenuto in un laboratorio sottomarino. L’assassino potrebbe ancora essere al suo interno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/LCxKrMPEAWRsp8ckH28iBEnnUx.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "L'attentato",
+      "overview": "Mentre indagano sull'omicidio di un amico di Flippa, McGarrett e Grover scoprono che sull'isola sta per verificarsi un attentato da parte di un gruppo di estremisti. Inoltre, Grover mostra un interesse personale per il caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fUuuithlJu9vfYJJs4VR01zWiSX.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 15,
+      "title": "L'uragano",
+      "overview": "Un pericoloso uragano si abbatte su Oahu e la Five-0 ha il compito di proteggere El Diablo (Raoul Trujillo), un serial killer nelle mani della giustizia finito nel mirino di un assassino. Intanto, Tani corre un grosso rischio mentre esegue i controlli di sicurezza in balia della tempesta, e Rachel e Charlie si rifugiano a casa di Danny, dove gli ex coniugi ricordano il passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a4KGIqXUa92effc3oECTuNTnC6o.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 16,
+      "title": "Sirene",
+      "overview": "Quando la miglior venditrice di un’azienda di prodotti di bellezza basata su un sistema piramidale viene uccisa, la Five-0 indaga sulla lunga lista di persone che potrebbero averla voluta morta. Intanto, Adam diventa amico di un senzatetto che non vede la famiglia da tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eaxoX1iELu3dzo4V7Cpd9L11bH2.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Punti deboli",
+      "overview": "Junior deve decidere fra i suoi doveri di agente della Five-0 e i sentimenti che nutre per la sua ex, quando scopre che il suo nuovo compagno, da cui la donna ha un figlio, è uno dei responsabili di una rapina in banca sfociata in un omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cSmYKDrnDG5irjuIxmpC4KwJ6fH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "Amanda",
+      "overview": "Tani e Junior vanno sotto copertura in una palestra per rintracciare una partita mortale di steroidi, prima che mieta altre vittime. Intanto, Danny e McGarrett fanno da guardie del corpo all'ex suocera sofisticata di Danny, Amanda Savage (Joan Collins), famosa scrittrice di romanzi rosa con cui non è mai andato d'accordo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h3i6wCq7bbrdbk6NznWEcKmDFGD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "Artisti di strada",
+      "overview": "La Five-0 indaga sull’omicidio di un lavavetri e scopre che la vittima in realtà è un famoso artista di strada che potrebbe essere stato ucciso per ragioni politiche. Intanto, Grover e Adam indagano sull’uccisione di un giocatore d’azzardo e Junior dà sostegno a suo padre mentre affrontano il ricordo della morte di sua sorella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eaubSPkA4BpM7UWIdYMsqEDtw12.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "Storia di una calibro 38",
+      "overview": "La Five-0 deve trovare una ragazzina che ha acquistato una pistola da un tossicodipendente e scopre che l’arma, nel corso di diversi decenni, ha segnato anche le loro vite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kVz427csoGkJer8EngwMHy9sOHt.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Scomparsa",
+      "overview": "La Five-0 indaga sull’omicidio di un uomo. Il suo cadavere potrebbe contenere la soluzione di un caso di 20 anni prima che coinvolge una ragazza rapita il cui padre non ha mai smesso di cercarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f6UJvmMbZxODMKx0nejWcl792Os.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Mentori e allievi",
+      "overview": "Mentre Adam indaga sull'omicidio di un agente dell'FBI sotto copertura che sta per sposare la figlia di un leader della Yakuza, Noelani viene tenuta in ostaggio e costretta, insieme al suo mentore, la dottoressa Chu (Page Leong), ad operare un criminale sotto la minaccia di una pistola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bMNKxUsd2Z0lnUZdYgaCMZlzZfU.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 23,
+      "title": "Estraneo solo per un giorno",
+      "overview": "McGarrett aiuta la sorella Mary (Taryn Manning) a spiare i suoi loschi vicini. Nel frattempo, la Five-0 indaga sull’omicidio di un conducente e del suo passeggero. Inoltre, la squadra prende in giro i suoi membri più giovani quando Junior accompagna Tani a un matrimonio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ipd77k8HCfzehs3iNiElQsLQSoy.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 24,
+      "title": "Sicurezza nazionale",
+      "overview": "L’hacker in fuga Aaron Wright (Joey Lawrence) si rifà vivo per chiedere aiuto alla Five-0 quando i suoi colleghi della NSA, per cui ha lavorato, vengono assassinati. Inoltre, Junior parla durante l’udienza per la libertà vigilata del conducente ubriaco che ha ucciso sua sorella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pIadoTOaJk3DPsGMnR1WV7zeuH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 25,
+      "title": "Fine corsa",
+      "overview": "Nell’ultimo episodio della nona stagione, la Five-0 continua a dare la caccia al criminale in fuga Aaron Wright (Joey Lawrence), prima che possa vendere armi informatiche al miglior offerente. Inoltre, le vite di McGarrett e dei membri del team sono in pericolo quando un visitatore si presenta al quartier generale per fare ammenda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2kTXwUWxOUen1bmrGVNV4arByd8.jpg",
+      "runtime": 42
+    }
+  ],
+  "10": [
+    {
+      "episode_number": 1,
+      "title": "Indagine congiunta",
+      "overview": "Nel primo episodio della 10ª stagione, un nuovo alleato aiuta McGarrett e la Five-0 quando i boss dell’isola vengono presi di mira da un assassino. Inoltre, la task force è costretta a salutare un membro del team.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jqEpR2JezkbBFhKxQtLfOb3hQEY.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Paura in galleria",
+      "overview": "Dopo il crollo di una galleria, Tani and Junior si ritrovano intrappolati sotto le macerie insieme ad altre persone e devono riuscire a uscire, mentre la Five-0 indaga sulla causa e sui responsabili del crollo. Intanto, Eddie, grazie alla sua esperienze sul campo, fiuta una bomba piazzata a casa di McGarrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dTyD7ZEr11vwDW21INqjk3usWGS.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Il mistero in fondo al mare",
+      "overview": "La Five-0 è alle prese con il ritrovamento di un aereo schiantatosi nel Pacifico negli anni 80 e contenente il cadavere di un sommozzatore. Intanto, MacGarrett indaga insieme a Quinn su chi aveva piazzato la bomba nel suo garage e le chiede di unirsi al Five-0. Però, la donna viene arrestata per riciclaggio di denaro sporco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7MiPafinxrOpk3rN8ZQTvqxjyLq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "La super-spia",
+      "overview": "La Five-0 arruola l’hacker detenuto Aaron Wright (Joey Lawrence) per aiutare la squadra a ritrovare una ragazza rapita. Quando arrivano i soccorsi, i colpevoli sono già morti, la giovane è salva, ma non è quella che dice di essere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2qgsnwyoNEmBtID7a2DqZSYX219.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "Brividi e mistero",
+      "overview": "È Halloween e la Five-0 indaga su un furto in casa rivelatosi mortale dopo che un pericoloso “mostro” è fuggito dal seminterrato. Inoltre, Max (Masi Oka) torna a Oahu con un ospite molto speciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dd82z0M8ThW964pcTc3oVGwL9uT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Influencer",
+      "overview": "McGarrett e il team indagano su un incidente mortale causato da un’auto senza conducente che trasportava eroina e su quello che sembrerebbe essere un nuovo metodo di spaccio di droga. Intanto, Tani e Quinn vengono affiancate da due YouTuber (i comici Tom Allen e John Parr) che documentano le imprese della Five-0.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lGeMigpP9U15qw2O47Qmj4GXz2N.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Nella tela del ragno",
+      "overview": "Quando la CIA informa McGarrett che sua madre è diventata una criminale durante una missione sotto copertura e potrebbe aver ucciso il suo collega, Steve va da solo in Messico per riportarla a casa e dimostrare la sua innocenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/upPogwvat3IeInHhxATemVhIGvj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "L'uomo misterioso",
+      "overview": "La Five-0 collabora con un agente della DEA per cercare un assassino il cui aereo si è schiantato nella giungla con a bordo dieci milioni di dollari in eroina. Intanto, Grover è entusiasta quando sua nipote Siobhan (la guest star Nia Holloway) fa un provino per la squadra di pallacanestro dell’Università delle Hawaii.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gjspLmWyxwvBnPTRNE7zlQNVUDS.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Ringraziamento con delitto",
+      "overview": "È il Ringraziamento e mentre Junior, con l’aiuto di Tani, rintraccia il ladro che ha derubato la casa dei suoi genitori, la Five-0 indaga sull’omicidio di un amato filantropo e sul furto del suo preziosissimo albero di koa. Inoltre, Danny si trasferisce a casa di McGarrett.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wBf7v58aT3aOCb5NEZ8pTCMxtFx.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Bande rivali",
+      "overview": "Quando la ragazza di Adam, Tamiko (Brittany Ishibashi), viene rapita davanti ai suoi occhi, lui infrange ogni regola per salvarla senza dire nulla alla Five-0. Intanto, il team indaga su tre omicidi apparentemente non collegati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lCoAc5qXzC3p3aeij8P4y3mfzdy.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "La verità",
+      "overview": "La Five-0 indaga su un elicottero turistico che è stato abbattuto da un missile e riconduce l’artiglieria rubata a un fantasma del passato di McGarrett, Wo Fat. Inoltre, dopo aver salvato Tamiko e aver riallacciato i rapporti con la yakuza, Adam prende una decisione coraggiosa riguardo al suo futuro con la Five-0.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7PvLMQ58NWgt9jU73NtArRhWRpg.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 12,
+      "title": "Lavoro da spie",
+      "overview": "In seguito al furto di un elenco di agenti della CIA sotto copertura, Steve e la Five-0 chiedono aiuto a Magnum (Jay Hernandez), a Higgins (Perdita Weeks), a Rick (Zachary Knighton) e a TC (Stephen Hill) per recuperarlo e proteggere la sicurezza della nazione. Inoltre, Higgins dà alcuni consigli a Tani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jR8uZia9Yg7FFxQmkn3KlnbJEXs.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Una lunga partita a golf",
+      "overview": "Grover e la Five-0 indagano su un omicidio in un circolo di golf privato dove un uomo muore congelato nella camera criogenica dello spogliatoio. Inoltre, McGarrett si accoda a Danny quando va a rintracciare il padre di un bambino che bullizza Charlie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6qrVQzUIVtIpavndwFKFiwTFBoH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Passaggio fatale",
+      "overview": "Dopo aver appena conosciuto la donna dei suoi sogni, Danny si ritrova coinvolto insieme a lei in un incidente d’auto mortale in un luogo isolato. Intanto, McGarrett si fa aiutare da Quinn e Tani per scoprire il motivo delle crisi da stress post traumatico di Eddie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uHIk0dfplzGXP4XDAtYGoBA9nyo.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Lo scambio",
+      "overview": "La nipote di Grover, Siobhan (Nia Holloway), scompare dall’accademia di polizia e il suo fidanzato si rivela essere un membro sotto copertura della yakuza. A quel punto, l’unico modo per salvarla è chiedere aiuto ad Adam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cpJFf6icTYkWJxa5p8dTevannR1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Schiavi d'amore",
+      "overview": "A San Valentino, Tani e Noelani sono tenute in ostaggio durante una rapina in un minimarket. Inoltre, la Five-0 indaga sull’omicidio di un diplomatico thailandese per il quale la moglie si dichiara colpevole. Tuttavia, Danny sospetta che la donna stia coprendo il vero assassino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/msDGf8Srt178MdnsRql8fpz3a2V.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Il manoscritto",
+      "overview": "Harry Langford (Chris Vance) aiuta la Five-0 a indagare su una serie di omicidi ispirati alla trama di un leggendario romanzo criminale inedito degli anni 20. Intanto, l’amicizia di Tani e Junior si trasforma in qualcosa di più profondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wQkbJWgYvGKKvF2DZP3U75WWGZx.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 18,
+      "title": "Il pastore e i pirati",
+      "overview": "Mentre la Five-0 indaga sull’omicidio di un uomo avvenuto su un mercantile assaltato da pirati fintisi agenti della guardia costiera, Adam finalmente ottiene le prove di cui ha bisogno per sgominare la yakuza sull’isola una volta per tutte. Intanto, Quinn aiuta Noelani quando la ragazza sospetta che suo zio non sia morto per cause naturali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/foaQ1nxiKRjymX8DolSPyvCELgj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 19,
+      "title": "Un passato scomodo",
+      "overview": "La Five-0 indaga sulla morte di un allevatore ucciso dopo aver scoperto degli scheletri umani nella sua proprietà, su cui una leggenda narra siano sepolte delle monete d’oro dell’epoca della guerra civile. Intanto, l’ex figliastra di Quinn, Olivia (Siena Agudong), le chiede aiuto dopo che suo padre non è tornato a casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jsnxzIjVHl1McW9GQs7BftKjgAH.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 20,
+      "title": "Ricordi",
+      "overview": "Mentre la Five-0 indaga su uno stratagemma per derubare i turisti, Tani aiuta Girard Hirsh (Willie Garson) a dimostrare l’innocenza dello zio sospettato di omicidio. Inoltre, Tani e Junior si dedicano alla loro nuova relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bXLmfIwMwpB4QC2PkTha3degKbv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Messaggio in codice",
+      "overview": "Dopo che Steve riceve una lettera postuma da sua madre contenente un cifrario, Danny viene aggredito da una persona disposta a uccidere pur d'impossessarsene. Inoltre, la Five-0 deve aiutare Lincoln Cole (Lance Gross), un buon samaritano finito nel mirino di alcune persone molto pericolose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hG1sWPVo8DDhXhn11HMEYLJSGBH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Aloha",
+      "overview": "Nell’ultimissimo episodio della serie HAWAII FIVE-0, Danny viene rapito e ferito gravemente dalla moglie di Wo Fat, la quale vuole impossessarsi del cifrario lasciato dalla madre di Steve. Inoltre, McGarrett risolve finalmente il caso ereditato dal padre dieci anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aer92pjCLKIkWGmNZwlcStVgWv7.jpg",
+      "runtime": 43
+    }
+  ]
+}

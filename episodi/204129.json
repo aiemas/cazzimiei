@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Quando a un incontro di boxe thailandese un brillante giocatore d'azzardo sfida un famigerato scommettitore, le conseguenze sono sconvolgenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o57sOr3UekfbY6lk3hoTn5ckanJ.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un arbitro si fa corrompere in vista di un incontro importante e si trova di fronte a un dilemma mentre cerca di vivere una vita normale e di riconciliarsi con la figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/piKLifTPAcp5tcPLpIBOgaxQrZ0.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Un giovane e abile lottatore di Muay Thai combatte per uscire dalla povertà e mantenere la madre, ma un evento tragico lo attende durante il suo incontro più importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3L1F1zsYJLPYufQcO9mf51Z32py.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Mentre il passato torna a perseguitare un ex arbitro, un padre premuroso incoraggia il figlio a salire sul ring per uno scontro decisivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fHw4mGEPNTzFbOHIIzJ4i2ByuYv.jpg",
+      "runtime": 50
+    }
+  ]
+}

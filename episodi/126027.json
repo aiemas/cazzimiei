@@ -1,0 +1,721 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pilot",
+      "overview": "Sam e Jay lasciano un angusto appartamento a New York per trasferirsi in una tenuta di campagna avuta in eredità. Qui si ritrovano faccia a faccia con alcuni inquilini spettrali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gfTKbRs5DcVQKcohbvO6xvArzxb.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Salve!",
+      "overview": "Dopo aver iniziato a vedere fantasmi nella sua nuova casa, Sam prova a convincersi che sono il frutto della sua fantasia. Gli spiriti però fanno di tutto per smentirla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1tanxlI4ch7nnkyEmOmUQySUr4S.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Funerale vichingo",
+      "overview": "Alcuni operai scoprono i resti di Thorfinn, mettendo Sam e Jay davanti a un dilemma: dare al loro amico fantasma un funerale vichingo oppure vendere le ossa a un museo?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9wbhWS1fkdkqkWUVn3ZsDmu2tsb.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "La cena",
+      "overview": "Nel tentativo di ingraziarsi gli altezzosi vicini Margaret e Henry, Sam e Jay decidono di organizzare per loro una festa che i fantasmi non si perderebbero per nulla al mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1YJc171aGLUgc2sS1fq1sPQbsPY.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "La moglie di Pete",
+      "overview": "Sam invita la moglie di Pete alla tenuta, per poi scoprire che nasconde un segreto inquietante. Trevor fa una scoperta sconvolgente sul proprio passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A9CRGxeLjiQI6siajdWGsQinNd7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Halloween",
+      "overview": "I fantasmi rifiutano di entrare nello spirito di Halloween, ma poi cambiano idea quando si presenta l'opportunità di difendere la residenza da alcuni giovani vandali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zwF5MWLxyDTaiROELnDVDNPhcCC.jpg",
+      "runtime": 20
+    },
+    {
+      "episode_number": 7,
+      "title": "L'articolo su Flower",
+      "overview": "Sam riceve l'incarico di scrivere un articolo su Flower, scoprendo così alcuni segreti imbarazzanti sulla spettrale inquilina hippy della casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ija5kouIih1ug7BhIVCpfvoto6G.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Il fan di Alberta",
+      "overview": "Il più grande fan di Alberta arriva alla tenuta, ma la sua inquietante ossessione trasforma l'approvazione della cantante in sdegno. Fuori, Thor riallaccia i rapporti con Hetty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6dkC1Gbtg0tnnFN6m6KS8Ytcbjp.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "D&D",
+      "overview": "Gli amici di Jay lo allontanano dalla loro partita di Dungeons & Dragons. Così Sam decide di iniziarne una assieme ai fantasmi. Intanto, Isaac svela un segreto nascosto da tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5XgUUqEEQyjdnra8wOipTHJUmhy.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Posseduto",
+      "overview": "Sam e Jay si preparano a far visitare Woodstone Manor a un famoso wedding planner. Le cose però vanno a rotoli dopo che Hetty prende accidentalmente possesso del corpo di Jay.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9aRpEQmBD7YBkb0UTFQLZp2WAbR.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "La madre di Sam",
+      "overview": "Per scoprire se sua madre è diventata un fantasma, Sam raggiunge con Jay il luogo dove è morta. Alla tenuta, Sasappis ha difficoltà a mantenere il segreto di Pete.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rnkC0hfphSuwswWDJavWXrLug28.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "La sorella di Jay",
+      "overview": "Alla residenza arriva Bela, la sorella da poco single di Jay. I suoi primi approcci con il dating online provocano però preoccupazione quando fa match con uno spettro della casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6W4s9DfqVNDP69LPNGLRWYX7YUs.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Il caveau",
+      "overview": "Woodstone Manor sta per ospitare le nozze di una influencer. Jay però provoca il caos aprendo una camera blindata e liberando così lo spettro di Elias, il marito canaglia di Hetty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cmDzugj2MbfQ3ikyaaU7g7lFCWT.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Ghostwriter",
+      "overview": "Sasappis usa le proprie abilità narrative per aiutare Sam con il sito del bed and breakfast, ma subito i due si scontrano. Flower sfrutta la pallacanestro per legare con Pete.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9RF5chCsJjg3glBVNXGpq3pGTY2.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Thorapia",
+      "overview": "Il bed and breakfast si prepara all'apertura e i fantasmi devono controvoglia condividere le camere. Per aiutare Thor con il suo terrore notturno, Sam chiama una terapeuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aV0TL2jGJkkWVdqtr0qqEjeXc7y.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "I pantaloni di Trevor",
+      "overview": "Trevor ripensa ai tempi di Wall Street, dopo che un ex amico arriva alla residenza per comprare un orologio da Sam e Jay. Thor si dichiara a Flower.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/igH5zdTa1w2cqqdHdir19PmYJRz.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "La ragazza del solaio",
+      "overview": "Sam e Jay conoscono Stephanie, giovane fantasma uccisa al ballo della scuola. Lei organizza una serata per fantasmi, riportando nella mente di Sam alcuni ricordi traumatici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cLynZUQxjvdZb8PYG6JEM4l10T3.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "Il Farnsby & B",
+      "overview": "Un Thor dispiaciuto ammette che la sfortuna di Sam e Jay dipende da una maledizione da lui fatta sulla proprietà. Intanto, Isaac fa una dichiarazione ardita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aOM118eCGTr16352KiBicBYSYlX.jpg",
+      "runtime": 21
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Spie",
+      "overview": "I fantasmi aiutano Sam e Jay a ottenere una recensione da cinque stelle da una coppia di ospiti particolarmente pignoli. Nigel prova a farsi accettare dai coinquilini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tQ9JWOZJ7cJSKukqMJc947RSqzR.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il podcast di Alberta",
+      "overview": "Sam cerca aiuto per un podcast sulla vita turbolenta di Alberta e si rivolge a Todd, il fan più sfegatato della cantante fantasma. Hetty scopre brividi inediti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5xjUEmp1Nn6DAqou87CZTWKVwqQ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Gli amici di Jay",
+      "overview": "Alcuni nuovi vicini vogliono tagliare un vecchio albero vicino alla tenuta, ma Sasappis implora i suoi amici di salvare la pianta per il significato che riveste per il suo popolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6IIE66YsSVDUs5JzgkduRPiq9U3.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "L'albero",
+      "overview": "I fantasmi svelano che i nuovi amici di Jay farebbero parte di una setta, allarmando così Sam. Sasappis critica Pete per il suo atteggiamento ostinatamente allegro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tYnR3qajOfNV0fAT80ITJMjN272.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Halloween: il fantasma del passato di Hetty",
+      "overview": "La festa di Halloween di Jay porta a una seduta spiritica che evoca una figura sgradita dal passato di Hetty, costringendola a riconsiderare una vecchia faida sotto una nuova luce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Nw5OGXuDlxLAg8kFVpudp1wd6e.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "Il piccolo Bjorn",
+      "overview": "In una casa di vicini, Sam conosce un fantasma vichingo con un legame inaspettato con Thorfinn. Trevor organizza un sistema di baratto per i fantasmi di Woodstone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l5lTQ7hFxCgT9h0w6SyJmIymCzw.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Morti stupide",
+      "overview": "La troupe di un documentario sui decessi più assurdi vuole occuparsi delle morti di Flower e Pete, sconvolgendo così i fantasmi di Woodstone Manor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6pQlTc3kjdcA3vytxem5RBoGW57.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "La licenza per gli alcolici",
+      "overview": "Jay non ottiene la licenza di vendita di liquori e l'esperienza di Alberta durante il Proibizionismo torna utile. Trevor e Isaac fondano una confraternita per spettri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b8P2mxjNI8dYSu125KmvQcWzT2J.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Lo spirito natalizio (1ª parte)",
+      "overview": "Sam fa da Cupido dopo che la sorella di Jay arriva in visita per le vacanze natalizie con un amico. Un imprevisto nel bacio sotto il vischio provoca tensioni tra Nigel e Isaac.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/546GSGBUSBRtMGAXPcZTGP6Rvqv.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Lo spirito natalizio (2ª parte)",
+      "overview": "Alcuni pasticci negli scambi di corpi a Woodstone Manor portano a scoperte e riconciliazioni tra esseri umani e fantasmi. Isaac ripensa al suo matrimonio con Beatrice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/24HGeqsLjn3gQYFGr8hfe6cQV55.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "L'assistente perfetto",
+      "overview": "Sam e Jay trovano un assistente perfetto, ma poi scoprono un segreto agghiacciante nella sua auto. Bjorn chiede aiuto al padre per affrontare una bulla fantasma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hB3lngkK0rkosYQ0nMpPLfMk6vI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "Affari di famiglia",
+      "overview": "L'amicizia tra Sam e l'assistente Freddie si rafforza e provoca il disappunto di Hetty. Sasappis corteggia Jessica, il fantasma che vive nell'auto di Freddie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qHug8GaHRtSkut1uCDza61caYbl.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Il cacciatore di fantasmi",
+      "overview": "Dopo alcuni fenomeni paranormali, Freddie acquista attrezzature per dare la caccia ai fantasmi. Poi decide di vendere l'auto, rischiando così di allontanare Jessica da Sasappis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1pFSxSskN5NaFVvzV03dZ84Etqu.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Il corpo di Trevor",
+      "overview": "Una battuta di pesca porta alla scoperta dei resti di Trevor e all'arrivo dei suoi genitori ancora in vita. La relazione tra Isaac e Nigel deve superare un ostacolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hA90t1maallfVG5sUp6T6eFUgGw.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Un appuntamento da ricordare",
+      "overview": "Sam e Jay provano a organizzare un San Valentino perfetto per Thor e Flower, mentre la relazione tra Nigel e Isaac sboccia, provocando l'astio di Hetty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/guurMxupi4LhMtlqdPQzmB8begE.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "Il libro di Isaac",
+      "overview": "Sam non riesce a far pubblicare l'autobiografia di Isaac. Trevor e Hetty provano in ogni modo a tenere nascosta la loro relazione. Flower è stanca degli sbalzi d'umore di Thor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rvNFJdi5jCSkdAOzzKZYl5jdXRn.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "Un weekend infernale",
+      "overview": "Elias non è certo il benvenuto quando torna e cerca il perdono di Hetty. Flower ispira Jay nella preparazione di un pasto degno di un prestigioso programma gastronomico in TV.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qpU7VXdbjHQlIxKvLi1t91VRF6R.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "La discendente di Alberta",
+      "overview": "Alberta è scioccata nel vedere una discendente della sorella arrivare alla tenuta e innamorarsi del suo fan accanito Todd. Nigel fa l'opportunista e si dà al ricatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dQYDkDmIH5Ajl5FjuKVNy2FfrQ5.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "Il padre fantasma della sposa",
+      "overview": "Sam e Jay escogitano un piano per convincere la figlia di Pete a organizzare il matrimonio nella tenuta. I fantasmi provano a risolvere il mistero della testa scomparsa di Crash.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6waoCLqabssSFKxJFRqo78imlT7.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "La coppia più sexy di casa Woodstone",
+      "overview": "Dopo aver scoperto che la persona di cui si è invaghita ora sta con Hetty, l'adolescente fantasma Stephanie si dà alla vendetta, sabotando ogni relazione all'interno della tenuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A0696PyuvZEVoxW5Xh6kSvZRxqR.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "Chi è stato?",
+      "overview": "Sam e Jay uniscono le forze con i fantasmi per risolvere l'omicidio di Alberta. Trevor, Flower e Pete sono vittime di una truffa dopo aver aperto un'email da un principe nigeriano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eoEtVuHcoMkRYXZXkoB88CMEQD2.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 22,
+      "title": "L'erede",
+      "overview": "Una cliente difficile sostiene di essere la vera erede di Woodstone Manor. Le rivelazioni sull'omicida di Alberta provocano gravi conseguenze per Hetty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gjuni3ca3YV1IPBMxJFNy1pE66K.jpg",
+      "runtime": 21
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Il gufo",
+      "overview": "Un fantasma scompare all'improvviso, così Sam, Jay e gli altri spiriti collaborano per scoprire chi è passato nell'aldilà. Un gufo molesto si trasferisce a Woodstone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cL5eVOow9v3GNbdily2nmrdsnc8.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "L'uomo dei sogni",
+      "overview": "La capacità di Sass di entrare nei sogni degli altri diventa problematica per Jay. Nel frattempo Hetty e Alberta pensano di aver trovato il segreto per voltare pagina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sf28qll1JO9Mhog5c8UjJaJ2Ans.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Vede persone morte",
+      "overview": "Bela torna a Woodstone con Eric, che afferma di poter vedere i fantasmi. I consigli finanziari di Hetty fanno dubitare Isaac e Nigel sul loro futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xXvcKLqsc54KTrKngSlmQYDC8ez.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Halloween 3: l'ospite che non voleva andarsene",
+      "overview": "Alla festa di Halloween di Woodstone arriva un'ospite inaspettata: l'ex moglie di Pete, Carol. Intanto gli altri fantasmi cercano di fare una seduta spiritica per Flower.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/433tgzggKAWRHgtamViyHS1lWZz.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Il socio fantasma",
+      "overview": "Dopo aver perso la loro principale investitrice per il ristorante, Sam e Jay si rivolgono a Isaac per un aiuto economico... ma scoprono presto che è difficile lavorare con lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kFDR0uTlbMvJydxkLntFrW3RpxH.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "Ciao, fratello",
+      "overview": "Jeremy, fratello di Trevor, arriva a Woodstone per un soggiorno gratuito grazie a una falla nel programma fedeltà. Pete e Carol decidono di riprendere la loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tyTPO6ThIMbK89sJylaVAVnLhmq.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Un poltergeist come ospite",
+      "overview": "Alberta fa amicizia con Saul, un ex giocatore di baseball che attualmente è un poltergeist legato a un ospite. Isaac e Nigel organizzano addii al celibato separati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d47ALBPqRjNEUaKfLW1BMPAEKDn.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Io odio i buchi",
+      "overview": "Mentre Sam e Jay sono via per una fuga romantica, i fantasmi si godono un weekend tutto per sé... e scoprono la verità su ciò che è accaduto a Flower.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3X4M9DrVI2KdwkdShfAVe9xBUQw.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "L'agente di viaggio",
+      "overview": "Pete scopre di avere un potere spettrale unico, ma si perde nel tentativo di usarlo. Nel frattempo, Thor fa una confessione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xCMcZA6HjlyIYUluD4yEzotgdKC.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Le nozze di Isaac",
+      "overview": "Dopo aver fatto un sogno intenso, Isaac vacilla il giorno delle sue nozze e Nigel fatica a capirne il motivo. Pete scopre i limiti della sua nuova abilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ye80LUa3OhxlGHZ6s5S7hnLgfHm.jpg",
+      "runtime": 21
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Patience",
+      "overview": "Sam, Jay e gli altri si mettono alla ricerca disperata di Isaac dopo il suo scontro teso con il fantasma della puritana Patience nelle profondità sotto il bed and breakfast",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c8pC2MG9gcxjnv8hpY6cjk0RHow.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "Il padre di Sam",
+      "overview": "Dopo l'arrivo del padre assente di Sam e della fidanza di lui, Patience scatene i propri spaventosi poteri, mentre la fine di una relazione tra fantasmi peggiora il caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4EnfR2LdmPcdOPavZYtxtILIKbj.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Una strega ad Holloween",
+      "overview": "Un halloween tranquillo finisce male dopo che Patience accusa Sam di essere una strega. Una vendita di vecchi oggetti bed and breakfast provoca un bizzarro fraintendimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yYr0IKlvE3mdibY6uRK90UupS8V.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Il ritiro aziendale",
+      "overview": "Hetty e Sass mettono in giro voci sulla ragazza di Pete. Il lavoro da remoto di Trevor è a rischio perché la sua azienda gli chiede di partecipare di persona a un ritiro aziendale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/88x2F9yThFnfrWWJZyLALwPJLxM.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "È morta una stella",
+      "overview": "Alberta spinge Sam ad andare alle audizioni di una compagnia teatrale amatoriale, Sass trova un nuovo motivo per entrare nei sogni di Jay. Pete fa da Cupido con altri fantasmi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nmBbOB54CYArxxMUWSguLmt4Whj.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 6,
+      "title": "La fonte primaria",
+      "overview": "Sam si mette alla ricerca del diario perduto di Isaac per usarlo come fonte del suo libro. Gli spiriti bisticciano a proposito di una lumaca fantasma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pNgmCvf1iNhPmulqujsz4IaayNO.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 7,
+      "title": "Farnsby il triste",
+      "overview": "Sam e Jay provano a legare con i Farnsby, i loro vicini eccentrici. Isaac e Nigel affrontano vecchie discordie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cgnZzE3wry6PWQDGsYih9yRNHmJ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 8,
+      "title": "Natale con gli Arondekar - Parte 1",
+      "overview": "Uno scaldabagno che perde, una visita natalizia da parte dell'impassibile famiglia Arondekar e le ingerenze dei fantasmi stravolgono i programmi di Sam e Jay per le feste.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uALb7MuuQChnGJ67agHHLlfZKaI.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 9,
+      "title": "Natale con gli Arondekar - Parte 2",
+      "overview": "Jay esce dal proprio corpo e finalmente incontra i fantasmi di persona. Intanto Sass, Thor e Flower affrontano un cambiamento nella loro relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ea3yCXhJbrllC2DfdIlgtHBYA4.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Il partner non troppo occulto",
+      "overview": "Sam e Jay ingaggiano la truffatrice Kelsey per incontrarsi con l'appaltatore, in modo da non divulgare l'identità di Isaac come investitore occulto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a8UytvKMR6vFNOgltySyxLPyRiY.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Il problema dell'abbandono di Thor",
+      "overview": "Thor torna a fare terapia per gestire il problema di essere stato abbandonato. Intanto Bela interviene al ristorante per alleggerire il carico di lavoro di Jay.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/te4BWLJ49jJwxuLCXkGHL7odpp2.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "A che ora è la fine del mondo?",
+      "overview": "Flower chiede ai fantasmi dello scantinato di interferire con l'inaugurazione del ristorante dopo essersi ricordata della profezia di un guru a proposito di un meteorite fatale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5t3RRy0oygtQobkTI7j5yioxURx.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Quei bravi fantasmi",
+      "overview": "Il sugo di Pete ha ben presto un enorme successo, ma Jay scopre un legame tra questa salsa e una famiglia tristemente famosa. Al Woodstone scoppia un dramma per le stanze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ypdNE1s07WjQ8IL0slE2ucsm3xZ.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Alexander Hamilton e le accuse volate per il volant",
+      "overview": "Il successo di un collega chef provoca frustrazioni in Jay. Così Isaac racconta di come la rivalità con Alexander Hamilton avesse causato un vero disastro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bCIL6r3QkSE1eL4WzqU1dA9e0tz.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "L'addio al nubilato",
+      "overview": "Dopo aver festeggiato per una recensione stupenda del suo ristorante, Jay scopre un'amara verità nascosta. Alberta non riesce a fidarsi del fidanzato di Alicia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jhgU6xTqm6EFzCXTzQdwgyPTqTm.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "Il giorno di San Hetty",
+      "overview": "Hetty scopre il suo potere fantasma personale durante la visita a Woodstone di Sunil, cugino di Jay. Isaac fa una confessione imbarazzante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tylsQ2pDrU1XNqHwdNJaX0iR6Gl.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "La signora di nome Shiki",
+      "overview": "Mentre Thor prepara la sua vendetta contro Alberta, Pete aiuta Sass ad affrontare le prime esperienze sessuali e gli presenta una donna fantasma girovaga e molto sagace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7IExs72S6awNBPGrciCIevxxghP.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "Pomiciata e spiacciacata",
+      "overview": "Mentre Thor prepara la sua vendetta contro Alberta, Pete aiuta Sass ad affrontare le prime esperienze sessuali e gli presenta una donna fantasma girovaga e molto sagace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jSeepqTprM4HgFaaegVelX3Glbs.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "Pinkus: Il ritorno",
+      "overview": "L'arrivo di Pinkus con la figlia a Woodstone sconvolge l'esistenza ultraterrena di Trevor. Intanto, Donna chiede aiuto a Pete per scagionarsi da un caso di omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k77TsZauQQWTS2GVjpuaREO6IbF.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 20,
+      "title": "So cosa hai fatto trentasette estati fa",
+      "overview": "Un'importante raccolta fondi al ristorante prende una strana piega dopo che Sam e Jay scoprono un legame tra il sindaco e un fantasma di Woodstone Manor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wTXcIKiJFkLdFK4eLofWldWaG4s.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "Kyle",
+      "overview": "Sam lega con un'altra persona in grado di vedere i fantasmi e la assume come assistente. Sass affronta una serata che gli cambierà la vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aSs5D7sNQ5siLwheoa9bYMfMVCd.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 22,
+      "title": "Il diavolo si e fermato a Woodstone",
+      "overview": "Jay cerca di sottrarsi al patto infernale stretto con Elias Woodstone con l'aiuto di Sam e dei fantasmi. Pete e Alberta affrontano le conseguenze del loro bacio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2OBbycXCe7GXljVBdmAWFAZIcyg.jpg",
+      "runtime": 21
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il custode dell'anima",
+      "overview": "Jay cerca di sottrarsi al patto infernale stretto con Elias Woodstone con l'aiuto di Sam e dei fantasmi. Pete e Alberta affrontano le conseguenze del loro bacio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9wOj4mqCJu6MZ2bFzc9ylN43Sf6.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Matrimonio vichingo",
+      "overview": "I fantasmi fanno a gara a chi compie più buone azioni. Sam e Jay cercano di fare colpo sui loro amici. Un mobile rovina la visuale a Thor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lD2Jl5PljSy0YxSIQcAqJGHrxkG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Halloween 5: la mummia",
+      "overview": "Durante i preparativi per Halloween, Sam e Jay liberano accidentalmente un antico e furioso spirito egizio, mentre Nigel scopre la verità su Chris.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uXHIq1Js6iGsh58HBKlLVR0IhWa.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Una figlia al lavoro",
+      "overview": "Trevor trova un lavoro in cucina alla figlia Abby per avvicinarsi a lei, mentre Flower sfida Isaac per la leadership dei fantasmi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTcreY7kunUcNcyAESsikXD8tJd.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Un papà fantasma",
+      "overview": "Jay affronta alcuni problemi con i dipendenti. Nel frattempo, Trevor compra una Porsche ad Abby e rimane deluso quando scopre che lei vuole studiare poesia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rvU3UJYMQP63tEOHStCT45VVD1a.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Automobili e aerei",
+      "overview": "Pete fa innervosire Sam durante un viaggio per il firmacopie, mentre uno sciopero aereo minaccia di mandare a monte i loro piano per il Ringraziamento. Kyle fa visita ai fantasmi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/37rJhrgoV8NQR0TqsAJUvC773LZ.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "La proposta",
+      "overview": "Eric combina un disastro con la proposta di matrimonio, mentre un sogno fa sorgere dubbi in Bella. Isaac scopre che i fantasmi del seminterrato hanno un Fight Club.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jzkfwb3yJyjIkqQ02ITqSuJ3DaE.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "La saga di Esther Greene",
+      "overview": "Todd Perlman vuole promuovere il libro di Sam e Isaac, ma finisce per diventare ossessionato dal ristorante di Jay. Nel frattempo, Pete indaga sul cambio di nome di Alberta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fHcW2Lw9g19LcjWaIDekib7daVU.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Un magnifico Christmas Carol - parte 1",
+      "overview": "Con l'avvicinarsi del Natale, Flower possiede Sam e le rovina un'importante intervista, mentre Patience e Trevor si scoprono simili e si avvicinano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3Zra4K7aJnRr77kPXJGjrI2Suqg.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 10,
+      "title": "Un magnifico Christmas Carol - parte 2",
+      "overview": "Carol sfrutta la magia del Natale per mostrare a Sam come sarebbe la sua vita se non avesse la capacità di vedere i fantasmi. Thor, Alberta e Trevor cercano di farsi perdonare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hxbbILzDu7O7gzZGThSNar6VJCB.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 11,
+      "title": "Gli altri",
+      "overview": "Flower torna a far parte della setta a cui aveva aderito quando era ancora in vita, mentre Patience dà la caccia all'indifferente Trevor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lIHEFmCC4XQsfXrCwpCFIrdjIbn.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 12,
+      "title": "La lista",
+      "overview": "Sam e Jay cercano di far entrare il Woodstone nella lista dei B&B più esclusivi, ma un fantasma malvagio nel bunker rischia di mandare all'aria la loro grande occasione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yAE2q1xod3XnpZ9D7J3amyjjPb8.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 13,
+      "title": "Il giorno di San Hetty 2, l'aiuto",
+      "overview": "Hetty approfitta del fatto di essere visibile una volta l'anno ai viventi per avere un appuntamento. Nel frattempo, Sasappis continua a comparire nei sogni di Bela.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aaJ3d7S0NJy43N7P1pnxLNM4pN9.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 14,
+      "title": "Lo scaldabagno",
+      "overview": "Sam e Jay si affrettano a riparare lo scaldabagno guasto, mentre Isaac sfrutta la cosa per la sua campagna. Sasappis e Bela organizzano un'uscita a quattro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e7U9p5RY5VpfxSDgrlCJEM2rXAv.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 15,
+      "title": "Michael Jackson andrà alle risorse umane",
+      "overview": "Trevor invia un regalo piccante al suo capo mettendosi nei guai con le risorse umane e Jay deve metterci una toppa. Il viaggio di Pete ai Caraibi suscita gelosia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7aE4uETJ5w13HeUwijYEetipmW6.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 16,
+      "title": "Poker a Woodstone",
+      "overview": "Sam e Jay organizzano una partita clandestina di poker sperando così di risolvere i loro problemi con il fisco. Pete e Sasappis fanno un'offerta ai fantasmi del seminterrato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iXJJ95FSW9lTfcVW0WRINrVAzTc.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 17,
+      "title": "L'investitore",
+      "overview": "Flower e Isaac si danno battaglia il giorno dell'elezione. Il sindaco Tad vorrebbe investire nel Woodstone, ma la presenza di Mark rischia di far saltare l'accordo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fyIos5TaV8VBdp4Z8yGoqEOZlG3.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 18,
+      "title": "Nuova gestione",
+      "overview": "Sam e Jay faticano a gestire le continue ingerenze di Tad. Joan torna dalla Mongolia, mentre Sasappis si sente in colpa per le sue avventure notturne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wcwkhNgbTM8kD2xFFcMz6HzPmGh.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 19,
+      "title": "Il gate-gate",
+      "overview": "Sam e Jay si affrettano a salvare la carriera politica di Tad e la loro attività. Nel frattempo, Isaac fatica a riadattarsi alla vita al piano di sopra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zpRytzjQoYJ7YNPF6pe3Hyp6SdS.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Opposti polari",
+      "overview": "La produttrice hollywoodiana Paula torna al Woodstone per valutare la possibilità di usarlo come location per delle riprese e Sam si affretta a finire una sceneggiatura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cwXPmPAKnauHvP92eXEt0gS1QYc.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 21,
+      "title": "Salviamo woodstone",
+      "overview": "Dopo che Tad vende la sua quota del Woodstone all'odiata società Ever Creek, Nancy rivela la propria vera identità nel tenativo di salvare la casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6FU2fXIFyepW8MhHvZFSaFnVfM9.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 22,
+      "title": "Il viaggio della speranza",
+      "overview": "Nel tentativo di salvare il Woodstone, Pete e Jay si recano a Londra alla ricerca del ritratto di Nancy. Intanto, Sam riceve un'importante telefonata da Hollywood.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5YxplkVSF986NflRwyhbg8yI6CM.jpg",
+      "runtime": 21
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zmHM9jt0Wfx03lVPDv6J42VpT49.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8EIANJDOGhNxFRLsndepd7b0rxT.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jj9SMwSEXL8EUGkcagQm4qr21tw.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jxgVh6nLQjRsoS9MjZdvFR1xu3G.jpg",
+      "runtime": 21
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

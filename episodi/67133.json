@@ -1,0 +1,670 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La rinascita",
+      "overview": "Gli Agenti speciali del Department of External Services (DXS) Angus\"Mac\" MacGyver e Jack Dalton hanno il compito di recuperare un’arma biologica scomparsa, in grado di uccidere centinaia di migliaia di persone con una sola goccia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wMqZqcbpG8ZP5GMvvNwSngvOjeK.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Vecchie fiamme",
+      "overview": "MacGyver e il resto della squadra si attiva per salvare Sarah, ex fidanzata di Jack, e sua partner ai tempi della CIA, scomparsa in Venezuela dove aveva ottenuto le prove per incastrare un rivenditore internazionale di armi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5BsmGT9xJfl8MyG2tTU50Gic4XV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Morte apparente",
+      "overview": "MacGyver e il team vanno in Malesia alla ricerca di un uomo che finanzia i gruppi terroristici e che possiede informazioni vitali per evitare un attacco. Quando la missione è in pericolo MacGyver deve tenere in vita Ralph per conoscere i piani dei terroristi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/akNaOcIbKNYBKt8AVBIHm43YOzY.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Uccello di fuoco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4mQ4wi8NCTYy19GyFBgtz7KGWgz.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Scendi dal treno",
+      "overview": "Utilizzando solo un bracciolo, l’asta di una tenda e uno stuzzicadenti, MacGyver deve riparare un treno che è stato sabotato, il tutto per proteggere un informatore che ha le prove che il suo capo sta vendendo armi ai nemici degli Stati Uniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bhPrUWd3XDp0SJjyHS8AX0ECe5C.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Il fantasma",
+      "overview": "MacGyver deve disinnescare una bomba lasciata vicino alle Nazioni Unite da un criminale conosciuto come \"The Ghost\", che scopriamo, essere una vecchia nemesi di MacGyver, avendo ucciso il suo mentore cinque anni fa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tyZZcAsIcDesXagBnhEfIbpR2l7.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Al fresco",
+      "overview": "MacGyver va sotto copertura come detenuto in un carcere di massima sicurezza per far evadere El Noche, un noto boss della droga, in modo da scoprire la località segreta dove si nasconde il suo cartello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/skgrT00GvDBqgtFDoc0k4Q98L4b.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Bersaglio",
+      "overview": "MacGyver si trova faccia a faccia con Murdoc, un assassino internazionale ingaggiato per ucciderlo, Mac deve difendere se stesso e Bozer, armato di un cavatappi e un rotolo di carta assorbente. Bozer scopre la vera identità di Mac.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bvAVECJrjzAo2RdFk9zWCTEvy6r.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Attacco all'ambasciata",
+      "overview": "Armato di uno scalpello e una scatola di fiammiferi, MacGyver e la sua squadra devono difendere i lavoratori dell’ambasciata americana in Lettonia, quando un gruppo di estremisti tenta di recuperare il suo capo. Bozer deve affrontare una decisione importante ora che conosce l'identità di Mac.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/szdnWEl8kI0ijBTeOS373dSnGJ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Ritorno a Mission City",
+      "overview": "Valerie Lawson, una ragazza prodigio, è stato rapita nella scuola frequentata da MacGyver e Bozer da adolescenti, mentre i due si trovano nella loro città natale. Mac deve provare a salvarla armato di una pinza e un cavo di alimentazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5ZROFC9YDTcKm0LkAzAy25cynDi.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Il miracolo di Natale",
+      "overview": "Riley è sospettata di aver hakerato la NSA. MacGyver e Jack provano a rintracciarla, più tardi Riley, Mac e Jack devono andare a Shanghai per evitare che l’uso di un’arma cibernetica possa dare il via a un conflitto mondiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ioqDVCUhBI11dhEJALMPDFwX81B.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Crisalide",
+      "overview": "MacGyver deve scoprire l’identità della talpa all’interno del governo degli Stati Uniti che sta fornendo informazioni all’organizzazione che sta cercando di abbattere la Fondazione Phoenix. Sarah ritorna e si rivede Nikki, ma Mac non sa se fidarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jJfKdpcOJqqLlMaggqMxypY0m6n.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "L'ago nel pagliaio",
+      "overview": "Mentre stanno per tornare a casa, dopo aver recuperato un criminale di guerra, Mac e Jack sono vittime di un incidente, quando l’elicottero sul quale stanno viaggiando si schianta in una zona remota del Kazakistan. MacGyver deve salvare il pilota e catturare il criminale di guerra prima che la situazione si faccia incandescente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gQLwms2F9G45sccMggSwLmurfSz.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Sotto esame",
+      "overview": "Mac & Jack rintracciano un latitante dell’FBI che afferma che è stato costretto a lavorare per un agente corrotto. Mentre i due devono proteggere il fuggitivo il resto della squadra deve scoprire l’identità dell'agente corrotto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ai9qsa9x15LhhTWAqYQph7Ey8az.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Lo zodiaco",
+      "overview": "Quando la figlioccia di Matty e il suo ragazzo sono uccisi in un parco di San Francisco, Mac e il suo team sospettano che il Killer dello Zodiaco, attivo in California alla fine degli anni settanta, sia tornato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fKSCCkEyLUoutOrGhvonZ03LB1F.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Bounty killer",
+      "overview": "Mentre sono sulle tracce del pericoloso Aaron Deckard, Mac e Jack si imbattono nei Colton, una famigerata famiglia di cacciatori di taglie, che hanno rapito il latitante. Mentre Mac prova a recuperare Deckard, Bozer e Riley cercano di hackerare un file di Jack della CIA per scoprire la sua storia con Matty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tzS7PcZRiuKjBsUxGmbGmjTmdk7.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Amsterdam",
+      "overview": "La prima missione oltreoceano di Bozer rischia di fallire quando Mac e la squadra sono accusati di un attentato terroristico e la Fondazione Phoenix è costretta a rinnegarli. La squadra deve evitare di essere catturata e ripulire il proprio nome e, senza alcun sostegno, tornare a casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4GLbDBSGgquv6wWWvqdQS2MDBlF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Aloha",
+      "overview": "Mac e il resto della squadra si recano alle Hawaii per aiutare i soccorsi dopo un terremoto, arrivati sull’isola si uniscono alla squadra di Hawaii Five-0 per salvare un gruppo di scienziati governativi intrappolati in un edificio che sta per crollare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l5PKMOFCMm4S9RbbSFJLwdbFyAE.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "Ritorno al campus",
+      "overview": "Mac e Jack devono aiutare una cara amica di Mac del M.I.T., dopo che lei ha finto la propria morte per ingannare qualcuno che ha cercato di ucciderla e impedirle di continuare la sua ricerca scientifica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Hr0m2Zk0ciCKMp6QqABsyTtpwD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 20,
+      "title": "L'architetto",
+      "overview": "La squadra intercetta un messaggio di un gruppo terroristico destinato a Murdoc, Mac allora si sostituisce a Murdoc per salvarlo e capire perché l’organizzazione vuole ucciderlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cYfP9EHZOa1IYWDBrBEE95Qq65.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Il giorno del Cairo",
+      "overview": "Murdoc mette in atto il suo piano per uccidere MacGyver e il resto della squadra, facendo infiltrare un killer nella Fondazione Phoenix, come tecnico di laboratorio, la squadra deve salvarsi e impedire all’organizzazione di rubare un’arma biologica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fVwwtZ2rVcDVyHS9u9azljZtBZw.jpg",
+      "runtime": 42
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Salvate il tenente Diaz",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tYka82wcM2B41sx0BMkOPQjt6aG.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Artemis",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/loHiKlZqbUVcCeDLaIE6VCdOLga.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Fate il vostro gioco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vshT2WU9m8TymcoHssJg1xDLAvN.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Il nemico del mio nemico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lC30d0PUSrr64VUZZH5SIk9Wz8M.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Il triangolo del diavolo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f6LhePpZLJtcRO3gOb4boGRVKzD.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Esprimi un desiderio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lCreVIYDgxWYTbSCMkT7QJeebYI.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Segui il battito",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dk4lTY4hzLCMBwycGCHXrN20S69.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "Impara l'arte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aVAD7Yy8EucvOmzcys6p5JjPfxA.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "Ferite del passato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/czUVJ0Qc8sMLQkx9Q58mNWZ0T1K.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Trentuno vite",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3UEPGJwjUqU7qSiVY1XRSnKNxly.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Sotto accusa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yH8nM3Uj4EdxK5BJKuKy5O90a2F.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Bombe gemelle",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xUxuNrzbet42bZ59kYqp9UOTNXy.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "La guerra dei robot",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t5ktO0bpbpXOcbWrKrP6w174rXk.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Una moglie di troppo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/87KbmE080ByXXclL1nNq6FsOXBq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Trappola per orsi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cXWlJZ3kiDZP7IQAjJZWoegwNiw.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Luna di miele",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pvF8nVgVLXifCwk82QNXkMrECCF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Pirati nucleari",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6AH5EPa3WaxgRWdOf3RXDqU51Lb.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Tra le nuvole",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rm1sCo7gBwBuN7AJDBzuTDLCTKV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "Bugiardi professionisti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vNjQPtiCw1gg63pgiIy0uel29x3.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 20,
+      "title": "Il tesoro di Jerico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aGduwGXBQEZvQ4VptgYeL5hI7g5.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Per un amico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iNAGScUBK4PLbLdKMrVfnh2dSPy.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 22,
+      "title": "Area 51",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kndlkVeftJ5d3hl59Z0upDj6Uy2.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 23,
+      "title": "Il supervisore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yvoRcBa6Ss3u6sVV9CTQBXk2g0G.jpg",
+      "runtime": 42
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Ritorni",
+      "overview": "Tre mesi dopo aver lasciato la Fenice ed essersi trasferito in Nigeria, Mac mette da parte le divergenze con suo padre e torna quando scopre che Jack è l'obiettivo di un sanguinario dittatore con cui ha fatto il doppio gioco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eQMVJkBltvID73sh9vvTistssS6.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Gli eroi di Dalton",
+      "overview": "Quando Jack riceve un segnale di emergenza da uno dei suoi vecchi amici della Delta, ingiustamente accusato di terrorismo in un Paese straniero, MacGyver e Jack reclutano rapidamente il resto del vecchio team Delta di Jack e organizzano un'operazione di salvataggio non autorizzata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lvLa3YgukdHis8Dsk426N9S6Lmp.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "La confraternita della Fenice",
+      "overview": "MacGyver, Riley, Bozer e Leanna si infiltrano in un campus universitario per stanare un agente sotto copertura che sta reclutando studenti per compiere attentati mortali in tutto il mondo. Inoltre, Jack accompagna il cacciatore di taglie Billy Colton (Lance Gross) sulle tracce di un fuggitivo, ma si preoccupa quando scopre che Billy ha offerto a Riley un lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lzXQbbPEo1159eZewxhmgrRzvfQ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Sotto pressione",
+      "overview": "MacGyver e Riley, con l'aiuto di Vasil (C. Thomas Howell), un padre sconvolto, devono trovare un modo per guidare un'autocisterna piena di ossigeno liquido attraverso una regione occupata dai ribelli e consegnarla a un ospedale pediatrico prima che finisca le sue scorte. Inoltre, Riley aiuta MacGyver a decidere se consentire o meno a suo padre di tornare nella sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j1GzuWVq4kvzt1K2EmDO81TNGJs.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Dolcetto o scherzetto?",
+      "overview": "Quando il tentativo di Oversight di catturare il leader di un cartello della droga fallisce, MacGyver e Jack si precipitano in Messico per recuperare il loro capo e attraversano il cuore del Paese durante le celebrazioni del Dia de Muertos. Inoltre, Bozer e Riley usano Halloween come distrazione per raccogliere informazioni su un uomo accusato di tradimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6QqFWubHVXIKhe83EQAF10vDErP.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "Patto col diavolo",
+      "overview": "Murdoc rapisce la ragazza di MacGyver, Nasha (Sibongile Mlambo), per costringere Mac ad aiutarlo a salvare suo figlio, Cassian (Brady Bond), da un rapitore. Inoltre, compare un pericoloso individuo della vita privata di Murdoc, che consentirà a Mac di intravedere qualche stralcio del passato dell'uomo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eRZpZdpSH9wo1nOGp9AT2onlK9S.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Il cimitero dei computer",
+      "overview": "Matty invia MacGyver e la squadra in Ghana per recuperare un disco rigido in una discarica di rifiuti elettronici gestita da un uomo potente e violento. Ma quando Matty si rifiuta di rivelare cos'è contenuto nel disco, a parte un file misterioso chiamato \"Dragonfly\", il team fa ipotesi su cosa possa essere tanto importante per lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xd8Biu94cRgs5M3VQfSYyrfpMLF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 8,
+      "title": "A spasso col virus",
+      "overview": "MacGyver e la squadra si lanciano in una pericolosa operazione di cattura, dopo che un ufficiale dell'intelligence militare irlandese ha detto loro di sapere dove si trova \"Il Fantasma\", un letale fabbricante di bombe a cui Mac dà la caccia da anni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l9KFCW0YC2AFX14KWHag8Czsczf.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 9,
+      "title": "A spasso col virus",
+      "overview": "Quando una fiala contenente un virus letale viene rubata dal Center for Disease Control di Atlanta, MacGyver e la squadra corrono a recuperarla prima che il ladro scateni una pandemia globale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7jthIQKwdGWKv4FEbARJYdWq2FF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Caccia alla talpa",
+      "overview": "Matty rivela un segreto scioccante alla squadra: ha un marito che è stato sotto copertura in un'organizzazione criminale chiamata S-Company per otto anni. Quando viene scoperto il suo status di agente della CIA, Matty ha bisogno che MacGyver trovi ed estragga suo marito prima che sia troppo tardi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b8T83iFLJ69024ckGx6BYqw1iKT.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 11,
+      "title": "Uno vive, uno muore",
+      "overview": "Mac e Jack si mettono in viaggio per un weekend di relax a Las Vegas, ma la loro mini vacanza viene interrotta quando qualcuno del loro passato li rapisce e li rinchiude in una stanza di cemento. Inoltre, Matty incarica Riley, Bozer e Leanna di rubare un diamante che nasconde informazioni terroristiche in codice a una principessa a Milano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aRlvCfDaJObr6O0Y0YATzQUiMJh.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "La valigia",
+      "overview": "La Fenice collabora con una donna che di giorno è una madre di famiglia, ma che di notte si trasforma in una maga del furto, per catturare uno dei suoi contatti, un criminale della malavita che l'ha assunta per rubare una bomba sporca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dYFRAXoqcDj3LsPWgTrjFe9dxjx.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Il richiamo della foresta",
+      "overview": "MacGyver porta Riley e Bozer in una foresta per un fine settimana di addestramento alla sopravvivenza, ma le cose prendono una brutta piega quando si imbattono in un gruppo violento di criminali alla ricerca di una cassa piena di soldi andata perduta in una zona isolata e accidentata. Jack e Matty fanno un viaggio per mettere l'ex marito di Matty e la sua famiglia nella protezione testimoni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j1GzuWVq4kvzt1K2EmDO81TNGJs.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Il padre della sposa",
+      "overview": "Un boss del crimine internazionale offre a Matty un accordo che non può rifiutare: lui si costituirà se lei gli consentirà di tornare negli Stati Uniti per portare la sua unica figlia all'altare. MacGyver e la squadra si imbucano al matrimonio per assicurarsi che il signore del crimine non scappi, ma scoprono di non essere gli unici in agguato all'evento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6YycIsENlpB4MFKmXSR0MTX0Piq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Una nuova recluta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5S0SgRWzRaGimAW86aK1XNI64q8.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 16,
+      "title": "Vecchi amici, nuovi guai",
+      "overview": "La Fenice deve recuperare il corpo di un pilota il cui aereo si è schiantato durante il test di un sistema di mappatura laser sperimentale progettato da MacGyver. Inoltre, Riley cerca di identificare l'hacker che ha indotto una squadra SWAT ad arrestare lei ed Elwood.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q7lIfCZcxcvrYuIyCTIqjVTW7cZ.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Semi & segreti",
+      "overview": "A MacGyver e al team viene chiesto di risolvere un enigma della camera chiusa quando un uomo, che lavora all'interno di una remota e ultrasicura banca internazionale di semi, scompare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pLvesfsz9t4R4TybMSqn4XZfFSS.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Re bianco, re nero",
+      "overview": "Quando Nicholas Helman (Michael Des Barres) ricompare per compiere una carneficina, la Fenice è costretta a farsi aiutare dall'unica persona che lo conosce meglio di tutti... il suo protetto, Murdoc.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nHf0iO85sRkF7SG5FWh4SFQqJUU.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 19,
+      "title": "Ossi duri",
+      "overview": "MacGyver e Desi aiutano un gruppo di rifugiati siriani perseguitati da trafficanti di esseri umani. Inoltre, a Los Angeles, Bozer è intrappolato nell'auto di Oversight che è pronta a esplodere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xfVThLCi8KIynAjWVBGfYiLsID9.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 20,
+      "title": "Giochi pericolosi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nIbxMG8rJ4nkKbcp3PoMRln7XXs.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Passeggeri",
+      "overview": "L'ex marito di Matty, Ethan (Brendan Hines), le chiede aiuto quando un'organizzazione criminale, la S-Company, rapisce sua moglie e sua figlia, costringendo Matty a decidere se è disposta a commettere tradimento per aiutarlo a salvare la sua famiglia. Inoltre, Riley si unisce a Billy Colton (Lance Gross) e Mama Colton (Sheryl Lee Ralph) in una missione a Parigi e fa una scoperta straziante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yL7FDJ2Do2GPoonbkm7zmsrsE3R.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 22,
+      "title": "Tra male e peggio",
+      "overview": "MacGyver affronta un nuovo astuto avversario i cui piani accuratamente ideati mettono Mac davanti a una scelta impossibile: salvare la vita di un amico o salvare la vita di centinaia di innocenti. Inoltre, Mac riceve nuove informazioni che incrineranno il rapporto tra lui e suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kKpZr1zi6fxTOSMCyPJl2a5gNOH.jpg",
+      "runtime": 42
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Dalle ceneri",
+      "overview": "L'ex agente dell'MI6 Russ Taylor recluta gli ex membri della Fenice Mac, Riley, Bozer, Matty e Desi per dare la caccia a un'arma biologica che dovrebbe essere usata da una misteriosa organizzazione per un attacco devastante a una grande città degli Stati Uniti. Al termine della missione la squadra si riunisce alla fondazione Fenice che riprende la sua attività di un tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7p2yZlFX82Y1AKXAd1SHO8jIiTH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il quirk",
+      "overview": "Il generale del Dipartimento della Difesa John Acosta recluta MacGyver per rubare un progetto altamente classificato da un laboratorio militare al fine di trovare difetti nella sua sicurezza. Ma quando viene scoperto che il generale sta pianificando un attacco usando l'arma, la Fenice deve fermare Acosta prima che l'arma venga caricata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4kPDQpxtZRqU3s4sRKxhloM7nt1.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Tra cielo e terra",
+      "overview": "MacGyver e il team salgono a bordo di un aereo a metà volo quando il pilota ha un attacco di cuore e scoprono che l'emergenza medica era intenzionale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wrSvoFiRly7Uxf37tHTHV48uZkm.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Corsa contro il tempo",
+      "overview": "Mentre MacGyver lavora rapidamente per salvare i sopravvissuti da un edificio crollato in Germania, scopre una nuova minaccia per la sicurezza: una bomba inesplosa di 1.000 libbre della seconda guerra mondiale nascosta sotto le macerie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/onY6aO4AoAu4tR0tVUzrQAMaMsV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Undici metri",
+      "overview": "Nel tentativo di trovare i membri principali della Codex e tagliare i fondi per le partite truccate, Desi si reca a Milano e si infiltra sotto copertura in una squadra di calcio femminile per trovare la giocatrice corrotta che lavora con l'organizzazione ombra. Dopo la morte della giocatrice, farà in modo di prendere il suo posto nel giro di corruzione, anche se questo potrebbe costarle la vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2H80LROQxx9Li0168qoGjP9pZf1.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 6,
+      "title": "Per un'ottima ragione",
+      "overview": "Quando il primo amore di Russ, Emilia viene rapita dagli stessi ribelli con cui ha combattuto durante i suoi giorni di contractor militare privato, lui porta la squadra della Fenice in una città piccola e povera per salvarla e liberare la città dai ribelli per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tQByUiM6vVsyXF4fov5cNiPm1Xq.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "Invito a cena con sorpresa",
+      "overview": "Un doppio appuntamento precipita nel caos quando Mac e Desi assistono a un omicidio nel retro del ristorante, e mentre lavorano per trovare l'assassino, Riley cerca di mantenere il segreto sul \"lavoro quotidiano\" di lei e dei suoi amici col suo nuovo fidanzato, Aubrey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fwFXOOmYrIP8BJogQ53k38CogsV.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Affari di famiglia",
+      "overview": "Dopo che Oversight non viene per poco ucciso in un attentato, lui recluta Mac per aiutarlo a trovare il sospetto attentatore, Mason. Tuttavia, quando Mason rivela di non aver piazzato la bomba, i tre si uniscono per rintracciare la Codex, l'organizzazione ombra di cui fa parte Gwendolyn Hayes, cognata di James MacGyver e zia di Mac.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2kuTBMRaK3NxXfpzmJy7nophTlt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Cattive ragazze",
+      "overview": "Mentre gli amici di Mac lo circondano durante il suo periodo di lutto, la rete elettrica di Los Angeles viene presa in ostaggio da un attacco hacker che ha provocato un blackout in tutta la città e il team scopre che il codice utilizzato è stato scritto da Riley anni fa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/urDAth8MFLst7WfB19bfNWRCzum.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Sulle spalle dei giganti",
+      "overview": "Quando Mac viene messo in uno stato di sogno per aiutarlo a ricordare le prove chiave trovate nel laboratorio segreto di Nikola Tesla che potrebbero fermare il piano mortale della Codex , incontra Nikola Tesla, Alexander Graham Bell, Thomas Edison e sua madre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nIK0M1Uvywvp3SsiRQXW5nMo59X.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Preda e predatore",
+      "overview": "Mac viene collocato in una falsa cella di prigione con uno dei migliori agenti del Codex, Il Mercante , al fine di ottenere la sua fiducia e ottenere informazioni sulla loro prossima mossa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jNSbEp1cGLMk0OfzeCA0TeY0oUU.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Il lato oscuro",
+      "overview": "La squadra della Fenice cambia per sempre quando la zia di MacGyver, Gwen, gli mette in testa l'importanza della famiglia e dei legami e convince Mac e Riley a unirsi alla Codex. Inoltre, Matty e Russ riportano le loro preoccupazioni sulla Codex alla Casa Bianca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xGKzkKY7bpa1nuvWgRNyEhdhqt9.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Finale di partita",
+      "overview": "Mentre Mac e Riley sono sotto copertura nella Codex, sperando di fermare l'organizzazione dall'interno, la loro missione viene interrotta quando Russ, Desi e il team della Fenice si muovono per impedire alla Codex di far esplodere un'arma di distruzione di massa, con Mac e Riley presi nel mirino. Inoltre, il team scopre il vero motivo per cui Russ ha acquistato la Fenice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oSgJj30AuWp8DieecvfimB078i4.jpg",
+      "runtime": 43
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il resort",
+      "overview": "Mac e il team si infiltrano in un hotel affascinante utilizzato come nascondiglio internazionale per i criminali per trovare una donna con informazioni vitali sulla Codex. Tuttavia, il loro obiettivo ha una nuova identità segreta, incluso un volto completamente nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qDj45ggEdMuzPiktwH3oLCIuEjM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Chi offre di più",
+      "overview": "Quando l'ex protetto di Taylor viene ucciso mentre impedisce a un'arma biologica di cadere nelle mani sbagliate, Mac e il team devono trovare l'arma in modo che Desi possa portarne a termine il furto prima che venga venduta all'asta a una cellula terroristica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a7mRVcas8RSghLKCFgdbq0gnnwi.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "Il generale Ma",
+      "overview": "Quando Russ viene rapito, Mac e la squadra devono far evadere di prigione uno psicopatico precedentemente omicida, ora pacifista, per farsi aiutare a trovarlo. Inoltre, mentre sono in fuga, Mac e Desi sono costretti ad affrontare i loro problemi di relazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5VktEIJjxVczUPmlhtpWMLFFqQX.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Un'altra vita",
+      "overview": "L'incontro di Mac con i genitori di Desi va di traverso quando il fratello di quest'ultima si trova nei guai e ha un disperato bisogno del loro aiuto. Inoltre, Russ e Matty devono chiedere aiuto a una vecchia nemesi quando il loro nuovo candidato al reclutamento è vittima di un tentativo di rapimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xD1U0sRkmwgR7IbQiCXfiAxo7y4.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "L'eredità di Dalton",
+      "overview": "Il corpo di Jack Dalton viene riportato negli Stati Uniti dopo che è stato ucciso a Zagabria mentre inseguiva il terrorista internazionale Tiberius Kovac.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y7UHOL2pwKub2bsJqlAVHj4C2Yg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Chiusi in casa",
+      "overview": "Durante il primo lockdown dovuto al COVID-19, Mac, Bozer e Riley, mentre sono in quarantena insieme, cercano di fermare un crimine in corso a casa del loro vicino. Inoltre, l'avventura romantica di Russ assume una svolta più lunga e complicata quando vengono messi insieme in quarantena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1NWYrurqWemBooUsslc8yVwoKyq.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 7,
+      "title": "Nella tana dei serpenti",
+      "overview": "Il trattamento sperimentale segreto del cancro che Mac sta sviluppando con un'amica viene scoperto quando i colpevoli saccheggiano il loro laboratorio, rapiscono Frankie e pianificano di utilizzare la ricerca per creare un nuovo potente agente nervino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2tTYDOnjb9CI72ls12qUIxR4eds.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Mac & Jerry",
+      "overview": "Mac e il team si precipitano ad aiutare quando l'ex mentore di Matty, Ian Cain e il suo staff dell'ambasciata si ammalano di una malattia mortale e misteriosa. Inoltre, Taylor e Bozer lavorano con Jerry Ortega per infiltrarsi in una cella del Codex.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mlzj20TAiN3NgzA8LGz6gDNzESj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Montagne russe",
+      "overview": "Quando Mac e il team non sono in grado di impedire che le informazioni del Dipartimento della Difesa cadano nelle mani della Codex, Mac deve scalare un dirupo verticale usando soltanto l'equipaggiamento che può mettere insieme da solo per impedire la trasmissione delle informazioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9s0d5EUMe31TMWK2VpuyCXibTr1.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Divide et impera",
+      "overview": "Durante una missione per dare la caccia a un leader della Codex, Mac e il team scoprono che Murdoc ha violato le loro comunicazioni e le ha registrate per mesi. Ora, Mac e il team devono fermare Murdoc, che sta lavorando con Andrews, mentre complottano per uccidere migliaia di persone e rivelare i segreti di ogni membro della Fenice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oKRWrbOP4D2tIJ55kzy4lJaf2MV.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 11,
+      "title": "Il grande occhio",
+      "overview": "Quando il leader di un gruppo di combattenti per la libertà nella Repubblica Serba di Bosnia ed Erzegovina scompare, Mac e Riley si dirigono lì per trovarlo, ma vengono a conoscenza di un grande sindacato clandestino che usa la nanotecnologia per tracciare i manifestanti. Nel mentre, Russ lavora per disabilitare il software di tracciamento sviluppato da un ex professore dell'MI6 incontrato in passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hCqYSUtLbXxYLQ6E6eyekRWwLDI.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 12,
+      "title": "Nozze pazze",
+      "overview": "Mac, Desi e Russ partecipano sotto copertura a un matrimonio reale indiano per proteggere una principessa le cui campagne sono osteggiate da più gruppi. Mentre sono lì, Russ si imbatte in Sofia e la incalza sul perché se ne sia andata improvvisamente quando sono stati messi in quarantena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qUt2fPlUkmN3vsyjqDVdIOuRFry.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 13,
+      "title": "Viaggio in Italia",
+      "overview": "Mentre Mac e il team si addentrano nel mondo della cultura automobilistica italiana per rintracciare un boss del crimine nascosto, Mac deve contare su Desi quando scopre che lui perde la capacità di controllare le sue mani. Inoltre, Mac e Desi vanno a convivere e Riley rivela la verità sulla sua squadra segreta di hacker a Russ.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rIJifsAraLeOk1k7Ja51dtAJBcz.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 14,
+      "title": "Arrivederci a Mission City",
+      "overview": "Mac e Desi si mettono in viaggio con Bozer per raggiungere la sua casa d'infanzia quando sua zia muore in un tragico incidente. Tuttavia, scoprono presto che potrebbe essere stata uccisa per aver tentato di portare alla luce la contaminazione dell'acqua della città. Inoltre, Riley, Matty e Russ continuano a seguire gli indizi sulla loro indagine sui nano-tracker.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ejWbwF1WbzAlJVuUgGrmFbE3dKo.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 15,
+      "title": "Per sempre",
+      "overview": "Quando Mac e Riley scompaiono e si svegliano 24 ore dopo in un campo di grano senza alcun ricordo di come siano arrivati lì, devono svelare il mistero per scoprire chi li ha rapiti e come sbarazzarsi dei nanobot nei loro corpi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8pRlQvt87nsFn5lOUevO4MUR5dU.jpg",
+      "runtime": 44
+    }
+  ]
+}

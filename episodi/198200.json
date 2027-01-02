@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'incidente",
+      "overview": "Nel 1979 un malfunzionamento in una centrale provoca il caos e una perdita radioattiva. Con la paura si diffonde il dubbio che le autorità stiano nascondendo la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t6AsDo4eM4sCW5p2xrwnWtRxBbG.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Prima le donne e i bambini",
+      "overview": "La popolazione è nel panico mentre incombe una catastrofe colossale. I cittadini si organizzano per affrontare le autorità e protestare contro l'industria del nucleare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/udTDFwlew9fQQbJ3WzOiG2gQIRM.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il whistleblower",
+      "overview": "Durante la bonifica nell'impianto alcune persone coinvolte sostengono che i tagli di bilancio e le intimidazioni siano un pericolo ben maggiore dell'incidente in sé.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wUy1CPH03IFb6ICXrNXtPuZMiKh.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 4,
+      "title": "Responsabilità",
+      "overview": "Nonostante le inquietanti rivelazioni sulle irregolarità a Three Mile Island prima e dopo l'incidente, la compagnia lotta per riportare in funzione la centrale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3R2eYpHgZZLAG0HSxcaV9eZXAXy.jpg",
+      "runtime": 42
+    }
+  ]
+}

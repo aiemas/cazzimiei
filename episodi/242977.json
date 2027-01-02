@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Al lupo!",
+      "overview": "Fredrik arriva a La Palma con la famiglia per le vacanze di Natale. Nel frattempo la ricercatrice Marie teme che il vulcano dell'isola possa presto eruttare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vH9ZG6nJIMqizQ9yfOFPiLzMi4F.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "Decollo",
+      "overview": "Marie e Alvaro cercano di convincere le autorità che l'eruzione di cenere è solo l'inizio. Dopo un litigio tra i suoi genitori, Sara ha solo voglia di scappare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fgKRymSGFh4wM0L4My4aB4q30Cr.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Uscita per Tenerife",
+      "overview": "Jens valuta un'opportunità poco etica che potrebbe aiutare la sua famiglia. Bloccati durante l'evacuazione, Fredrik e Marie cercano vie alternative per mettersi in salvo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u6dHW9dVV87idtNAl35WDIdN0A0.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Safe spot",
+      "overview": "Mentre il catastrofico tsunami incombe, Jens cerca di dire ai sopravvissuti di raggiungere un safe spot a Tenerife... prima che sia troppo tardi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ombaC9AQRyHplCGCUATePa8Uqx1.jpg",
+      "runtime": 40
+    }
+  ]
+}

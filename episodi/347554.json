@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Capodanno",
+      "overview": "Dalle prime notizie al bilancio finale: 41 morti e piu' di 110 feriti. L'incendio, il panico, i soccorsi nel racconto dei testimoni diretti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mKETYFIj2iH6KJOJDeHRX8msxEC.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 2,
+      "title": "L'inchiesta",
+      "overview": "Materiali incendiabili, uscite di sicurezza bloccate e controlli mai effettuati: come è potuta accadere la tragedia e chi sono i responsabili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1SXrrdYB8HSx6dj7ov2tX7R54v0.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 3,
+      "title": "La vita dopo",
+      "overview": "Il lutto, il trauma e le cure: mentre le indagini proseguono, i ragazzi sopravvissuti lottano per guarire le ferite e tornare alla normalità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uNZCig7UBk04OOrxk7mm8IqlJ84.jpg",
+      "runtime": 29
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il Polo Sud",
+      "overview": "Will Smith va al Polo Sud per incontrare un gruppo di scienziati isolati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uB79YL8Z187wCJ1jx3llPWMkTsM.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "L'Amazzonia: Creature Mortali",
+      "overview": "Will Smith si avventura in Amazzonia a caccia di creature letali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rJBmmkmIGdTcQFv3TngNsRPv27K.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "L'Amazzonia: Acque Oscure",
+      "overview": "Will si addentra nel cuore dell'Amazzonia alla ricerca di una gigantesca anaconda verde.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yUVHJ2UTs578YhYIDcOrvGYXp0n.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "L'Himalaya",
+      "overview": "Will va in Himalaya alla ricerca del segreto della felicità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9PXolHiNh6NK0bO2PUPAxaeDINh.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Le isole del Pacifico",
+      "overview": "Will viaggia verso una remota isola del Sud Pacifico minacciata dall'innalzamento del mare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qKLuNVr5D3OfRaMTWWhIMKgFclO.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Il Deserto del Kalahari",
+      "overview": "Will viaggia nel deserto del Kalahari per scoprire i segreti del popolo San.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4Kh4JHDO6HADk0SyduHzPh9ly5.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 7,
+      "title": "Il Polo Nord",
+      "overview": "Will si dirige al Polo Nord per la sua ultima e più pericolosa missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dYsHla4QBeZPr8etMdPq1aCVrhj.jpg",
+      "runtime": 37
+    }
+  ]
+}

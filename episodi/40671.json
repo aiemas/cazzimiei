@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Black and White",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tJ3BDNgYXb10ecdFdWUmQRkEj1a.jpg",
+      "runtime": 85
+    },
+    {
+      "episode_number": 2,
+      "title": "Cannon Ball",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9K2MerzRP12Vf3KuAQTM5y65w2j.jpg",
+      "runtime": 88
+    },
+    {
+      "episode_number": 3,
+      "title": "Magia nera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8gu8cWeKj48xEy1CqUS8UWIards.jpg",
+      "runtime": 92
+    },
+    {
+      "episode_number": 4,
+      "title": "Yo yo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d0G40rIi1mmqGXBtWhtnVxGzUNQ.jpg",
+      "runtime": 89
+    },
+    {
+      "episode_number": 5,
+      "title": "Miami Killer",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9VOsXIMX9rhICDWI43rQ1v4IrNl.jpg",
+      "runtime": 92
+    },
+    {
+      "episode_number": 6,
+      "title": "Bersaglio mobile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cRyKztEWFNi9xXpl3o5hYNZTNvi.jpg",
+      "runtime": 92
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Il signore del Sole",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wp2Y7S2oCrDzBpRkHTGXbSTysZE.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "Doppio inganno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3kpjGDYepnVAXGSSZyLmjHtIFw8.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "Pioggia di diamanti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3mBRrE9wmjss3QXxH4kVEsP7svd.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "L'ombra del guerriero",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cWx2YPD1uObvOfGjQ5M10JUBbWX.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "Operazione Condor",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s3EckDlp7odq69A5hsSBNsj56rq.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Indians",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lmlkqb7PY6cnBvJXcXLXeBfTkAh.jpg",
+      "runtime": null
+    }
+  ]
+}

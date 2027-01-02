@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Fidati di Cricchetto",
+      "overview": "Saetta ha bisogno di riparazioni. Cricchetto ha dei ricambi che aggiungono tutto tranne la velocità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fgjq2gTulKgkbKeoMHnirFw5mtk.jpg",
+      "runtime": 9
+    },
+    {
+      "episode_number": 2,
+      "title": "Il cerchio di pietre",
+      "overview": "La magia del solstizio mette nei guai i fratelli di Merida. Lei chiede aiuto a una vecchia amica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rkYB6LigcaLaRMA98RSsrUPuQvo.jpg",
+      "runtime": 9
+    },
+    {
+      "episode_number": 3,
+      "title": "Pizza Night",
+      "overview": "Flash e Violetta contro Sindrome. Jack-Jack scompare. Bob affronta il suo nemico più duro: la cena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A5dMSoUfWhS99iQn6C5BcUVXhm.jpg",
+      "runtime": 9
+    },
+    {
+      "episode_number": 4,
+      "title": "La gita",
+      "overview": "La classe di Nemo va in gita, Marlin e Dory danno una pinna come accompagnatori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6EEFMysQS22aFxhrtU4BJhrtnj9.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 5,
+      "title": "Cantare con il cuore",
+      "overview": "C'è la Battaglia delle Band e Miguel ha bisogno della sua familia per cantare la canzone vincente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dJHX1LKpD66453nq26ZIzKISIcn.jpg",
+      "runtime": 10
+    }
+  ]
+}

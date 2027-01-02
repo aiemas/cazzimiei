@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Tempesta in arrivo",
+      "overview": "Spinto dalla determinazione a salvare la Gran Bretagna fin dall'infanzia, Churchill si fa strada da soldato a Primo ministro mentre incombe la minaccia delle forze tedesche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4cLLgnOsWRwGcecVkcCabxZWybp.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 2,
+      "title": "La sua ora più bella",
+      "overview": "Da Primo ministro e Ministro della difesa, Churchill mobilita la nazione con discorsi volti ad attirare il sostegno degli Stati Uniti mentre Hitler lancia il Blitz su Londra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yOqdUOYLdAFjKy1v9j1PGERddzd.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Il giorno del destino",
+      "overview": "Gli sforzi indefessi di Churchill portano all'entrata in guerra degli Stati Uniti, ma per sconfiggere la Germania nazista deve formare un secondo fronte con Stalin e Roosevelt.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/62tzafFuZyOOtr0t2XZfRNIbl9v.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 4,
+      "title": "Fuori dalla tempesta",
+      "overview": "Alla fine della guerra Churchill affronta un panorama globale mutevole, caratterizzato da tensioni tra Stati Uniti e Unione Sovietica, decolonizzazione e l'emergente era nucleare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iTezpSbC4urpKSof7FG4Pve3UBe.jpg",
+      "runtime": 59
+    }
+  ]
+}

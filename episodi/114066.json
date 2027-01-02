@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Cibo",
+      "overview": "Adam racconta com'è nato lo USDA e come tutela la sicurezza alimentare, tra difficoltà e pizza con la crosta ripiena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/htqxlzp4sQ7Z0JUXgYsqY8imFPy.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Meteo",
+      "overview": "Che tempo fa? La risposta può essere questione di vita o di morte. Adam incontra gli esperti incaricati di prevedere i fenomeni atmosferici e gestire le loro conseguenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pHSwV3jnWvacvcscJ4aEwoBDXWw.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 3,
+      "title": "Denaro",
+      "overview": "Dai salvataggi delle banche alle agevolazioni fiscali: Adam spiega il modo in cui il governo tutela i nostri risparmi o finisce per imbrogliarci.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t4KGViIDzDrJ2fEr29FxsZt5lOe.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 4,
+      "title": "Futuro",
+      "overview": "\"Ehi, Siri. Chi ti ha inventato? E il GPS, i droni e il Roomba?\" \"Un'agenzia per la difesa militare responsabile di innovazioni tecnologiche straordinarie e spaventose\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dWpcXVM58hcsrX1YdHp31BAtTqi.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Malattie",
+      "overview": "Mentre racconta successi e insuccessi del governo statunitense nella gestione delle malattie, Adam scopre che incompetenza e indifferenza sono fin troppo contagiose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/huzcRK02e0opmhrC7RM22FWfWzP.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 6,
+      "title": "Cambiamento",
+      "overview": "Il cinico Adam incontra il sostenitore della speranza e del cambiamento Barack Obama per chiedergli in che modo è possibile cambiare le cose quando si è al governo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dV8ld4DXRn1ksl7jRzmPoOMipj4.jpg",
+      "runtime": 33
+    }
+  ]
+}

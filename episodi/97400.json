@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Libro I: Genesi",
+      "overview": "Riley Flynn torna a casa e trova dinamiche disfunzionali in famiglia, volti noti e un nuovo prete per la chiesa. Altrove sull'isola una minacciosa tempesta prende forma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bUx62VVCEhQ5iXniGnmQaanwXGh.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Libro II: Salmi",
+      "overview": "Passata la tempesta, sulla riva del mare arriva un presagio inquietante. Poi, sui residenti riuniti per un rinfresco si abbatte la tragedia... e si verifica un miracolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jhgvpgiLcNmT6kYlmj1tLOUQbgo.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 3,
+      "title": "Libro III: Proverbi",
+      "overview": "I continui miracoli sconvolgono i residenti, mentre Leeza fa una visita importante a Joe. Una confessione scioccante rivela cosa è veramente successo a monsignor Pruitt.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2eWswxaaLFPP2GH6P2ymlvdL8A2.jpg",
+      "runtime": 66
+    },
+    {
+      "episode_number": 4,
+      "title": "Libro IV: Lamentazioni",
+      "overview": "Erin riceve notizie sconvolgenti e cerca conforto in Riley. Padre Paul comincia ad avere inquietanti effetti collaterali. Bev fa una sconcertante scoperta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3MoFpNb2iDCNrF9HLtlsorMqWGE.jpg",
+      "runtime": 71
+    },
+    {
+      "episode_number": 5,
+      "title": "Libro V: Vangelo",
+      "overview": "Lo sceriffo Hassan riceve denunce di persone scomparse, mentre la città si prepara a celebrare il Venerdì santo. Per proteggere Erin, Riley porta a galla la verità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kqHka0qTmbPtdGXkzomlhkDtJJf.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 6,
+      "title": "Libro VI: Atti degli apostoli",
+      "overview": "Bev lancia un appassionato invito a rinsaldare la fede la sera della vigilia di Pasqua. Sarah rivela i risultati di un inquietante esperimento... e una prudente ipotesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gT6H5SQtKvpM5YrnxUV7Db0DyNP.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 7,
+      "title": "Libro VII: Apocalisse",
+      "overview": "Mentre su Crockett Island scende la notte, un affiatato gruppo di ribelli si rifugia dove può e cerca di escogitare un piano per ristabilire l'ordine dal caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jWF2QdYmdBAXX9Dw6yrqP5vSs7l.jpg",
+      "runtime": 65
+    }
+  ]
+}

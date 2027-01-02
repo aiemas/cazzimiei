@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "I divertenti racconti inediti del cast e degli ideatori offrono una visione rivelatrice del dietro le quinte dei primi cinque episodi carichi d'azione della sesta stagione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o0CXinDEKnFPWVdN8r4R6yy2tgB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "I coordinatori delle scene d'azione e di combattimento raccontano come hanno creato con il cast l'epica zuffa che è il culmine dei cinque episodi centrali della sesta stagione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n0VqoZjCyEhCQKNOx8Ql2dNfZ9a.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "In un emozionante addio tra risate e lacrime, il cast e gli ideatori riflettono sul significato degli ultimi cinque episodi per loro e per i fan di \"Cobra Kai\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yKht0ENrxXkm7RGrvjw3XM7NT2D.jpg",
+      "runtime": 13
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il cavaliere errante",
+      "overview": "Mentre è in viaggio verso il prossimo torneo di Ashford, Dunk incontra un astuto ragazzo, Egg, che si propone come suo scudiero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/skUblgYcUgTwcs1J2N0dAmIJcoF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Manzo essiccato",
+      "overview": "Dopo aver fatto appello ai vari lord riuniti ad Ashford, Dunk coglie l’occasione per presentare la sua proposta a Baelor Targaryen.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xIGDeFRQWNBYqGxzjLg1I8c22Ne.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 3,
+      "title": "Lo scudiero",
+      "overview": "Mentre Dunk ed Egg assistono al primo giorno completo di eventi del torneo, Dunk riceve una proposta che potrebbe garantirgli un roseo futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8coDmuDhHGJGpgOqr7eT4FtA4uD.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 4,
+      "title": "Sette",
+      "overview": "Dopo essersi ritrovato nel mirino dei Targaryen, Dunk esercita il suo diritto di chiedere un duello. Aerion insiste per un giudizio dei sette e Dunk si trova di fronte all'arduo compito di trovare altri sei uomini che combattano al suo fianco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wl4Lm6bcmOc79Jxtl06pGZeLFhk.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 5,
+      "title": "Nel nome della Madre",
+      "overview": "Il coraggio di Dunk viene messo alla prova nel brutale processo dei Sette. Anni prima, Dunk si ritrova attratto dalla promessa di un nuovo futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9rmszfwHMa4isX5v0L2kh1lNeOh.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 6,
+      "title": "Il domani",
+      "overview": "Mentre Ashford piange una grave perdita, Dunk riflette sulla sua prossima mossa… e se tenere Egg come suo scudiero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9VixNtswlKTzjSD0oFmT6eTcC9e.jpg",
+      "runtime": 31
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La rapina",
+      "overview": "Le autorità cercano di ricostruire una rapina rocambolesca dopo che alcuni criminali entrati nel caveau della Banca Centrale di Fortaleza hanno rubato milioni di reais.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/63Rlsoz0pF2Jt00KVFDdQC4vaZt.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 2,
+      "title": "Caccia all'uomo",
+      "overview": "La caccia ai responsabili porta i detective fino a Boa Viagem, nel Brasile nordorientale. La polizia scopre un altro colpo in corso e si avvicina a una mente della banda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vyOguLZE4gvtTdqbYSfrN8WuTYX.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 3,
+      "title": "La maledizione",
+      "overview": "Tanto denaro, tanti problemi. Il bottino maledetto stuzzica agenti corrotti e i ladri diventano bersaglio di rapimenti andando incontro a una fine che desta sospetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bzDHZY2hwogSHOWrJuqCiryRjhW.jpg",
+      "runtime": 59
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "A Mara Maionchi viene offerta un'occasione speciale: un viaggio al buio con due amiche. Mara chiama Sandra Milo e Orietta Berti per il viaggio della loro vita. Prima tappa: Madrid.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/78i1cT3jXxui8bj6clHWAOUgGSY.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Le ragazze sono a Madrid e vivono in un lussuoso appartamento. La città le sorprende con ospiti molto particolari e uscite alla scoperta della movida madrilena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gcYFxSJF9S9T5wvTSkpPaE8Y0xm.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Le ragazze lasciano Madrid per la nuova tappa: Siviglia! Dopo un tour della città saranno impegnate in due missioni particolari che le immergeranno nelle tradizioni della perla andalusa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9fVO40LDaRkLRvtrU6GOSi3sqhm.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Le ragazze raggiungono il deserto di Tabernas dove dovranno compiere due missioni davvero particolari. Per la notte saranno ospiti di una comunità molto interessante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8tmD3EwucJExCHjWZOjQroTsiPp.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "La nuova tappa del viaggio è Granada dove le 3 ragazze soggiorneranno in una casa da sogno. Incontreranno nuovi personaggi e tante avventure.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zXlrDGePn9TvQO51o87gyeQ690Y.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Il viaggio sta per terminare. Mancano le ultime missioni da compiere. Valencia è la loro ultima tappa. Come si concluderà il viaggio di \"Quelle brave ragazze?\"",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/skcQMVZDDlxqlbmBMLmmeiwG5AY.jpg",
+      "runtime": 58
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il viaggio riparte da Milano! A bordo dell'iconico van maculato, ci saranno Mara Maionchi, Sandra Milo e quest'anno una nuova amica: Marisa Laurito. La prima tappa sara' Montecarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gddSqr7sq70UmyPJAnu1V9OFd4l.jpg",
+      "runtime": 64
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "La nuova tappa del viaggio e' la Provenza. Le amiche arrivano a Saint-Paul-de-Vence e in seguito esplorano la suggestiva Marsiglia, dove devono preparare un piatto di pesce tipico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mUfWmjuKHAdLk1Xop83umKyp8OL.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Le brave ragazze volano in Marocco! Mara, Sandra e Marisa arrivano a Fes e, attraverso una serie di esperienze, scopriranno riti e tradizioni della cultura marocchina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1eGTT8iNmeweeUGR57yLp3iOCSb.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    }
+  ]
+}

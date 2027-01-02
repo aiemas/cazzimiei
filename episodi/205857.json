@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Los Angeles, California",
+      "overview": "Carnitas cotte con amore, spiedini baciati dal fuoco, succulenti hot dog: alcuni dei migliori piatti di Los Angeles sono cucinati dalla varie comunità locali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mpCLpSJAu63hZSf7HuNSlLbDyHZ.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 2,
+      "title": "Portland, Oregon",
+      "overview": "La liberale scena culinaria di Portland offre tacos con punta di petto al barbecue, il mac'n'cheese della casa e la pancia di maiale vegana vietnamita di Thuy Pham.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/406BURHxKiAvmKQN89lC0Ero1Qo.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 3,
+      "title": "New York, New York",
+      "overview": "Sempre in movimento, la Grande Mela alimenta la sua frenesia con deliziosi gamberi e semolino, fette di pizza croccante, pollo halal piccante con riso e ottimi hot dog.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tuFx51dtgArp3UPLXL7mPTC2Cu8.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 4,
+      "title": "New Orleans, Louisiana",
+      "overview": "In questa città festaiola che offre po'boy, palle di neve e gamberi, il popolare yakamein della signorina Linda Green ribolle con entusiasmo, anche davanti alla tragedia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mIFrvUyhIjcnXqeOY4B1py7g8lZ.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 5,
+      "title": "Oahu, Hawaii",
+      "overview": "Poke appena pescato. Succulento maiale kalua. Kalbi appetitoso e tenero. Per gustare i sapori hawaiiani basta provare i furgoni ristorante e i semplici ristoranti locali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AlYwBWuT9yno8EuFUKjDvvRadu2.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 6,
+      "title": "Miami, Florida",
+      "overview": "Il souse, un intenso brodo acidulo arricchito con carne e patate, ha salvato la vita a Souseman Larry in una città famosa per le fritas, il pikliz e i panini cubani.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kL9aZ9LrIyRtWiEraT6JD9YqYos.jpg",
+      "runtime": 29
+    }
+  ]
+}

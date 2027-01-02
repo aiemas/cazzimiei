@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'isola",
+      "overview": "Josefine e famiglia giungono alla remota isola rurale di Årmandsø per le vacanze, ma un incidente bizzarro turba il loro arrivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Y4VGSyLJi4pmO8jqucLMsPdPcG.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 2,
+      "title": "Una creatura del bosco",
+      "overview": "Josefine cerca di aiutare il cucciolo ferito che ha trovato, mentre la sua famiglia va a prendere un albero di Natale nel bosco, portando scompiglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rs3gvS7hBi6gRmLiVJhQHHd6gwT.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Il segreto",
+      "overview": "Josefine diventa sospettosa quando Karen invita la famiglia a visitarla e comincia a chiedersi che tipo di segreto nascondano gli abitanti di Årmandsø.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/blsfzSdP8kLPWAwi780WSqncOaf.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 4,
+      "title": "Oltre la recinzione",
+      "overview": "La famiglia si mette a cercare Josefine, che ha seguito Kee-Ko nel bosco dal quale presto emergerà il terrore subdolo che lo popola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nvb7FU2yK6V8erg3pTSMBChZhsT.jpg",
+      "runtime": 20
+    },
+    {
+      "episode_number": 5,
+      "title": "La fuga",
+      "overview": "La recinzione di sicurezza intorno alla foresta è stata danneggiata e gli elfi cominciano a girare liberamente per l'isola, assetati di sangue... e di vendetta!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cEJeYn4E2MssiTGv5jPTXACAw1D.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 6,
+      "title": "Il sacrificio",
+      "overview": "Quando Karen prende una decisione drastica e tragica per cercare di calmare gli elfi, gli altri devono unire le loro forze per salvare se stessi e Josefine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5WyD4PkmBdRy6Hqir6HxgunA6Wk.jpg",
+      "runtime": 23
+    }
+  ]
+}

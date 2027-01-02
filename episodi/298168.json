@@ -1,0 +1,67 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio pilota",
+      "overview": "Una serie di crimini inquietanti coincide con l'arrivo di un nuovo e misterioso studente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fhsYQZ0DRCQFd8m9AxmF6wwdXXW.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Don't You Want Me",
+      "overview": "Bret scava più a fondo nel torbido passato di Robert e scopre prove sconvolgenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rFxDhh64kvG0opvrJPOvqoofzia.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Aiutami! Rhonda!",
+      "overview": "L'improvvisa scomparsa di un caro studente da tutti getta nel caos i ragazzi dell'ultimo anno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yVVoSxRhxeU0FLspxdRQjqh4QSd.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La Festa per Robert",
+      "overview": "La festa di benvenuto organizzata da Susan per Robert viene rovinata da un volento incidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uQKspEW1rQ6uXVhhO9v18eFeCaR.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Murder on the Dance Floor",
+      "overview": "Una gara di ballo televisiva culmina con un finale da incubo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/44mX9sUtEvwlNPNbiFI6A0oWLM8.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Homecoming (1)",
+      "overview": "L'inquieta Debbie trova nuova energia grazie a una nuova attività extrascolastica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bnppcNnvQJ6h5Qr0dNsEn2seqYk.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 7,
+      "title": "Homecoming (2)",
+      "overview": "Mentre il Re e la Reginetta del ballo sono incoronati a sorpresa, il Pescatore continua a uccidere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kU1s9PeSeFKrGUh4oXRysEkMdGQ.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 8,
+      "title": "Amleto",
+      "overview": "C'è del marcio in California: una serie di ricatti svela segreti devastanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q6LaDnJGu1r7q5DFTslSNAKxQql.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 9,
+      "title": "Stairway to Heaven",
+      "overview": "Con la città in lockdown, Debbie organizza una festa di Halloween che cambierà tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9qOFFNsIv3TuKNuVWWM9I0K9Stz.jpg",
+      "runtime": 54
+    }
+  ]
+}

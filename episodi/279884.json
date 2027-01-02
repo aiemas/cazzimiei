@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Senza un domani",
+      "overview": "Rafael Nadal è commosso mentre annuncia al mondo il ritiro e ricorda la finale di Coppa Davis che ha dato il via alla sua carriera vent'anni prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cSE4vdPdzl4YfAYoTobtCUFIefk.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Un'altra palla",
+      "overview": "Rafa deve combattere con gli infortuni mentre insegue un ultimo trionfo. Anni prima, una partita contro Roger Federer scatena la più grande rivalità nella storia del tennis.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nmM3AON4h5C84hREMhtCXbTEPqc.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "La preda e il cacciatore",
+      "overview": "L'ascesa rapida e inaspettata di Novak Djokovic segna l'inizio dell'era del \"grande trio\". Rafa lotta per restare al vertice spingendosi oltre i limiti fisici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fLRUds05hHXCh10cxLNu8DwBrun.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 4,
+      "title": "Senza paura",
+      "overview": "Durante tutta la carriera, anche quando le probabilità erano contro di lui, Rafa non ha mai smesso di lottare... e continua a farlo mentre la fine si avvicina inesorabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cenpPOCPJy6DBNDenUquaigHXtr.jpg",
+      "runtime": 62
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "File #1",
+      "overview": "Una leggenda tecnologica avverte il mondo dell’esistenza di una pericolosa intelligenza artificiale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yDcPxdC9lXuIcwn3LVzbtLCq3mI.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "File #2",
+      "overview": "NEXT viene maltrattata e il caos si intensifica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nDBApKB2RMgxB8wC5Ghh2QP3yAW.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 3,
+      "title": "File #3",
+      "overview": "L'Agente Salazar prende importanti precauzioni per proteggere la sua famiglia da NEXT.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/abw2mvuDAM22jIfRZPxQk1bExK7.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "File #4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9rVYiCEIOAVCrldjeUCafhZLKg0.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 5,
+      "title": "File #5",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bneNlGFN4XwJrRUxoOEreF4W1GA.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 6,
+      "title": "File #6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pVBdSgOjlHEooLjjQlxxT16pcsU.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 7,
+      "title": "File #7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/srrtFeMUTjJNIhbp5SysgGG2oWj.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "File #8",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dZklveC4JuTwizk7YITbMdA4RWi.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 9,
+      "title": "File #9",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xtYeXLXwEcmIzIE80geEMIZ0r1I.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "File #10",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xkpoU1kOavZwk3xfZEDaBg1mkPZ.jpg",
+      "runtime": 41
+    }
+  ]
+}

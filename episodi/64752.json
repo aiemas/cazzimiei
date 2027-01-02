@@ -1,0 +1,526 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'ascesa di Makuu",
+      "overview": "Kion è costernato quando il giovane ed emergente coccodrillo Makuu vince il Mashindano per la supremazia sui coccodrilli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9QGXnXGBAD8G9uyBvfWzxL4POsw.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Mai giudicare una iena dalle macchie",
+      "overview": "Smarritosi nelle Terre di Nessuno, Kion impara che non tutte le iene sono cattive. Incontra Jasiri che lo salva e lo aiuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fGh9CIC2ahC7oAUfdSH8U5zRUrJ.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Banga il saggio",
+      "overview": "Le inondazioni minacciano le Terre del Branco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zYN52QSMyS1wgjjkWhMx4pq7IIx.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Kiara la regina supplente",
+      "overview": "Simba lascia Kiara a regnare per qualche giorno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3N7YqPVSlkmr57TVKcoaA5UbVRU.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "L'occhio di Ono",
+      "overview": "Ono perde temporaneamente l'uso di un occhio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aibMtJxFFvSTySEKyWt0lMRszQv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "La festa del Kupatana",
+      "overview": "Kion fa entrare gli sciacalli nelle Terre del Branco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sb5vLrfEadHQgc7NLhrCAsv7skA.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "La nuova famiglia di Fuli",
+      "overview": "I membri della Guardia coinvolgono Fuli nel loro tempo libero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aZm8uepoAFC8Djk8zo3FcnpjKZ0.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Cercando Utamu",
+      "overview": "Fuli impara l’importanza del lavoro di squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lgPZxTZYvaez1hAqB1orf78RkU5.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Seguite l'ippopotamo",
+      "overview": "Un elefantino si trova in pericolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ekZa7YY0TOrSQUukQwItt8vqRhN.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Il richiamo del Drongo",
+      "overview": "Un uccello drongo birbantello inganna la Guardia del Leone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6ltBFr9P6xxKr7Dn3TYCJ09wvF6.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Pitture e predizioni",
+      "overview": "Banga crede che le pitture di Rafiki predichino il futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Av5H61W6ij05EseEc4qS0lPoMch.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Verso nuovi pascoli",
+      "overview": "La Guardia del Leone guida i branchi verso le Praterie Mbali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qO1c3e23SxtGMfqCx29Sjm52UeP.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Banga e il re",
+      "overview": "Banga e Simba condividono un passato sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nrTdj7bVCs70Ui2rfTvz90eoGyn.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "L'okapi immaginario",
+      "overview": "Beshte ha un okapi per amico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dC8wUvwUHs7UXPUg3WTtT1GHl7U.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Troppe termiti",
+      "overview": "Le termiti invadono le Terre del Branco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ywWBu6Rkir3ny4IGQrzkgOhOnTL.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Il problema con i Galagoni",
+      "overview": "La Guardia del Leone dovrà infondere fiducia in Badili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tcmjFUXPGFkNhYjQksAAy1MQk9G.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "La nuova squadra di Janja",
+      "overview": "Janja tenta di estromettere la Guardia del Leone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uTPJ9qTIvq4JLO0DJuxhx2rcrPO.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Babbuini!",
+      "overview": "La Guardia del Leone salva un cucciolo di babbuino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z1dVLiix9Qw55gcAtpkYwfkwwQd.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "Chi ha paura dello Zimwi?",
+      "overview": "Nell’oscurità si aggira un essere spaventoso, lo Zimwi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zgxxsHmvnykcqLPwxbHBwgICmIF.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "I Leoni delle terre di nessuno",
+      "overview": "Jasiri si presenta a Kion per chiedergli aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4n62JtMg7VNgalmIWSvLWbaPH2r.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 21,
+      "title": "Il ruggito della discordia",
+      "overview": "Kion decide di non ricorrere mai più al suo potente ruggito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2HNywOOGsUNLz2t5j2GwsVFs9d0.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 22,
+      "title": "I gorilla smarriti",
+      "overview": "La Guardia del Leone e i gorilla smarriti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Ckvq9RiwDJgzQ9PdiTkCUlJVVX.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 23,
+      "title": "La via per Udugu",
+      "overview": "Simba si prende cura della Guardia del Leone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mjNoiIvLoIF9ePhDr8lzeOYEwf2.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 24,
+      "title": "L'idolo di Ono",
+      "overview": "Ono incontra il suo idolo: l’aquila leggendaria Hadithi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eNtNkXJHNCkxrbIvxe20saJ5PZG.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 25,
+      "title": "Beshte e le vie degli Ippopotami",
+      "overview": "Beshte apre la sua prima via dell’ippopotamo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVmd7QFYeySqaUAf4jh5zB5N100.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 26,
+      "title": "L'uccello guardiano",
+      "overview": "Ono temporaneo mangia-zecche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vXLNBScJmep1E4nnsYpRfM7UgZm.jpg",
+      "runtime": 23
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Banga il babysitter",
+      "overview": "A volte le mamme hanno bisogno di un pò di tempo da dedicare a loro stesse, ma non sanno a chi lasciare i propri cuccioli. A Banga, naturalmente, che si rivela un babysitter perfetto, sempre pronto a trovare giochi nuovi e divertenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4dTNaDS6GG5EopLtDuphrO4dK0G.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 2,
+      "title": "Il vertice della Savana",
+      "overview": "Con la stagione secca in arrivo, Simba decide di indire un incontro con tutti i capi branco delle Terre del Branco: il vertice della Savana. Ma quando Kion sa della presenza di Makuu, capo dei coccodrilli, si mette in allarme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uk74PYkckANgp3TwtfyOMtMLlHO.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Lo spettacolo viaggiante del babbuino",
+      "overview": "La Guardia del Leone deve scacciare dalla loro terra un gruppo di babbuini comici che hanno usato buffonate e distrazioni per rubare cibo agli altri animali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/19LFDWsboSbnwD2QJ2swZxTrxE3.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Ono e l'uovo",
+      "overview": "La presenza di uno sparviero nelle Terre del Branco spinge l'umbretta Kalinda a costruire un nido più sicuro, lasciando il proprio uovo nel nido dell'inconsapevole Ono, certa che saprà occuparsene al meglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mhwiQIkmHI9hhlRDYmmolsieajH.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "Non svegliare il coccodrillo che dorme",
+      "overview": "La Guardia del Leone sveglia per sbaglio un gruppo di coccodrilli in letargo. I coccodrilli sono furiosi perché dovranno trascorrere la stagione calda nella savana, e Scar sfrutta la situazione a suo vantaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c8XKagrvtwlATg9oNnJraGrS51b.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Giù per il fiume",
+      "overview": "A causa di un'inondazione, Beshte si ritrova nelle Terre di Nessuno. Approfittando della situazione, Scar attacca il membro più potente della Guardia del Leone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iYq3g28sfyb2CMcT8CMFYO65Mmk.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "I nuovi vicini di Rafiki",
+      "overview": "Un rumoroso trio si trasferisce vicino all'albero di Rafiki. La Guardia del Leone lavora per proteggere gli animali dal temporale in arrivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xRU57w1dSGbEuTcyDS4BXOobhjg.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Salvataggio nelle Terre di Nessuno",
+      "overview": "Le mosche tse-tse stanno causando problemi nelle Terre del Branco. Scar ordina al branco di Janja di catturare Jasiri e due cuccioli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uk0CYIg6OWfzWYTeJCA8MtMxqE1.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "La Tradizione dell'Ukumbusho",
+      "overview": "Nella giungla Mizimu, si festeggia l'Ukumbusho, una tradizione che celebra l'amicizia tra elefanti e leoni. Un gruppo di api interrompe la cerimonia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c8Qe1Tntc39kh0VinwW7DCR5euI.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Il morso di Kenge",
+      "overview": "Un varano di nome Kenge, amico di Ushari, morde alcuni membri della Guardia del Leone, paralizzandoli temporaneamente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gVE2ymWjbW3rk98wLRxqD21iO1u.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Il Natale di Timon e Pumbaa",
+      "overview": "Rafiki racconta a Makini come Timon e Pumbaa hanno introdotto il Natale nelle Terre del Branco. La Guardia del Leone chiede l'aiuto di tutti gli animali per sorprendere Timon e Pumbaa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aOUxEZopCItJH4dBMy5LweSZWFs.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Il rapporto del mattino",
+      "overview": "Quando Scar ordina alle iene di catturare e interrogare Zazu, la Guardia del Leone interviene per salvarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qzy8WIVtE8Sy0Z7AegPfLGCbYY1.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "La zebra d'oro",
+      "overview": "La siccità nelle Terre del Branco porta la Guardia del Leone dalla regina Dhahabu per chiederle se è disposta a condividere il suo abbeveratoio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1M0bBg5KpJTyTQfcHqUGe2XDcJj.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Il piccolo coccodrillo",
+      "overview": "Beshte stringe amicizia con un geco di nome Hodari che vorrebbe diventare un coccodrillo, però Makuu non vuole che si unisca al suo branco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5708jMNKpsGt4UPZa6DT8llShNy.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Il segno di fuoco",
+      "overview": "Quando la Guardia deve affrontare due attacchi contemporaneamente, Kion ottiene l'aiuto di Tamaa il Drongo per poter essere in due luoghi diversi allo stesso tempo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8c317XNnz5dUOtvPKdoYJ2s6mMK.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "La puntura dello scorpione",
+      "overview": "Dopo che uno scorpione mandato da Scar ha punto Simba, la Guardia del Leone deve affrontare tutti i cattivi delle Terre di Nessuno per procurarsi una cura per il re.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/87IFvj8pjf78E7qi7ri6XVuR50C.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "La saggezza di Kongwe",
+      "overview": "Simba e Rafiki mandano Makini e Fuli al fiume Urembo per scortare Kongwe, una saggia tartaruga. Kion, Bunga, Ono e Beshte salvano delle antilopi alcine da un incendio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f7JvACOVR40bGwGe8AfO1Kn1gQe.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "L'incendio della Valle di Kilio",
+      "overview": "Il clan di Scar dà fuoco alla Valle di Kilio e la Guardia del Leone fa evacuare la zona. Amareggiato dalla situazione, Kion chiede aiuto allo spirito di Mufasa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5EJXjlfgfwxCkHm1yrQMgxIKUyd.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "L'invisibile Kinyonga",
+      "overview": "La Guardia del Leone incontra Kinyonga, una giovane femmina di camaleonte velato, che si offre di spiare Scar grazie alla sua capacità di mimetizzarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q5IAkJSiqH50KJ5Vvc6OfaCPjec.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "La Grotta dei Segreti",
+      "overview": "La Guardia del Leone scopre una misteriosa grotta che potrebbe contenere il segreto per sconfiggere Scar. All'interno della grotta, ogni membro della Guardia del Leone viene sottoposto a una pericolosa prova di valore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yvOk3NQGEibrYGXToAvBXaSU122.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 21,
+      "title": "La mente strategica della zebra",
+      "overview": "Dopo aver sentito Thurston vantarsi col suo branco di dare consigli alla Guardia del Leone, Cheezi e Chungu lo portano nelle Terre di Nessuno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xgIOkZ0jBaMW0ae9LwGDQHzUyQy.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 22,
+      "title": "La Resistenza delle Iene",
+      "overview": "Il nuovo piano di Scar per impossessarsi di altri pezzi delle Terre del Branco prevede un attacco alla boscaglia di Mizimu da tre lati contemporaneamente. Ma Jasiri, la iena ribelle, ha un piano per aiutare la Guardia del Leone nella sua lotta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fjqAkuWX9n1ROyG4upCAaLeAZn9.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 23,
+      "title": "Avventura sottoterra",
+      "overview": "Kiara, con le sue amiche Tiifu e Zuri, vanno a farsi un bagno di fango nelle pozze al limite delle Terre del Branco, sorvegliate da Kion e Banga. Scar, avvertito della cosa, fa incendiare la zona convinto che non possano avere scampo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2oYu6o8Ekx2fG670aftPz6SyB5w.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 24,
+      "title": "Beshte e la Bestia",
+      "overview": "Shujaa è un gorilla mandato da re Sokwe ad aiutare la Guardia del Leone e in effetti, vista la forza di cui è dotato, si rivela di grande aiuto senonché gli effetti collaterali sono disastrosi: dove interviene lascia alle spalle un cumulo di macerie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aEU2nHhOiNOr3Ou0oKAIrkrdBQ5.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 25,
+      "title": "L'unione fa la forza",
+      "overview": "Kion chiede a Makuu di aiutare nell'addestramento degli animali delle Terre del Branco. Avvilito dalla situazione, Makuu abbandona il gruppo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6TdRADf0C2xXLDqxnT1JQvzV1Jr.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 26,
+      "title": "La visita della regina",
+      "overview": "La regina Dhahabu chiede a Fuli di diventare la sua personale guardia del corpo fino al termine della visita nelle Terre del Branco. Scar ordina al branco di abbattere la regina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fWWDeDqrgNC5CLIGmHPB4XHtDIv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 27,
+      "title": "L'incendio della boscaglia di Mizimu",
+      "overview": "Scar decide di mostrarsi mentre Timon e Pumbaa stanno facendo uno spettacolo nella boscaglia di Mizimu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mowkGUsWWrvJvpCOf2pjGohFCRB.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 28,
+      "title": "Fuoco dal cielo",
+      "overview": "Per combattere gli avvoltoi che fanno cadere dal cielo tizzoni ardenti, la Guardia del Leone cerca aiuto da Hadithi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8fuuiSx5VHCKhWIBq11ZROUhD9L.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 29,
+      "title": "Episodio 29",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yRobhKHvn0TCzaERCqIECfXxEHy.jpg",
+      "runtime": null
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "L'Armattano",
+      "overview": "Una violenta tempesta di polvere chiamata Armattano intrappola la Guardia del Leone e i leopardi di Makucha. Ono usa le sue conoscenze dell'Armattano per spedire Makucha e i suoi compari a zampe all'aria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ckTc6Y9WyrtwfeOKGEYgrZLAEJY.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Trappola nella neve",
+      "overview": "Kion fa ammenda per aver perso il controllo del Ruggito e aver portato alla distruzione dell'habitat di una famiglia di scimmie delle nevi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j9zzgWSlJaN0O95MzBZsRV4SZUg.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Fantasma della Montagna",
+      "overview": "La guardia del leone deve proteggere dal fantasma della montagna un gruppo di panda rossi che acclama Banga come il prescelto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gsEziB18ShlOzl2i2IE21GA0RcD.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "La palude del mistero",
+      "overview": "Makini, inseguendo delle misteriose luci blu finisce intrappolato con Ono in una caverna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vc4EHpEfjDFrjUolC5sJu3wN5z.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "L'isola dei draghi",
+      "overview": "Quando la Guardia del Leone si avventura su una penisola per trovare la successiva pietra moja kwa moja, viene attaccata dai draghi di Komodo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7q2Pofl4hfKYCdqzLng1ZFhOSzn.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "Viaggio nei ricordi",
+      "overview": "I ricordi di Makini sul suo primo viaggio verso l'albero della vita, portano la Guardia a smarrirsi nel deserto, e allora dovranno tutti imparare a viaggiare di notte e a orientarsi con le stelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/acfrS2d0WZT9aHKlr8tzJDHdbGE.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Una corsa per la Tuliza",
+      "overview": "Fuli si perde nel territorio di un maschio di ghepardo, Azaad, che rifiuta di indicarle la strada se prima non gareggerà con lui in una corsa. La pazienza di Kion è messa alla prova da uno stormo di chiassosi fenicotteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5sV3apiuNfZ8Si5o9CESdDDk9JE.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "Mama Binturong",
+      "overview": "La capacità della Guardia di trovare l'albero della vita viene meno quando il bastone di Makini viene rubato da una perfida Binturong.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iPFUZASwCqBkJrmB29VrVreRrpa.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Amici fino all'ultimo",
+      "overview": "Mentre si avvicina sempre di più all'albero della vita, Kion vive con crescente preoccupazione il peso della propria cicatrice. Banga crede che il suo non sia un comportamento da Kion.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Y41lhVfr0Ja8Ggyblj7XrwSRUj.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "L'Albero della Vita",
+      "overview": "La Guardia del Leone è entusiasta di essere arrivata alla fine del viaggio e all'albero della vita. Ma la loro gioia è di breve durata quando il Branco della Notte li scambia per una minaccia e li attacca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9o0N21ATl09puXSJHQQsMFYWcVw.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Il Fiume Della Pazienza",
+      "overview": "Mentre Kion viene curato all'abero della vita, Makucha, Chuluun e Ora attaccano. Kion è ansioso di difendere l'albero, ma deve imparare a concentrarsi e a pazientare per la piena guarigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oGsCFCco0wTLpp9FTQcgglYLMb0.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Nonna Ginterbong",
+      "overview": "Mama Binturong si finge un animale bisognoso per raggiungere l'albero della vita e raccogliere informazioni per la sua banda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9xMEyQAmvEYUVkWtwQ9c1ogfdUe.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Poa il Distruttore",
+      "overview": "Girovagando per l'albero della vita, in cerca di nuovi amici, Beshte spaventa la comunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xl8pNHRiktBH33dVJHErSdFXCCJ.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Lunga vita alla regina",
+      "overview": "Quando Rani si preoccupa di non essere ancora pronta a diventare regina, Makini le rivela il dono speciale che la Regina Janna ha lasciato per lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vrhfP9OvR66Z6tjuSaToqxB60qS.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "Il Lago Della Riflessione",
+      "overview": "Quando Kion perde la fiducia in se stesso come capo, i suoi amici della Guardia del Leone gli ricordano un episodio dell'infanzia, convincendolo ad accettare il suo ruolo di capo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xE93KX00XxGEjIvPZmvHNbaY1DL.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Il trionfo del Ruggito",
+      "overview": "Quando un nuovo esercito di predatori prende il controllo dell'albero della vita, tocca a Kion incanalare il potere del Ruggito per cacciare i cattivi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vMHpK3X0bIFIQDdFOyu2QdrhpXB.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "Ritorno alle Terre del Branco",
+      "overview": "Quando la Guardia del Leone torna nelle terre del branco, scopre che Vitani ha formato in sua assenza una propria Guardia del Leone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nlb0xbGYJczIyOPJPhoCIxboVWv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Il re",
+      "overview": "Tutti gli abitanti delle Terre del Branco, compresa la famiglia reale, Rafiki, Timon e Pumbaa, le amiche di Kiara,Tifuu e Zuri, e le iene vanno all'Albero della Vita, dove Kion accetta la proposta di Rani e la sposa. Makini gli lascia un segno sulla fronte, così Kion diventa ufficialmente re dell'Albero della Vita e delle province circostanti, e compagno di Rani, con la folla che festeggia, mentre gli spiriti di Mufasa, Janna e Askari li osservano orgogliosamente dal cielo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gVhX0MG1mSjLmbNhPcbe1nJ4rS5.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hxZz6XjZI8GqL5en06Dm59SYD8p.jpg",
+      "runtime": null
+    }
+  ]
+}

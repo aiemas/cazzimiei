@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nel posto sbagliato al momento sbagliato",
+      "overview": "Molti scalatori hanno come obiettivo l'Everest e la Valle di Langtang in Nepal, fino a quando un disastro naturale non porta la devastazione nella capitale Kathmandu e non solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8ojaYeTBkmKXSgM0mPylYupIsy.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 2,
+      "title": "Senza via d'uscita",
+      "overview": "Dopo il terremoto squadre di ricerca e soccorso iniziano a lavorare in città e sulle montagne, mentre i sopravvissuti cercano motivi di speranza in situazioni disperate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/909xIdfEwE7CKtWnqJ1hQ8u5IbH.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Scappare",
+      "overview": "A pochi giorni dal terremoto gli scalatori dell'Everest si concentrano sulla sopravvivenza, la tensione sale nella Valle di Langtang e i soccorritori compiono miracoli a Kathmandu.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kjb5Z4lpTpZVg1ImbXxMkoZktNC.jpg",
+      "runtime": 58
+    }
+  ]
+}

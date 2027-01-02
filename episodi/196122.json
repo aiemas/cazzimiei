@@ -1,0 +1,18 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Il famoso DJ e presentatore televisivo Jimmy Savile affascina la classe operaia come quella dirigente, ma la sua immagine anticonformista cela risvolti sinistri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dkWoy22E1vNwZJSDWwFJRLZtM9v.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Le vittime si fanno avanti e i giornalisti indagano sulla star potente e protetta, mentre le voci proseguono online. Per quanto resteranno nascosti i segreti di Jimmy?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hQsQ3QFGzN9ipTFvovg4eNP0HUn.jpg",
+      "runtime": 91
+    }
+  ]
+}

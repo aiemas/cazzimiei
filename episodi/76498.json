@@ -1,0 +1,62 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Pablo Escobar",
+      "overview": "Il narcotrafficante colombiano Pablo Escobar conduce una tremenda guerra contro il suo paese, finché politici e polizia non mettono fine al suo regno del terrore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tSRHHoi2SrZSxoD3F2Xh0j2rYPS.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Il Cartello di Cali",
+      "overview": "Sfruttando la violenza e l'astuzia, Gilberto e Miguel Rodríguez Orejuela trasformano il cartello di Cali in un'operazione criminale da 7 miliardi di dollari l'anno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yez8DYrUqpCuunREl9sBIc70rmD.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 3,
+      "title": "Frank Lucas e i Country Boys: i re dell'eroina di New York",
+      "overview": "Frank Lucas fa di tutto per diventare e restare il signore dell'eroina di New York. Intanto, tre poliziotti con un forte senso della giustizia giurano di fermarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5EG8p0K2F6IQEt2FsrLfAfna4vU.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Il clan dei Pettingill: la dinastia dell'eroina in Australia",
+      "overview": "Una madre e i due sadici figli sono alla guida del mondo criminale australiano, finché la tossicodipendenza del maggiore non accelera la caduta della famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oNNomdGjWWOtkBdqVfjunD4YlIJ.jpg",
+      "runtime": 45
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "El Chapo",
+      "overview": "Dopo aver idolatrato i boss della droga da bambino, Joaquín \"El Chapo\" Guzmán diventa uno dei narcotrafficanti più famigerati della storia, noto per le audaci fughe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z0j7ubFtxl1RPeEUoVhf76Bupq7.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 2,
+      "title": "Jemeker Thompson: la regina del crack a Los Angeles",
+      "overview": "Un tempo regina indiscussa del crack a Los Angeles, Jemeker Thompson racconta il suo regno non convenzionale rovinato dall'istinto materno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zOiLoJZSGM70k0CG3omcTeix0lv.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Christopher Coke: il principe del narcotraffico in Giamaica",
+      "overview": "Spinto da un morboso desiderio di potere, il giamaicano Christopher Coke si considera un moderno Robin Hood, finché le autorità non lo fermano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cJ0bDhyVOuhleMcMJk4L783o3DF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 4,
+      "title": "Klaas Bruinsma: il re dell'hashish in Europa",
+      "overview": "Considerato da molti uno sprovveduto per l'aspetto da bravo ragazzo e l'educazione benestante, Klaas Bruinsma si dimostra un narcotrafficante sadico e inquietante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e323MghFlEZh344TLnk1xdvD7Pb.jpg",
+      "runtime": 42
+    }
+  ]
+}

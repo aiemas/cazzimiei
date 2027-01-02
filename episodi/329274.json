@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "2004. Frank Lampard, John Terry e Sir Alex Ferguson ricordano l'arrivo dirompente di José Mourinho al Chelsea, dove è soprannominato lo \"Special One\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l87pcEAhlJTCrbyJd8X0Y9im1k0.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Nel 2007, lotte di potere e forti tensioni mettono alla prova l'allenatore del Chelsea che vede all'orizzonte una nuova sfida in Serie A a fianco di Zlatan Ibrahimović e Luis Figo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a4PNwMdx79J2CxxYWfV5IczsIvc.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "2010. Vendetta e rivoluzione si scontrano quando José Mourinho approda al Real Madrid per porre fine al dominio della squadra rivale che conosce fin troppo bene.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dINxmGOPDSx99GZksgn1Wmp6uhQ.jpg",
+      "runtime": 61
+    }
+  ]
+}

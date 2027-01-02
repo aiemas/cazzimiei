@@ -1,0 +1,113 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Una nuova era",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x4hMNFCJkDfWTCugwIAxPbDh7ac.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Il push",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7QQQqp8eePRr8XmCWi1MQdGcvvu.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "L'attesa è valsa la pena",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mtWRFiQOvGgXDCyP647mMwJ594G.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Voltafaccia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uf4DE1LRDelYuZe9xcKVHRVyU8y.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 5,
+      "title": "Wrestlemania",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/momD377JRrN3CmTbLElOP76GtcD.jpg",
+      "runtime": 64
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1: Mai un giorno di pausa",
+      "overview": "Conciliando famiglia e WWE, Seth Rollins inizia la sua avventura a SummerSlam e Becky Lynch torna a WrestleMania. Pat McAfee lascia il microfono per combattere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yQQ8ysrFJvdZUlastQQaEbqdJzl.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2: La verità",
+      "overview": "La celebre Superstar R-Truth deve affrontare la realtà ora che una disputa sul suo contratto ne mette a rischio la carriera. Naomi valuta un ritorno e diventa heel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mb1vdVdxluIso6hzGkRwtgfI6Q3.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3: La visione",
+      "overview": "All'esordio in Money in the Bank, Penta incanta il pubblico. Seth Rollins e Paul Heyman aprono le porte a una nuova generazione di Superstar della WWE.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aHTHxXejGI2KsD00qO8FqnEMzBQ.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4: Arte performativa",
+      "overview": "Triple H e gli autori preparano una sorpresa top secret per SummerSlam. Uno scontro entusiasmante tra Iyo Sky e Rhea Ripley porta Evolution verso nuove vette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yntsZLfysdm5mRdAOpQQrOpU5el.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5: Il Boato",
+      "overview": "Seth Rollins sconvolge l'universo WWE, Becky Lynch e Lyra Valkyria incassano i colpi e John Cena combatte il suo ultimo match a SummerSlam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gIdIJvu8Wcbm1crm42XbNzCDDx9.jpg",
+      "runtime": 65
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Il perché",
+      "overview": "Con l'avvicinarsi del ritiro, John Cena vuole un addio al ring iconico... ed esplosivo. Una nuova e potente coppia minaccia il regno di Seth Rollins e Becky Lynch.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jhpK4x3dKVOXuc6asb7E7ryUbwH.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 2,
+      "title": "L'ultima volta è adesso",
+      "overview": "Durante l'incontro d'addio di John Cena si scontrano il passato, il presente e il futuro della WWE. Gli infortuni minano The Vision e costringono a escogitare un colpo di scena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nO09gueI08vIgfhMKzbXkTuMPIi.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 3,
+      "title": "Rialzati e combatti",
+      "overview": "Con Seth Rollins fuori dai giochi, la Royal Rumble confida nelle nuove leve. Oba Femi e Trick Williams debuttano alla grande, mentre Liv Morgan ottiene una vittoria importante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y3rVx2RpEc9jzDm2hhCEzoItrHQ.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 4,
+      "title": "La vita ci mette lo zampino",
+      "overview": "CM Punk, nativo di Chicago, e AJ Lee superano ogni delusione per dominare l'Elimination Chamber. Stephanie Vaquer ripercorre il lungo percorso che l'ha portata nel mondo WWE.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ekSHdW3KRL5Mfcup13Q9BizJA1A.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Il palcoscenico più grande",
+      "overview": "Titoli, ritorni epici e conti in sospeso sono ancora sul piatto mentre le Superstar danno il massimo in vista di WrestleMania 42 a Las Vegas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vYQ6cYTYGDjsKU8h4wplmOMWLEj.jpg",
+      "runtime": 61
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'ascesa",
+      "overview": "Chi era Terry Bollea? Dalla scoperta del wrestling alla sua leggendaria ascesa alla fama, nasce la figura leggendaria di Hulk Hogan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7BUs4zXAz9RdZAZ0PfjS8lwiRgu.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Hulkamania",
+      "overview": "WrestleMania III lancia Hulk nell'olimpo delle superstar. Si innamora e diventa padre, ma ottenere tutto ciò che ha sempre desiderato ha un prezzo enorme.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9BDfCuUa1f78QwGmOvCAilXw9zb.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Hollywood Hogan",
+      "overview": "Circolano voci sul suo ritiro dalle scene e uno scandalo costringe Hulk a lasciare la WWE per dedicarsi a TV e cinema, ma il wrestling lo richiama e ora ha bisogno di un cattivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wXIfC9woJYYS5YWYji0SaOg2UCg.jpg",
+      "runtime": 67
+    },
+    {
+      "episode_number": 4,
+      "title": "Hulk contro Terry",
+      "overview": "Costretto a reinventarsi, Hulk si ritrova invischiato in una controversia. Ne riemerge con idee forti, ma la sua morte spinge il mondo a riflettere sulla sua eredità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3V3l0NkLMJFBqi8cxFeD2DLtOF1.jpg",
+      "runtime": 79
+    }
+  ]
+}

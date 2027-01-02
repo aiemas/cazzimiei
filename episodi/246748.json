@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Gli USA scoprono un progetto segreto in Corea. Il direttore Choe intende recuperare il campione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hdH7GviaCORtuCcujbnc2u6zuNn.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Lim Sang, veterano in pensione, riceve l’ordine di eliminare Moyong e Jagyeong.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/39ICa2VKst8YhCmJJDr1Zl5qPBl.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Sulle tracce di Moyong, Jagyeong e Lim Sang finiscono per incontrarsi. Paul affronta Choe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7unguRKXRplYgUKyYY8wpGM0afC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Ritrovatisi tutti nello stesso posto, gli eventi prendono una piega inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oOJIPkm2eaf34h33y00bnY4kt4t.jpg",
+      "runtime": 51
+    }
+  ]
+}

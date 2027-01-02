@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un albero vuol dire casa",
+      "overview": "Dopo un'audizione deludente, Bastian torna nella cittadina natale di Eifel per le vacanze. Lì, una rivelazione scioccante causa un alterco con il fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yGz6ZTd3osZEOCxASiTRMFgZLrZ.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "Wurstel e insalata di patate",
+      "overview": "All'alba di un nuovo giorno, Basti contrattacca con una rivincita personale. Intanto, una tensione misteriosa fermenta tra i suoi genitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vgqilM8B7Od1Q8L4iy3OLS5XBpb.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Il miglior Natale dell'anno",
+      "overview": "Basti passa il Natale alle prese con il destino della sua famiglia ed esplora i suoi sentimenti lirici per Karina. Ne uscirà nuova musica o l'ennesima serie di errori?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yjEVi7OViWuLpxpwrUTK2dA2Fe.jpg",
+      "runtime": 45
+    }
+  ]
+}

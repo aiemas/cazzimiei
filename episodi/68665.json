@@ -1,0 +1,463 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il ritorno di Baymax",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xFOahKdDp2BAdt7EUMqQrMawYjX.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il Bro-Tillion di Fred",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qI9Tg5iPzlYd9MJLgVUDLu8O2po.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 3,
+      "title": "Grandi coinquilini 2",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1fzP6ar1jFzqd90F7lgVvpAAl6n.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 4,
+      "title": "Numero 188",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pf61KtfDwYsjYjmibChOjosK0yq.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 5,
+      "title": "La lotta del cibo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xvmQeia6ZuShxbJjbhhMeVJpIDj.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 6,
+      "title": "I boschi di Muirahara",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jSKLfwlIfB771TkWwEi3WwpmFqb.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 7,
+      "title": "Modalità di errore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rIJRAZjI6VPBBuWVJKY4VYsJr9T.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 8,
+      "title": "L'appuntamento della zia Cass",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tz67CtjuKC0aqsQYyzREurCMHRV.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 9,
+      "title": "Il paziente impaziente",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kCj0DRL76zCFkm61XFJEl0vVpnR.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 10,
+      "title": "Il signor Scintilla perde le sue scintille",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ogMk401oET05CnIEBgiPBNx1JSj.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 11,
+      "title": "Applicazione Killer",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xQR55Wx2gs4GlnLPJBFc5Q34i5l.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 12,
+      "title": "Piccoli Hiro crescono",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ric76KMK7LTjNObnRfq1fDloTMu.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Kentucky Kaiju",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hjxAv7Ef2UmTmcastEzU6qWfO2P.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 14,
+      "title": "Debole rivalità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z1aqw0bUby93LoQJZ8DKCzTScLa.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 15,
+      "title": "I fan dei Big Hero 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kAbr3qoHfL6yfMy3nYqZrSOaKRG.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 16,
+      "title": "Mini-Max",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wPXJDxAgvkyPaR1iv5NbFU6GQP6.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 17,
+      "title": "Big Hero 7",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vQGRe9K1tLBjr3rc8kPuAXK4cHu.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 18,
+      "title": "Un grosso problema",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q1M6yTDlJzW38bEPFXCeMnIJ9Wv.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 19,
+      "title": "La vendetta di Von Vapor",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Btv2priWBrQY1yaFrDRSTGthnj.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 20,
+      "title": "I Bot duelli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1iRuodhM1wk2YBIBazdcgAAizU9.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 21,
+      "title": "Obake Yashiki",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8o2Ay814Ner8Q4l7Q5PSxtnh7yY.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 22,
+      "title": "Conto alla rovescia per la catastrofe",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fjE3TKqj7LQB0qGHeJJLZc2hLDD.jpg",
+      "runtime": 63
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Informazioni su",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/66WCzXH4ygUBHG3PojyVihNCoMJ.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "La settima ruota",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jn7zJiWGipxV5zHS9aQfTOpfyF7.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 3,
+      "title": "Appuntamento con la preda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iyOAk7m0nISrHspkju9mZKMKV1W.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 4,
+      "title": "Qualcosa di sospetto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mdzQ1A8ApXTFXOhbI6OsaG50CrH.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 5,
+      "title": "Nega-Viscidino",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kSiBDUjSyB0u0X0be50MNSF8CxP.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 6,
+      "title": "Il destino dei coinquilini",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kFEmWbszNQiXSvtuJaDf1njHRVV.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 7,
+      "title": "I boschi dell'orrore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rLsT4X9B2cHLOd4RUQkjco0sZF4.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 8,
+      "title": "Qualcosa di soffice",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eUOeK7N0dAhRLha9cZueYCL1VOb.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 9,
+      "title": "Causa supersonica",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AgI04l07Umo93YYqCO1b8eKre0P.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 10,
+      "title": "Rilevatore di bugie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lIf5gWeD2PhO7YNTe915w5fgXBU.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 11,
+      "title": "Scrivi Gira qui",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kESEyb6770OGaNZIFQtMGqPDdMo.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "La città dei mostri (prima parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zOQq9mwT0Jq1zT9SQiovor2ZtUz.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 13,
+      "title": "La città dei mostri (seconda parte)",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fHkl44ZR7DMN18r5zoTQQVT0zja.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 14,
+      "title": "Mini-massimo problema",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3xn2Z3Rv6nphXsCh1TGVnljpnD9.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 15,
+      "title": "El Fuego",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/slzlndnOImYJFXtdNr8uLu1LnI3.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 16,
+      "title": "L'altro Viscidino dentro di me",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lcFcxOwPq0RzdlxsbSzr7jAnHm.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 17,
+      "title": "Luce forte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o6runyfRoye3vuxAQE3l5VWGe3l.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 18,
+      "title": "Il regalo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aPrLFruswppxoNB8cbN9oAQwSmM.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 19,
+      "title": "Hiro il cattivo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vGpKWH2cw2ARukDL8EzZun1quao.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 20,
+      "title": "Nemico portatile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vA8wMyoUXzaHM4agYQZ6JR52uab.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 21,
+      "title": "Fred il fuggitivo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gPSMcwjKADYH5b8waxM6Dd127Kg.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 22,
+      "title": "Mega esplosione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AbMbYuNcoFJqjvLhXLMufoinK1y.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 23,
+      "title": "Niente paura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hfJ09iBL1bOIT0dlL8yXVsXZdHE.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 24,
+      "title": "Eredità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sszXpvgllRQ1AgURUIQ0AH4cNmu.jpg",
+      "runtime": 42
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Il pizza party-torium dell'Iper-ippopotamo",
+      "overview": "I Big Hero 6 cercano di fermare Noodle Burger Boy!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mqeVnQxjVWXNmNbAC8C3JhZfL2R.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Sindaco per un giorno",
+      "overview": "Richardson diventa sindaco!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hcPr3J80nwSjSIEtpGL8VNxS8PN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Smania di cani estiva",
+      "overview": "Hiro deve badare a tre cani!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r8WGJp6E0XoCqmtjRY7YzE3KFHG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "La negoziazione delle patatine",
+      "overview": "Hiro scambia le patatine di Baymax e di Mini-Max.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sPyglb1wHzdSFWCRnlykG75HDZY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Mini Noodle Burger Max",
+      "overview": "Baymax e Mini Max devono unire le forze con Noodle Boy per salvare Big Hero 6!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/of7ShMDfwEdb27kjT8fHZwek7vU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Un viso amichevole",
+      "overview": "I Big Hero 6 salvano Karmi e la città dal caos!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mf6XaXwjOMwK6qf1MVDz6VM5EVO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Big Chibi 6",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AgvCBuZndvu8jn8s20UeH0uBW1C.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Il cobra e la mangusta",
+      "overview": "Fred viene attaccato da cobra meccanici, tuttavia non è lui il loro obiettivo!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9tOJO2zPftzxQVG6M0AWilEzJHD.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Meglio senza Fred",
+      "overview": "Fred incontra la ragazza dei suoi sogni!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vGVs7881lNZ8oiekbc03TPBL1Op.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "La battaglia dei Big Hero",
+      "overview": "I Big Hero 6 affrontano una boy band.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/92ecWUKS4wT7TH4Wqa61LdwOQjE.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Go Go la Woweroo",
+      "overview": "Go Go esce allo scoperto!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cYNs8CwpxVneGw13ywpHpxDDEbl.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Il nuovo Nega-Viscidino",
+      "overview": "Nega-Viscidino è in trappola!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/i07S241w9zGejKE0NjdFaG6E5r.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "De-gradato",
+      "overview": "Base-Max diventa cattivo!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/517LSaSdxhbg1EHAWy4lsR3QNhg.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Disadattato",
+      "overview": "Hiro recluta un ragazzino prodigio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mhds7alvOamJkonZZm7Jm7WLwYg.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Ritorno a Sycorax",
+      "overview": "Krei si perde!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fOpbZTUS1hJB08zXFL7fkZ0iYV9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Scintille fresche",
+      "overview": "Il signor Scintilla abbandona la vita criminale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rj9ZqU46CYbBhgBf7b0IcDaBkdN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Lo stratagemma di Noodle Burger Boy",
+      "overview": "Fred viene rapito!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aOoVdcLAe5RHq3DB0Ut34zS3cxU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Krei-oke",
+      "overview": "Una nuova invenzione di Krei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iCVCXZgfnF7o7Of8GTbUems3FvM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Una famiglia è una famiglia",
+      "overview": "Hiro contro le mascotte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z0K0e5BV4SxphZcnV9bVhmF65JA.jpg",
+      "runtime": 11
+    }
+  ]
+}

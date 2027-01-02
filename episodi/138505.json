@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Gli ultimi sopravvissuti affrontano un mondo spietato pieno di orrori",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/25QjykMVOADHoKBre3bLovFrz0j.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Per le strade abbandonate, la fame di carne regna sovrana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vvbPNdHl8gjuRnrU0YhbHrNXLlS.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "I morti in decomposizione assaporeranno la loro paura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8frDsFuOxAVVFzACTMQsk8vDXcP.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Una fine sanguinosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qNQjFDAeqMDA3ISOUBYikkaVEI0.jpg",
+      "runtime": 32
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Rebe invita Cayetana e Guzmán nella sua nuova casa a mangiare un dolce speciale, finché non inizia la baraonda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sa89QAHpVOvaOT5pdLHgrGGMgSZ.jpg",
+      "runtime": 15
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "I tre amici sono presi dal panico e non sanno cosa fare quando trovano una grande quantità di cocaina nella casa di Rebe. Cayetana parla dei suoi progetti lavorativi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wAXTbT9t2LHxI0u5lDX3x4xNPZf.jpg",
+      "runtime": 10
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "Cayetana, Rebe e Guzmán discutono animatamente su come affrontare alcuni individui che stanno cercando di irrompere in casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rqNnZUBkkPauIaGtDep0sY2dfWC.jpg",
+      "runtime": 12
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Rivali",
+      "overview": "Per esaudire il desiderio del padre, la giovane Cleopatra sale al trono d'Egitto tra rivalità familiari e un'alleanza con un celebre condottiero romano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jWgj474NXI5hvmfV4PfkPM0sU30.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "A Roma",
+      "overview": "La nascita di un figlio unisce Roma e l'Egitto e mette Cleopatra in posizione favorevole, finché un terribile omicidio non sconvolge e minaccia la sua vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s6REJRJfZqf2NZyRAHj5VFQoB09.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 3,
+      "title": "Ciò che è necessario",
+      "overview": "Cleopatra stringe un legame strategico per tornaconto personale, mentre l'Egitto prospera durante il suo regno. Più tardi la sovrana prende una decisione audace in battaglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3jM2FrOgTQwZtYDN6sVHSEPxNZY.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "L'ultimo faraone",
+      "overview": "Mentre Ottaviano e l'esercito romano attaccano l'Egitto, dentro e fuori il campo di battaglia scoppia una crisi. Riuscirà Cleopatra a proteggere se stessa, i suoi figli e l'impero?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8TtULq3xyNgJm5cQkC7zRkhXeWt.jpg",
+      "runtime": 44
+    }
+  ]
+}

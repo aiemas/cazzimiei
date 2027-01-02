@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Inizia la caccia al tesoro",
+      "overview": "Quando Forrest Fenn si fa notare per la sua storia di indizi criptici e oro sepolto, i cacciatori di tesori di tutto il mondo si mettono sulle tracce della sua fortuna nascosta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ijGjsbw9uDCCQXQAQEPTWGiCFyu.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "Piste false",
+      "overview": "Si perdono vite umane, ma Fenn non cede, rifiutandosi di rivelare dove si trovano le sue ricchezze. Ma la grande caccia persiste, un sogno troppo grande a cui rinunciare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nd4SqIc3Xq3N79pj6BpxCCHlKF3.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 3,
+      "title": "Quando si chiude un forziere, se ne apre un altro",
+      "overview": "Dopo anni di ricerche vane, la caccia si conclude, ma le domande rimangono. Quando i nomi e le risposte restano sconosciuti, emergono le teorie cospirazioniste.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wFwglCXwCPNUq0zAQAicDs3aXvO.jpg",
+      "runtime": 48
+    }
+  ]
+}

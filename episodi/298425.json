@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "La vita di Jane Andrews cambia quando ottiene il lavoro dei sogni a Buckingham Palace e si lega alla Duchessa di York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/afEhTI4QU1Up3IwKGAtlQjsBoiu.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Con la favola di Jane in pericolo, il carismatico Tommy Cressman appare come una salvezza. Sarà il suo lieto fine?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6nOyZBbU0XTpn60prpfqbbVDoqp.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Nella relazione tra Jane e Tommy emergono crepe. Una vacanza nel sud della Francia finisce in tragedia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xhP8RQVhiEVQ6bWLBph7CYcNjSy.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "La favola di Jane crolla in un processo per omicidio. È un'amante respinta o una donna che reagisce? Decide la giuria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sTQqyMO94IEG6zXr4G4vWxM3WYk.jpg",
+      "runtime": 47
+    }
+  ]
+}

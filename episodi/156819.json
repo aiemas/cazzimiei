@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio pilota",
+      "overview": "John Weir attraversa il tortuoso, instabile universo dell'inganno sia come vittima che come artefice. Ma dopo un'altra giornata di lavoro apparentemente grandiosa, la situazione si fa esplosiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wquL3lEJCPi1mGW84xmBs3ZFnXr.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 2,
+      "title": "In qualunque momento",
+      "overview": "Spinto dal suicidio del suo vecchio amico Valence e incastrato per l'omicidio di Edward Homm, Weir cerca freneticamente di capire cosa sia andato storto il giorno prima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3SBKKpVzINtyYl3CelMJ4uIx29X.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Gli algoritmi del controllo",
+      "overview": "In un episodio che si muove tra passato e presente, la traumatica storia di Weir viene alla luce e con essa l'origine della sua amicizia con Valence e della loro carriera nello spionaggio industriale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oaOix97lSiFGSmC1AC4d8pbYw4.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 4,
+      "title": "La persona nel tuo orecchio",
+      "overview": "Armato dei dati rubati all'Arda, Weir è impegnato a scoprire la verità dietro alla sconvolgente morte di Valence e si affida all'aiuto di Hailey per servirsi di un membro della cerchia di Crowley.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qsKPYa9HlVQmbKqHlI2UKcdV7zC.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 5,
+      "title": "Tom",
+      "overview": "Homm inizia a far luce sul legame tra Intaverse e il piano generale di Crowley mentre le forze di Crowley si fanno più vicine. Hailey cerca invano di convincere Weir, continuamente distratto dall'enigma della morte di Valence, a fidarsi di lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q6LhouJ1qic5LLOGR7TFupDnV0m.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "La guida strategica",
+      "overview": "Weir non accetta la perdita della sua squadra e la sua diffidenza mina il rapporto con Ben. Collegati la Senatrice Evers e Crowley, Weir e la sua squadra organizzano un colpo in una struttura di massima sicurezza per arrivare a Crowley.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aAfYYMs8kqfeN9qVGXUov6VjTHQ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Gilgamesh",
+      "overview": "Weir e gli altri sono nei guai. Con l'avvicinarsi dell'approvazione della legge sulla condivisione dei dati, la paranoia di Weir riguardo a Ben e l'ansia per Crowley prendono il sopravvento mentre cerca di non perdersi in un groviglio di possibilità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Ew24R8rnOZg8RGFC5kJrNSzgiC.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "Asso nella manica",
+      "overview": "Weir deve giocare il suo ultimo asso nella manica quando la nefanda manovra psicologica di Crowley per far passare la legge sulla condivisione dei dati e sabotare la democrazia va in porto. Le mosse di Crowley mettono in pericolo Liv e Ben.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wbcRD6mvNCWzjMDgVB4OSg8f1Xy.jpg",
+      "runtime": 54
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Aftermath",
+      "overview": "I cloni della Bad Batch, dopo le Guerre dei Cloni, si ritrovano in una galassia in cambiamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4D7u3GEd7CwrTcdfovlddLhLjC.jpg",
+      "runtime": 76
+    },
+    {
+      "episode_number": 2,
+      "title": "Tagliare la corda",
+      "overview": "La Bad Batch fa visita a un vecchio contatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yU34eav1AT6LZsUY69EzPkkvbwU.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 3,
+      "title": "Sostituzioni",
+      "overview": "La Batch resta bloccata su una luna desolata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5zlVjk6XaOPZIt5cWEqoLSmDjTn.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 4,
+      "title": "Braccati",
+      "overview": "La Batch ha bisogno di rifornimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/V0VtlwgPjOWT3JowxDuFfiZNvs.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 5,
+      "title": "Furia",
+      "overview": "La Batch stringe un accordo per accettare una missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gf8rmgfrDjnoLlxqKE0uaXpLh1V.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 6,
+      "title": "Smantellati",
+      "overview": "In missione per acquisire una risorsa preziosa, la Batch incontra dei contrabbandieri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xrXtD0EzqrBoTSDsRBM023skZtq.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 7,
+      "title": "Cicatrici di guerra",
+      "overview": "In una struttura medica in disarmo, la Batch si scontra con una minaccia inaspettata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tV52HtfS1WKRw6PIsdkAVPtRvo4.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 8,
+      "title": "Riunione",
+      "overview": "La Batch si ritrova messa all'angolo su un terreno insidioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iTm9InzgBE4FCY1xPzJ8apu3Zkk.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 9,
+      "title": "La taglia",
+      "overview": "La Batch si imbarca in una missione di soccorso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7wip4xIEmq27t8sVIKeiB6DXexD.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 10,
+      "title": "Terreno comune",
+      "overview": "La Batch vede messa alla prova la propria ideologia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ycVqiufBfq3NpZjmmiaZDTaGh6v.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 11,
+      "title": "Patto col diavolo",
+      "overview": "Il seme della Ribellione germoglia su un pianeta dell'Orlo Esterno, l'Impero trama per schiacciarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rDXzJgycUkmfi4fbtW9GlGPVijV.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 12,
+      "title": "Salvataggio su Ryloth",
+      "overview": "La Batch si vede assegnata una rischiosa missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/U5E3G7Eb5aEoi3Za1lSSFEKSTX.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 13,
+      "title": "L'infestazione",
+      "overview": "Per salvare un amico la Batch imposta una missione per sabotare l'operazione di un malvivente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4pMLmcFnXwQ8EWQFNerKUYSFFps.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 14,
+      "title": "Artiglio Guerriero",
+      "overview": "La Batch rintraccia una misteriosa richiesta di soccorso in una struttura segreta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uUdEjRKMnT0BUyRDn2LKAo0FsLl.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 15,
+      "title": "Ritorno su Kamino",
+      "overview": "Il segnale di soccorso di Hunter indirizza gli altri su Kamino a Tipoca City, dove l'Impero li sta aspettando.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kwSgqOJ5nLGT812ISVNqTM8RJca.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 16,
+      "title": "Kamino perduto",
+      "overview": "Tipoca City si inabissa nell'oceano, la Bad Batch cerca una via di fuga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fjf9ELXvscgUCE2cR9tSrbXyA6H.jpg",
+      "runtime": 30
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Trofei di guerra",
+      "overview": "La Bad Batch pianifica un colpo rischioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sun5Xq2ua746j3kb5Fsf1zTk6X3.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 2,
+      "title": "Rovine di guerra",
+      "overview": "I membri della Bad Batch devono decidere di chi fidarsi mentre tentano la fuga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qOrjrR9KWJ1fsbG68gpAgySI17.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 3,
+      "title": "Il clone solitario",
+      "overview": "I cloni combattono contro una resistenza separatista.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/VO0sRZ11sTrFwN8EOs9Ik1dFYd.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 4,
+      "title": "Più veloce",
+      "overview": "La squadra fa il suo ingresso nel movimentato e pericoloso mondo delle corso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l1AkavWRgZgf6dJRxXFntYWf4ig.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 5,
+      "title": "Sepolti",
+      "overview": "La Bad Batch è alla ricerca di un antico tesoro che rivelerà una sorpresa scioccante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fMG4478ksDN9qgxUWKhU3orlSsH.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 6,
+      "title": "Stirpe",
+      "overview": "La Bad Batch aiuta un amico a tornare a casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oT1p8kpv6LrZYS3rDgAFtcTuwXa.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "Il complotto dei cloni",
+      "overview": "Un complotto sta per essere smascherato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kFdFTQNMO3sssWGqI94EbK3eXCf.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 8,
+      "title": "Verità e conseguenze",
+      "overview": "Durante una rischiosa misione, la Bad Batch deve agire con prudenza per salvarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pN20onadGuDUmVvTUB7JliwW01A.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 9,
+      "title": "Il varco",
+      "overview": "La squadra affronta una rischiosa missione su un pianeta ostile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hX7JAwHXdWfOLhjl1KlYokrZsm7.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 10,
+      "title": "Riconquista",
+      "overview": "Per recuperare una risorsa perduta, la Bad Batch dovrà affidarsi a un ladro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9ZdpX6fjKyw5nRoAbYrT74Uuf7R.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 11,
+      "title": "Metamorfosi",
+      "overview": "La Bad Batch è alle prese con una misteriosa nave scomparsa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xxcDjC2FaLPXahAlk1WhQnoEg3B.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 12,
+      "title": "L'avamposto",
+      "overview": "C'è un nuovo amico su uno spietato e ostile pianeta avamposto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8PFfg5lOdx8P976WP0ZymdCBQje.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 13,
+      "title": "Pabu",
+      "overview": "La squadra trova rifugio e nuovi alleati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h4oPRSyjZlRBHttKpXwoIUURoVo.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 14,
+      "title": "Punto di svolta",
+      "overview": "Nuove  informazioni portano i nostri eroi a prendere parte ad una pericolosa missione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dLa82VP14X7kThMWEyuWKtvFVz7.jpg",
+      "runtime": 30
+    },
+    {
+      "episode_number": 15,
+      "title": "Il summit",
+      "overview": "Un'infiltrazione si rivela più impegnativa del previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1LIfLH1fQLsGb6bjghs7K3QfzX.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 16,
+      "title": "Piano 99",
+      "overview": "Gli eroi vengono messi alla prova.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vmo7U9cac9IJmkoztGTZRaqvy3Q.jpg",
+      "runtime": 29
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Reclusi",
+      "overview": "Imprigionata su Tantiss, Omega si adatta alla sua nuova vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jXpojVFPOHH6plZ9OhNr489boxg.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 2,
+      "title": "Strade sconosciute",
+      "overview": "Seguendo una pista, Hunter e Wrecker fanno una scoperta sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hdBjhEhHAqKSQxqdS6K7qDtJlaO.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 3,
+      "title": "Le tenebre di Tantiss",
+      "overview": "Omega e Crosshair escogitano un piano audace.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8eZtNFbuuurdqnKrALKcjV6Yezy.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 4,
+      "title": "Un'insolita tattica",
+      "overview": "Bloccati in territorio ostile, Omega e Crosshair devono collaborare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/msTY5ERCuqkBC8N49fn3xvTLSc7.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 5,
+      "title": "Il ritorno",
+      "overview": "La tensione sale mentre i nostri eroi esplorano nuove dinamiche in una missione pericolosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h6iGd16fLPmLlI5Evlqw2e13uO5.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 6,
+      "title": "Infiltrati",
+      "overview": "La Batch si ricongiunge a un alleato in difficoltà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q1EZYGZ4e6PbaGvlF5DcODuNpL1.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "Estrazione",
+      "overview": "Con il nemico alle costole, la Batch deve evacuare una fortezza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ijpxFliqoJPygtIUe8W5abc2lXn.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 8,
+      "title": "Territorio ostile",
+      "overview": "In cerca di informazioni, Hunter e Wrecker rintracciano una pericolosa cacciatrice di taglie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/99gTXR9CuN9518atTb4E8OwfXiu.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 9,
+      "title": "La messaggera",
+      "overview": "Mentre la Batch pianifica la sua prossima mossa, arriva una misteriosa sconosciuta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/85escuhiXPcRgfxTh3wdHrvPtdT.jpg",
+      "runtime": 27
+    },
+    {
+      "episode_number": 10,
+      "title": "Crisi d'identità",
+      "overview": "Emerie affronta gli oscuri segreti che si celano dietro la ricerca scientifica di Hemlock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qwvVD1IvMe4LLpK1fBvxKGTn0Ci.jpg",
+      "runtime": 25
+    },
+    {
+      "episode_number": 11,
+      "title": "Punto di non ritorno",
+      "overview": "L'Impero accerchia la Batch.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/goX5QvJiWrdHcmaJIczw3a2LSDN.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 12,
+      "title": "Juggernaut",
+      "overview": "In cerca di un'inaspettata risposta, la Batch deve tentare una fuga spericolata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rGyQ9BzHyEEpDObtfDCOROV672z.jpg",
+      "runtime": 23
+    },
+    {
+      "episode_number": 13,
+      "title": "Nella breccia",
+      "overview": "La Batch escogita uno stratagemma in territorio nemico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jxb7bNviNBxlMVU4tgi9T4gGyUX.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 14,
+      "title": "Attacco lampo",
+      "overview": "Le probabilità non sono a favore della Batch mentre opera dietro le linee nemiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oN7tMTy7uKosgIdqFDFRgzS8WHt.jpg",
+      "runtime": 24
+    },
+    {
+      "episode_number": 15,
+      "title": "È arrivata la cavalleria",
+      "overview": "Omega e la Batch lottano contro le forze Imperiali per la loro libertà.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qzxE3s4swbNCzM1T3CccNsI3FTF.jpg",
+      "runtime": 51
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Quella notte",
+      "overview": "Un incendio trasforma una discoteca in un inferno. Quando i giovani avventori non tornano a casa, i loro genitori avviano futili e strazianti ricerche per la città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/seCcZIO2CJZkt6WMSwoy5mPQd2p.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Il lutto",
+      "overview": "Le autorità aprono un'inchiesta per stabilire le cause dell'incendio, mentre la città piange le centinaia di vittime della tragedia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gKvLK4WGMbm1gFxq8UfbfMc5P28.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "La colpa",
+      "overview": "La polizia interroga numerose persone coinvolte nell'incendio. I genitori delle vittime costituiscono un'associazione per chiedere giustizia e avviare un'indagine parallela.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Fu4TC6VEA9FH0l3WgZ5KQoeyDB.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 4,
+      "title": "Il processo",
+      "overview": "I sopravvissuti affrontano le conseguenze delle ustioni, mentre le indagini dei genitori svelano un maggior coinvolgimento delle amministrazioni locali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cTKsxW8bPnjy0a6FdeX8PDZygZ2.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 5,
+      "title": "Una storia senza fine",
+      "overview": "Le udienze proseguono da anni, ma nessuno è accusato. I genitori delle vittime lottano per sottoporre il caso a una giuria popolare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A6Rf5EjSzH2IiHdCvnPewN4udXs.jpg",
+      "runtime": 44
+    }
+  ]
+}

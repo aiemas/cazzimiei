@@ -1,0 +1,554 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Operazione Shufongfong",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cMYqGhFEBLEMwgtDJRliX7nOkL2.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Che Scoop Geronimo!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kemeHzInCuTEjN43YnszZnxnCUY.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Ciak si gira!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjuf01Sw4amdjpBNw5mZIh69ZVk.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "La mummia senza nome",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8lGkMkeo0JPADAhaPyLy9AXKGdf.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Barry il baffetto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xqGZZZ1s0wz11ciIqpRsWgSZTHa.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Giù le zampe faccia di fontina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sFOtnpKS6fRwAbg3r9TX5rxSJgs.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Rotta verso la Cina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fTEymLH52BnCn5Qg3MT7uLI5OsP.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "A me gli occhi!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j41b6F6Doy2ZN0qo95wHvCHULKG.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Il Gran Torneo dei Guerrieri Topitsu",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b41oOJliX74vrPvuaHX4XoCnoBV.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il tesoro di BaffoNero",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mNhocK3FoUvUCBqytAWOTOQGhwO.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Mistero sul Roditore Express",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kHgYUiUNs0cmMjdnP7mwwFCC8lm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Casa dolce casa! Davvero?",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nXmdWBUYdP1pW8SvLz9ZJ3zY5PD.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Geronimo, Missione Africa!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3RKnCoUW1YYvSPOmppEMEFqNR4l.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "La Rattobanda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wkWSau8svNhoij2fHwZfqO8nh1O.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Che fine ha fatto Tea?",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nEs0nQ0bNYmQ5nWwaAPyrjGECJv.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Che pasticcio l'amore!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4K9SDxFvleSPLw2EyxWZzaPUjh.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Tea, top model!",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u6WygIkR6SbtZHawAzluMMkje69.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Mamma che Orca",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wK8OQwW6mQOnEX8kIQbGtV2ILY7.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Che ne è stato del formaggio?",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wOmimnEN3KvaytQ3b3mkv4BlCS4.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Chi è di scena?",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mIsLnPOgmfAVdz4DB3DB8CrPlhm.jpg",
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Dentro il Videogioco",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Supersauro supereroe",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Una gara piena di trabocchetti",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Un castello da brivido",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Ma cos'é successo Trappola?",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Té che passione",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "A caccia di informazioni",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Gelatine d'Egitto",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "Vampiri in Famiglia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Pirati all'arrembaggio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Geronimo in salsa di... guai",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Il soffio del Dragone",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "La leggenda del Cowboy Fantasma",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Lo Scrigno di Smeraldo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "Ricetta Esplosiva",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "Il topo preistorico",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "Tutti in posa! Si scatta!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Trappola per Sirena",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Lord Trappola",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "La leggenda di Zampagrande",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Il mistero del triangolo delle Berguda",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "Alla ricerca del Roditore d'Oro",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Mini - Stilton",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Sei in trappola, Geronimo!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Squali, surf e altri pasticci",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Che caldo, al Polo!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "La Fontana dell'Eterna Giovinezza",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Il ritorno dei guerrieri Topitsu",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Stratopiche Illusioni",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Se gli animali potessero parlare...",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Matrimonio... con sorpresa",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Che cotta, Geronimo!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Van Rattling",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 2,
+      "title": "Il mistero del Topo Mannaro",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 3,
+      "title": "La gemma del deserto",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 4,
+      "title": "Tanti Trappola, tanti guai!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 5,
+      "title": "Il grande sonno",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 6,
+      "title": "Nei panni di Geronimo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 7,
+      "title": "Il mostro crestato del palcoscenico",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 8,
+      "title": "Missione: Zero-Formaggio",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 9,
+      "title": "La strega della palude",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 10,
+      "title": "A caccia di UFO",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 11,
+      "title": "I guardiani del re",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 12,
+      "title": "Nessun topo è un'isola",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 13,
+      "title": "Un clown in trappola",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 14,
+      "title": "Tanto fumo, niente scoop!",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 15,
+      "title": "Chi ha incastrato Tea?",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 16,
+      "title": "La spada di Mousitomo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 17,
+      "title": "Un'avventura dal collo lungo lungo",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 18,
+      "title": "Topi sulla luna",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 19,
+      "title": "Lo strano caso delle dentiere scomparse",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 20,
+      "title": "Una stratopica vacanza virtuale? No grazie",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 21,
+      "title": "Campionato di Skateboard a Topazia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 22,
+      "title": "Allarme fantasmi a Topazia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 23,
+      "title": "Topomessaggio in bottiglia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 24,
+      "title": "Due topi e un bebé",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 25,
+      "title": "Ciak a Topazia",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    },
+    {
+      "episode_number": 26,
+      "title": "Spie, nerd e videogiochi",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": 22
+    }
+  ]
+}

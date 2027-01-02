@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Tempi bui",
+      "overview": "La TV degli inizi rappresentava le persone LGBTQ come assassini e pervertiti. Le descrizioni positive emersero negli anni ’70.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jpDE8yqQ3LzHiw0XfPID7QapPgp.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "La televisione come strumento",
+      "overview": "In seguito alla rivolta di Stonewall, gli attivisti LGBTQ iniziarono a utilizzare la televisione come strumento per il cambiamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dI7zSa4Ad8pQrcYH9Z8oiWptHnD.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "L’epidemia",
+      "overview": "Dapprima temuto e ignorato dalla TV, l’HIV/AIDS ha inibito la rappresentazione LGBTQ. In seguito la TV ha contribuito a sensibilizzare sul tema.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e4c3hWdmMAVZWqWtVaf2r3sJ0Q1.jpg",
+      "runtime": 65
+    },
+    {
+      "episode_number": 4,
+      "title": "Svolte",
+      "overview": "Nel 1997, Ellen DeGeneres entrò nella storia facendo coming out nella sua serie televisiva e nella sua vita privata. Ma la festa durò poco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/anc8birG0hhhuqBSecu5HXgwSfR.jpg",
+      "runtime": 68
+    },
+    {
+      "episode_number": 5,
+      "title": "La nuova guardia",
+      "overview": "L’attuale panorama televisivo si è aperto a una nuova schiera di autori LGBTQ che spingono per una maggiore rappresentazione e inclusione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/77N6dj4QtA0S6f6OACECEXaIve4.jpg",
+      "runtime": 72
+    }
+  ]
+}

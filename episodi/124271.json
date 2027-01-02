@@ -1,0 +1,386 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Inganni",
+      "overview": "Un pilota della Marina muore durante il collaudo di un velivolo sperimentale inserito in un programma top-secret. L'ufficio N.C.I.S. di Pearl Harbor, guidato dall'agente speciale Jane Tennant, indaga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t5PQou5TwH3sqjgpfNZqaIxqFHp.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Boom",
+      "overview": "Tennant e la squadra devono catturare una famigerata squadra di ladri internazionali che usano esplosivi della Seconda Guerra Mondiale su camion blindati. Lucy e Whistler si trovano in una situazione di stallo riguardo al loro precedente incontro; e la missione di Ernie sul campo si rivela più allarmante del previsto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fUP47EcBy6L8fdzsvxKLRCeKLXi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il reclutatore",
+      "overview": "Kai lavora sotto copertura con una delle più antiche bande di surfisti delle Hawaii quando un sottufficiale che sta cercando di aiutare i ragazzi ribelli a trovare un nuovo percorso nei Marines viene ucciso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ph1ORKNkdm05tG1KsYUwUcfGTbB.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Paniolo",
+      "overview": "Quando un amato Paniolo (cowboy hawaiano) viene colpito mentre è fuori a cavallo, Jane e la sua squadra devono guadagnarsi la fiducia della comunità dei Paniolo per aiutare a trovare i colpevoli e proteggere la loro vita. Inoltre, Kai cerca di convincere suo padre testardo a vedere un dottore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a8e9KFPZitB3Wp6Rv8mYKUXc4la.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Maschere",
+      "overview": "Quando un marinaio giapponese viene ucciso sul suolo americano e le prove collegano il caso al precedente omicidio della ragazza della vittima in Giappone, l'NCIS deve trovare l'assassino prima che venga accusata la persona sbagliata e il caso inneschi una crisi diplomatica. Inoltre, il capitano Milius fa una richiesta personale a Tennant.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jhxqjnsxCPdsUZi4U4EBNPICfK0.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 6,
+      "title": "La turista",
+      "overview": "Quando Tennant e l'NCIS hanno il compito di trovare una star dei social media rapita e giramondo, scoprono che non è ciò che suo marito, o i suoi seguaci, pensano che sia. Inoltre, la squadra è in contrasto con Whistler, che ha un programma tutto suo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2tMjvzUgAEc87xopZNs0Oplvg4N.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Eroi",
+      "overview": "Quando un sottufficiale della Marina viene assassinato, Jane e la squadra indagano mentre proteggono l'amico e collega della vittima.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1r0wcuRBtF7aKFQ7uSu8kEd3DOE.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 8,
+      "title": "Eredità",
+      "overview": "Durante la cerimonia, tenuta dal Capitano Milius, in cui alcuni terreni vengono simbolicamente restituiti al popolo hawaiano, su uno di questi viene rinvenuto il cadavere di una donna.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cYQji6JWPMXjeXaNuAtvH03C6XJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "L’impostore",
+      "overview": "Suzuki Kazutoshi è un giapponese mandato negli Stati Uniti all'età di dieci anni a lavorare nelle piantagioni di ananas. Durante la Seconda Guerra Mondiale, scelse di diventare una spia americana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iEyjAlk8p38g7gotsQBvAmLFtng.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 10,
+      "title": "Perso",
+      "overview": "L'ispettore portuale Goodrick viene trovato ucciso in un container contenente due casse di armi. Intanto, Tennat deve risolvere anche una delicata questione di famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yqKEJH5JFIoa61uA6cpyRT8XLtc.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "La partita",
+      "overview": "Un poliziotto corrotto viene ucciso davanti agli occhi di Jesse e Kai durante un pedinamento. Per smascherare il colpevole, la squadra s'infiltra in una partita di poker clandestina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2F7UBrV8IiUgjg66HedWtoTOp1X.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Spie: Parte 1",
+      "overview": "Mentre Jane indaga sul rapimento di Maggie, rimane scioccata quando scopre la verità e chiama la sua squadra e Whistler per dimostrare le sue scoperte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m10SxUt46oItyhDrdlZjYFrkJ6T.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 13,
+      "title": "Spie: Parte 2",
+      "overview": "Joseph Cheng, ingegnere della Marina di origine cinese, muore avvelenato da sostanze tossiche. Stava lavorando ad un progetto top secret su una tecnologia con applicazioni militari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pojFiPTwnuZ2mq05ELk1qEdaYBE.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 14,
+      "title": "Le onde",
+      "overview": "Una squadra di Marines, durante una mattinata libera in spiaggia, subisce un attacco con delle onde sonore. L'N.C.I.S. indaga. Nel frattempo, la C.I.A. interroga la Tennant sul caso Maggie Shaw.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnvst3R2H2Dfs4ilpF6AVpiaWod.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Pirati",
+      "overview": "Mentre Jesse sta seguendo un corso di vela con la figlia Gracie, la barca viene assalita da pirati, che prendono tutti in ostaggio e chiedono un riscatto. N.C.I.S. e Guardia Costiera si attivano subito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/erPqlzxPUFdG0tGG11fd8juaiW.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Mostro",
+      "overview": "L'N.C.I.S. indaga sull'omicidio di due agenti dell'F.B.I. e di due uomini che utilizzavano il ristorante Ho'olua per riciclare denaro sporco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aTn6VgIu7C9k0HAYxiwL3rxr7ng.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Hacker",
+      "overview": "Le agenzie federali indagano sulla morte di un marinaio avvenuta durante l'opera di manutenzione di una diga. Ernie viene rapito dalla taskforce che si occupa di combattere gli attacchi ransomware.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lisl0HMPYneLtr4QIvBRqoZ2u7Z.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 18,
+      "title": "TNT",
+      "overview": "Gli agenti NCIS Nick Torres e Jessica Knight vanno alle Hawaii quando scoprono che un testimone chiave in un vecchio caso di Torres si è presentato lì con prove cruciali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/GyWncp113MJxfUNwv5oTwHGtqH.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "I predatori",
+      "overview": "La squadra NCIS indaga su un naufragio di una nave che trasportava animali esotici e che ora mette a rischio la fauna selvatica di Oahu. Alex subisce un infortunio che mette fine alla sua carriera e Kai chiede a Melanie un appuntamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o5bh6VugX6rB3BHff19ErS7ZsmE.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 20,
+      "title": "Bersagli",
+      "overview": "Sull'isola di Oahu, vengono uccise tre persone in quindici ore. La squadra indaga sugli omicidi per scoprire possibili collegamenti, Ernie lavora faticosamente ad un identikit.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3vNdDpqCBCd05EVJvR2jfKJ7flw.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 21,
+      "title": "Lo scambio",
+      "overview": "Capitan Milius ritorna alle Hawaii per un'operazione segreta di scambio di prigionieri e porta Jane come sua scorta personale di sicurezza nelle Filippine, dove lo scambio avrà luogo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6aRdZ2KTUfNafsDTOo54pedM4WV.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 22,
+      "title": "Famiglia",
+      "overview": "Capitan Milius continua a lavorare con Tennant e il suo team all'indomani dello scambio di prigionieri tra gli Stati Uniti e l'Europa orientale. Inoltre, Whistler segue il consiglio di Ernie e fa un grande gesto nella speranza di riconquistare Lucy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/utSHWfqG8uMnfgn6tcOvYjEcQej.jpg",
+      "runtime": 43
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Oscura torma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dUr9EX8CRBQAfZrcR68eLeKjlRj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Senza uscita",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/IBGZl7X9atWj86cDryGEnMGPqg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Identità rubata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fd2uqxqI7HAQJAE9uOp85hWUsNt.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Paura primordiale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eCB6VwMy6c6vLpew1xlQuutMDE3.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Morte improvvisa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xDgJQvdrF4HiFR3PA2utSyZQD0O.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Alta marea",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2XvtndOtJDy6mA9XPi3ha8VdrQi.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "In fuga",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nN8pjaCUcjuXpaJWHZMHhkM30In.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Ultimo spettacolo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2EJMz06pvSW6DRLp3N2u8y5NFVJ.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Soluzione estrema",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gidHUvyvkAoQ906VckdjUrpdrFA.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 10,
+      "title": "Gioco di squadra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/olV5xLJB5IWlK4RTe43AQxYf2ux.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 11,
+      "title": "Sol Levante",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aMVgjDRGMsIj5nKWOREqwBBNly2.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 12,
+      "title": "Nuove strade",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yK5Garx2r7Gf4ZZ7NZQjuOiF918.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "Scelte sbagliate",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dWIehIjbVcdoEPM6uDx7A5b3KmN.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Doppia colpa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/isgRBATfcuLUF37vbiC5xDI6Rrp.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 15,
+      "title": "Amore impossibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/teUgIHftTneGMvnXrWEziaPKR0L.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 16,
+      "title": "Scomode verità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/j0SqMokwWkB5TNZhdcv52N6B4Ra.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 17,
+      "title": "Soldi sporchi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e1992cC3CqJrup8XrBQpFir2mpT.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 18,
+      "title": "Volo pericoloso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lCKM0FiX5bWChRad0uYzrQha8XT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Missione Marte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/opATbuRZJSn1X3NbdNQRRzfjyDv.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 20,
+      "title": "Effetto notte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AvpaNU3SCAfWLJWdtHWHagIGoSx.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 21,
+      "title": "Vecchie storie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2h6c2zQTPR064iL15PPxGPd0ntq.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 22,
+      "title": "Dies irae",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eneZdowVv6ovUjnEljm9Vf0Ozcn.jpg",
+      "runtime": null
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Spara e scappa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yN5mWjMPrUPLMPamRMLdFKFNiMH.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Acqua e fuoco",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qnItL7DauDyfsRBaE0UMEsL2mge.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Brividi e adrenalina",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cKeEJGRkXAuB67kjjCWc0SliNSG.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 4,
+      "title": "Morte in arrivo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fHc87utwmiZQzQH9HIFemdrkDe0.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "Servire e proteggere",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8wAXuzFNOBAyXvOpzNRpQodacqi.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Operazione Coniglio Rosso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o1N4ZWJpky5Rv6tRm2AuFhLWPXM.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Mille passi ancora",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tJWhlRoswRhMzziIj2cDtufK7Nj.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Fino alla fine",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2hwqPMPQ2AJVbtiqPIoQKhP01I4.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "Versa il tè",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b5RQSnqCa9Roy13kE8nBTffmdYj.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 10,
+      "title": "Tutti per uno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x667j2ajFvPgxtfZTiZuOQcMZzM.jpg",
+      "runtime": 44
+    }
+  ]
+}

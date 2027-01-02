@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il cammino della paura",
+      "overview": "La giovane Morgan Elsbeth cerca vendetta dopo aver perso tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3pw6mXXpiKAhPrsnZBtxlfGybJD.jpg",
+      "runtime": 17
+    },
+    {
+      "episode_number": 2,
+      "title": "Il cammino dell'ira",
+      "overview": "Morgan viene avvicinata da un potente potenziale alleato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aPjdhwQjgZNG7aFiLWi8gVZ2zR.jpg",
+      "runtime": 15
+    },
+    {
+      "episode_number": 3,
+      "title": "Il cammino dell'odio",
+      "overview": "Piuttosto che affrontare un processo per i suoi crimini, Morgan va incontro al suo destino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cipnx7UremBN2py4VzIKrMchajt.jpg",
+      "runtime": 14
+    },
+    {
+      "episode_number": 4,
+      "title": "Lealtà",
+      "overview": "L'ex Jedi Barriss Offee viene reclutata dall'Impero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zr52I85SJBgbkoUefDJFbS7kfeO.jpg",
+      "runtime": 17
+    },
+    {
+      "episode_number": 5,
+      "title": "Consapevolezza",
+      "overview": "In una caccia a un fuggiasco, le complicazioni cambiano per sempre Barriss",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dvvPc3uBvgl7IGR3kKMNs09z0dw.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 6,
+      "title": "La via d'uscita",
+      "overview": "Barriss viene raggiunta da un'ombra del suo passato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9NdgoVpctTBP68U9GanM65AE3Xf.jpg",
+      "runtime": 17
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il noto filoso e opininista Mario Bombea rimane ferito in un grave incidente. Fortunatamente si riprende, ma nelle ore notturne inizia ad avere comportamenti anomali...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3tGtPZHSEERFkLLT6RT8ZknVDJn.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Una sera Dragomira non si presenta sul palcoscenico: iniziano per Bizio/Mario una serie di peripezie che porteranno il primo in tv e il secondo a svegliarsi con una sconosciuta...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cI9JSii2rUXgElO7o8hQsNf7vZ4.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Mario trova in casa sua dei volantini su cui è raffigurato lui stesso, ma col nome di Bizio Capoccetti: l'infelice intellettuale inizia a capire qualcosa sul suo stato di sdoppiamento...",
+      "thumbnail": null,
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2awBNtMlo5DVGb2e3ZiXKWQO2Os.jpg",
+      "runtime": 40
+    }
+  ]
+}

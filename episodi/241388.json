@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nella Tana del Leone",
+      "overview": "Una ex Dora Milaje viene inviata a fermare un wakandiano ribelle chiamato Il Leone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Ex7F84z8fiJKC8X1juNYX3z1oM.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 2,
+      "title": "Leggende e Menzogne",
+      "overview": "Durante la Guerra di Troia, un soldato deve far breccia nella città per recuperare un artefatto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wjA5EoEmEfacfzrdcJ6JoyNqPFo.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 3,
+      "title": "Artefatti Smarriti",
+      "overview": "Un potetente clandestino s'infiltra nella Città Dorata e minaccia i suoi segreti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lRKiS5NhEqquh19eySRWgaZU3Oe.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 4,
+      "title": "L’Ultima Pantera",
+      "overview": "Due wakandiani scelgono se completare la missione o sottrarsi al loro dovere per salvare il mondo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p7o7jgI2CVKnTS7DMKJ9vmFbzJw.jpg",
+      "runtime": 30
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Sangue viennese",
+      "overview": "Austria, 2017. Scopriamo gli eventi che portano all'incontro tra i politici Heinz-Christian Strache e Johann Gudens.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ctnDsJXXmFxfxivtcCshbERSDjV.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "All'amo",
+      "overview": "L'avvocato Mirfakhari e il detective Hessenthaler vorrebbero incastrare Stache con un video, ma non è facile incontrare il politico, ben protetto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Sir92Vm9SCawyElddSzZKaSW2V.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Il fratello della Red Bull dall'Austria",
+      "overview": "Ora Mirfakhrai ha del materiale che incrimina i due leader del Partito della Libertà, Strache e Gudenus, ed è deciso ad usarlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pmx1c5pAtfRJgjsGlfY5oY9bVL6.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Quando è troppo è troppo",
+      "overview": "Il cerchio si stringe intorno a Heinz-Christian Strache, e le sue attività illegali stanno per venire a galla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6exhdT3BIUpChlFdDg6exdopbn.jpg",
+      "runtime": 45
+    }
+  ]
+}

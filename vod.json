@@ -1,5 +1,62 @@
 [
   {
+    "tmdb_id": 183560,
+    "imdb_id": "tt0076069",
+    "recent_until": 1799080560844,
+    "pegi": "",
+    "runtime": 115,
+    "title": "Il gatto",
+    "original_title": "Il gatto",
+    "year": "1977",
+    "poster": "https://image.tmdb.org/t/p/w500/uyImcOU9HqqDbpOZRejWDiaXff9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/rE0lIGJob9VZTfKby8OolUcAQ3q.jpg",
+    "rating": 6.0,
+    "overview": "I pettegoli e avidi fratelli Amedeo e Ofelia Pecoraro, hanno ricevuto in eredità un vecchio condominio in centro a Roma, nel quale abitano e dal quale traggono il loro sostentamento, incassando le magre pigioni dei vetusti appartamenti. Dopo aver ricevuto un'allettante offerta economica per la vendita del palazzo, a condizione che sia libero da persone e cose, si dedicano con costanza nel convincere, con ogni mezzo a disposizione, gli inquilini a lasciare i loro appartamenti e trasferirsi altrove.",
+    "genres": [
+      "Commedia",
+      "Mistero",
+      "Crime"
+    ]
+  },
+  {
+    "tmdb_id": 1469342,
+    "imdb_id": "tt36629665",
+    "recent_until": 1799080560974,
+    "pegi": "10+",
+    "runtime": 110,
+    "title": "Her Private Hell",
+    "original_title": "Her Private Hell",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w500/4tdT44N1on3Aj6q0e64ttY60HA4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
+    "rating": 5.395,
+    "overview": "Quando una misteriosa nebbia avvolge una metropoli futuristica, scatenando un'entità mortale e sfuggente, una giovane donna in difficoltà cerca suo padre. La sua ricerca si scontra con un GI americano su un'odissea straziante per salvare sua figlia dall'inferno.",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Fantascienza"
+    ]
+  },
+  {
+    "tmdb_id": 445,
+    "imdb_id": "tt0387898",
+    "recent_until": 1799080561143,
+    "pegi": "T",
+    "runtime": 118,
+    "title": "Niente da nascondere",
+    "original_title": "Caché",
+    "year": "2005",
+    "poster": "https://image.tmdb.org/t/p/w500/e16koWtXkTlvDH2MbPLOndQ6TZI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vr4HGaXRzaWf1pqVuIlYGQmqKuC.jpg",
+    "rating": 7.001,
+    "overview": "Tutto inizia dall'immagine di una strada, una mattina qualunque. L'inquadratura è fissa: qualche persona cammina, passa una bicicletta, un uomo esce di casa. Stop, rewind e inizia il mistero. L'immagine è quella di un videoregistratore: una coppia (Daniel Auteil e Juliette Binoche) trova sulla porta, come in Strade perdute di Lynch, misteriose cassette che ne ritraggono la vita privata. Poi arrivano inquietanti disegni, telefonate, strani avvertimenti e il segreto nascosto (caché) inizia ad emergere: l'infanzia del protagonista è tragicamente legata a quella di un algerino figlio dei domestici di casa. Ma il mistero resta tale, anzi si tramanda fra le nuove generazioni: i figli dei due uomini si incontrano mentre la macchina da presa, non vista (cachè), continua a riprendere.",
+    "genres": [
+      "Mistero",
+      "Dramma",
+      "Thriller"
+    ]
+  },
+  {
     "tmdb_id": 78328,
     "imdb_id": "tt0387472",
     "recent_until": 1799057155958,

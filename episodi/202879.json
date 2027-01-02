@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Questa sarebbe una vera avventura",
+      "overview": "Alcuni bambini di un pianeta ordinario fanno una scoperta sbalorditiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9iDaWln939VlAsAG8PGb5g5uAUw.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Lontani dalla Barriera",
+      "overview": "Una sorprendente prima sosta segna l'inizio di un viaggio inaspettato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t7RIIiP1dLBGw5tW7mW5OTgwd8L.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 3,
+      "title": "Un interessante problema di astronavigazione",
+      "overview": "Un misterioso sconosciuto offre aiuto ai nostri eroi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9j6ddTn19To5SHBgP2Gs2Njjrql.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Non posso dire di ricordare nessun At Attin",
+      "overview": "I nostri eroi affrontano una sorpresa in un luogo familiare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mrx2ATQRY5tHRRuwQnAF08sQU8Y.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 5,
+      "title": "Avete molto da imparare sui pirati",
+      "overview": "Un mondo all'apparenza accogliente metterà alla prova i nostri eroi come nessun altro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iUTz3tZ2Le7KqLCSiHpaFX1Vzl7.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "Di nuovo senza amici",
+      "overview": "I rapporti si logorano sotto la pressione di un viaggio difficile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/76JnUKjsnF9rIq5aC5TBAwV79xP.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 7,
+      "title": "Saremo nei guai fino al collo",
+      "overview": "I nostri eroi non si sono mai sentiti così lontani da casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b2Hn7oFOv6K6KT1T3OnnMyGcEYC.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 8,
+      "title": "I veri buoni",
+      "overview": "Un viaggio ricco di avventure si conclude in modo sorprendente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eouAk5coqRxaW8UZG77q8qaMsUg.jpg",
+      "runtime": 39
+    }
+  ]
+}

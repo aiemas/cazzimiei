@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il ragazzo di Seattle",
+      "overview": "Sette milioni di punti Pepsi per vincere un jet militare? Doveva essere impossibile. Ma il ventenne John Leonard vede l'annuncio nel 1995... e trova una scappatoia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9CMyzUj8GwfjIDBwnb8MsiDXzjZ.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 2,
+      "title": "Facciamo un accordo",
+      "overview": "John e Todd attuano il loro piano. Inviano i punti Pepsi e l'assegno, quindi aspettano. I dirigenti Pepsi vanno nel panico e intervengono gli avvocati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4UlIYx9jMn3juY0O1dA6NfLEH1v.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Fight Club",
+      "overview": "Il Pentagono è costretto a rilasciare una dichiarazione, mentre spuntano diversi truffatori. Per vincere la causa John deve convincere l'opinione pubblica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jS42IKNbmKkfwcw6kolQO8jwNSh.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 4,
+      "title": "Atterraggio",
+      "overview": "Gli intervistati ricordano una campagna del 1992 nelle Filippine che fu gestita così male da provocare scontri e morti. Nel 1999 la battaglia legale di John si conclude.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/69noAzoOw0QtGCFyvlhdklcVRDV.jpg",
+      "runtime": 42
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1: Sconosciuti",
+      "overview": "Un uomo è incuriosito da una donna seduta alla fermata del bus ogni sera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/acttFDts7w6mf8alI5C4B9C7f0S.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2: La Porta",
+      "overview": "Una donna si trasferisce in una vecchia casa e affronta segreti nascosti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g5zjaLkF4UX0eKwLbeVguU5qzDF.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3: Il Detective",
+      "overview": "Un detective indaga sulla strana morte di un anziano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mi7id1oUl3bGSpIZUmxfjtMmQMT.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4: Estranei",
+      "overview": "Un impresario funebre e un'infermiera affrontano situazioni misteriose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mCLBTaSPyuhqcDFYRlwgdvP8wGT.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5: Ritrovo",
+      "overview": "La situazione prende una piega inaspettata per un autista di bus.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bMkJrAewgJ6kZxQJuzDKF1FjTC4.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6: Funerale di Tre Giorni",
+      "overview": "Chi ha cercato di proteggere i propri cari riuscirà a riunirsi a loro?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2rXIMFV2Q3hEGqRCmlBaXYuGWko.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7: Aldilà",
+      "overview": "Il proprietario del negozio racconta a un cliente come è finito lì.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kwewjWqVAOC8WB7yMbYVx8bFihI.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8: Luce",
+      "overview": "Youngji, che un tempo era in coma, porta speranza e sostegno ai pazienti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/93zOFSWMH34yDxFAlsdoTfY7kdp.jpg",
+      "runtime": 76
+    }
+  ]
+}

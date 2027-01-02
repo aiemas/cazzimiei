@@ -1,0 +1,782 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Andromeda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mmD41vn0ypVbYVyqd299Qg3niEc.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Un equipaggio per l'Andromeda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aauYWh6jMgmJAXQXAwxa6rtmZn.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "I sacri guerrieri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7HcxhlKZS21JqkYs6UBSDLiAAlr.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Una scelta difficile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gviOtsVdygN8qBpNsKZV26ZkEWj.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Strategie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/grfPHBVlWMC1r5FYLTsjb2XhSJ7.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "L'angelo della morte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p2KnNx6MtKSwjWIS7DZ9QV2lYnq.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Fratelli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ic3yMXPLgFiUZomXCMd2rKjxI6s.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Un amore impossibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mB55zpL9gw5tJbVyzazj4r5J9O0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Testa o croce",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2NMwYBYCXcESu73IVYXU35dev6e.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Non c'è giustizia senza verità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d9j0fOpcIS0wYAJxYGzsNb4j9An.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Memorie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/QU5rdAH6LHQnsmW391PNA3P2LP.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "La nave fantasma",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vmL5qst5Gd7Ur68ROk2YCNDzrTV.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "La memoria perduta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6q4Pni4kPXpAVODj1eNTNs00cZE.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "Incubi dal passato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lZDiXDzamyw0qIItUyfnFDrnkWH.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "Prospettiva forzata",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xrauyVR5bwQZfYkHdzsnwkxRpHh.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "L'intero e le parti",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sPsSmNSYyrqhHzS0mgAQcJuUeR4.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "Invasioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5wk1EMD9GNxCtGrjAgT0kOyoF4b.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "Il prescelto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k1qi1iwHWiuVdmdC1nEbcFHUugM.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 19,
+      "title": "Una donna pericolosa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cJg4bLPuXRwX6a5iJGm8ZQ1Ahtz.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 20,
+      "title": "Nello spazio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/czHcdZxXDtvIQTCg2GCHQGh0scp.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 21,
+      "title": "Rientro impossibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/abkTxl0SVsaDq59U18z9tb6ii1b.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 22,
+      "title": "Il secondo Avvento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/phDVEJ0E8q8CVo4KP96rOnVeB96.jpg",
+      "runtime": 45
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Al centro dell'abisso",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zBAyG1o0ibe1ona20ErR8kjHdXu.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Strategie di fuga",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6XO4olxpzD3eeSxH7QAjS7Yd74s.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Il cuore sacro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uT3a2l47X6CgIKqKl8iHJQN1T2A.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Traffici illegali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xQsQikfG7wNC7OB5wqIUIbiSxr6.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Ultima barriera",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tB9UyQ9XmvCXX6UX4lnBORGoUtY.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Troppa umanità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A0xgXIW6tOB58RaQFbhb0DE1vpP.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Il coraggio della disperazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/otEfgQeYEB2xoIEMeUOhi4FgEq0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Il tradimento",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5lJelBsUpQnTECk7K7Rz8vd0tNn.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Nel labirinto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zHqj5er2adAlIN0OBgerd69ebMS.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Il principe Erik",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/me6oL5DMDvP7ss1qbYSO9VD7ruj.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Salvate la Terra",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rC8qWPMiXSCZ4rec6ZFSwsKToRj.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Il cerchio si chiude",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2NP9EpC4MEeYSeyD1vKvEsYAK2Y.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "Nuovi incontri",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nubQsx2HAqiJDjZFQYiB5TLnV07.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "Il passato che ritorna",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2EZFBpNkGmpCxQG5cGAJcsqM9Dk.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "Le effimere",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wZVygeywogYvOGuCdCJ5CBLSlyP.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "Gioco di squadre",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qkUvyo3dtCrSZShQzCkO435OKu5.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "Tutti per uno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m58CVZ9eZBr7LgTCszxj5TQtAO2.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "Lealtà sconosciuta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bn1D33XQhsLBUE7jbRvMUYrHxQd.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 19,
+      "title": "Terrore",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/VMR6Jfi0R3YtcXyZjiru81KEyo.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 20,
+      "title": "Un'astronave da salvare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u1oqgg7aC68ftf86Xl37kj8mcPT.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 21,
+      "title": "Amore paterno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3uFJ4BYzgXTHaNzxjyl2rFEoqV0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 22,
+      "title": "Universi paralleli",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/diUiB0Eu0JPFyrKpE41USbb5SDD.jpg",
+      "runtime": 45
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "Doppia personalità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pGMxGLbJW58CQaRQidywGfMK1qM.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Il vaso di Pandora",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jIA5R3ts41RnPyjaewIRiF90Zi0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Un insolito salvataggio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8f8ZOV3lWyvqGdGkPakT677hb6P.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Il candidato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ofnB15nQfQAd0VbwAQfU0t6ZhFc.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Gli ammutinati",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bU2bwe16QVu1JdsIjgUU85GHdo.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Missione Fighter",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eOcUnQ0h7K6DzScmi0gX5hBWs5q.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Missione segreta",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fMhKHqsQpGyqIHldA04xITdcFcb.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "Spettri sull'Andromeda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/snsOyNq75Me3i7P4HiHoDMYOlNH.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Ritorno al passato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bloEjuXg13nC3z8wngQZfvnV89J.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "Un uomo invincibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s7kr5dkJi8Igp9JKfKkGo6G23d2.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Il nemico invisibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wcpaeoR9oD6fMqWOdUjknle6WeR.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Visioni mortali",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tN6GfQhSODxhdrTEbMnvlCnFhh0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "Il pericolo ovunque",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2oTbNZ9xoxN9af6E3FoGt43ey8Y.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "La macchina della verità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xibQDfFIxIkvySSfbt314wltX8M.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "Richiesta di aiuto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5TLjNuckJTNQC0vWCrkPFiujcOO.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "Un pianeta da distruggere",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7mWwSbY4FWQOBzRbArQmPOFkZSG.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "Il pianeta di ghiaccio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2BxCH5pfNMea4YSsufdf86BIgBS.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "La sonda",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/miC5IiILtnvy9T29EVoqdQOfI8W.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 19,
+      "title": "La principessa Tura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/72Oe9PBj2MRP8MIrfHypARRb10w.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 20,
+      "title": "I Templari dello spazio",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/18vtPUyBtnIjENDKnvMcBorhHi8.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 21,
+      "title": "Rivelazioni",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gE11GNXejq2gE0EudlnavbRbLaq.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 22,
+      "title": "La reliquia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lcm9p2xrc2KWwOL3rlVgRGPzG2.jpg",
+      "runtime": 45
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Risposte a domande mai fatte",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2jJ5qXxlsNBxCyfIVZ4PB7hnZi8.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 2,
+      "title": "Il cittadino Otto",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l0g5hnkClkprXa8c6TOfUTK373C.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Attivare il dispositivo di Tyrant",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/69APK1P0tI9nmStc8AiJO0kNL7D.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 4,
+      "title": "Il doppio o il nulla",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lHFRHJchNEwCTLkJtfxC8a77pBJ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "File D",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jvjuwOnAXlzzeOXMxC03c57btF5.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 6,
+      "title": "Vicino al Vortice",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4JsPcEvLQnlO2lGNXhTuPQ5b6d.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 7,
+      "title": "Il mondo gira tutto intorno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/35iioXjqkRdBcAkhb49QizOJYT8.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 8,
+      "title": "La promessa del soldato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/862S5KA4nUXZXRt6TlF9fkt1Eij.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 9,
+      "title": "Meccanismo della mente",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1jRnWKHgxovwEjx13XY0JkQ9SK9.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 10,
+      "title": "La figlia degenere",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m1xPebEF7isAiYIWysdPd3l2Pr0.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 11,
+      "title": "Un aiuto inaspettato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oDM04T3fsudN924Wkhz6k26zN5n.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "La strategia del ragno",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ozHowV1kLwc9Hyg7qq6FTSAkfEt.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 13,
+      "title": "Una luminosità invisibile",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lmlg522aHVxFL9Gdb3xwkx0L6vA.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 14,
+      "title": "Il muro",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bcfcTbwa1yqcFXsRi7uVtZ9gSpf.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 15,
+      "title": "La paura brucia fino ad incenerire",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Y1Ecusvba54WDi4Yck53woIGq1.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 16,
+      "title": "Persi nel nulla",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8k7cgieWPhPwCxOmVJapua3rVqZ.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 17,
+      "title": "Ambizione pericolosa",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fwdtVAgCIjYCNWKXj9nNJGJ12ja.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 18,
+      "title": "Uno scarto fatale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nYG1HQVkHKBvTkfYVLco7XxBcB2.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 19,
+      "title": "La simmetria dell'imperfezione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lbSOskxM5wuCzIjALAWWlbp9Qtp.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 20,
+      "title": "La voce dell'oscurità",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uYNhoFAEjgb94GhsaaMINrO3x19.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 21,
+      "title": "L'intervallo dissonante - Parte I",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bg4cBkG6eScJz7zv5GrlIr6asfi.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 22,
+      "title": "L'intervallo dissonante - Parte II",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e5Pe0nUq73cd4iqvgccbrLmvrog.jpg",
+      "runtime": 45
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "La porta delle ere - Parte I",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rVrV3BId25fZ9QXt7DxjHaHBc3W.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "La porta delle ere - Parte II",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nn4x8hNMdVMRYb0myKmHCJBpIaW.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 3,
+      "title": "Il feromone della paura",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9x99b0YIaC73hnk9ebC9RJjCTBv.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "La rivolta degli androidi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nQFokEJTihyxpBHH7lQhpYBWmxb.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 5,
+      "title": "La rivelazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Miq4GKVYUjjvjEBsFGDX6aa0Va.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 6,
+      "title": "Il girotondo del tempo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/abgT1NCjSQLMCOhjQewQ1JeHUIl.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 7,
+      "title": "Le chiavi della discordia",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ay9RtvJcOnm29yDeG2Na0PScIO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 8,
+      "title": "Il giorno dell'esodo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iU0Z0q9zrossKj22x5oNrEuHXLT.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 9,
+      "title": "L'eredità degli antichi",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dNHHqM7SNIgc5EyIIpsr5Jfjz6P.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 10,
+      "title": "Lo straniero",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k2w2mEzULyX6sPfrZP4Zm11VCNg.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 11,
+      "title": "Ritorno dal passato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1EUjNALNpDjeVQat177Leut1Z80.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 12,
+      "title": "Orgoglio smisurato",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wKTMMiybVaeazgTTwmdlgTOtu9c.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 13,
+      "title": "L'anello del sole",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p1LGQ5Ykqui7TPOqArO7Aw5THG8.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 14,
+      "title": "Sole di cristallo",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yluaZCEfPcGuIhAbWw1eNK0fMnR.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 15,
+      "title": "Gli opposti dell'attrazione",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s8weF84xL38K2gS0FcW8Ljxatpr.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 16,
+      "title": "Un sole da riparare",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1yqUXFTi27r6yTFr5ozaFgV3Vji.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 17,
+      "title": "Vuoto mentale",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x3ipjPaj6L5YJcZHDvAmUd6kcO.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 18,
+      "title": "La rinascita di Rommie",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mcQJS3igeh4GsaTMbEthZOzd4S7.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 19,
+      "title": "Inganno tecnologico",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/llRBA8OpotXSt71HtMidj7ugfFk.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 20,
+      "title": "La vera trance",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iPudE7ZdmcQRsmusyL3bMh8md9y.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 21,
+      "title": "Il cuore del viaggio - Parte I",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6dNXCvKGAMZzcQjsXO9FK8DAX1s.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 22,
+      "title": "Il cuore del viaggio - Parte II",
+      "overview": "",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ifETWamfTB566mpSk2b3SgY3Lxs.jpg",
+      "runtime": 43
+    }
+  ]
+}

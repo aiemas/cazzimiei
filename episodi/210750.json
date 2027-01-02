@@ -1,0 +1,118 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Mentre il commissario di polizia indaga su un indizio lasciato sul luogo della rapina, le tre componenti della banda del guanto verde trovano un nascondiglio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cjPQ6UcTXbYhiIPoZzIREMlW0sm.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "L'ispettrice Gujska cerca di scoprire a chi può appartenere il tatuaggio. Zuzanna fa amicizia con gli altri residenti e aiuta Josef a preparare il funerale della sorella.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y2CjaxJtpgrIpzvnpBYc62ybkRk.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La banda decide di dare una lezione all'avido impresario di pompe funebri. La polizia rintraccia l'auto usata per la fuga dalle tre sospette.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bA8xyGzYPAs8uxkNPAfa1IJcZBB.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Kinga, Alicja e Zuzanna preparano un colpo in un banco dei pegni per recuperare oggetti rubati. Un testimone fornisce informazioni che possono compromettere la banda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eTJah6GyjRoTSzrHcjWIQ4ZLIac.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Una banda di ladre ruba un meteorite lasciandosi dietro un guanto verde. Kinga, Alicja e Zuzanna decidono di intervenire quando scoprono il piano di Marzena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pAMTfpog4YMQ3TCuJoXo1UdDLGM.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "La banda del guanto verde cerca di smascherare un famoso guaritore che opera truffe ai danni della comunità. La polizia fa un appello al pubblico per informazioni sul caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Qv8HmDL7xdm9l4105scJH8vbet.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Marzena si reca alla stazione di polizia e fa la spia su Kinga, Alicja e Zuzanna. L'ispettrice Gujska invia un agente in incognito a comprare il meteorite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g0t1JH6AjKbmyVqSAq5uAYnqbsz.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Igor si fa avanti nel tentativo di aiutare il commissario. I residenti della casa di riposo lavorano assieme per cercare di sconfiggere Marzena e sventare il suo piano criminoso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jn2C0xZNgIKSOrqheNhM7nzNrri.jpg",
+      "runtime": 32
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Quando la vita del figlio di Zuzanna è minacciata da uno spietato boss mafioso, la banda dei guanti verdi ha un'unica scelta: organizzare un colpo impossibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mf3o8wO73vcaq4Qa8QCTy73Ymlw.jpg",
+      "runtime": 37
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Delusa dal commissario di polizia, Gujska inizia a seguire una pista personale. La banda esegue una ricognizione per il colpo con l'aiuto di Tomek.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a7HFqgYgqIrXyS8m6Qi0ozu2wfk.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "La banda chiede aiuto a un misterioso esperto di demolizioni per infiltrarsi nella galleria d'arte. Marzena stringe un accordo per il proprio rilascio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rY25fmdTcWoqHEnrM7QRMRY3RiL.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Zuzanna e Kinga ignorano le premonizioni di Alicja e catturano il proprietario corrotto di un rifugio per cani. Il nightclub per anziani attira attenzioni indesiderate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1jvZzjujzJa6HMJPkqDDKW79cdP.jpg",
+      "runtime": 36
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Alicja si oppone a Masarz. Dopo un interrogatorio che non porta a nulla, Gujska trama per ingannare il commissario di polizia. Marzena tende una trappola alla banda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gbHKTuNJ4YLxdarh2kW2a5vxkYR.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Tomek riceve un'offerta allettante. Kinga ha un attacco di gelosia. Masarz decide di invitare Alicja a un'uscita stravagante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l65y4YYQyt5jH2dUUUG2tdKc4Fh.jpg",
+      "runtime": 39
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Un volto familiare si presenta al locale. Quando la banda scopre le vere intenzioni di Masarz, è costretta a lanciare il colpo in anticipo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9sBn47wkMPQaSQPE9zTqVnkKyVt.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Kinga, Alicja e Zuzanna cercano di restare in vantaggio su vari gangster, su un'informatrice, sull'intera forza di polizia... e gli uni rispetto agli altri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8qtQqKisG0CjXf4WkmoblShyDV7.jpg",
+      "runtime": 31
+    }
+  ]
+}

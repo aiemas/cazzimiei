@@ -1,0 +1,962 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "I Gallagher",
+      "overview": "Quando Fiona viene scippata della borsa durante una serata in discoteca con la sua amica Veronica, un affascinante sconosciuto di nome Steve le corre in aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1Tc8Frb7FQ7M6PuvTy5y6Ku2okW.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 2,
+      "title": "Frank l'idiota",
+      "overview": "Frank viene colpito violentemente in pieno volto da Eddie, il padre di Karen, furioso per quanto i figli di Frank hanno fatto con sua figlia. A casa, Frank si vendica sul figlio Ian, colpendolo a sua volta in faccia. Steve, che passa gran parte del suo tempo con i Gallagher, non sopporta le violenze del padre verso i figli e, all'insaputa di tutti, lo trasporta sino in territorio canadese mentre è pesantemente ubriaco, lasciandolo lì. La famiglia inizia a cercarlo ovunque, e ha sue tracce solo dopo che Frank viene arrestato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wGtXPVib6ZkryVe4wc7ElerdRjG.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Zia Ginger",
+      "overview": "Una donna dell'Ispettorato generale si presenta dai Gallagher in cerca di zia Ginger, la proprietaria della casa di cui vengono incassati gli assegni d'invalidità a Chicago. I figli di Frank sono convinti che viva in una casa di riposo nel Wisconsin, ma Frank si trova costretto a rivelare loro che la donna è morta dodici anni prima e che lui ne ha seppellito il cadavere in giardino, continuando così ad incassare i suoi assegni mensili.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7dFOY3RDAlSTeEf24OqWoLg4xyh.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Casey Casden",
+      "overview": "Debbie, ancora turbata dall'allontanamento della falsa zia Ginger alla quale si era affezionata, rapisce un bambino di due anni da una festa di compleanno senza che nessuno se ne accorga, per avere qualcuno con cui giocare. La famiglia Gallagher elabora un piano per restituire il bambino ai suoi genitori evitando di essere scoperti dalle pattuglie della polizia che circondano il quartiere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vvLLXyhrt0xXNE9me06bGlzosvP.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 5,
+      "title": "Tre ragazzi",
+      "overview": "Nonostante Fiona, dopo aver scoperto che Kev è già sposato, sia quasi riuscita a far cambiare idea a Veronica instillandole il dubbio sul possibile cambiamento del rapporto perfetto che lei ha con Kev, e V a sua volta abbia convinto Kev, con suo grande sollievo, i due decidono di sposarsi quando la madre di Veronica li informa che un'ingente quanto fantomatica eredità paterna le toccherebbe in caso di nozze. Kev è costretto a questo punto a confessare di essere già sposato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zTEexE8tOgJ9Q5y7bWo4oEPYil2.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 6,
+      "title": "Carl il killer",
+      "overview": "Carl rischia l'espulsione da scuola dopo ripetuti atti di bullismo; potrebbe cavarsela se il padre Frank andasse quantomeno a sentire il problema all'incontro genitori-insegnanti. Ovviamente ciò non avverrà. Frank, dopo aver fatto fallire una truffa assicurativa in cui era implicato, è inseguito da due loschi individui che rivogliono 6000 dollari.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/l9WhEMArKFjRu9bun2ASBvAcxEu.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 7,
+      "title": "Frank Gallagher: marito amorevole, padre devoto",
+      "overview": "Mentre è impegnato nella ricerca disperata dei 6000 dollari Frank riceve l'idea giusta da un barbone: fingersi morto, cosicché i suoi debiti muoiano con lui. Lip e Ian nel frattempo raggirano un camionista in panne e con l'aiuto di Kev e dei vicini gli ripuliscono completamente il camion: tutto il quartiere ha scorte di carne per mesi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pAOwT92JXdJdWRsT8uilqZOTtR8.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 8,
+      "title": "È ora di uccidere la tartaruga",
+      "overview": "Frank dopo l'ennesima sbronza colossale si risveglia in ospedale, dove gli viene proposto di restare sobrio per due settimane, per una ricerca medica, in cambio di 3 000 dollari: ingolosito, accetta la sfida. Debbie si accorge che Steve riceve sospetti messaggi da una certa Candice, e lo comunica a Fiona. Steve se la cava affermando che lavorano insieme, ma in realtà noi scopriremo che Candice è la madre del giovane, che è membro di una famiglia abbiente e fidanzato, una doppia vita finora nascosta ai Gallagher.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vKRqYWkYJnfq8zG1isdVacTCLSR.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 9,
+      "title": "E alla fine qualcuno bussò",
+      "overview": "Debbie s'improvvisa detective e riesce a rintracciare l'indirizzo della misteriosa Candice, la mamma di Steve. Qua si incrocia con il ragazzo, che in realtà si chiama Jimmy, che è costretto a raccontarle tutta la verità, riuscendo però a farle promettere di non dire niente alla sorella in cambio di qualche regalino e della dimostrazione di tenere veramente a Fiona: porta Debbie in una casa che avrebbe comprato per costruire il loro nido d'amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/paqq8EXh8GFdHc0vpPbg9H1VGg8.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 10,
+      "title": "Nonna Gallagher ha avuto un amante",
+      "overview": "Monica si ristabilisce a casa Gallagher e prova a fare la madre con risultati pessimi; i piccoli sono guidati a distanza da Fiona, che ora vive nella casa accanto con Steve. Frank è pronto a firmare l'accordo di rinuncia alla patria potestà che consentirà a Monica di portarsi via Liam in cambio della firma dell'ex moglie sull'assegno di risarcimento per la sua causa vinta, e perciò intima ringhiando a Fiona di non intralciare la partenza di Liam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pn4oSP86rVl8x6IzrlZi5PyeQ0C.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 11,
+      "title": "La cocca di papà",
+      "overview": "Fiona cede alle suppliche di Debbie e accetta di andare al posto di Monica, uscita di scena, all'incontro con le mamme dei suoi compagni di scuola. Qui conosce Jasmine che, presumibilmente attratta da lei, la ricopre di cortesie e gentilezze, arrivando perfino a offrirle un lavoro nell'ufficio del marito. Intanto Frank scopre con sconcerto che gli è stata revocata (giustamente) la pensione d'invalidità e va in cerca di una nuova occupazione pericolosa per inscenare un nuovo incidente lavorativo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aMtDmWFwvS8smsg7b0pGR7FOYMb.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 12,
+      "title": "Padre Frank, pieno di Grazia",
+      "overview": "Lip, che non comprometterà Steve, si addossa ogni colpa del furto, scagionando anche Ian ma ora rischia 5 anni di galera. Tony però, dopo aver convinto Steve ad andarsene per evitare il carcere, cerca di entrare definitivamente nelle grazie di Fiona ottenendo dal suo capo la scarcerazione dei due fratelli in cambio di biglietti gratis per tutto l'anno allo stadio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p5IKpyElBPOmHo9oJMDTKZ3SNAB.jpg",
+      "runtime": 50
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Estate",
+      "overview": "Frank teme che Sheila, ora che è guarita dall'agorafobia, scopra che pessima persona è in realtà e lo cacci di casa, ed egli stesso, ora che è venuto meno il sussidio del marito disperso Eddie, medita di andarsene. Intanto perde una scommessa con un corpulento nero ed è costretto a lasciare il piccolo Liam come ostaggio finché non troverà diecimila dollari per onorarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c5r5JfZYotrIrBtdFuKLgUwnnVg.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 2,
+      "title": "Amori estivi",
+      "overview": "Frank, sempre più preoccupato di essere messo alla porta da Sheila, viene a sapere che una donna del quartiere, che tutti chiamano \"tranne-la-faccia\" a causa della (presunta) avvenenza fisica eccetto il volto, ha pochi mesi di vita per un cuore malandato e una pensione futura da riscuotere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8chEVE1Rr3yIoKp4Z7Av3S4prcS.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Accenderò una candela per te",
+      "overview": "Lip, che vuole aiutare Ian ad entrare a Westpoint, incontra un pezzo grosso della Marina, che gli promette di agevolare il sogno del fratello in cambio dello sviluppo di un progetto in cui il governo spia dati di carte di credito. Frank riesce a convincere la moribonda \"tranne-la-faccia\" a sposarlo, offrendole un anello rubato a Jody, che vuole ammogliarsi con Karen, e promettendole di tenere viva la sua memoria dopo la dipartita. Debbie è sempre più tormentata dal pensiero della morte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eS3I3d0Flo0OtLRwaN0X4cDt0Dz.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Un bel caos",
+      "overview": "Fiona viene stanata fino a casa dalla moglie di Craig, Lucy, decisa a punirla per aver sedotto il marito, che le ha confessato tutto, ma la ragazza riesce a fuggire. Frank si è ristabilito a casa di Sheila, che è ormai guarita dall'agorafobia e presto potrebbe entrare all'Alibi, scoprendo le nefandezze del Gallagher, tra cui l'amplesso con la figlia Karen.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v7EaG4qelxKqCBwNhUvA0t4zNdN.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "La festa del papà",
+      "overview": "Il cadavere del suicida Eddie, il marito di Sheila, riaffiora sul fondo del lago Michigan. La donna nel mentre si è richiusa in casa terrorizzata dopo che pezzi di un aereo precipitato sono caduti nel suo giardino. Malik ed Ethel sono sempre più vicini, ma il ragazzo, fraintendendo una richiesta della fanciulla che voleva aiuto per il vecchio (pedofilo) marito Clyde, lo fa pugnalare in carcere dal padre. Carl affitta la stanza di Frank ad una prostituta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e5QTopt7sZWywDJoiWjBgRoaqB4.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 6,
+      "title": "Posso avere una mamma?",
+      "overview": "Nonna Gallagher, che sta scontando l'ergastolo per spaccio ed esplosione di un laboratorio di metanfetamine, riesce a evadere fingendo una malattia e si reca col figlio Frank a trovare un chirurgo plastico, suo vecchio complice, che le deve 200 000 $. Il medico tergiversa ma Frank, anticipando l'ultimatum imposto della madre, minacciandolo si fa consegnare 75 000 $ che porta alla donna, trattenendone venticinquemila per sé.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/odUaAQWwnCVAs2dObXx2v66GnuP.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 7,
+      "title": "Un profumo per la nonna",
+      "overview": "Mentre l'autunno è ormai alle porte, Jasmine invita Fiona ad una festa sullo yacht del suo ignaro ricco amante. Frank continua a fare lo schiavetto della madre, meditando come liberarsene, mentre Steve irrompe dai Gallagher cercando di spiegare la sua doppia vita a Fiona.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gmNMCrhmu6t8Zlm8ijjdWis14gD.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 8,
+      "title": "Genitori",
+      "overview": "Frank dopo aver scoperto del cancro della madre confida a Sheila di aver sempre aspettato il giorno in cui questa se ne andasse e lo lasciasse libero per sempre. Intanto ricomincia la scuola e Lip che non vuole più andarci viene convinto da Fiona a riprendere gli studi, e questi accetta a patto che anche la sorella prenda il diploma; al momento dell'iscrizione a Lip vengono dati (grazie a un consulente scolastico) le materie più toste, mentre a Fiona è consigliato di fare il test GED; intanto Steve/Jimmy decide di diventare il coach di football della squadra scolastica di Carl.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4pXJjekpa3ccPT3HNbMm952pLqo.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 9,
+      "title": "L'uragano Monica",
+      "overview": "Sull'onda del dolore per la perdita della madre, Frank chiede a Monica di tornare a casa con lui e lei accetta lasciando la sua compagna Bob. Monica si fa in quattro per farsi benvolere dai figli che invece, viste le volte in cui sono stati abbandonati, non si fidano di lei. Frank si introduce più volte in casa di Sheila (di nascosto) per cercare i soldi della madre ormai defunta, dato che il Gallagher è convinto li abbia nascosti in quella casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/solvTKhy5AltH7t12Y0ZtNBj4sI.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 10,
+      "title": "L'occasione di una vita",
+      "overview": "Fiona inizia a pianificare il suo futuro, prendendo lezioni per affrontare il test GED e progettando di studiare a un'università vicina propostale dal maestro del corso GED e di stabilizzarsi lavorativamente nel club nel quale ha lavorato durante l'estate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fjHxfIa9oyJrgQQ0OwTGFn5ktzC.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 11,
+      "title": "Come i padri pellegrini",
+      "overview": "Steve riesce finalmente a riunire Estefania con il suo Marco ma per evitare di cacciarsi ancora nei guai si ritrova ad abbandonare per sempre l'identità di Steve e tornare ad essere una volta per tutte Jimmy. Monica è sempre più preda della sua depressione nonostante i tentativi di Frank di farla reagire e di farsi aiutare a spillare soldi dall'eredità di suo fratello Clayton.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/afLvM6kp1c6ulvXnp8qsCuzBBiv.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 12,
+      "title": "Fiona interrotta",
+      "overview": "Frank va a trovare Monica alla clinica psichiatrica e, nuovamente innamorato, progetta di farla evadere ma una volta attuato il piano attraverso la finestra del bagno, lei scappa nuovamente con un'altra donna che era lì in degenza assieme a lei.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1ZLj3F6XVkWeIXUbzU1I0hykKaw.jpg",
+      "runtime": 56
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "La lunga strada verso casa",
+      "overview": "Jimmy/Steve vive e prepara colazioni per tutti in casa Gallagher. Frank sparito da 137 giorni, si ritrova misteriosamente in Messico, e per ritornare negli Stati Uniti, deve inventarsi qualcosa. intanto Debbie è triste per Frank. Lip e Ian rubano un laser tecnologicamente avanzato, per montarlo su un modulo marziano in miniatura, che useranno in un torneo di macchine radiocomandate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/13msytnxJ7mVH11fDG3IIVtrUUR.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 2,
+      "title": "Il sogno americano",
+      "overview": "Frank cerca di riprendersi il suo letto per poter dormire, con l'aiuto amorevole di Debbie. Però gli occupanti di casa Gallagher, non sono d'accordo. Frank non è riconoscente con Debbie, anche se è stata l'unica in famiglia ad essere contenta per il suo ritorno. Si dovrà però ricredere quando Frank, per cialtroneria, distruggerà la sua ricerca sulla guerra civile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lO4AxV2hSmP4UmVRatUMHoAqOFj.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Una crudele menzogna",
+      "overview": "Hymie ha il suo primo appuntamento con il pediatra, ma Sheila è troppo stanca, visto che passa le notti insonne dovute agli strilli del piccolo che non le dà pace. Così Frank si offre \"volontario\" per portarcelo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vhh8lPblk9pFDyLKEagmDwatfCn.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "L'ultimo campeggio",
+      "overview": "Lip deve accompagnare Mandy nella città vicina per \"recuperare\" la sua sorellastra Molly, per non farla finire in affidamento con i servizi sociali, visto che la madre è appena morta per overdose di metanfetamina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3dJfiSPAQ3ZiWQmT3h8rLIbKlzI.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 5,
+      "title": "I peccati della mia badante",
+      "overview": "Gli operai del Comune devono scavare nel giardino di casa Gallagher per dei lavori alle fognature. Fiona è preoccupata che venga ritrovato il cadavere della zia Ginger, e così allerta Frank. Jimmy non riesce a convincersi che il padre è gay.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3a7gM2RFlCmY4nAOtK13y8VF2sp.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 6,
+      "title": "Reazione a catena",
+      "overview": "Gli assistenti sociali stanno portando via tutti i minori di casa Gallagher. Fiona si chiede chi può essere stato a denunciarli. Frank, intanto, prepara tutta la sua roba in un sacco e, preoccupato per il ritrovamento della zia Ginger, vuole darsela a gambe.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k2q0Cy6T3oEdAw8YQOIPruRKdCD.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 7,
+      "title": "Si torna a casa",
+      "overview": "Mamma Kamala continua a sfruttare i piccoli a lei affidati, costringendoli a produrre collanine e braccialetti in cambio di cibo sotto uno scantinato, dove anche Debbie dovrà contribuire. A casa di Sheila si presenta un ragazzo asiatico con sua madre: dice di essere il padre del piccolo e lo rivuole indietro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x8g7nlsJ3c5BUxFpYgnEGUmXxxD.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 8,
+      "title": "Quando c'è la volontà",
+      "overview": "Il cugino Patrick, a un angolo di strada, commemora la defunta zia Ginger, con in mano le sue ceneri. Intanto i Gallagher cercano di capire come riavere la propria casa. Carol va a casa di Kev e Veronica, tutta \"in tiro\" e con un'ovulazione in corso, pronta per essere \"sottoposta ad una nuova terapia\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mdQ15OwooFxrRo6QltcMQ0PE718.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 9,
+      "title": "I diritti di un cittadino",
+      "overview": "Fiona trova un impiego a termine in un ufficio, per sostituire una certa Maria. L'ambiente è tranquillo e familiare, anche se all'inizio non tutto filerà liscio, a causa di una chiamata personale a Debbie e di una visita al sito sulla circoncisione suggerita da Veronica, ma alla fine Fiona riceverà i complimenti del capo per aver compiuto bene il suo lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/TL9jutgbEyC2viHDkjMqigT8w9.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 10,
+      "title": "La partita di softball",
+      "overview": "Frank si sente oramai parte integrante del Movimento per i Diritti dei Gay. Parla alle assemblee, diverte con termini piccanti, fa aprire i portafogli dei convenuti a delle offerte generose, per le casse del movimento e per la gioia di Abraham Paige. Tutto ciò rende Frank molto felice, data anche l'agiata vita a cui va incontro. Mandy non sopporta il continuo interessamento per Karen da parte di Lip che, preoccupato, va a trovarla in ospedale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/urJKfuxxw1l0eN4ae2wqLC20Uu6.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 11,
+      "title": "Servizio in camera",
+      "overview": "Ian non riesce a non pensare al matrimonio di Mickey con Svetlana. Frank, dopo aver vissuto un breve lasso di vita regolare, dopo una discussione sul treno con un barbone, incontra Carl mentre va scuola e gli confessa che non ha un posto dove dormire.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nZIeauWGypB4zsSRBMXF2luCFMs.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 12,
+      "title": "La sopravvivenza del più forte",
+      "overview": "Frank, mentre si trova in cella con un altro detenuto, Julius, ha un malore. Viene rilasciato essendo troppo malato, e costerebbe troppo curarlo. Ian, in divisa militare, si presenta all'ufficio reclutamento, ormai convinto di arruolarsi nei Marines come servizio attivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w0wK6ky15IN8VhUnOPCiqijTo7r.jpg",
+      "runtime": 56
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "L'amore di un figlio",
+      "overview": "Con Lip al college e Ian militare, tocca ancora una volta a Fiona tenere in piedi da sola quello che resta della sgangherata famiglia Gallagher. E ora non c'è' più neanche Jimmy, sparito nel nulla. Fiona, alla fine, accetta la sua sparizione, tanto piu' che il suo nuovo capo Mike, le fa una corte assidua, alla quale lei non e' indifferente. Durante una retata della polizia in un vecchio caseggiato fatiscente, viene ritrovato Frank, in uno stato di abbrutimento fisico anche peggiore del solito. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kgdpSUYPL1o19r2y3Bq0fbsEfmD.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "La primogenita",
+      "overview": "Frank sta sempre più male, così Carl decide di andare a cercare un fegato per fare il trapianto al padre. Lip al college trova qualche difficoltà, soprattutto perché non ha capito che i suoi modi da bullo dei sobborghi non vanno più bene nell'ambiente universitario. Fiona invece inizia a fare carriera al lavoro, ma non riesce a relazionarsi nel modo giusto con Mike.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Wh3yebMvZ4IhlcwULVtYinvqfC.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "Tale padre, tale figlia",
+      "overview": "Frank, con uno stratagemma, riesce a conoscere e a guadagnarsi la fiducia di Sammi, che non sa di essere sua figlia. A una cena di famiglia a casa dei genitori di Mike, Fiona conosce Robbie, l'affascinante e scapestrato fratello maggiore del suo ragazzo. Lip cerca di barcamenarsi tra lo studio e il lavoro per mantenersi al college. Debbie tenta di fare un passo decisivo con il suo ragazzo, Matty. Carl tenta di rimediare droghe per suo padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z9HtBuiyE6LdkEbrIJlVfa9RyRz.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Il mio regno per un fegato",
+      "overview": "Ora che ha trovato un donatore, Sammi, che non sa di essere sua figlia ed è attratta da lui, Frank è alla ricerca di centocinquantamila dollari per il trapianto di fegato di cui ha un disperato bisogno. Ma l'unico modo per procurarseli è frodare l'assicurazione inscenando un infortunio di una certa gravità. Per questo chiede aiuto a Carl che come sempre, prende molto sul serio il padre e gli procura una frattura alla gamba. Fiona non riesce a uscire dalla strana situazione in cui si è lasciata invischiare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Eh5Yy5cVJRmrnu8MtHwL5Ke5xB.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "La capanna del sudore",
+      "overview": "Fiona riesce finalmente a dire di no a Robbie, ma questo non salva il suo rapporto con Mike perché Robbie gli rivela cosa c'è stato veramente tra lui e la ragazza. Mike, profondamente amareggiato, chiude con Fiona, ma non la licenzia limitandosi a trasferirla in un settore dove non potrà più avere contatti di lavoro con lei. Ian, che si è arruolato usando i documenti di Lip è ora ricercato dalla polizia militare per diserzione e tentato furto di un elicottero. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f0SwEVAKLyb6HKchzVRoaCzt5aH.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 6,
+      "title": "La città di ferro",
+      "overview": "Liam è in ospedale in condizione gravissime per aver ingerito cocaina, e Fiona è stata arrestata. La cauzione per il rilascio è fissata in centomila dollari, e lei sembra condannata a restare in carcere. Ma con un atto di generosità , Mike paga la cauzione chiedendole, però, di sparire dalla sua vita per sempre. Intanto, per fortuna, Liam sembra riprendersi, e tocca a Lip prendersi cura della famiglia. Frank, invece, viene accudito da Sammi. Per finire Sheila decide di raggiungere la tribù dei Menomini. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AffEBlPuLbPFZHkcHMv6n5Ovcnc.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Figlia devota",
+      "overview": "Dopo il tragico incidente che ha messo a rischio la vita di Liam, i rapporti in casa Gallagher sono piuttosto tesi. Lip non perdona a Fiona di essersi lasciata travolgere dalle sue storie personali fino al punto di mettere a repentaglio la vita del fratellino. L'egocentrismo di Frank non rende poi il clima più disteso e Sammi, presa solo dal desiderio di avere un legame con un padre che non ha mai avuto, non è in grado di mediare tra lui e i figli. Kevin pensava di aver risolto i suoi problemi economici, ma due rapinatori lo spogliano di tutto l'incasso dell'attività di prostituzione messa in piedi insieme a Mickey, nel locale sopra il suo bar. ",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3bxqT0V9A9RQQe6Ku4fLmQYONVo.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "Vivere di speranze",
+      "overview": "Fiona inizia la vita in libertà vigilata, ma si trova a casa da sola perché Lip non si fida a lasciarle i fratelli. Torna a casa anche Ian, che ormai fa lo spogliarellista. Carl viene chiamato dalla Preside della scuola, perché picchia in continuazione i compagni. Viene sospeso e dovrà tornare accompagnato da un genitore altrimenti verrà espulso da scuola. La madre di Veronica partorisce il figlio di Kevin, ma dopo il parto si affeziona al bambino, e non vuole più darlo alla figlia e a Kevin.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/upMr3i8T4g3JnJPVybVB2vG5khv.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "Nuove identità",
+      "overview": "Mentre Fiona si sta preparando per uscire di casa, Lip la informa che pagherà con i soldi del college il riscaldamento. Ma Fiona non vuole, sarà lei a trovare i soldi, perché avrà un colloquio di lavoro dopo la firma della libertà vigilata. Mickey vive ancora in casa dei Gallagher e qui riceverà una visita della moglie con il bambino in braccio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2RXMGlksrTzyMjX614Nz39gSve0.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 10,
+      "title": "L'ultima chiacchierata",
+      "overview": "A casa di Robbie c'è un festino da sballo e Fiona se la sta spassando, malgrado la cavigliera elettronica e la libertà vigilata. Sheila è pronta per sposare Frank, per poter adottare i nipoti di Roger Troncochecorre, che vivono senza genitori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A4iv6wenBNSJGgCVwvGGSA1nv5w.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 11,
+      "title": "Emily",
+      "overview": "Fiona è ritornata in carcere. Frank ha subito un nuovo intervento: finalmente ha un fegato nuovo; ha inoltre come nuova vicina di letto Emily, una bambina affetta da cardiomiopatia. Mickey deve andare al battesimo del figlio, ma non vuole che sia presente anche Ian.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tIsO5fI4X16rdgCiJlnhw26pC9Z.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 12,
+      "title": "Vivo",
+      "overview": "Frank si risveglia nel suo letto d'ospedale e, ovviamente, non ricorda di essersi sposato con Sheila. Fiona, in carcere, deve affrontare nuove realtà e conoscenze poco affidabili, tra cui una ragazza che le fa inviti sessuali abbastanza espliciti e le offre pasticche di droga.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lXtEU4g0vMjhwE7Uhf1fwiREBkU.jpg",
+      "runtime": 57
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Il nettare degli Dei",
+      "overview": "Estate. Sheila tiene sotto controllo la salute del marito Frank, somministrandogli i farmaci e controllandogli il peso. Carl cammina con le stampelle, per via di una caviglia slogata sullo skateboard. Anche al college i ragazzi fanno festa. Lip e Amanda lasciano il campus.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6uY06mCfQqQSZG9bZqarne8oiD7.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Io sono il fegato",
+      "overview": "Per Fiona inizia un grande giorno: gli arresti domiciliari sono finiti e, con un cacciavite e una padella, cerca di togliersi la cavigliera elettronica. Lip affronta la sua prima giornata di lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fA0S64RuLClYPd76h254DUsRtnt.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 3,
+      "title": "Il primo ordine",
+      "overview": "La polizia fa una retata nel centro \"massaggi\" di Mickey, arrestando tutte le ragazze, così a Veronica viene l'idea di trasformare l'ex casa in una stazione di pompaggio di latte materno, per poi vendere il latte online.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wdxzOjqYau4XxFlbs8dkoMF81hB.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Una notte da dimenticare",
+      "overview": "Fiona e Gus stanno insieme da una settimana e sembra vadano d'accordo. Lip si è preso una pausa dal cantiere e va a trovare Amanda a Miami. Mickey si è inventato un nuovo losco affare, si fa consegnare a casa valigie mai ritirate all'aeroporto, a nome di altri, per poi rivendere il contenuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5qJoiceVtEmsHTNH1jm4h7X7Hs2.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 5,
+      "title": "Rito di passaggio",
+      "overview": "La roulotte di Sammy è malandata e Frank, dopo lo scoppio della casa di Sheila, ha promesso che le avrebbe comprato una roulotte nuova, ma Sammy presto scoprirà che i soldi sono tutti finiti. Veronica continua a fare la mamma senza troppa convinzione, mentre Kev si rivela padre perfetto e attento al punto di trascurare Veronica che si sente messa da parte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3vi1gqB5x5vUzDY8t3cTVsbVlym.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 6,
+      "title": "Amore folle",
+      "overview": "In strada, davanti al Patsy's Pies, Fiona riempe Jimmy di calci e pugni. Ian guida euforico l'auto di Mickey, verso la Florida, con a bordo Yevgeny, il figlio di Svetlana. Lip, nei panni di assistente, coordina e gestisce l'assegnazione delle stanze alle matricole universitarie.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7TvBNt57KW1uRHd08SeQBEowy0A.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 7,
+      "title": "Ho bisogno di te",
+      "overview": "Fiona confessa a Gus di essere stata con Jimmy la sera prima. Gus non s'infuria, ma chiede di incontrarlo. Ian si risveglia nel letto di un reparto psichiatrico della contea di Cook, disorientato e confuso. A casa Gallagher, Frank è ritornato a casa dall'ospedale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wFtu6111ZwEx9MQP3VDHSjnlGs8.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 8,
+      "title": "Zio Carl",
+      "overview": "Fiona e Lip vanno alla clinica psichiatrica perché Ian deve essere dimesso, con una buona scorta di pillole da prendere tutti i giorni a casa. A Ian viene diagnosticato essere bipolare e psicotico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iLd8IZDYAgCBzjppIbfxVWE07He.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 9,
+      "title": "La prima condanna di Carl",
+      "overview": "Ian si sveglia in preda alle allucinazioni. Fiona gli dice che deve ritornare in clinica, per le medicine che ha smesso di prendere. Al posto di polizia, Carl è in stato di fermo, mentre Sammy confida al suo avvocato che Chuckie è ritardato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6UXc1PZ22Ja8pffXRA81yjq92HO.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 10,
+      "title": "Le regole del quartiere",
+      "overview": "A casa Gallagher, Ian ha ripreso a curarsi con le sue medicine, sotto il controllo di Mickey. Theo Wallace, il marito della professoressa Helene Runyon, intrattiene Lip, mentre prepara la colazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oWqloJFHUQ9Mm7z0uo7XMuAWEfD.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 11,
+      "title": "Distanze incolmabili",
+      "overview": "Lip ed Helene mandano avanti la loro relazione sessuale, mentre il marito di quest'ultima sa tutto, anzi lo accetta. La famiglia Gallagher va a trovare Ian alla base militare, dove è accusato di diserzione, furto e falsificazione di un documento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zjiqebJC0DspA39WHECWyZHuRGg.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 12,
+      "title": "La felicità è sopravvalutata",
+      "overview": "Fiona e Gus fanno l'amore dopo cinque settimane di lontananza. Anche Lip e Helene hanno un rapporto, mentre il marito guarda impassibile. Frank e Bianca vivono alla giornata, sulle spiagge del Costa Rica. Monica porta Ian in una radura all'interno di una boscaglia, con tanto di roulotte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/23c0rN3hsRmjgxogFjP2IcQkiFi.jpg",
+      "runtime": 58
+    }
+  ],
+  "6": [
+    {
+      "episode_number": 1,
+      "title": "Amore oltre la morte?",
+      "overview": "Frank si chiede perché l'amata Bianca Samson gli sia stata portata via, quindi inizia a confessarsi e andare in chiesa ripetutamente, per poi cercare risposte in tutte le religioni esistenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1aPVtgckjoC1NO83bCiDSYnh7iO.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 2,
+      "title": "La ricaduta",
+      "overview": "Debbie è ancora convinta di voler tenere il bambino, ma vedendo Fiona contraria decide di dimostrarle che sarebbe in grado di prendersene cura frequetnadno la scuola facendo finta che un sacchetto di farina sia sua figlia, Desiree.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bJHtkc5z6SbpcYxH4CKr8eHbInK.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "La parola con la F",
+      "overview": "Debbie riceve il supporto per la sua gravidanza da una persona inaspettata: Frank, che è molto eccitato dalla possibilità di diventare nonno. Debbie ha sparso la voce che Fiona è incinta e organizza una riunione di famiglia per convincerla a tenere il bambino, ma Fiona non sembra minimamente toccata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/upbdXfvDISczDNeN2OMQB91zJaW.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Sfratto",
+      "overview": "Patrick manda all'asta la casa dei Gallagher, quindi Fiona cerca di racimolare i soldi necessari per comprarla,: su suggerimento di Sean decide di farsi fare un prestito dalla banca, ma ha bisogno di 3500$ come anticipo, che Carl si propone prontamente di offrire, ma Fiona è contraria.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mdAiPada2gHV6IdUDWXVucQ022D.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 5,
+      "title": "Rifugiati",
+      "overview": "Il rapporto tra Lip ed Helene ha un risvolto negativo: Amanda, l'ex di Lip, gli chiede di entrare nel dormitorio per fotografare il nudo che aveva dipinto nella parete ma quando senta squillare il telefono di Lip decide che vuole vendicarsi e pubblica una vecchia foto di Helene nuda nel letto di Lip.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cBCIzkfvNiRixyPPCHWTt8OtJ3c.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "A mali estremi",
+      "overview": "Fiona scopre che per riavere la casa dei Gallagher ha bisogno della firma di Gus, che per legge è ancora suo marito. Organizza quindi un incontro col marito, prima all'Alibi e poi al Patsy's. Gus mostra tutto il rancore che prova per Fiona, per questo motivo non firma i documenti e vi sparge sopra una tazza di caffè, impedendo così a Fiona di comprare la casa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lqyf3Qds2KvPTOtwlMs6NVn0Fjg.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 7,
+      "title": "Il ragazzo di casa",
+      "overview": "Dopo aver ricomprato la casa, Carl la trasforma radicalmente, impostando impianti stereo e arrivando addirittura a collegare i due piani attraverso uno scivolo. Frank mette in atto alcune strategie per fare in modo che Queenie non se ne vada di nuovo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nhFIYJS22FFqNbgdJcK9BIQxjpS.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 8,
+      "title": "Abitudini pericolose",
+      "overview": "Lip sperimenta una crisi sessuale: non riesce infatti ad eccitarsi sessualmente. Inizialmente dopo averne parlato col suo professore smette di bere liquore ma vede che non ha effetto. Successivamente torna a casa dove incontra Queenie e dopo un confronto tra rimedi olistici e scientifici lei comincia a fargli un massaggio ai piedi, e con stupore di Lip arriva a capire della sua crisi amorosa con Hélène del problema sessuale, tanto che arriva ad avere un'erezione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4Ed9PBac4zbhQJq1y4sQZmiLg6q.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 9,
+      "title": "L'anello mancante",
+      "overview": "Frank è inseguito dai venditori di cocaina, ma vedendo che Debbie sta partendo con Queenie e Chuck per il suo campo si unisce a loro. Arrivato lì, tuttavia, scopre che Debbie ha una tenda tutta sua, mentre lui deve condividere Queenie con altri signori in rapporti sessuali a quattro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jujxXGuS15f8PvjH1Klbo8iczKs.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 10,
+      "title": "Il paradiso perduto",
+      "overview": "Debbie e Frank sono ancora al campo di Queenie: Frank se la sta passando, tra rapporti sessuali e lotta greco-romana immerso nel fango; Debbie invece è prossima al parto e viene trasferita nella tenda della nascita, ma non è convinta dalla signora che dovrebbe aiutarla a partorire, in quanto è vecchia, non pratica da molto e ha strumenti antiquati in pessime condizioni igieniche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rf7bztr7ozagFDpqctwAW0tFaVh.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Non dormire più",
+      "overview": "I Gallagher fanno fatica a dormire per il fatto che Frances urla tutta notte. Debbie va a scuola con lei, ma le dicono che non può frequentare le lezioni e deve studiare a casa. Mentre sta studiando però, a casa della mancanza di sonno, lascia cadere la bambina sul pavimento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4LonXDzBASKjXw5Kes2QV5G2UP8.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 12,
+      "title": "La famiglia nonostante i Gallagher",
+      "overview": "Frank, dopo la lotta con Sean, si introduce in casa furtivamente e si vendica. Torna poi da Bruno, il \"killer\" a cui aveva chiesto di uccidere Sean, ma scopre di essere stato truffato. Compra quindi una pistola per uccidere Sean, ma le occasioni gli sfuggono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x2BRGDXpLnckl0PlNkDtvEnBaMU.jpg",
+      "runtime": 56
+    }
+  ],
+  "7": [
+    {
+      "episode_number": 1,
+      "title": "Non si uccide la verità",
+      "overview": "Al ventinovesimo giorno di coma, Frank si risveglia in ospedale dopo essere stato trovato nel lago Michigan. Fiona continua a lavorare da Patsy's Pies in qualità di manager, pur iniziando a trovare alcune difficoltà dopo la partenza improvvisa di Sean.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A7Ke64M9UCu7X13b4F8NzHmx4qi.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Liberazione",
+      "overview": "Fiona informa Chad, il proprietario del Patsy's Pies, circa il suo desiderio di dimettersi dal posto di lavoro e di ritornare a fare la cameriera, anche se la donna viene informata sullo stato finanziario del ristorante e, per questo motivo, Chad le consiglia di assumere un nuovo staff personale; licenzia le cameriere attuali e ingaggia tre giovani donne, una delle quali stringe subito amicizia con Fiona e la spinge ad avere degli appuntamenti di sesso occasionale con degli uomini, attraverso l'app di incontri Tinder.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mDOM44lFoa80ZjqvwvGQNJE3uQA.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "I nuovi Gallagher",
+      "overview": "Kev, V, e Svetlana iniziano il loro servizio di pulizia in topless e affrontano l'arrivo improvviso del padre di Svetlana, direttamente dalla Russia. Una giornata di caos porta Fiona a dare al resto della famiglia Gallagher un ultimatum informandoli che è arrivata l'ora di prendersi cura di se stessi quando lei non sarà a casa per via dei turni speciali che dovrà svolgere da Patsy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5awa29I3fv0YEKfGuqYFWk4ymBn.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "La festa",
+      "overview": "Frank si preoccupa che lui e la sua nuova famiglia perderanno la loro casa per il ricovero per i senzatetto, per cui ha in programma un po' di buona volontà per il quartiere. Fiona ha in cantiere nuovi affari per il suo locale lanciando una festa notturna e mantenendo, di conseguenza, il locale aperto per 24 ore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pNnqjDSwpa4SQoJaNrA0RxdCDOY.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "La strada verso la ricchezza",
+      "overview": "Attraverso la sua ritrovata \"indipendenza\" e la mancanza di apprezzamento dalla direzione superiore, Fiona considera di investire in una lavanderia locale. Ian affronta Fiona sul suo nuovo spirito di \"indipendenza\", e si occupa dei suoi sentimenti - abbastanza travagliati e molto confusi - verso Trevor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mLF6V1SVdfcISLvqqKBaGmGlGL4.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 6,
+      "title": "Le sfide dei Gallagher",
+      "overview": "Fiona decide di investire tutta se stessa nella lavanderia di Etta. Lip gioca con il suo schema di filo di frode e si occupa di sentimenti che prova verso Sierra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s6qaHuBuHHGy5kNAHOXounKJ2Lu.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 7,
+      "title": "Non avrai mai un pollo in tutta la tua vita",
+      "overview": "Fiona si rende conto che la lavanderia è un impegno serio, anche perché Etta ha trascurato tutti i problemi della sua impresa, durante gli anni. Debbie lascia la scuola conseguendo l'IGH con successo e senza fatica, per poi partecipare ad un corso per genitori migliori, ma comunque rimane ansiosa per l'arrivo dell'ispettore sociale, il quale, a detta di Neal, non riscontra alcun problema.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ghkRyhOIal9dH9ELbGfn4deC5Iz.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 8,
+      "title": "Mi hai venduto la lavanderia, ricordi?",
+      "overview": "Fiona si adopera per ristrutturare la lavanderia che ha comprato da Etta. Intanto Etta, affetta da demenza senile, spende tutti i soldi guadagnati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kJkVZAM5LPXfYUZylyKc7KYgVIG.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 9,
+      "title": "Come un uragano",
+      "overview": "Monica vuole aiutare Debbie a riprendersi Franny, mentre Lip cerca di nascondere la sua ricaduta. Intanto la lavanderia riceve una recensione negativa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9OleLwXoYcdg7qUMhrq2846SNvy.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 10,
+      "title": "Discesa all'inferno",
+      "overview": "Fiona apprende dei costi di ristrutturazione e di riparazione della lavanderia e pensa seriamente a vedere tutto. Ian viene a sapere che Mickey potrebbe essere evaso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3svhJGDXQlr7YufF6HPKWIFoYWc.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 11,
+      "title": "Per sempre felici e contenti",
+      "overview": "Frank e Monica fanno una proposta interessante ai ragazzi mentre Fiona vede una nuova opportunità di business; Lip cerca finalmente di mantenere la sua sobrietà sotto controllo quando è sotto pressione per i problemi di Debbie. Ian e Mickey giocano a Thelma e Louise.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fqwIfpYgzLhtUD2kJ9Oi0q8lnzR.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 12,
+      "title": "L'eredità di Monica",
+      "overview": "La famiglia Gallagher si riunisce in occasione del funerale di Monica, occasione per i figli di fare i conti con una madre assente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/utRbGtSmmsF49U80wQvsdt1LLKa.jpg",
+      "runtime": 60
+    }
+  ],
+  "8": [
+    {
+      "episode_number": 1,
+      "title": "Ti porgo le mie scuse",
+      "overview": "Frank torna dal monastero dopo aver superato il lutto della sua amata moglie e decide di chiedere scusa a tutti coloro a cui ha fatto del male.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7HGoqjNuUbjpLyhM2xJSt4JPTa3.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "A mali estremi",
+      "overview": "Fiona è alle prese con lo sfratto di un condomino. Intanto, Frank trova lavoro, mentre Lip cerca di sabotare la relazione di Sierra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aHZvRADDD10dc7DPF2QLjmAx0SK.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Il nuovo Frank",
+      "overview": "Mentre Kevin scopre un segreto scioccante sul suo passato, i Gallagher devono soddisfare la richiesta di Eric per la metanfetamina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9R4rXTD3ZOvIq4D6qsg8HFvPPYe.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 4,
+      "title": "Rimettersi in riga",
+      "overview": "Mentre Carl si mette sulle tracce di un ladro che irrompe nelle case dell'isolato, Kevin incontra la sua famiglia biologica. Altrove, Fiona non accetta le scuse di Sean.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lTGqnWnuEHfziFMbim43M5qX1nz.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 5,
+      "title": "Fifty-fifty",
+      "overview": "Mentre Fiona rpova a migliorare l'immagine del quartiere, Ian affianca Trevor nella ricerca dei fondi necessari per un nuovo Centro Accoglienza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1BRhJYxxLQGIpNdW4BYBFAzeKec.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 6,
+      "title": "L'impiegato del mese",
+      "overview": "Frank è eccitato all'idea di avere una carta di credito e di essere considerato un lavoratore affidabile. Intanto, Debbie va alla ricerca della \"pillola del giorno dopo\".",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9mntMvrZmRUHzghiNEmx4fLVLNC.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 7,
+      "title": "Occupiamo Fiona",
+      "overview": "Mentre Fiona e Ian tornano a litigare aspramente, Lip fa di tutto per evitare che il professor Youens finisca in prigione a vita. Frank, intanto, cerca un nuovo lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fMOQTEiSXuAmq7b2ehExwv5N7fM.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 8,
+      "title": "La navetta espresso per il nord",
+      "overview": "Frank, con l'aiuto di Liam, mette su un'impresa di import export. In realtà accompagna in Canada poveri musulmani entrati clandestinamente negli Stati Uniti!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6t55FkYbeiUB1hu6tvSV5YpAwAq.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 9,
+      "title": "I fuggitivi",
+      "overview": "Mentre Fiona cerca di trovare punti di contatto con gli amici di Ford, Carl prova a dimostrare il suo amore a Kassidi. Intanto gli affari di Frank subiscono una brusca frenata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c7zXFIITEY1XWG62Fyqp99Zecxp.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 10,
+      "title": "Aiuta il prossimo",
+      "overview": "Frank cerca di sfruttare la fama di Ian nella comunità LGBT per fare soldi. Nel frattempo, Lip rivaluta il suo rapporto col Professor Youens.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jo66AE5czB1Xe2zSngdY0VNLd9P.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 11,
+      "title": "Il piano pensionistico",
+      "overview": "Frank scopre che non sarà facile avere una pensione dignitosa. Debbie, intanto, è alle prese con il sistema sanitario.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2XJBXH7UvyppBzwH1O7iLZYT3Lp.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 12,
+      "title": "Come un sonnambulo",
+      "overview": "Fiona pensa che l'unica soluzione che le è rimasta sia vendere il suo palazzo prima della sentenza e lasciare la città. Frank, intanto, organizza una rapina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6vpLYKMumafDbRLIPe66trffWRi.jpg",
+      "runtime": 57
+    }
+  ],
+  "9": [
+    {
+      "episode_number": 1,
+      "title": "Il prezzo per essere un Gallagher",
+      "overview": "Fiona cerca d'ipotecare la sua casa per pagare la cauzione a Ian. Intanto Debbie combatte contro le discriminazioni di genere nel posto di lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nmNklhNeVN5VsLiWlU0ojpzpReY.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Frank salva il paese",
+      "overview": "Debbie, nella battaglia contro le disparità salariali, riceve una sorpresa. Intanto Fiona dice a Ford che si rivolgerà ad uno spietato agente immobiliare, Max Whitford.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vvVMCYuQgMBZzbo1smEUKPebbXb.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Il candidato",
+      "overview": "Frank, come responsabile della campagna elettorale di Mo White, si dà molto da fare nel quartiere per ricevere più donazioni possibili. Intanto Fiona sta per concludere l'affare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hbkjOOF3tCjzpEJkQv2QGZmT6aR.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 4,
+      "title": "Prima i bianchi",
+      "overview": "Frank sostiene la candidatura di Mo White, un suprematista. Fiona, invece, sostiene Ruiz, uno spregiudicato uomo d'affari. Intanto Lip sta pensando di tenere la piccola Xan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3kEYDnWF2cvLGwzwJObK6ioPxoF.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Un rosso dai capelli neri",
+      "overview": "Cacciato dalla campagna di Mo White, Frank deve affrontare la sua impotenza. Ian deve decidere se dichiararsi mentalmente instabile o difendere le sue posizioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7FehmekHQ9bMdylwkWpjUz5i28e.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 6,
+      "title": "Ammettilo, sei bellissima",
+      "overview": "Quando scopre che Ford ha una moglie e un figlio, Fiona, disperata, si schianta contro un'auto. Nel frattempo, Ian si prepara ad entrare in prigione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ezD5eIwCyLy5vSrscsAOYt30cbp.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 7,
+      "title": "Giù come il titanic",
+      "overview": "Le bambine stanno crescendo e Kevin vorrebbe un altro figlio, ma Veronica è contraria. Intanto la fatica fatta da Fiona per migliorare la sua condizione sociale va in fumo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dQ9i7gW43GvOw0xiKNIfGgOZICv.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 8,
+      "title": "La mela non cade lontano dall'alibi",
+      "overview": "Carl e Kelly danno in noleggio monopattini elettrici non di loro proprietà. Fiona scopre che il palazzo che è stata costretta a vendere verrà abbattuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n7yjk9Z6PibgGZvaJsjHtzEEzLS.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 9,
+      "title": "Il quadro dei desideri",
+      "overview": "Fiona, sempre più verso l'alcolismo, fa una scenata a Ford in mezzo al locale. Frank riceve da Ingrid la notizia di essere in dolce attesa... di sei embrioni fecondati!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9NDmPewdSsxgkxLYvwL6KMZmDJ6.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 10,
+      "title": "Diverse sfumature di marrone",
+      "overview": "Debbie deve far quadrare i conti di Casa Gallagher e tutti si devono ingegnare per contribuire alle spese. Frank si rende conto che Mikey O. è un vero barbone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5NlB6TFCaH3CgxxDNThARIJHWNl.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 11,
+      "title": "La gara del barbone",
+      "overview": "Fiona è sempre ubriaca anche in pieno giorno. Intanto Frank sta per vincere la gara del Barbone Loco, ma all'ultimo perde, così come Ingrid con tutti e sei gli embrioni...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k38ivcJDVazLKWrHxy2SRzp8MPY.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 12,
+      "title": "Saprai di aver toccato il fondo quando l'avrai toccato",
+      "overview": "Lip butta Fiona fuori di casa. Un improvviso blackout elettrico crea problemi in città. Ma Frank ne approfitta per ricavarci dei soldi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3zgfIfx5EOHNgGh14jCGGbGo0gF.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 13,
+      "title": "Persa",
+      "overview": "Le quotidiane vicende dei sei fratelli, figli di un mediocre impiegato dedito alla bottiglia. Fiona vende appartamenti, mentre Frank torna dal monastero. Anche Debbie ottiene un nuovo lavoro...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lcuO7bi4jksEEl2noMqraXHMQBa.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 14,
+      "title": "Una seconda chanche",
+      "overview": "Le quotidiane vicende dei sei fratelli, figli di un mediocre impiegato dedito alla bottiglia. Fiona vende appartamenti, mentre Frank torna dal monastero. Anche Debbie ottiene un nuovo lavoro...",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fMz0ktcE6ONB6gb1qP65yIepwQ8.jpg",
+      "runtime": 56
+    }
+  ],
+  "10": [
+    {
+      "episode_number": 1,
+      "title": "Noi pochi fortunati, noi banda di Gallagher",
+      "overview": "Frank approfitta del suo infortunio e Debbie escogita una truffa tutta sua. Lip e Tami ricevono una sorpresa. Carl fa rientro a casa dall'accademia militare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aQ8jvT4wKqR91j9pAu6MPAXDTdK.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 2,
+      "title": "Dormi bene mio principe, perché domani diventerai re",
+      "overview": "Messo sotto pressione da Debbie, Frank ha intenzione di fare soldi per mantenere il suo posto in famiglia, ma Mikey ha dei piani più grandi per lui.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vM4AvDHpJ1q26DYOcXzmirSR6Te.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 3,
+      "title": "Quale America?",
+      "overview": "Mentre Liam comincia a conoscere i membri della sua famiglia ritrovata, le pressioni da genitore gravano su Lip. Intanto, Ian e Mickey prendono una decisione sul loro futuro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8WrKxPB6G0qIIossFXzCCoVg1P.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 4,
+      "title": "Un piccolo Gallagher può fare miracoli",
+      "overview": "Frank e Mikey partono per una giornata piena d'avventura in città, all'inseguimento dei sogni di Mikey. Intanto Carl ottiene più di quel che ha contrattato quando decide di aiutare Anne.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f7ckvPxCZglSNMCGKSY0lXJ53Uf.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 5,
+      "title": "Sparky",
+      "overview": "Al rientro di Tami, Lip fatica a cedere il controllo. La lotta di Debbie per gli alimenti si aggrava; Carl giocherella con i suoi interessi romantici. Ian torna a casa in libertà vigilata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q6kpw6nauYZdtYx5RY6ko7euYd6.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 6,
+      "title": "Adios gringos",
+      "overview": "Messa in un angolo dalla battaglia per il beneficio di morte di Derek, Debbie lotta per proteggere Franny da Pepa. Intanto, una figura del passato di Kev gli fa rivalutare la sua infanzia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mFHoR88ymYpTSgH4KCROBOJOEhN.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Il cittadino Carl",
+      "overview": "Mentre Carl fa il suo dovere civico, Ian e Micky vengono coinvolti in una rischiosa truffa per Paula. Kev e V si infiltrano per cercare nuovi clienti, ma una tragedia si abbatte sull'Alibi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fb4Y75scYCKM5DtsYq6lMyUx1Bx.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 8,
+      "title": "Debbie potrebbe fare la prostituta",
+      "overview": "Debbie valuta pro e contro di un nuovo percorso professionale; Frank scopre la verità sulla situazione abitativa di Faye. Lip e Tami sono in disaccordo su chi deve prendersi cura di Fred.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aESuxsoSiNLEhlnOc0PqIC1UxYJ.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 9,
+      "title": "O capitano! Mio capitano!",
+      "overview": "Ian fatica a riallacciare i rapporti con Mickey dopo il loro litigio. Frank torna indietro nel tempo per svelare il rapporto che lo lega a Faye.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7P5EOoo3hQI8srKskhiPe75ixjV.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 10,
+      "title": "Ora lasciamo l'Illinois",
+      "overview": "Intanto un incidente nella famiglia Tamietti regala a Lip e a Tami una nuova opportunità. Il tradimento di Faye porta Frank davanti a un giudice.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8zVszM02ljBoWaHi8pn12PwhrQp.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 11,
+      "title": "Location, location, location",
+      "overview": "Mentre Frank trova un posto comodo dove vivere, Lip ha dei ripensamenti quando Tami porta avanti un piano per il loro futuro. Ian, invece, scopre un nuovo lato di Mickey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7xxZ8jAiP0JIGwPTfnMCiQDzbWo.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Gallavich",
+      "overview": "Nel finale di stagione, Debbie volta pagina in amore, la nuova attività di Kev decolla e Lip cerca di convincere Tami a rimanere a Chicago mentre Frank è fuori dai Gallagher.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zc8Y53h0L4uv4aG9jcXobcjfKJz.jpg",
+      "runtime": 58
+    }
+  ],
+  "11": [
+    {
+      "episode_number": 1,
+      "title": "Questa è Chicago!",
+      "overview": "Frank fa fare un giro turistico e storico di Chicago a un giovane dottorando in cinema, aprendogli gli occhi su come i Gallagher abbiano fatto la storia della città",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cwhAOKuyo2gAoTGEShMpwT5sMFr.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Va' a casa, Gentrifer!",
+      "overview": "Debbie organizza la festa di compleanno per sua figlia. Visto che lei ha sempre sognato una festa a tema \"Principessa\", ne organizza una fantastica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gRWL8khdyoonhyQ2tHRiaZgPJoy.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Frances Francis Franny Frank",
+      "overview": "Tutti i Gallagher sono impegnati e nessuno si ricorda di accompagnare a scuola la piccola Franny. Perciò tocca a Frank.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4fDedxEpHAjy3bELKvEYiLJRcP.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Fuori dal mio quartiere",
+      "overview": "I Milkovich traslocano accanto a casa dei Gallagher e Frank cerca di escogitare un modo per cacciarli dal quartiere con l'aiuto di Kev e Liam.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/G9Mox2AzfJqGtwkTcBlOUtg8cG.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Massacro",
+      "overview": "Ian e Mickey incontrano alcune difficoltà quando si sparge la voce della loro attività e vengono rapinati proprio da un cugino di Mickey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gCb9Hxoyu9zj6NCb3mv4NLHAJNH.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 6,
+      "title": "Non andartene docile in quella buona… eh, fanculo",
+      "overview": "Liam è squassato dai sensi di colpa per aver reso invalido Terry e cerca disperatamente qualcuno che possa aiutarlo",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qEMEEh02CmpRHMH3fr275BzMbjP.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 7,
+      "title": "Due davanti a un bar di motociclisti e una nel lago",
+      "overview": "I fratelli Gallagher devono votare se vendere la casa. Lip vuole spingerli a vendere, mentre Debby vuole convincerli a non farlo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r78n7yGL4gtUXQCrxBit3cXXgmN.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 8,
+      "title": "Cancellato",
+      "overview": "Frank, cercando di salvare la memoria storica di Chicago, fa a gara con Liam nel concorso per attribuire alla scuola media del ragazzo un nuovo nome.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yOyiDxrsXeUN9nm3a65dv00g5Fx.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 9,
+      "title": "Sopravvissuti",
+      "overview": "Mentre Veronica è a Louisville per convincere la madre a tornare a Chicago, Kevin scopre che non è molto semplice gestire sia il lavoro che due bambine scatenate.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7fmKgn8ThYacpHaTnFmLjsc3xRB.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 10,
+      "title": "NR (Non Rianimare)",
+      "overview": "Lip cerca di riparare la vecchia casa per poterla vendere, ma emergono sempre molti problemi. Debbie cerca una nuova casa per lei e per sua figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cliNZdn3CePQ6WciHQ1sMIe5222.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 11,
+      "title": "La donna volubile non ne può più",
+      "overview": "Mickey si sente fuori posto nel quartiere borghese del West Side e questo rischia di minare i rapporti con Ian, che vuole lasciarsi il passato alle spalle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7YgDtheF1j8PR57476D4wH0TdW2.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 12,
+      "title": "Padre Frank pieno di grazia",
+      "overview": "Frank si riprende inaspettatamente, e in stato confusionale vaga per il Southside finendo in una chiesa, perso nei ricordi a causa della demenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tGp0pGTCLcQI6IJPVWSf4AFvpId.jpg",
+      "runtime": 59
+    }
+  ]
+}

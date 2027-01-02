@@ -1,0 +1,81 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il detective Hansaem sospetta di Ena, che non riesce a ricordare niente dell'omicidio dello zio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/izoGxPK2MyVYqDwmdCLqUJjEVr6.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Un pezzo di puzzle giunge il giorno di un altro omicidio, e per Hansaem non è una coincidenza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lymzLbpYXsNm57WzK7bXCZWIS6K.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Ena e Hansaem lavorano insieme per cercare di risolvere un caso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fECF49nWcRxZJtVjxZXdIO5gspO.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Emerge un primo sospettato, ma le cose non sono come sembrano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qyLtVcYgVJfyp0x1gmydCZmhCbU.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Arriva un altro pezzo del puzzle e si verifica un nuovo omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/91uFs7kxAonwsenW7p6qanJTLd2.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Vengono svelati i disegni sui pezzi del puzzle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gqOFOzM2ezDC4VaYcUDU8EG3Td1.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 7,
+      "title": "Episodio 7",
+      "overview": "Hansaem fa una scoperta sconvolgente e non sa più di chi fidarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4qNAArHSsRG9zdKwYpDWLcdRu6f.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 8,
+      "title": "Episodio 8",
+      "overview": "Le indagini si intensificano, iniziano a emergere nuovi sospettati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/89E4QZGyvD2Qdu6FLxUAKFIu6KT.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "Una persona inaspettata viene arrestata, sconvolgendo tutti i coinvolti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5fwCYOtoH5rxsDz5UYlUANlfEJL.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "Viene alla luce una sorprendente verità dietro gli omicidi seriali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/11zcAl0mrAMOgZdoT135WVCMxoX.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "Arriva l'ultimo pezzo del puzzle: la squadra riuscirà a catturare in tempo l'assassino?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sNSM6F7WRHoSaPM3S0o8CislurI.jpg",
+      "runtime": 50
+    }
+  ]
+}

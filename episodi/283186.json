@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il Presidente",
+      "overview": "Kevin Costner esplora le vaste aree selvagge del Parco Nazionale dello Yosemite, immergendosi nell'incredibile storia del campeggio di tre giorni di Teddy Roosevelt - nel bel mezzo di una violenta tempesta di neve - che cambiò l'America per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/alzjo6g8YouZlwtbYjDqaDEeWdO.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Il Naturalista",
+      "overview": "Kevin Costner esplora la natura selvaggia del Parco Nazionale dello Yosemite, ripercorrendo la storia del campeggio di Roosevelt durante una violenta tempesta di neve che cambiò l'America. Temperature di 40 gradi sotto zero.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aKNIjwznnFVD2cSPK2l15ahI5Dh.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 3,
+      "title": "La Guerra",
+      "overview": "Un tempo, i fiumi dello Yosemite si tingevano del rosso del sangue, mentre il fragore degli spari echeggiava tra le pareti del canyon. Nell'episodio conclusivo, Costner si immerge nella leggendaria storia della battaglia per lo Yosemite.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oRAz7CUXNRzUNIur9CVHvGmrCoa.jpg",
+      "runtime": 49
+    }
+  ]
+}

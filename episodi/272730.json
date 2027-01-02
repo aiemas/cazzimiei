@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "DOUGLAS",
+      "overview": "Douglas assiste a una sepoltura traumatica che lo spinge a voler onorare il defunto e a organizzare un'improbabile rapina con i suoi amici.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kXUIhz1plPCZ2qkdyFwzIyFSOln.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "SETE",
+      "overview": "Nel giorno del suo compleanno, Sete guida una rapina in una fabbrica di cioccolato, gestisce relazioni complesse e pianifica il suo futuro tra le crescenti tensioni di Candelária.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6OoskWDGPok6Fz2lYzE2GfJMsKv.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 3,
+      "title": "PIPOCA",
+      "overview": "Pipoca sfrutta un matrimonio di alto profilo per ritrovare sua madre. Nel frattempo sale la tensione quando la polizia circonda la chiesa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6sLNBrtpxYg2wROcW5AqiRHKlIu.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "JESUS",
+      "overview": "Jesus aiuta un amico e trama vendetta contro un vecchio nemico. Il conflitto si acuisce quando tenta l'impossibile per amore durante un matrimonio sfarzoso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q1VIkJH6DbgKtE9c8zhXytHwmrg.jpg",
+      "runtime": 51
+    }
+  ]
+}

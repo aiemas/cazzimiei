@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Il nuovo acquisto Erling Haaland si unisce al Manchester City e illumina la stagione 2022-23 con le sue prodezze da gol.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eMGBDkV7Acj1j7zU7zkWcJ2otkG.jpg",
+      "runtime": 42
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Una vittoria nel primo derby di Manchester della stagione contrappone i Blues ai rivali dell'Arsenal in un'entusiasmante corsa al titolo della Premier League.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3D59jHiXgft4CkeQfP6u6t9wA0b.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Il manager Pep Guardiola aumenta la pressione dopo che il City ha subito una sconfitta contro il Southampton, uscendo dalla EFL Cup.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ydko8KyRw3fLg1ibbvAGWJmwoms.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "I Blues si avvicinano alla vittoria del triplete avanzando ai quarti di finale della UEFA Champions League e della FA Cup.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p0jXl56Ie7c6Ncad9zfhdmV9f3F.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Dopo aver strappato il titolo all'Arsenal e aver vinto la prima finale del derby di Manchester, il City si assicura la Premier League e la FA Cup.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gfpY01p4KyzqmG9aeZoHFgDrnvk.jpg",
+      "runtime": 46
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "I Blues arrivano a Istanbul per affrontare l'Inter in una combattuta finale di UEFA Champions League e conquistare il triplete continentale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lSuXkK2mFqMcFNg63jjk5LmsL41.jpg",
+      "runtime": 49
+    }
+  ]
+}

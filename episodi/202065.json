@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Un poliziotto vecchia scuola",
+      "overview": "Per risolvere i suoi casi il poliziotto in motocicletta Eirik Jensen segue metodi poco ortodossi e si imbatte nel narcotrafficante Gjermund Cappelen.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aeHdetG8cept4Mu621EeTwOSzlT.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "L'operazione Silent",
+      "overview": "Sfruttare Cappelen come informatore ripaga in qualche modo Jensen, ma le ripercussioni devastanti non mancano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rDRxPGIUtwxodhbOvqEBposwArQ.jpg",
+      "runtime": 44
+    },
+    {
+      "episode_number": 3,
+      "title": "Il collegamento",
+      "overview": "Ormai screditato, il poliziotto Eirik Jensen finisce sotto processo per corruzione e per aver aiutato Gjermund Cappelen nel traffico di stupefacenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/euqbfc8leJ9fKvpRmf5gIEO8qHD.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 4,
+      "title": "La colpa",
+      "overview": "Dopo un verdetto sconvolgente, la fidanzata di Jensen esamina i fascicoli del caso, sperando di trovare prove fondamentali in tempo per l'udienza d'appello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/x68QGO9pAeiEDg4hBEUbBk7NlNR.jpg",
+      "runtime": 57
+    }
+  ]
+}

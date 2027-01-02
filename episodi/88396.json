@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il nuovo ordine mondiale",
+      "overview": "Sam Wilson e Bucky Barnes capiscono che il loro futuro sarà tutto fuorché normale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9c9EUdeFfkyfCsHK65gtXRACRcZ.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 2,
+      "title": "L'uomo a stelle e strisce",
+      "overview": "John Walker viene nominato Captain America. Sam e Bucky si alleano contro un gruppo di ribelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2e7oMGT1I6GXLfWLhdfRtAbrwBr.jpg",
+      "runtime": 52
+    },
+    {
+      "episode_number": 3,
+      "title": "Power Broker",
+      "overview": "Sam e Bucky vanno in un rifugio di criminali in cerca di informazioni sul siero del Super Soldato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hPUqRJmslgeuaTVKogf9eVtgNs9.jpg",
+      "runtime": 55
+    },
+    {
+      "episode_number": 4,
+      "title": "Il mondo intero ci guarda",
+      "overview": "John Walker perde la pazienza con Sam e Bucky che cercano altre informazioni su Karli Morgenthau.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wvHD8onK1V3S1ZTpxhXXWBQzypz.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 5,
+      "title": "Verità",
+      "overview": "John Walker affronta le conseguenze delle sue azioni. Sam e Bucky ritornano negli Stati Uniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yEhyuWXJ17CNqv7KkxSWw3mmsB8.jpg",
+      "runtime": 62
+    },
+    {
+      "episode_number": 6,
+      "title": "Un mondo, un popolo",
+      "overview": "Mentre i Flag Smashers intensificano i loro sforzi, Sam e Bucky entrano in azione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qXxCqMP7aj3rGndhVfGUyyU6hyq.jpg",
+      "runtime": 54
+    }
+  ]
+}

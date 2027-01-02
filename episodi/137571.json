@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1",
+      "overview": "Oppresso dalla famiglia, Patrick va in una capanna nei boschi in cerca di solitudine, ma le tentazioni lo aspettano dietro l'angolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hUm0ee8PqDON7lkKYRmXdC6nsKm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2",
+      "overview": "Le droghe che ha preso risvegliano in Patrick ricordi dolorosi, evocando visioni inquietanti della famiglia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8VUy0Q5C00gZLUDIB7lVTEJ7vj1.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3",
+      "overview": "Patrick è sconvolto dalla preoccupazione per Mencía e torna a casa per vederla. Le dinamiche di famiglia subiscono una svolta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jiHIchTZj0vR35SX4mwN8qOO2LA.jpg",
+      "runtime": 14
+    }
+  ]
+}

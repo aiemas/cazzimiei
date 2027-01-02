@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Immersione",
+      "overview": "Il giornalista Jeff Sharlet ripercorre il suo soggiorno a Ivanwald, una casa per soli uomini dove scopre la devozione della Famiglia a Gesù e al potere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gESGELogpLbx5YCzuj5m5y9esmU.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 2,
+      "title": "Gli eletti",
+      "overview": "I sostenitori e gli scettici parlano di C Street, una casa avvolta nel mistero per figure politiche di Washington, e del suo ruolo nei maggiori scandali sessuali.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iB3xli9AVGVXiWKoJWGVsBMnucn.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 3,
+      "title": "Nuovo ordine mondiale",
+      "overview": "Doug Coe, il leader della Famiglia, nasconde il ruolo del gruppo nell'organizzazione del National Prayer Breakfast, che è diventato un polo per il traffico di influenze.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9YSVqFpA6nbSpD3T5nQ4oCE35gL.jpg",
+      "runtime": 47
+    },
+    {
+      "episode_number": 4,
+      "title": "Dittatori, assassini e ladri",
+      "overview": "Molti politici americani usano la loro influenza per diffondere la visione della Famiglia tra i leader stranieri, tra cui alcuni dei più famosi governanti della storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jgwwS5RnS5bMi9fpvRCmgnMGWxV.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 5,
+      "title": "Re Lupo",
+      "overview": "Radicata in gruppi locali di soli uomini, la filosofia della Famiglia basata su teologia, ideologia e potere terreno arriva fino alla presidenza degli Stati Uniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5n89YbKtIi4xL1IABZRepWDIuoC.jpg",
+      "runtime": 48
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Dov'è Mallory?",
+      "overview": "I sopravvissuti riflettono sullo scioccante incidente in barca che ha ucciso l'adolescente Mallory Beach e sui demoni interiori dell'instabile conducente Paul Murdaugh.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nRVvLigr9cbndpTOSJ2QkVd48qm.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 2,
+      "title": "Omicidi a Moselle",
+      "overview": "Il tentativo di Alex Murdaugh di limitare i danni dopo la morte di Mallory suscita allarme. Due anni dopo l'uomo si trova al centro di un altro orribile evento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sK7KOwut0yGjcdDTARIoGJZamWG.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Nessun segreto è al sicuro",
+      "overview": "Mentre la morte di Maggie e Paul fa notizia nel mondo, gli \"incidenti\" passati fanno sorgere nuove accuse spingendo Alex a compiere quello che sembra un gesto disperato.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8iASk7zLfzsBTpmE1IXdANS3Ral.jpg",
+      "runtime": 50
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Una giornata normale",
+      "overview": "I riflettori sono puntati sul processo ad Alex mentre immagini della scena del crimine e riflessioni della cara amica e domestica di Maggie forniscono nuove prospettive.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aU8Mx8UC1FwE1sm8gMHiEKWt7KU.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 2,
+      "title": "L'alibi di Alex",
+      "overview": "Storie dei testimoni sul comportamento di Alex prima e dopo gli omicidi, opinioni di esperti e video degli interrogatori della polizia sollevano domande inquietanti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1G7PF0NhG5IyQR9j6icLTYM5qtJ.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Che rete aggrovigliata tessiamo",
+      "overview": "Il cugino Eddie rompe il silenzio, mentre un video trovato nel telefono di Paul spiazza l'aula di tribunale e Alex dà la sua testimonianza. Dopo la sentenza restano tanti dubbi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n5nK6sOgST49NVI7lCgvnyp0DhR.jpg",
+      "runtime": 40
+    }
+  ]
+}

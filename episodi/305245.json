@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Una macabra scoperta la vigilia di Natale spinge il detective Henryk Maczek a indagare sulla morte di una donna incinta, del marito e di suo fratello.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bBqJmoGfjTQ5DOsOnbEViqwsSbL.jpg",
+      "runtime": 54
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Il detective Maczek continua a cercare risposte. Zdzisława indaga sulla morte dei suoi figli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4CYr4xCWtJHV1UW30F68CQe7hEC.jpg",
+      "runtime": 57
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Grazie alla testimonianza di un bambino, Maczek scopre una prova chiave che dà una nuova spinta alle indagini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6TfJxmTeSUBTzz31Nx8WTw3wQL3.jpg",
+      "runtime": 56
+    },
+    {
+      "episode_number": 4,
+      "title": "Episodio 4",
+      "overview": "Dopo un arresto, Maczek scopre un possibile movente degli omicidi: la lunga faida tra Wojda e i Kaleta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ffhO86NYxh8aN71M9hCGkOvyUP5.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 5,
+      "title": "Episodio 5",
+      "overview": "Il caso arriva in tribunale. Maczek tenta di ricostruire la notte degli omicidi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tXJqbdqDHR16FQVhiUv6eB72tYS.jpg",
+      "runtime": 58
+    },
+    {
+      "episode_number": 6,
+      "title": "Episodio 6",
+      "overview": "Mentre il destino delle tre vittime viene svelato, gli abitanti del villaggio e Maczek affrontano le conseguenze del crimine.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9024GwEQv5DZhfiPnYU8xF7HakI.jpg",
+      "runtime": 53
+    }
+  ]
+}

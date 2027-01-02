@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Parte 1: L'atleta",
+      "overview": "Arnold ripercorre la sua infanzia nell'Austria del dopoguerra, il momento che ha iniziato la sua ascesa alla fama nel bodybuilding e la voglia di realizzare il sogno americano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/goXikY4FpdwYpG0o9PktWaZde27.jpg",
+      "runtime": 63
+    },
+    {
+      "episode_number": 2,
+      "title": "Parte 2: L'attore",
+      "overview": "Determinato a utilizzare gli ostacoli a suo vantaggio Arnold parla del suo percorso verso la fama a Hollywood e riflette su ruoli, rivali e sulla sua storia d'amore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e5a7OKMWyTlQs2SfLY8G0vDeMvv.jpg",
+      "runtime": 61
+    },
+    {
+      "episode_number": 3,
+      "title": "Parte 3: L'americano",
+      "overview": "Tra il giudizio dei media, scandali e conflitti coniugali, Arnold si dà alla riforma politica durante il suo ambizioso mandato di otto anni come governatore della California.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wEITtgnJfHwWKbHqNmdmycfH6Ja.jpg",
+      "runtime": 65
+    }
+  ]
+}

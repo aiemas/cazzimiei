@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Émilie",
+      "overview": "Mentre una donna racconta ciò che ricorda dell'attentato al Bataclan in cui ha perso la vita il fidanzato, gli inquirenti si convincono che nasconda qualcosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qnNjQDfvvsj0mtcsweRgXLjC8tV.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 2,
+      "title": "Caroline",
+      "overview": "Dopo la morte di un operaio in un cantiere, la squadra interroga una dirigente dell'impresa che sembra sapere sulla vittima più di quanto lasci intendere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2yB1m7deJIiC06Y9UdBc9eChk1E.jpg",
+      "runtime": 38
+    },
+    {
+      "episode_number": 3,
+      "title": "Jérôme",
+      "overview": "Convocata in centrale prima dell'alba, la squadra interroga un manager sospettato di un violento crimine d'odio. Audrey interviene per guadagnare la fiducia dei colleghi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2vrJO6POMPvCysrsPNsySmVtmU1.jpg",
+      "runtime": 43
+    }
+  ]
+}

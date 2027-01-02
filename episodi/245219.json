@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'uomo che viene dall'Ohio",
+      "overview": "Alla Convention nazionale dei repubblicani del 1880, le vite del deputato dell'Ohio James Garfield e del detenuto appena rilasciato Charles Guiteau cambiano per sempre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tMS7vngftEk2sWO152tIYCloZ8d.jpg",
+      "runtime": 53
+    },
+    {
+      "episode_number": 2,
+      "title": "Fedeltà al partito",
+      "overview": "In vista delle elezioni, Garfield accoglie la nazione nel suo portico e Guiteau fatica a ingraziarsi i vertici del partito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vIJ7NN8nOCylvLkTD6uKxQT2Cf7.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 3,
+      "title": "Casus belli",
+      "overview": "Un tradimento interno alla Casa Bianca complica i tentativi di Garfield di nominare un esecutivo. Guiteau prova in ogni modo a parlare con il presidente.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n4PamqB77CGtKyY66H4qu97Egad.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 4,
+      "title": "Il destino della repubblica",
+      "overview": "Conkling passa all'offensiva e Garfield sfida la macchina politica di New York. Isolato e disperato, Guiteau valuta una decisione che farà la storia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6MIDsZWNKAnvfuevDBzvA6Z1rah.jpg",
+      "runtime": 67
+    }
+  ]
+}

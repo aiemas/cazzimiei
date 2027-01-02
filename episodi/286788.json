@@ -1,0 +1,39 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "L'America va in guerra",
+      "overview": "Con l'inasprirsi della guerra fredda, gli Stati Uniti entrano segretamente in lotta contro il Vietnam del Nord, mentre il Vietnam del Sud è scosso da violente proteste.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bDWyP4hDYw3d0LMwVAenXWMeA8y.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 2,
+      "title": "Guerra civile",
+      "overview": "I soldati vietnamiti ricordano le origini del brutale conflitto lungo il 17° parallelo. Il movimento per i diritti civili negli USA ispira una nuova ondata di attivisti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5nsoZmonoxyijxDR4xxX1WIcC5y.jpg",
+      "runtime": 73
+    },
+    {
+      "episode_number": 3,
+      "title": "La vita non vale molto",
+      "overview": "L'offensiva del Tết distrugge il mito di una vittoria americana a portata di mano. Testimoni diretti e sopravvissuti ricordano l'orrore del massacro di Mỹ Lai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1oDEVhFjIFXLhi1n4iTmqmieDTx.jpg",
+      "runtime": 72
+    },
+    {
+      "episode_number": 4,
+      "title": "Perché siamo qui?",
+      "overview": "Mentre Nixon e Kissinger attuano un piano segreto di brutali bombardamenti, i veterani USA si schierano contro la guerra. Le sparatorie alla Kent State causano grande indignazione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/do66Pp8su5J2ild5gKLYcMv1pSe.jpg",
+      "runtime": 80
+    },
+    {
+      "episode_number": 5,
+      "title": "Fine della corsa",
+      "overview": "\"Alla fine però il costo umano fu enorme.\" Le conseguenze della guerra vanno ben oltre la caduta di Saigon, mentre la storia si ripete in Iraq e Afghanistan.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c5erFQZE9DOEo1GpUYPRHOATnn6.jpg",
+      "runtime": 84
+    }
+  ]
+}

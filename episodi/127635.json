@@ -1,0 +1,1608 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Spidey, potere al cubo",
+      "overview": "Collaborare è essenziale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qe7p2Dz3XUUejTL3oCuGNOgxo1Q.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "La pazienza di Pantera",
+      "overview": "Spidey impara la pazienza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tIUJS6x7Gsma3AG3dJz9znVwZe7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Singhiozzi da supereroe",
+      "overview": "Spin ha il singhiozzo!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8GpJY84MXQ5bRxuDvesAuZc91RP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Perduto e trovato",
+      "overview": "Spidey è stressato!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rZC6AcY5PrDqsyTYfUCwb9Bv1LD.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "La Super Piovra di Doc Ock",
+      "overview": "Una piovra gigante terrorizza la città!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uqs5Qdc2aNaHfB2bCwzGrb7F77k.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "L'attacco delle risate verdi",
+      "overview": "Il gas di Goblin terrorizza la città!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iBq1LtQ4ZCwXWoBMJkxO9bt3iwo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Un bug nel sistema",
+      "overview": "CAL si infiltra nella sede centrale di Spidey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xTvy3QDQq8C8M4K6Cb9YIDyHPzC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Metti alla prova la tua forza",
+      "overview": "Hulk impara a controllarsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o7nDYE3OaXvXHikGY7HnJ8ORcx2.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "I piccioni radiocomandati",
+      "overview": "Goblin controlla i piccioni.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pkryqjfapzI01mBQwXFVa29wuXN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Pollice verde",
+      "overview": "Una tempesta mette in pericolo la città!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jrgnBJvzjWUu9pemAXZ3wyqCpZQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Una Folle Festa della Mamma",
+      "overview": "Doc Ock rovina la festa della mamma!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jrgnBJvzjWUu9pemAXZ3wyqCpZQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Il Parco del Non-Divertimento",
+      "overview": "Miles salva sua madre!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/trpS9AYMjcaOabFpuEZFhDHvHW4.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Campeggio a rischio",
+      "overview": "Il Team va in campeggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ltTiHwioLTxR9gscva5jlb4EAqq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Il crimine è verde",
+      "overview": "Hulk viene incastrato!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tsMqfDcMPpTueFJdnVicGOSbT0E.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "O la borsa o TRACE-E",
+      "overview": "Green Goblin rapisce TRACE-E.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tEFJTVptZYDDoCyeO3YFDXijLKx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Rhino Razzo!",
+      "overview": "Rhino ruba il jet pack!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kNBwkVacvk4G18AqmninLq3tilQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Gob-zilla",
+      "overview": "Spidey contro il robo-dinosauro!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gd7q8cdgAZlZkS7k9NCTVPjYmgU.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Spidey, fattorino superveloce",
+      "overview": "Spidey consegna la torta di Hulk.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnGtngjUS3N3h03UMr80XMdrS4F.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Gobby il buono",
+      "overview": "Gobby diventa buono?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xu6ooRpwCefkXFqjvSvEsnrOX4a.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Scimmia ragno",
+      "overview": "Rhino rapisce una scimmia ragno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z3Bn1YbIkqqhFEqSAuBPDOUVTgX.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "GATT-astrofe",
+      "overview": "Uno spaventoso gatto gigante!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5yTTjLZc9UWTwZnskyUk3LFPnTq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "A colpi di ritmo",
+      "overview": "Doc Ock ipnotizza!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/v0AZdgHp5Zgw579o3OnXksGIifj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Il Natale di Spidey",
+      "overview": "Doc Ock mette a rischio il Natale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cxJtIAVNCiIOLN5ts8HfPzRkmoi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Gobby sul ghiaccio",
+      "overview": "C’è un mostro di neve gigante!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cyH8hVDHhk7a5qO1FYsqZOjNINO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Pensa verde",
+      "overview": "Gobby diffonde gas nel parco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c3Xj7DWnDrqVmOGa7oFYKN81Tea.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "L'aspiratutto",
+      "overview": "Peter ripulisce tutto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/umzGEGXzPR32yHCyAZcNCR3pGuO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Il tesoro di Barba-Ragno",
+      "overview": "Doc Ock inganna i nostri eroi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jpyZr0rtR9w7agdkUw1OLcLdHPa.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "Spazzati via",
+      "overview": "Spidey salva TRACE-E.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8g2kfgaloODYp4KDagtIyYeM6rS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Spin il frettoloso",
+      "overview": "Doc Ock ruba l’aracno-potere di Spin!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fNXzhDVYTv9PqbvsMAah4r70Wig.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "I banditi del ponte",
+      "overview": "Gobby prende il controllo di un ponte!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1k6mwLsPThJlgDhZIP33J5M1Oww.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Attacco d’arte!",
+      "overview": "Gobby invade il museo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4RXX5WTXElFkUljz2opawpM8nXd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Pandemonio cucciola",
+      "overview": "La furia di Rhino al centro commerciale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/52aeBjyvHVkKPhuc9I8dHlpVvZK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "L'isola di Goblin",
+      "overview": "La squadra è bloccata su un'isola!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8dpe1otyE9ZYEF6atYgYx0ka61B.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Doc Ock e gli Shocktobot",
+      "overview": "Ock prende il Vibranium!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tsqp1X0Sdyk69h3qiaXhJsULkcC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Peter e il dilemma del ciondolo",
+      "overview": "Gobby ruba il ciondolo di Peter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fyObvR3EGaPiLQiqdQaTSHIvsTo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "TWIST-E",
+      "overview": "Spin costruisce un robot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aGRCBdBetdWpvjEjYFCLNsClf4S.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Ragni piccini picciò",
+      "overview": "Spidey e i suoi amici vengono rimpiccioliti!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9Cc3TNfJiWEtbVUWr3lfRmjRXLJ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "La caccia alle zucche marce di Gobby",
+      "overview": "Gobby rovina la caccia al tesoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eFTmorfY99y0axaqhH7sAHO0IXA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Il Wozzlesnook",
+      "overview": "Il Wozzlesnook esiste per davvero!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qGmwwzkmycfGnRI6zt1DVV5muxC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Scambio tra supereroi",
+      "overview": "Gli eroi si scambiano i poteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hwW5WdIwwzCxyxByejPCaqW4XG9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Il caos provocato dalla Zia May",
+      "overview": "Zia May e il dispositivo fluttuante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k66ObQzTosMNzZgPzyS8A2FnEMY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Schiuma dolce schiuma",
+      "overview": "La nuova ragnatela è un fallimento!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8v6KH7Ml2eD69WkOK8xlMWkJja1.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "Fermo! Questa è la Squadra Spidey",
+      "overview": "Le ragnatele della Squadra non funzionano!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/46lqs6CjaY1m92uJr1BlCm1G7Gt.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Una faccenda appiccicosa",
+      "overview": "Peter e Gwen sono incollati!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tXOK45YDFd0bdYz4OQEgaJ8j1Zs.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Rhinoctopus",
+      "overview": "Rhino ha i tentacoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9luM1vWc6ifVVxnRNa8Y96DO6Hb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Un problema di zucca",
+      "overview": "La zucca di Spidey diventa cattiva.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sUC5vLVWrqPRBrI54iXOp3pFPPc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Cattura e rilascia",
+      "overview": "Miles e Jeff vanno a pescare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mAmAAJSzkkcaZ2CaNzPEB5hsoVr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Costruzione distruzione",
+      "overview": "Uno scoiattolo semina il terrore.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ycrNe8HB4QHQHS0m58rROgRvHbi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Panico alla parata",
+      "overview": "La città organizza una parata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pjUVd9hwUtGr2nU8xBlILkviWwN.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Il caso del ladro di libri",
+      "overview": "I libri scompaiono!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6D1bez4rvMJ3cvB2orLdD3BUBVV.jpg",
+      "runtime": 11
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Electro deve brillare",
+      "overview": "Electro ruba l'elettricità della città e il Team Spidey usa la nuova tecnologia \"Glow Tech\" per fermarla.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vdD4ADrHJs6hxg8NbQwJvNIQrcR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Il caos di Black Cat",
+      "overview": "Black Cat fa un giro con una tuta rubata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eD2IaDivYfO9YzLUHok9OIUmT2l.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Luci spente",
+      "overview": "Un faro è fastidioso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gbt3NZjerjFLm5SFvpxc9eebUwM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Sandman non condivide!",
+      "overview": "Sandman costruisce castelli di sabbia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/axB7afoC9CBMTqWxhpm22VCCHNI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "La giornata fuori di Bootsie",
+      "overview": "Bootsie scompare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/quFhsxrGQdpAF5wkFfog0sgLwVO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Problemi da Tony",
+      "overview": "Electro invade casa di Tony.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qPaM2i9FzgLpVNht0NtyCcUwLia.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Sonic Boom Boom",
+      "overview": "Doc Ock disturba l'oceano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qQp8k6xyEmNSbHOc7FGdIgMqHrj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Il disastro del mini-golf",
+      "overview": "Ghosty salva il mini-golf.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oEE99gqA4sZ8WtY5evaeUvh6fXd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Piccolo Hulk",
+      "overview": "Hulk diventa un bambino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e8p7A43sEk0js5kJqD0Dkp82Vde.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Festa a sorpresa con sorpresa",
+      "overview": "La sorpresa di compleanno di Ghosty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/buvh7cses7Ki3F5SiVL6V0XstHB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Danza inarrestabile!",
+      "overview": "Una giornata di danza.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zHEqPQUIULSCmw57rABEt3AYcx5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Il ladro formica",
+      "overview": "Le formiche rapinano il museo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8eQPm0QZ59aRXnfTOIg8vInIIsC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "La trappola di sabbia",
+      "overview": "Il labirinto gigante di Sandman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ayGnMdYbYiPzg4MxkM58brtKcnM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "Troppo divertimento",
+      "overview": "Electro al parco divertimenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qy5xtDAC8AES8oy9PGoMEZvpBWr.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Vacanza Interrotta",
+      "overview": "Ingorghi per il Giorno del Ringraziamento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7YaOrw2JOBOJ4wRRdlfo02vvhmY.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Uno Spidey Natale",
+      "overview": "E' il caos a Natale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnHYSdyDEvSjwYNBd1zAGI69iy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "La uovo-avventura",
+      "overview": "Un raro uovo ha bisogno di aiuto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A0uKiznmzAqiyUObU0LIE6HrCGq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Caos al quartier generale",
+      "overview": "Hulk è al quartier generale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kOigC3BzH8fse6tkmpTq2NuJQad.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Prendete quel mostro marino",
+      "overview": "In cerca di un mostro marino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3SUlJOPWHH4S2Tq6gZKYeL4IOG9.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "La melma melmosa",
+      "overview": "Gli eroi devono fermare la melma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u4Joj5OepZuX0bhewDKnBHZ8eBA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Il rapimento di Lady Liberty",
+      "overview": "La Statua della Libertà rimpicciolisce.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dkXxbN54Cq5qRJK2gxES8vWyUut.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Il dinosauro di Green Goblin",
+      "overview": "Un robo-dino causa il caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mnS0MiHqUDA1jvZKAs3pFB9jHa0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Spidey mette in ordine",
+      "overview": "Spidey e Iron Man devono riparare la loro nuova invenzione prima che Sandman trasformi Central Park in Sandman Park.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qznFDpN5aQacNYQvzNVv2UQf9XL.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Oh no, i pomodori!",
+      "overview": "Miles salva i suoi pomodori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/226Yme6g1IgkuxvrTsReIvnHAo3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Energia pulita",
+      "overview": "L'elettro ruba l'energia eolica.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pqF2adTp5VZ1zAmeRBMKzRRxjWH.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Doc Ock e i Rocktobots",
+      "overview": "Spidey Team ha un concerto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kYEBSPOlowK3SypkSCjFhxGVUrn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "Il saccheggio dei pirati",
+      "overview": "I pirati prendono il sopravvento.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kuFNcg3RP5yer7It0os8e2RCqsx.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 28,
+      "title": "Robot cattivo",
+      "overview": "Attacchi di traccia bot non validi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qTNvrKeAJtambN83ngcLBmtHGMP.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 29,
+      "title": "Spin salva la situazione",
+      "overview": "Spin si colpisce da solo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xYFvRuicqEdLHWN3UdAnzS3wf3A.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Problemi idrici",
+      "overview": "Qualcuno ha rubato l’acqua.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/de0bx1p6rBI3P5yBK2qw6QSuKhx.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Problemi nel tunnel",
+      "overview": "Electro sabota la metropolitana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7MI3ycDPoBGt5nw9gya0V0SwgUD.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Mistero sull'isola di Goblin",
+      "overview": "Il tesoro di Barba-Ragno.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6emlKf03M7J5mcluDWNG2o2xh62.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "La gattina maltese",
+      "overview": "Black Cat si unisce alla Squadra Spidey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dd3fJ1H5o2flRmDYCI0f9DTRutO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "Una giornata insieme a Black Panther",
+      "overview": "Black Panther viene a trovarci.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dHMniLH4wpBo1qeKPDvpxBy7Epp.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "Il nuovo cattivo in città",
+      "overview": "Doc Ock ferisce i sentimenti di CAL.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hdXATStqixrjAEYzrnqPhrhtjQ0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "La Gattina Ragno",
+      "overview": "Bootsie ottiene dei poteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mXcVXVbnx38jtNtKUTOdr9LznUh.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Una soluzione zuccherina",
+      "overview": "Gwen e suo padre fermano Doc Ock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8HIQDInhXSlM0zEpv7EZM5kGGhe.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "Piccola formica, grande problema",
+      "overview": "La formica di Peter diventa gigantesca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lJLeWco33irZVJEcYTstbEjli3O.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Alla Ock Tower",
+      "overview": "Doc Ock prende il controllo della Stark Tower.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/Ruka5U72JAeXxnFpg8fVUB9xFA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 40,
+      "title": "Sconfitto dall'arte",
+      "overview": "Hulk vince grazie all'arte.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4pFa5VOpaIZxVQvTAUQCtzCW77G.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 41,
+      "title": "Super scooter",
+      "overview": "Avventura sullo scooter allungabile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qpQm8DXq0KjSHghYxFY5XMVaPzu.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "Lo spara-ragnatele smarrito",
+      "overview": "Spidey perde uno spara-ragnatele.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c85kANXzQVNGyHMrEUcm4CqDqS0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 43,
+      "title": "L'ora del pisolino",
+      "overview": "Peluche rubati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1GE43LaCENAj0XrTlRayxSlx67t.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 44,
+      "title": "Bunny Bonanza",
+      "overview": "Coniglietti, coniglietti ovunque!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5Mf2bWc0bRKi23Pv2Iq0pJZF7Ml.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 45,
+      "title": "Dino-Rama",
+      "overview": "Dinosauri a New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/16TNIDwaHVjMe8Ym2xwcT3BkMyc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Il giorno di notte",
+      "overview": "La Squadra Spidey supera in astuzia Electro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/15lP2aoq1qzJGjKasR5fWSeNbsA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "WEB-Quarters",
+      "overview": "Zola ruba i quarti della rete.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5XJGwNfbPLF3oqShhxI9hfwRMKy.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Spideys rubati nello spazio!",
+      "overview": "Team Spidey nello spazio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u0fUr7t2JYgPFnmV5a5md9k2AAI.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Giocare a nascondino",
+      "overview": "Gobby diventa invisibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lGUq1AtookoKZDeHuU1cTVIMuUn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Divertimento in un baleno",
+      "overview": "Doc Ock costruisce una balena.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bLKDG2BU1sM6xmERUcLVLZGAbJ7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "Rhino a rotelle",
+      "overview": "Rhino sui pattini a rotelle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bfcaEgvTdoiko4sYiZlm7zjOR4f.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "La piovra e la gattina",
+      "overview": "Black Cat e Doc Ock fanno squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dDTRXe9qHEihig2qf46IieJ9b95.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 53,
+      "title": "Lasciati trasportare dalla lava",
+      "overview": "Gli eroi affrontano un vulcano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d2oXaZGsoK00WEsLSwC7goIT0fs.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 54,
+      "title": "Un ronzante Rosh Hashanah",
+      "overview": "Gobby ruba tutte le api.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xFlRT1uXPhNca9DPfW3djPjI4Lc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 55,
+      "title": "L’avventura infestata di Bootsie",
+      "overview": "Bootsie spaventa Sandman.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bq70bSRstv1rhZJr9fCBjysBOTP.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 56,
+      "title": "Troppi scherzetti, pochissimi dolcetti",
+      "overview": "La Squadra Spidey salva Halloween.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ivTPnx6iI7s7lZV4crwZYYuBvv5.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 57,
+      "title": "Come addestrare il tuo cane",
+      "overview": "I cattivi prendono Lockjaw.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2VWKYKBvJpeZjPSL7HlLBok1Jh7.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 58,
+      "title": "Sotto la cupola",
+      "overview": "Zola intrappola Spidey e Ghosty.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/r84Uskp5iLqvwtydinuBJfG8KNK.jpg",
+      "runtime": 11
+    }
+  ],
+  "3": [
+    {
+      "episode_number": 1,
+      "title": "L'amichevole quartiere",
+      "overview": "La comunità aiuta la squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Ugw3jBnCtZgdOD8EKwWqrf92Ib.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 2,
+      "title": "Il volo delle farfalle",
+      "overview": "Spariscono alcune farfalle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yoCjf85MumztAjUlNlHFqGs4txB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 3,
+      "title": "Il Raggio dell'Obbedienza di Ock.",
+      "overview": "Hulk obbedisce a Doc Ock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f8H29D7EHFvdBBoJ4VCeKkWAUHg.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 4,
+      "title": "Lemure in libertà.",
+      "overview": "Un piccolo lemure causa grossi guai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fSmAJobkthf9FynAE3F65P5PLpK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 5,
+      "title": "Problema albero",
+      "overview": "Un melo fuori controllo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ohr3MeMwoiXiijlKZVeSmPw2Tqk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 6,
+      "title": "Bloccati nello spazio",
+      "overview": "Spidey rimane bloccato nello spazio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c2PAqISha8KaprgleMj91hDO1eK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 7,
+      "title": "Avventura in Antartide",
+      "overview": "Doc Ock mette in pericolo i pinguini.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6GPH5AszFKyseAxqZxpbDWVrOQA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 8,
+      "title": "Palle di neve, palle di neve, palle di neve",
+      "overview": "Zola invade il parco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kYRSb38AKijHNIN3Bl1qhhG9fPR.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 9,
+      "title": "Problemi di bolle",
+      "overview": "Gobby fa delle bolle cattive.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1026EUuStXlZ2ZQ4tAD7HySyRqQ.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 10,
+      "title": "Il ruscello di pioggia",
+      "overview": "Spidey salva la bambola di Zia May.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a7nlNiTTK84L3lffjxqR5XAytim.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 11,
+      "title": "Rhino e l'oca",
+      "overview": "Rhino ruba una mamma oca.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m6xkavyYRIWPaHIwOLGsHJaV4p6.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 12,
+      "title": "Cane contro gatto",
+      "overview": "Lockjaw ferma Gatta Nera.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bMgLUX6WCeHPK1X1kuWNrnSP7g8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 13,
+      "title": "Viaggio attraverso Zola!",
+      "overview": "Zola diventa gigante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hFqKs5moYDUWxGdIJUjmWBJggjz.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 14,
+      "title": "La Festa dei Cattivi!",
+      "overview": "I cattivi rubano a San Valentino.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vnWhjY00C4LXr0Rri0fL4FOVGCk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 15,
+      "title": "Adesso mi vedi, adesso non mi vedi",
+      "overview": "Rhino diventa invisibile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1LHYN2mz7zGd4miRKVZkDekFohH.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 16,
+      "title": "Ecco la Ragazza degli Scoiattoli",
+      "overview": "La Ragazza degli Scoiattoli ferma Gobby.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/168cwugZvdbQwNYs5T50OnhrshH.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 17,
+      "title": "Catastrofe di veicoli",
+      "overview": "La catastrofe dei veicoli di Gobby!",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ucAn0IbDwWuGPXGg9iEwcrTom1C.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 18,
+      "title": "Sandman e la tartaruga",
+      "overview": "La Squadra Spidey salva il deserto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/byqeHQtn2WcfKR2WWwgDn09OIc.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 19,
+      "title": "Lo scherzetto delle piccole macchinine",
+      "overview": "Zola rimpicciolisce le auto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gDza1euLv2D6MzSye2vliZ5GgQm.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 20,
+      "title": "Gli scherzetti della fatina dei denti",
+      "overview": "Rhino scopre la Fatina dei denti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1fgfsNSaK9nus5W9pr0903DObGG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 21,
+      "title": "Ritratto del perfetto caos",
+      "overview": "Zola ruba opere.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5EezKp75TaDxv8B9jumdYbuN1Vb.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "Cattura la panther capsula",
+      "overview": "Doc Ock trova la tecnologia di Black Panther.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uHWV1FQTq2YYRUI2mkZmSp8PDsB.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 23,
+      "title": "Iron Zola",
+      "overview": "Zola è eroico.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zkPqXCbpN8ZiBwiBW8DRPqmjjCS.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 24,
+      "title": "Il compleanno esplosivo della zia May",
+      "overview": "La mongolfiera del compleanno di zia May è dispersa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6gk8MaFaUmIi6P5gLR8QHqJQvMC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 25,
+      "title": "Fermi tutti c'è Doc Ock!",
+      "overview": "Doc Ock realizza insolite statue.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xacsSOEFkP4NoVExuemvGkxIXkK.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 26,
+      "title": "Vai vai Jeff",
+      "overview": "Gli stivali di Spidey spariscono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AoCLZ7N7wX0MwzhEYDc8xdpIV2T.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 27,
+      "title": "L'idea di romanzo di Zola",
+      "overview": "Zola rovina la visita della Bibliomobile.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jepqkS6zxJBYqQ07KTdcUsiDkxO.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 28,
+      "title": "I grandi successi",
+      "overview": "I cattivi si uniscono.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/69vEdSxo8YnXW575PKjjqnbCqlo.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 29,
+      "title": "Forza Dino-Ragni, forza",
+      "overview": "La Squadra Spidey ottiene il potere dei dinosauri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gGSmMK0QU19M5RXXwDJHRvTDBXq.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 30,
+      "title": "Un fantasma nel museo",
+      "overview": "Un fantasma infesta il museo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w9njOxsnZhLdVF4dMtJCS5FYHz0.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 31,
+      "title": "Cresci pianta, cresci",
+      "overview": "Un mostro prende il controllo della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mn9hVNcSFbDKbLxTEpq0xfpnPfG.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 32,
+      "title": "Rio nello spazio",
+      "overview": "Rio va nello spazio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2VF3874MFDn6q5skh0YndpNeGXl.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 33,
+      "title": "Goblin e il geyser",
+      "overview": "Gobby prende il controllo di un geyser.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tsdoECok9uFFZcbiU8E1cfjBpNM.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 34,
+      "title": "La marcia dello scheletro",
+      "overview": "I dinosauri del museo prendono vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xRfxT6NdeY0iQ6LGI23HrONFKAA.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 35,
+      "title": "L'oro degli sciocchi",
+      "overview": "Gobby e Rhino scavano in cerca d'oro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c7JW1zAGanoiSlOzpCd2tEOFb0r.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 36,
+      "title": "Il salvataggio del sundae",
+      "overview": "Trapster intrappola Spidey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y6Y4wbXtBQTxtTpeExIDjkX4ZM8.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 37,
+      "title": "Avventure a caccia di fossili",
+      "overview": "Von Carnegie scompare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u9KshGym92lmhCESj3UhuaVtGHi.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 38,
+      "title": "L'abbondanza di insetti di Lizard",
+      "overview": "Lizard ingigantisce gli insetti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/65H2FoDHO8xKnfbz4lsY8GWPQgv.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 39,
+      "title": "Strana alleanza tra robot",
+      "overview": "Doc Ock e Spidey vengono intrappolati.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jiIV8gmEy2hEMQQBoYgRr5IuDdS.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 40,
+      "title": "Il re perduto",
+      "overview": "Spidey cerca un pezzo degli scacchi perduto.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dqyTTkNfsCPmIAb7bgEdB8vsnEP.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 41,
+      "title": "La maledizione del Re dei Corn Dog",
+      "overview": "Il Re dei Corn Dog guasta la festa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b4CrpppcWr3DkcIBhIKp7JCbdGk.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 42,
+      "title": "La rapina di Halloween di Zola",
+      "overview": "Zola ruba i dolci di Halloween.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nNJxGxZQU0okXQWoa9FbUMkG8nC.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 43,
+      "title": "Ci sono troppi Zola",
+      "overview": "Zola duplica se stesso.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wJGiQmuC6TQZe7n2HZDONeo2Xj1.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 44,
+      "title": "Lo spettacolo luminoso di Electro",
+      "overview": "Electro crea insetti luminosi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qisf9xeu3ITEoPbvNRvvMOsdyQ.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 45,
+      "title": "Robo-Ragni",
+      "overview": "La Squadra Spidey affronta le copie robotiche.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cBVD9ZIeDoz6LaVjlaApBfj6JWn.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 46,
+      "title": "Gattina dai denti a sciabola",
+      "overview": "Gatta Nera si trasforma.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nKQZYa8L8dFz2kHxu9gMdnAeuff.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 47,
+      "title": "Il controllo della casa sull'albero",
+      "overview": "I cattivi diventano dinosauri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tH5VdPdTLXWhLzd9BbKYb7XiDOC.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 48,
+      "title": "Zola e l'incredibile Rimpiccio-lator",
+      "overview": "Zola si nasconde a casa di zia May.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4PWsVWUIeuGzZzvGpyocQYdmhw3.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 49,
+      "title": "Moon Girl e il dilemma del dinosauro",
+      "overview": "Spidey incontra Moon Girl.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/43P2inTIArDDtz1MbVKgjoWOVcd.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 50,
+      "title": "Lo scambio scoiattoloso di Hulk",
+      "overview": "Hulk diventa uno scoiattolo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1n49GDifSOWTqcRg0JyKgkWIJXj.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 51,
+      "title": "Una giornata di neve per la zia May",
+      "overview": "Gli Spidey salvano Babbo Natale.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/22szx4HQSy5kLzxMOT9IIujZ6t6.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 52,
+      "title": "Furto di Hanukkah",
+      "overview": "I latke di Hanukkah sono scomparsi.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bAY9eQ3O0o5mqgrVNknZVqW2YIW.jpg",
+      "runtime": 11
+    },
+    {
+      "episode_number": 53,
+      "title": "Furba, furba, Trapster",
+      "overview": "Spidey collabora con la Cosa.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mp9VafVcSzrgqFSMvBSwuvkT4hG.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 54,
+      "title": "I guai del raggio traente",
+      "overview": "La tecnologia di Spidey viene rubata.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cXEwYSCq5TT1qhzHqIcSAgtxRgw.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 55,
+      "title": "Il mistero del campeggio",
+      "overview": "I nostri eroi aiutano Bigfoot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mBXyJtQfQjRRSP89CUc1hWo2dbK.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 56,
+      "title": "La minaccia metallica di Gobby",
+      "overview": "Il dinosauro di Gobby crea i Gobbybot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xCdXaPSCZniW3o7oBVU768EQrrs.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 57,
+      "title": "Dinosauri in libertà",
+      "overview": "I cattivi si trasformano in dinosauri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dbpZxEHZSTgRQoGyu8vaE7vSvdi.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 58,
+      "title": "Il bug malvagio di WEB-STER",
+      "overview": "WEB-STER diventa cattivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tCdbhplPX46mdjSYBxwS064OQSf.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 59,
+      "title": "Il Giorno della Marmotta",
+      "overview": "I cattivi rapiscono la marmotta della città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A3d3ai2YOkkLPnSoRibeaj9n0Ih.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 60,
+      "title": "Il potere dei Ploofy",
+      "overview": "Zola ruba i giocattoli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xSTKPpxE8hkqCQxlHGi68tbkx60.jpg",
+      "runtime": 12
+    }
+  ],
+  "4": [
+    {
+      "episode_number": 1,
+      "title": "Viaggio a Spider Island",
+      "overview": "Gli eroi trovano Spider Island.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tcE7PqosFf2nRKpzE1VYE3qe5ZL.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 2,
+      "title": "Supereroe spugna",
+      "overview": "Arriva Hydro-Man.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fD0fGEBARkUodHX6sBVWu0jMcfx.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 3,
+      "title": "Lucertolone gigante",
+      "overview": "Lizard e Spidey diventano giganti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zFdqF4s7GlwyhnEYg8UTxVmFcVW.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 4,
+      "title": "Il mucchio selvaggio di Rhino",
+      "overview": "Rhino ottiene dei poteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dfcKUvnKvOfjaCFRJQMfvybkptu.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 5,
+      "title": "I robot contro Doc Ock",
+      "overview": "I bot sconfiggono Doc Ock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/brbku4qsiDjmNR0eVGyGSm4H24T.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 6,
+      "title": "La batteria potenziata",
+      "overview": "I cattivi rubano la tecnologia wakandiana.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7gS4ZWfdJ56HF7EQU4S5Pjsbu3a.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 7,
+      "title": "Il Re Lucertola",
+      "overview": "Lizard controlla le iguane.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yb86iGpjyH16c1g7do5W5XWHbME.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 8,
+      "title": "Forza Rhino forza!",
+      "overview": "Rhino ruba il veicolo della squadra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/isXjdHh14G9tm5GaIdXZPqjN4YE.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 9,
+      "title": "Caos al campeggio",
+      "overview": "I cattivi diventano dinosauri.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8UM1VUtodLSQNX42q4y6K03EZ0m.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 10,
+      "title": "La Panther Capsula in soccorso",
+      "overview": "L'abuela di Spin vive un'avventura.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qcezUtedUuiU45BzSTJ1GM9Ci36.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 11,
+      "title": "Due teletrasportatori di troppo",
+      "overview": "I cattivi si teletrasportano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zmGzfGv6VFFF6mHGPFZkVGqtysA.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 12,
+      "title": "I dinosauri sono per sempre",
+      "overview": "Electro lavora con il Team Spidey.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9guPBY5tFvzhYF46hk9TGJ64xFq.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 13,
+      "title": "La tana perduta di Barba-Ragno",
+      "overview": "Gli Spidey trovano un tesoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vFD8HoIkaeoaHX6o3cvEncy9shc.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 14,
+      "title": "Capitano Gobby",
+      "overview": "Gobby prende lo scudo di Capitan America.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q19AQX4kkBjGJNeIgsRcvTW2YKU.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 15,
+      "title": "Guai su guai",
+      "overview": "Lizard sputa fuoco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pPRySkaMIJYXXxiDh1ha0W06WAu.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 16,
+      "title": "Catturare un gatto",
+      "overview": "I cattivi si derubano a vicenda.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iJDUwRyak70MR9VQyNZgc3qayhU.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 17,
+      "title": "Come catturare un bruco",
+      "overview": "Sono scomparse le farfalle.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yhtXL9SKRJur6mJGJbvQhvXM6Fr.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 18,
+      "title": "Un racconto di meduse",
+      "overview": "Doc Ock scava nell'oceano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a5HlrbepwcGGv8MNvoiXHmxhiXl.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 19,
+      "title": "La notte dei Goblin",
+      "overview": "I cloni di Gobby minacciano Halloween.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9a42AHBaRDKYRoivtWaOqgPhI02.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 20,
+      "title": "Pipistrelli malandrini",
+      "overview": "Ock comanda i pipistrelli.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3PntmYX0qSpsDPlhH99wsf7Yv4W.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 21,
+      "title": "Salvare Spider Island",
+      "overview": "Spidey e Jeff mettono in salvo la Spider Island.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fEiBGUvPwPud7o6WkRWSyt1e4yu.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 22,
+      "title": "Un salvataggio gracidante",
+      "overview": "Spin trova una rana.",
+      "thumbnail": null,
+      "runtime": 12
+    },
+    {
+      "episode_number": 23,
+      "title": "L'avventura piratesca di Squirrel Girl e di Tippy Toe",
+      "overview": "I cattivi trafugano la Webs Ahoy.",
+      "thumbnail": null,
+      "runtime": 12
+    },
+    {
+      "episode_number": 24,
+      "title": "Un cavaliere al museo",
+      "overview": "Un fantasma infesta la città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rnGb8Gjel5eH1sPFqo2BlrVUkpk.jpg",
+      "runtime": 12
+    },
+    {
+      "episode_number": 25,
+      "title": "L'oca golosa",
+      "overview": "È la festa di quartiere.",
+      "thumbnail": null,
+      "runtime": 12
+    },
+    {
+      "episode_number": 26,
+      "title": "Caos nell'area giochi per bambini",
+      "overview": "I cattivi e Spidey si rimpiccioliscono.",
+      "thumbnail": null,
+      "runtime": 12
+    },
+    {
+      "episode_number": 27,
+      "title": "Camminata natalizia a lume di candela",
+      "overview": "Gli eroi salvano una tradizione natalizia. Babbo Natale è stato catturato.",
+      "thumbnail": null,
+      "runtime": 12
+    },
+    {
+      "episode_number": 28,
+      "title": "La trappola di Babbo Natale",
+      "overview": "La trappola natalizia di Trapster cattura Babbo Natale e il Team Spidey alla vigilia di Natale.",
+      "thumbnail": null,
+      "runtime": 12
+    },
+    {
+      "episode_number": 29,
+      "title": "Il tesoro di Billie la piratessa",
+      "overview": "Black Cat, Doc Ock e Rhino scambiano l'amato tesoro di Billie per veri gioielli e lo rubano.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tDdtStsc4EyNjXRvXErN6BnJXAa.jpg",
+      "runtime": null
+    },
+    {
+      "episode_number": 30,
+      "title": "Grande città, piccolo squalo di terra",
+      "overview": "Jeff lo squalo di terra si perde in città e finisce accidentalmente con Zola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lDqsGCcQFvOdoN5iuEWyhU8qaDx.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 31,
+      "title": "Un aiuto movimentato",
+      "overview": "Quando Herbie viene colpito e dimentica chi è, aiuta accidentalmente Rhino con le sue idee da cattivo.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1M62ofTqsQqIVao5WEvIDMzo2gu.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 32,
+      "title": "Avventure giù nello scarico",
+      "overview": "Spidey e Lizard vengono rimpiccioliti dalla pozione di Lizard e si perdono nelle fogne.",
+      "thumbnail": null,
+      "runtime": 13
+    },
+    {
+      "episode_number": 33,
+      "title": "Salvataggio delfini",
+      "overview": "Il Team Spidey aiuta a riunire una famiglia di delfini sotto il controllo mentale di Doc Ock.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bLcaMVRHMG9eJtNuRvk9q0V7i7r.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 34,
+      "title": "Il giorno della raccolta rifiuti di Gobby",
+      "overview": "Gobby trasforma il suo cannone per i rifiuti in un cannone per il caos e mette a soqquadro la spiaggia.",
+      "thumbnail": null,
+      "runtime": 13
+    },
+    {
+      "episode_number": 35,
+      "title": "Follia in moto",
+      "overview": "Zola ruba la moto di Capitan America e sfreccia per la città.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mWDTrxqHAbRC1P31Vnadt4H2K4Q.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 36,
+      "title": "Oops! I Shrank WEB-Quarters",
+      "overview": "La Base dei Ragni si rimpicciolisce, con Ghosty e Spin dentro, e si perde in città.",
+      "thumbnail": null,
+      "runtime": 13
+    },
+    {
+      "episode_number": 37,
+      "title": "Il ritorno di Barba Ragno",
+      "overview": "Il Team Spidey collabora con il Pirata Barba Ragno per aiutare Jeff.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o8yNKnNjOdgiwi5s6AynYXggGnj.jpg",
+      "runtime": 13
+    },
+    {
+      "episode_number": 38,
+      "title": "Sandman contro Hydro-Man",
+      "overview": "Sandman e Hydro-Man competono per conquistare la città, ma il Team Spidey cerca di fermarli.",
+      "thumbnail": null,
+      "runtime": 13
+    }
+  ],
+  "5": [
+    {
+      "episode_number": 1,
+      "title": "Luci, sirene, azione!",
+      "overview": "Quando Zola ruba il camion dei pompieri Rescue-Webs, scopre che fare l'eroe non è così facile.",
+      "thumbnail": null,
+      "runtime": 13
+    },
+    {
+      "episode_number": 2,
+      "title": "Il complotto piano melmoso di Symbie",
+      "overview": "Quando Symbie ricopre la città di melma, il Team Spidey lo insegue fino alla sua fabbrica di melma per fermarlo.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 3,
+      "title": "Una fantastica festa a sorpresa",
+      "overview": "Spidey aiuta Mr. Fantastic quando il singhiozzo lo fa cambiare forma.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 4,
+      "title": "Caos felino",
+      "overview": "Dopo che una pozione li trasforma in gattini, Spidey e Spin devono ingegnarsi per sconfiggere Lizard.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 5,
+      "title": "Zola radiocomandato",
+      "overview": "Il Team Spidey deve impedire a Green Goblin di controllare Zola con un telecomando.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 6,
+      "title": "Super Cat radiocomandato",
+      "overview": "Spidey, Ghost-Spider e Mr. Fantastic devono recuperare una cintura superpotente rubata da Black Cat.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 7,
+      "title": "Il caos in montagna di Sandman",
+      "overview": "Quando Sandman crea problemi su una montagna, il Team Spidey usa i veicoli Rescue-Webs per fermarlo.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 8,
+      "title": "Problemi con il pesce palla",
+      "overview": "Rocket e Groot aiutano Spidey a salvare un pesce palla rubato da Lizard.",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 9,
+      "title": "Episodio 9",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 10,
+      "title": "Episodio 10",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 11,
+      "title": "Episodio 11",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 12,
+      "title": "Episodio 12",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 13,
+      "title": "Episodio 13",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 14,
+      "title": "Episodio 14",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 15,
+      "title": "Episodio 15",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 16,
+      "title": "Episodio 16",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 17,
+      "title": "Episodio 17",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 18,
+      "title": "Episodio 18",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 19,
+      "title": "Episodio 19",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 20,
+      "title": "Episodio 20",
+      "overview": "",
+      "thumbnail": null,
+      "runtime": null
+    },
+    {
+      "episode_number": 21,
+      "title": "Il buon Natale di Symbie",
+      "overview": "Dopo che Symbie ruba la slitta di Babbo Natale, il Team Spidey deve aiutarlo a recuperarla.",
+      "thumbnail": null,
+      "runtime": 11
+    },
+    {
+      "episode_number": 22,
+      "title": "L'avventura artica di Squirrel Girl",
+      "overview": "La squadra aiuta gli animali dell'Artico.",
+      "thumbnail": null,
+      "runtime": 11
+    }
+  ]
+}

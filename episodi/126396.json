@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il mondo sottosopra",
+      "overview": "1996: poco prima di Natale, una donna francese viene barbaramente uccisa nei pressi della sua casa rurale in Irlanda. L'affiatata comunità resta sconvolta.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gVA0LHTOD4FYsi46iQ4MpsUaO1R.jpg",
+      "runtime": 49
+    },
+    {
+      "episode_number": 2,
+      "title": "Sospetti",
+      "overview": "Mentre le indagini avanzano, la polizia concentra l'attenzione su un improbabile sospettato: il giornalista locale che per primo si era occupato dell'omicidio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/o5oB8DY8xpJzEF5z8QiM5ZLDoMC.jpg",
+      "runtime": 51
+    },
+    {
+      "episode_number": 3,
+      "title": "Giustizia",
+      "overview": "Con il passare degli anni il caso diventa sempre più enigmatico, tra arresti, testimonianze ritrattate e accuse di corruzione della polizia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sYwTLaU5e30ymvmZQ1dMCFSAMMa.jpg",
+      "runtime": 65
+    }
+  ]
+}

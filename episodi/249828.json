@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Nascita",
+      "overview": "A poche settimane dalla nascita di sua figlia, Jack frequenta un corso prenatale e assiste a una simulazione del parto, accompagnato malvolentieri dal padre.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ph4bBAEvhPBhA3OZDF62xOD1E5z.jpg",
+      "runtime": 43
+    },
+    {
+      "episode_number": 2,
+      "title": "Tecnologia",
+      "overview": "Quattro settimane dopo essere diventato padre, Jack incontra un robot umanoide ed entra nel metaverso per scoprire come potrebbe essere la tecnologia nel futuro di sua figlia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jtx1BAtaPfRUbByN0uLjuhnrjsJ.jpg",
+      "runtime": 40
+    },
+    {
+      "episode_number": 3,
+      "title": "Sopravvivenza",
+      "overview": "Jack intraprende una missione per imparare a proteggere la sua famiglia, passando da una scuola per \"prepper\" nello Utah a una comunità di survivalisti nel Kansas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8D006NkjPD8tJGqYRgkgRmSlkGX.jpg",
+      "runtime": 41
+    },
+    {
+      "episode_number": 4,
+      "title": "Longevità",
+      "overview": "Dal biohacking alle zone blu, Jack esamina i fondamenti scientifici della longevità, mentre Michael sostiene che ciò che conta di più è la qualità della vita.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/34Mjqje9BxsaKUFUnI0lr47TnU7.jpg",
+      "runtime": 41
+    }
+  ]
+}

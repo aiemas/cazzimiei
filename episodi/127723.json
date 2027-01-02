@@ -1,0 +1,118 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Il meglio di Bali",
+      "overview": "Megan Batoon, Jo Franco e Luis D. Ortiz visitano l'isola lussureggiante e soggiornano in un nido di uccelli ecologico, un rifugio sulle risaie e una villa sulla spiaggia.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fIHInzn1tJl1vLxXiKQ3sxNTw3D.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 2,
+      "title": "L'avventura americana",
+      "overview": "I conduttori si esaltano con un lussuoso alloggio in Alaska, un ranch di bestiame nel Montana e un omaggio alla vita on the road nel sud-ovest degli Stati Uniti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wOPtqUWB18vv8XwXNt1Q0EKSplX.jpg",
+      "runtime": 35
+    },
+    {
+      "episode_number": 3,
+      "title": "Case galleggianti",
+      "overview": "L'itinerario a tema marino del trio include una villa galleggiante a Miami, un lussuoso yacht nei Caraibi e una storica casa sull'acqua della baia di San Francisco.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6yr9WeqUuZ51pLP9vIBrKe2iNLa.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 4,
+      "title": "I bed and breakfast che non ti immagini",
+      "overview": "Sempre più originale! Il trio visita un igloo in Finlandia, un complesso residenziale a forma di serpente a Città del Messico e una grotta di lusso negli Ozark.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dOBCuufkQZUgNmNJhhmhyTUyNRC.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 5,
+      "title": "Isole private",
+      "overview": "Vuoi un posto isolato? Esplora un bungalow di lusso alle Bahamas, un faro unico in Alaska e un rifugio segreto su un'isola in South Carolina.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uOOWVusAgQIN3bIYWuuhe4kAMtA.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 6,
+      "title": "Soggiorni per buongustai",
+      "overview": "Un lussuoso chalet in Giappone, una scuola di cucina tra le montagne messicane e un'esperienza dalla fattoria alla tavola nel Berkshire si rivelano mete deliziose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eN0eoz7Jui7DuPYpDwtpxXtV4Th.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 7,
+      "title": "Case sugli alberi",
+      "overview": "Le vacanze puntano in alto con una casa sull'albero in un allevamento di alpaca, una sosta nel minivillaggio di un inventore e un soggiorno in una tenuta da favola.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bx2KspuD3J76pKv9lFY5sZlIuH6.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 8,
+      "title": "Aloha, Hawaii",
+      "overview": "Il trio visita una casetta con cascata privata a Big Island, una barca confortevole al largo di Lanai e una sontuosa proprietà sulla costa nord di Kauai.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yfSpuK2sk1XJdbPyVGncsFP8kgf.jpg",
+      "runtime": 34
+    }
+  ],
+  "2": [
+    {
+      "episode_number": 1,
+      "title": "Alloggi ultramoderni",
+      "overview": "Una gemma nel deserto, una dimora Frank Lloyd Wright da sogno e un capolavoro degli anni '50 sono i punti di riferimento di architettura moderna di questo episodio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gtFTcCRFnuF5yOKeNF92ZacI64m.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 2,
+      "title": "Destinazione nozze",
+      "overview": "I presentatori dicono \"sì\" in una vigna californiana in stile toscano, una romantica hacienda messicana di due secoli e un cottage su una spiaggia rosa delle Bahamas.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xlmekRi3Gm8pSkP9vsDtsBGtiWu.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Vita da chalet",
+      "overview": "Hai il caminetto acceso? I presentatori visitano uno chalet circondato da sequoie, un Great Camp sui Monti Adirondack e una moderna villa nelle Montagne Rocciose.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6MlK68RaGviMLCchbbGdWzZHMXT.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 4,
+      "title": "Luoghi del paranormale",
+      "overview": "Se ne hai il coraggio, prenota una casa per sedute spiritiche nell'Ohio, un campeggio di lusso per avvistamenti UFO in California o uno chalet nell'Oregon di Bigfoot.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w4gtnoSl6JHNeZ8dv8eR7vyctrl.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 5,
+      "title": "Solidarietà in vacanza",
+      "overview": "Vacanza come soggiorno solidale: esplora un ranch gestito da persone autistiche, un resort che finanzia artisti locali e una casa che è patrimonio di un intero villaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rcA2PUVxHL4TlT0URfYFEoOCrgf.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 6,
+      "title": "Abitazioni ecosostenibili",
+      "overview": "Destinazioni verdi ma in soggiorni sempre grandiosi: da una prodigiosa villa sostenibile a Tulum, a uno chalet ecologico in Finlandia, fino a una casa ipogea in Colorado.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jE6IvHqakcjoH0EQKIKAbUCjCtt.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 7,
+      "title": "Case vicino all'acqua",
+      "overview": "I viaggiatori esplorano le viste sull'acqua e visitano una casa sul mare ad Anguilla, un antico mulino nel Vermont e uno chalet alpino nello stato di Washington.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qYjlVHMtZrrJ8Q4XBflInfiIbQg.jpg",
+      "runtime": 31
+    },
+    {
+      "episode_number": 8,
+      "title": "Lo stile della California del sud",
+      "overview": "Vacanze con stile nel sud della California per i tre viaggiatori che visitano la famosa Pioneertown, si svegliano a Malibu e passeggiano in una proprietà a Montecito.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tiboquOAmvcYIUpoQz6GfXcW0zJ.jpg",
+      "runtime": 33
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Lavori di servizio",
+      "overview": "Una mamma lascia l'impiego per problemi di orario, un'altra sente la pressione dei social e si destreggia tra vari lavori. L'automazione preoccupa il personale del Pierre Hotel.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVHKKnZSBeOpK2IEZkEKz9U42Hh.jpg",
+      "runtime": 48
+    },
+    {
+      "episode_number": 2,
+      "title": "La classe media",
+      "overview": "Un uomo lavora a ore in un'azienda di veicoli a guida autonoma per finanziare la passione musicale. Una responsabile nell'assistenza domiciliare affronta una carenza di dipendenti.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9eIvuA9SmmjGQ43vZ0e8yW9wngd.jpg",
+      "runtime": 45
+    },
+    {
+      "episode_number": 3,
+      "title": "Lavori da sogno",
+      "overview": "Un giovane padre pensa al lavoro e parla con i colleghi dopo l'orario d'ufficio. Un lobbista del Mississippi si batte per il settore in difficoltà dell'assistenza domiciliare.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6CytXezVxkq7uZ5GjpjhxGWGuzL.jpg",
+      "runtime": 50
+    },
+    {
+      "episode_number": 4,
+      "title": "I capi",
+      "overview": "La fondatrice di un'agenzia accetta una paga inferiore per offrire ai suoi dipendenti uno stipendio migliore. Un CEO ammette che i suoi camion senza conducente toglieranno lavoro.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AuYbhFBSqrWdQSCdsTEQvrEh5wd.jpg",
+      "runtime": 46
+    }
+  ]
+}

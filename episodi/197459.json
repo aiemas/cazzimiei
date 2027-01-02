@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "La nascita di una leggenda (più o meno)",
+      "overview": "Il destino chiama l'assistente macellaio Dick Turpin a unirsi a una banda di fuorilegge, finendo sotto rischiosi riflettori.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5VbGYXmg5U91erKVtDoCEtCiq5Z.jpg",
+      "runtime": 33
+    },
+    {
+      "episode_number": 2,
+      "title": "L'inespugnabile carrozza",
+      "overview": "Nel tentativo di fare colpo sui briganti, Dick promette di rapinare una carrozza maledetta... e ne affronta le conseguenze. Nell esplora una nuova opportunità.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gdwoSzBrT3LBxlnXzLEFPDjeMRL.jpg",
+      "runtime": 34
+    },
+    {
+      "episode_number": 3,
+      "title": "Nemici amici",
+      "overview": "Wilde subisce pressioni: deve sbarazzarsi di Dick una volta per tutte. La gita a Londra della banda, dopo un accordo finito male, piomba nel caos.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nhPYswktcu4AElJvElnhPqslLOI.jpg",
+      "runtime": 32
+    },
+    {
+      "episode_number": 4,
+      "title": "La maledizione della Stregossa",
+      "overview": "Una banale rapina si trasforma in un'impresa infernale quando Dick e la sua banda liberano accidentalmente una strega potentissima. Craig tenta di superare l'esame da stregone.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/z57lwGUedEyWzN9Po0VxcA8Tj5W.jpg",
+      "runtime": 29
+    },
+    {
+      "episode_number": 5,
+      "title": "Tommy Silversides",
+      "overview": "L’arrivo di un nuovo e affascinante brigante sfocia in rivalità quando questo sfida Dick a duello. Helen fa un’offerta allettante.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gEbgvMrxz3ns8lVnYUOb0vyD7wR.jpg",
+      "runtime": 26
+    },
+    {
+      "episode_number": 6,
+      "title": "È l'era di Turpin",
+      "overview": "Il ritorno alla normalità di Hempstead si rivela essere un’amara delusione. Riuscirà Dick a tornare in pista e salvare la situazione?",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/djJdpEplCSVvASIYwE7SWWFYwkU.jpg",
+      "runtime": 28
+    },
+    {
+      "episode_number": 7,
+      "title": "La notte dell’orso mannaro",
+      "overview": "Quando un mostro terrorizza Hempstead, Dick e la sua banda si adoperano per catturare la bestia e riportare la pace nel villaggio.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/erbWavLeAtC1e6xM77XNSgir1At.jpg",
+      "runtime": 28
+    }
+  ]
+}

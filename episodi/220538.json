@@ -1,0 +1,25 @@
+{
+  "1": [
+    {
+      "episode_number": 1,
+      "title": "Episodio 1",
+      "overview": "Nonostante la figlia gli chieda disperatamente di restare, Alfred parte con l'amico Sigbjørn per un incarico di diciotto mesi su una nave mercantile diretta a New York.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tCN8LRiPbQP5Oh2b3Idai4a4w8U.jpg",
+      "runtime": 60
+    },
+    {
+      "episode_number": 2,
+      "title": "Episodio 2",
+      "overview": "Mentre le navi affondano e gli alleati muoiono, Alfred e Sigbjørn affrontano la minaccia imminente della marina militare tedesca ritrovandosi loro malgrado coinvolti nella guerra.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7Emi59Sy1PzfXZUmWYu2FHiv887.jpg",
+      "runtime": 59
+    },
+    {
+      "episode_number": 3,
+      "title": "Episodio 3",
+      "overview": "Subito dopo la guerra Sigbjørn cerca di rifarsi una vita in Norvegia finché una lettera scioccante non lo porta a prendere una fatidica decisione.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/86CzjdibOji6cvcxs06JlumY2OU.jpg",
+      "runtime": 57
+    }
+  ]
+}
